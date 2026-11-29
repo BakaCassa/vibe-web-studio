@@ -3,9 +3,33 @@
   <!-- 個人網站首頁 (index.html) -->
   <url>
     <loc>https://bakacassa.github.io/vibe-web-studio/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+
+  <!-- 復古像素計算機 (calc.html) -->
+  <url>
+    <loc>https://bakacassa.github.io/vibe-web-studio/calc.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 即時匯率轉換器 (currency.html) -->
+  <url>
+    <loc>https://bakacassa.github.io/vibe-web-studio/currency.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 即時天氣與生活建議 (weather.html) -->
+  <url>
+    <loc>https://bakacassa.github.io/vibe-web-studio/weather.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <!-- 霓虹乒乓小遊戲 (game.html) -->

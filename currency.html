@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER FX 即時匯率轉換器 | Wei Lun Chien</title>
+  <meta name="description" content="Wei Lun Chien 製作的 Y2K／Win98 復古風格即時匯率轉換工具，支援台幣、日圓、美元、韓元、歐元等 15 種常用貨幣雙向換算、多幣別即時對照與海外刷卡／免稅速算。">
+  <link rel="canonical" href="https://bakacassa.github.io/vibe-web-studio/currency.html">
+
+  <!-- Favicon (32x32 Pixel SVG) & Mobile Home Screen Icon -->
+  <link rel="icon" type="image/svg+xml" href="favicon-currency.svg">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <!-- Open Graph (LINE / Facebook / Discord) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wei Lun Chien | Personal Homepage">
+  <meta property="og:title" content="CYBER FX 即時匯率轉換器 | Wei Lun Chien">
+  <meta property="og:description" content="Y2K／Win98 復古風格即時匯率轉換器：支援 15 種常用貨幣雙向換算、日圓免稅與海外刷卡實付試算、多幣別對照看板與速查表。">
+  <meta property="og:url" content="https://bakacassa.github.io/vibe-web-studio/currency.html">
+  <meta property="og:image" content="https://bakacassa.github.io/vibe-web-studio/og-currency.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_TW">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CYBER FX 即時匯率轉換器 | Wei Lun Chien">
+  <meta name="twitter:description" content="Y2K／Win98 復古風格即時匯率轉換器：支援 15 種常用貨幣雙向換算、日圓免稅與海外刷卡實付試算、多幣別對照看板與速查表。">
+  <meta name="twitter:image" content="https://bakacassa.github.io/vibe-web-studio/og-currency.jpg">
+
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q9Q721D0PL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Q9Q721D0PL');
+  </script>
+
+  <!-- Google Fonts: Retro Pixel & Monospace & TC Readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'y2k-bg': '#0c071e',
+            'y2k-card': '#160d33',
+            'y2k-cyan': '#00f3ff',
+            'y2k-pink': '#ff007f',
+            'y2k-green': '#39ff14',
+            'y2k-yellow': '#ffe600',
+            'y2k-win-gray': '#c3c7cb',
+            'y2k-win-blue': '#000080',
+          },
+          fontFamily: {
+            pixel: ['"Press Start 2P"', 'monospace'],
+            vt: ['"VT323"', 'monospace'],
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .pixel-box { box-shadow: 4px 4px 0px #000000; }
+    .pixel-box-cyan { box-shadow: 4px 4px 0px #00f3ff; }
+    .pixel-box-pink { box-shadow: 4px 4px 0px #ff007f; }
+    .pixel-box-yellow { box-shadow: 4px 4px 0px #ffe600; }
+
+    /* Windows 98 Beveled Edges */
+    .win98-window {
+      background: #c3c7cb;
+      box-shadow: inset -2px -2px #0a0a0a, inset 2px 2px #fff, inset -4px -4px #808080, inset 4px 4px #dfdfdf, 6px 6px 0px rgba(0, 0, 0, 0.6);
+    }
+    .win98-titlebar { background: linear-gradient(90deg, #000080, #1084d0); }
+    .win98-titlebar-pink { background: linear-gradient(90deg, #800040, #ff007f); }
+    .win98-btn {
+      box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+    }
+    .win98-btn:active {
+      box-shadow: inset 1px 1px #0a0a0a, inset -1px -1px #fff, inset 2px 2px #808080, inset -2px -2px #dfdfdf;
+    }
+
+    /* Pixel Button */
+    .pixel-btn {
+      position: relative;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0px #000;
+      transition: transform 0.06s ease, box-shadow 0.06s ease, background-color 0.1s ease;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: manipulation;
+    }
+    .pixel-btn:hover:not(:disabled) {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0px #000;
+    }
+    .pixel-btn:active:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #000;
+    }
+
+    /* Cyber grid background */
+    .cyber-grid {
+      background-size: 32px 32px;
+      background-image:
+        linear-gradient(to right, rgba(0, 243, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 0, 127, 0.07) 1px, transparent 1px);
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .animate-marquee {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marquee 26s linear infinite;
+    }
+    .animate-marquee:hover { animation-play-state: paused; }
+
+    @keyframes spin-once {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(180deg); }
+    }
+    .swap-spin { animation: spin-once 0.25s ease; }
+
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #0c071e; border-left: 2px solid #ff007f; }
+    ::-webkit-scrollbar-thumb { background: #00f3ff; border: 2px solid #000; }
+  </style>
+</head>
+<body class="bg-y2k-bg text-white font-sans min-h-screen cyber-grid relative overflow-x-hidden selection:bg-y2k-pink selection:text-white">
+
+  <!-- Y2K Retro Top Live FX Ticker Marquee -->
+  <div class="bg-black border-b-2 border-y2k-pink text-y2k-yellow font-vt text-lg md:text-xl py-1 overflow-hidden sticky top-0 z-40 shadow-lg">
+    <div id="fxMarquee" class="animate-marquee">
+      💱 [CYBER FX TERMINAL: SYNCING LIVE RATES...] ✦ 支援 15 種常用貨幣即時雙向換算 ✦ 海外刷卡手續費與日本免稅 10% 實付試算 ✦ 多幣別看板 💱
+    </div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="max-w-5xl mx-auto px-4 pt-4 pb-2 relative z-10">
+    <nav class="win98-window p-2 rounded-none border-2 border-black flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <a href="index.html" onclick="playTone(440)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-[#d4d0c8] hover:bg-y2k-cyan transition flex items-center gap-1 font-bold shrink-0">
+          ← 回首頁
+        </a>
+        <span class="font-pixel text-[10px] sm:text-xs text-black tracking-wider truncate">
+          CYBER_FX.EXE
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <a href="calc.html" onclick="playTone(540)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-y2k-cyan hover:bg-white transition flex items-center gap-1 font-bold">
+          🧮 計算機
+        </a>
+        <button id="soundToggleBtn" type="button" onclick="toggleAudio()" class="win98-btn px-2 py-1 text-xs font-pixel text-black bg-[#d4d0c8] flex items-center gap-1 hover:bg-white" title="切換 8-bit 音效">
+          <span id="soundIcon">🔊</span> <span class="hidden sm:inline">SFX: ON</span>
+        </button>
+        <button id="refreshRateBtn" type="button" onclick="fetchRates(true)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-y2k-yellow hover:bg-white transition font-bold" title="重新抓取即時匯率">
+          🔄 更新
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-5xl mx-auto px-4 py-5 space-y-8 relative z-10">
+
+    <!-- Status / Error Banner -->
+    <div id="rateBanner" class="hidden border-2 border-y2k-yellow bg-yellow-950/90 p-3 text-xs sm:text-sm text-yellow-100 pixel-box flex items-center justify-between gap-3">
+      <span id="rateBannerText"></span>
+      <button type="button" onclick="hideBanner()" class="font-pixel text-xs text-y2k-yellow px-2 py-1 border border-y2k-yellow hover:bg-y2k-yellow hover:text-black">✕</button>
+    </div>
+
+    <!-- Header Card & Popular Preset Pairs -->
+    <section class="border-4 border-black bg-y2k-card p-4 sm:p-6 pixel-box-pink space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b-2 border-purple-900/90 pb-4">
+        <div class="space-y-1.5">
+          <div class="inline-flex items-center gap-2 bg-y2k-cyan text-black font-pixel text-[10px] px-2.5 py-1 border border-black font-bold">
+            <span>WEB TOOL #02</span>
+            <span id="rateStatusBadge" class="bg-black text-y2k-green px-1.5 py-0.5">SYNCING</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-black font-pixel text-y2k-yellow tracking-wide drop-shadow-[2px_2px_0px_#000]">
+            CYBER FX 即時匯率轉換
+          </h1>
+          <p class="text-xs sm:text-sm text-gray-300">
+            海外網購、買遊戲點數、日旅血拼必備！自動抓取最新參考匯率，內建海外刷卡手續費與免稅實付試算。
+          </p>
+        </div>
+
+        <div class="text-left md:text-right font-mono text-xs text-gray-300 space-y-1 shrink-0">
+          <div id="rateSourceText" class="text-y2k-cyan font-bold">資料來源：連線中...</div>
+          <div id="rateUpdatedText" class="text-gray-400">更新時間：讀取中...</div>
+        </div>
+      </div>
+
+      <!-- One-Click Popular Taiwan Pairs -->
+      <div>
+        <span class="block font-pixel text-[10px] text-y2k-cyan mb-2">⚡ QUICK PAIRS // 台灣常用幣別一鍵切換</span>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="applyPair('JPY','TWD',1000)" class="pixel-btn bg-[#22144a] text-white hover:bg-y2k-cyan hover:text-black px-3 py-1.5 text-xs font-bold">
+            🇯🇵 日圓 → 台幣
+          </button>
+          <button type="button" onclick="applyPair('USD','TWD',100)" class="pixel-btn bg-[#22144a] text-white hover:bg-y2k-cyan hover:text-black px-3 py-1.5 text-xs font-bold">
+            🇺🇸 美元 → 台幣
+          </button>
+          <button type="button" onclick="applyPair('KRW','TWD',10000)" class="pixel-btn bg-[#22144a] text-white hover:bg-y2k-cyan hover:text-black px-3 py-1.5 text-xs font-bold">
+            🇰🇷 韓元 → 台幣
+          </button>
+          <button type="button" onclick="applyPair('EUR','TWD',100)" class="pixel-btn bg-[#22144a] text-white hover:bg-y2k-cyan hover:text-black px-3 py-1.5 text-xs font-bold">
+            🇪🇺 歐元 → 台幣
+          </button>
+          <button type="button" onclick="applyPair('CNY','TWD',100)" class="pixel-btn bg-[#22144a] text-white hover:bg-y2k-cyan hover:text-black px-3 py-1.5 text-xs font-bold">
+            🇨🇳 人民幣 → 台幣
+          </button>
+          <button type="button" onclick="applyPair('TWD','JPY',1000)" class="pixel-btn bg-[#22144a] text-y2k-yellow hover:bg-y2k-yellow hover:text-black px-3 py-1.5 text-xs font-bold">
+            🇹🇼 台幣 → 日圓
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 2-Column Workspace: Converter (Left) + Shopping/Tax Calc (Right) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- LEFT COLUMN: Primary FX Terminal -->
+      <div class="lg:col-span-7">
+        <div class="win98-window p-2.5 sm:p-3 border-2 border-black">
+          <div class="win98-titlebar px-2.5 py-1.5 flex justify-between items-center mb-2.5">
+            <span class="text-white font-pixel text-[10px] sm:text-xs">FX_CONVERTER_98.EXE</span>
+            <span id="pairTitleTag" class="bg-y2k-yellow text-black font-pixel text-[9px] px-1.5 py-0.5 font-bold">JPY → TWD</span>
+          </div>
+
+          <div class="bg-[#0a061a] border-2 border-black p-4 sm:p-5 space-y-4">
+
+            <!-- FROM Currency Box -->
+            <div class="bg-[#140c2e] border-2 border-y2k-cyan/80 p-3.5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs">
+                <label for="fromCurrency" class="font-pixel text-[10px] text-y2k-cyan">FROM // 持有或標價幣別</label>
+                <button type="button" onclick="clearAmount()" class="text-[11px] font-bold text-gray-400 hover:text-y2k-pink">
+                  清除金額
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-center">
+                <select
+                  id="fromCurrency"
+                  onchange="onCurrencyChange()"
+                  class="sm:col-span-5 bg-black border-2 border-gray-600 focus:border-y2k-cyan text-white text-sm font-bold px-2.5 py-2.5 focus:outline-none"
+                ></select>
+
+                <div class="sm:col-span-7 relative">
+                  <span id="fromSymbol" class="absolute left-3 top-1/2 -translate-y-1/2 font-mono text-base font-bold text-y2k-cyan select-none">¥</span>
+                  <input
+                    id="amountInput"
+                    type="number"
+                    inputmode="decimal"
+                    min="0"
+                    step="any"
+                    value="1000"
+                    oninput="recalculate()"
+                    placeholder="輸入金額"
+                    class="w-full bg-black border-2 border-y2k-cyan pl-10 pr-3 py-2 text-right font-pixel text-lg sm:text-xl text-white focus:outline-none focus:border-y2k-yellow"
+                  >
+                </div>
+              </div>
+
+              <!-- Quick Amount Chips -->
+              <div id="quickAmountRow" class="flex flex-wrap gap-1.5 pt-1">
+                <button type="button" onclick="setAmount(100)" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan">100</button>
+                <button type="button" onclick="setAmount(500)" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan">500</button>
+                <button type="button" onclick="setAmount(1000)" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan">1,000</button>
+                <button type="button" onclick="setAmount(3000)" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan">3,000</button>
+                <button type="button" onclick="setAmount(5000)" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan">5,000</button>
+                <button type="button" onclick="setAmount(10000)" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan">10,000</button>
+                <button type="button" onclick="setAmount(50000)" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan">50,000</button>
+              </div>
+            </div>
+
+            <!-- SWAP Center Button -->
+            <div class="flex items-center justify-center gap-3">
+              <div class="flex-1 h-0.5 bg-purple-900"></div>
+              <button
+                id="swapBtn"
+                type="button"
+                onclick="swapCurrencies()"
+                class="pixel-btn bg-y2k-yellow text-black px-4 py-2 font-pixel text-xs font-bold flex items-center gap-2 hover:bg-white"
+                aria-label="互換來源與目標幣別"
+              >
+                <svg id="swapIcon" class="w-4 h-4 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square">
+                  <path d="M7 16V4M7 4L3 8M7 4l4 4"/>
+                  <path d="M17 8v12m0 0l4-4m-4 4l-4-4"/>
+                </svg>
+                <span>雙向互換</span>
+              </button>
+              <div class="flex-1 h-0.5 bg-purple-900"></div>
+            </div>
+
+            <!-- TO Currency Result Box -->
+            <div class="bg-[#140c2e] border-2 border-y2k-green p-3.5 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <label for="toCurrency" class="font-pixel text-[10px] text-y2k-green">TO // 換算結果</label>
+                <button
+                  type="button"
+                  onclick="copyConversionResult()"
+                  class="px-2.5 py-0.5 text-[11px] font-bold bg-black text-y2k-green border border-y2k-green hover:bg-y2k-green hover:text-black transition flex items-center gap-1"
+                >
+                  <svg class="w-3.5 h-3.5 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <rect x="9" y="9" width="13" height="13" rx="1"/>
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>
+                  </svg>
+                  <span id="copyResultLabel">複製結果</span>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-center">
+                <select
+                  id="toCurrency"
+                  onchange="onCurrencyChange()"
+                  class="sm:col-span-5 bg-black border-2 border-gray-600 focus:border-y2k-green text-white text-sm font-bold px-2.5 py-2.5 focus:outline-none"
+                ></select>
+
+                <div class="sm:col-span-7 bg-black border-2 border-y2k-green px-3 py-2.5 text-right overflow-x-auto">
+                  <div class="flex items-baseline justify-end gap-2">
+                    <span id="toSymbol" class="font-mono text-base font-bold text-y2k-green shrink-0">NT$</span>
+                    <span id="resultValue" class="font-pixel text-2xl sm:text-3xl text-y2k-green tracking-tight whitespace-nowrap">--</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Unit Rate Strip -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs font-mono">
+                <div class="bg-black/80 border border-gray-800 px-2.5 py-1.5 flex justify-between">
+                  <span class="text-gray-400">即時匯率：</span>
+                  <span id="unitRateForward" class="text-y2k-cyan font-bold">1 JPY = -- TWD</span>
+                </div>
+                <div class="bg-black/80 border border-gray-800 px-2.5 py-1.5 flex justify-between">
+                  <span class="text-gray-400">反向換算：</span>
+                  <span id="unitRateReverse" class="text-y2k-yellow font-bold">1 TWD = -- JPY</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Overseas Shopping / Tax-Free / Card Fee Estimator + Share -->
+      <div class="lg:col-span-5 space-y-5">
+
+        <div class="win98-window p-2.5 border-2 border-black">
+          <div class="win98-titlebar-pink px-2.5 py-1.5 flex justify-between items-center mb-2.5">
+            <span class="text-white font-pixel text-[10px]">SHOPPING_COST.EXE</span>
+            <span class="bg-y2k-cyan text-black font-bold text-[10px] px-1.5 py-0.5">實付試算</span>
+          </div>
+
+          <div class="bg-[#0a061a] border-2 border-black p-3.5 space-y-3.5">
+            <p class="text-xs text-gray-300 leading-relaxed">
+              買海外商品、日本免稅購物或刷卡訂遊戲時，快速估算扣除退稅與加上刷卡手續費／回饋後的<strong class="text-y2k-yellow">真實付款金額</strong>：
+            </p>
+
+            <!-- Toggle 1: Tax Free (-10%) -->
+            <div class="space-y-1.5">
+              <span class="block text-xs font-bold text-gray-300">🛍️ 消費稅／免稅選項</span>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" id="taxNormalBtn" onclick="setTaxFree(false)" class="pixel-btn py-1.5 text-xs font-bold bg-y2k-cyan text-black">
+                  原價（未退稅）
+                </button>
+                <button type="button" id="taxFreeBtn" onclick="setTaxFree(true)" class="pixel-btn py-1.5 text-xs font-bold bg-[#1c1238] text-gray-200">
+                  日本免稅 (-10%)
+                </button>
+              </div>
+            </div>
+
+            <!-- Toggle 2: Foreign Card Fee -->
+            <div class="space-y-1.5">
+              <span class="block text-xs font-bold text-gray-300">💳 海外刷卡手續費</span>
+              <div class="grid grid-cols-3 gap-1.5">
+                <button type="button" data-card-fee="0" onclick="setCardFee(0)" class="pixel-btn py-1.5 text-xs font-bold bg-y2k-yellow text-black">0% 現金</button>
+                <button type="button" data-card-fee="1.5" onclick="setCardFee(1.5)" class="pixel-btn py-1.5 text-xs font-bold bg-[#1c1238] text-gray-200">+1.5% 刷卡</button>
+                <button type="button" data-card-fee="2.5" onclick="setCardFee(2.5)" class="pixel-btn py-1.5 text-xs font-bold bg-[#1c1238] text-gray-200">+2.5% 平台</button>
+              </div>
+            </div>
+
+            <!-- Toggle 3: Credit Card Cashback -->
+            <div class="space-y-1.5">
+              <span class="block text-xs font-bold text-gray-300">🎁 信用卡回饋折抵</span>
+              <div class="grid grid-cols-4 gap-1.5">
+                <button type="button" data-cashback="0" onclick="setCashback(0)" class="pixel-btn py-1 text-xs font-bold bg-y2k-green text-black">0%</button>
+                <button type="button" data-cashback="2" onclick="setCashback(2)" class="pixel-btn py-1 text-xs font-bold bg-[#1c1238] text-gray-200">-2%</button>
+                <button type="button" data-cashback="3" onclick="setCashback(3)" class="pixel-btn py-1 text-xs font-bold bg-[#1c1238] text-gray-200">-3%</button>
+                <button type="button" data-cashback="5" onclick="setCashback(5)" class="pixel-btn py-1 text-xs font-bold bg-[#1c1238] text-gray-200">-5%</button>
+              </div>
+            </div>
+
+            <!-- Breakdown Box -->
+            <div class="bg-[#120b2e] border-2 border-y2k-yellow p-3 space-y-1.5 text-xs font-mono">
+              <div class="flex justify-between text-gray-300">
+                <span>基準換算金額</span>
+                <span id="estBase">--</span>
+              </div>
+              <div class="flex justify-between text-gray-300">
+                <span>免稅／手續費／回饋調整</span>
+                <span id="estDelta" class="text-y2k-cyan">0</span>
+              </div>
+              <div class="flex justify-between items-baseline border-t border-gray-700 pt-2">
+                <span class="font-sans font-bold text-y2k-yellow">預估實付金額</span>
+                <span id="estFinal" class="font-pixel text-lg sm:text-xl text-y2k-yellow">--</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Share Card -->
+        <div class="border-4 border-black bg-y2k-card p-4 pixel-box-cyan space-y-2.5">
+          <div class="font-pixel text-[10px] text-y2k-cyan">✦ SHARE THIS TOOL // 分享匯率轉換器</div>
+          <p class="text-xs text-gray-300">要跟朋友出國玩或團購海外商品？把這個即時匯率工具直接傳到群組！</p>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="shareToLine()" class="pixel-btn bg-[#06C755] text-black px-3 py-1.5 text-xs font-bold hover:bg-white">
+              💬 LINE 分享
+            </button>
+            <button type="button" onclick="shareToFacebook()" class="pixel-btn bg-[#1877F2] text-white px-3 py-1.5 text-xs font-bold hover:bg-y2k-cyan hover:text-black">
+              📘 Facebook
+            </button>
+            <button type="button" onclick="handleDeviceShare()" class="pixel-btn bg-y2k-win-gray text-black px-3 py-1.5 text-xs font-bold hover:bg-y2k-yellow flex items-center gap-1">
+              <span id="shareBtnIcon">🔗</span>
+              <span id="shareBtnLabel">複製網址</span>
+            </button>
+            <span id="shareToast" class="hidden text-xs font-pixel text-y2k-green bg-black px-2 py-1 border border-y2k-green">
+              ✓ 已複製！
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MULTI-CURRENCY LIVE BOARD -->
+    <section class="space-y-3" aria-label="多幣別即時對照看板">
+      <div class="flex items-center gap-3">
+        <span class="w-4 h-4 bg-y2k-cyan inline-block border-2 border-black"></span>
+        <h2 class="font-pixel text-base sm:text-xl text-y2k-cyan tracking-wider">MULTI-BOARD // 多幣別即時對照</h2>
+        <div class="flex-1 h-0.5 bg-gradient-to-r from-y2k-cyan to-transparent"></div>
+      </div>
+
+      <div class="border-4 border-black bg-[#110929] p-3.5 sm:p-5 pixel-box-cyan space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-gray-300 border-b border-purple-900 pb-2">
+          <span id="multiBoardCaption">目前輸入 1,000 JPY 相當於以下各國貨幣：</span>
+          <span class="text-y2k-yellow">點擊卡片可切換目標幣別</span>
+        </div>
+        <div id="multiBoardGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- QUICK REFERENCE TABLE -->
+    <section class="space-y-3" aria-label="常用金額速查表">
+      <div class="flex items-center gap-3">
+        <span class="w-4 h-4 bg-y2k-green inline-block border-2 border-black"></span>
+        <h2 class="font-pixel text-base sm:text-xl text-y2k-green tracking-wider">QUICK TABLE // 常用金額速查表</h2>
+        <div class="flex-1 h-0.5 bg-gradient-to-r from-y2k-green to-transparent"></div>
+      </div>
+
+      <div class="win98-window p-3 border-2 border-black">
+        <div class="win98-titlebar px-2 py-1 flex justify-between items-center mb-2.5">
+          <span id="tableWindowTitle" class="text-white font-pixel text-[10px]">QUICK_REF_JPY_TWD.DAT</span>
+          <span class="text-y2k-yellow font-mono text-[11px]">點擊數值可帶入上方</span>
+        </div>
+        <div id="quickTableGrid" class="bg-black p-3 border border-gray-700 grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t-4 border-black bg-black text-gray-300 py-6 px-4 mt-12 font-mono text-xs relative z-10">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <div class="font-pixel text-xs text-y2k-yellow">Wei Lun Chien | CYBER FX 即時匯率轉換器</div>
+        <div class="text-gray-400 mt-1">匯率來源：ExchangeRate-API / Currency-API（僅供日常消費與旅遊參考，實際結匯以銀行牌告為準）</div>
+      </div>
+      <div class="flex items-center gap-2 flex-wrap justify-center">
+        <a href="calc.html" class="border border-y2k-cyan bg-cyan-950 text-y2k-cyan px-3 py-1 hover:bg-y2k-cyan hover:text-black transition font-bold">
+          🧮 前往計算機
+        </a>
+        <a href="index.html" class="border border-y2k-pink bg-pink-950 text-y2k-pink px-3 py-1 hover:bg-y2k-pink hover:text-white transition font-bold">
+          ← 返回個人首頁
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ==================== 分享常數 ====================
+    const TOOL_URL = 'https://bakacassa.github.io/vibe-web-studio/currency.html';
+    const TOOL_TITLE = 'CYBER FX 即時匯率轉換器 | Wei Lun Chien';
+    const TOOL_DESC = 'Y2K／Win98 復古風格即時匯率轉換工具，支援 15 種常用貨幣雙向換算與海外刷卡／日本免稅實付試算。';
+
+    // ==================== 8-Bit 音效引擎 ====================
+    let audioCtx = null;
+    let soundEnabled = true;
+
+    function initAudio() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+    }
+
+    function playTone(freq = 540, type = 'square', duration = 0.055, vol = 0.06) {
+      if (!soundEnabled) return;
+      try {
+        initAudio();
+        if (!audioCtx) return;
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (_) {}
+    }
+
+    function toggleAudio() {
+      soundEnabled = !soundEnabled;
+      const icon = document.getElementById('soundIcon');
+      const btn = document.getElementById('soundToggleBtn');
+      const label = btn.querySelector('span:last-child');
+      if (soundEnabled) {
+        icon.textContent = '🔊';
+        if (label) label.textContent = 'SFX: ON';
+        playTone(660);
+      } else {
+        icon.textContent = '🔇';
+        if (label) label.textContent = 'SFX: OFF';
+      }
+    }
+
+    // ==================== 貨幣清單與備援匯率（以 1 TWD 為基準） ====================
+    const CURRENCIES = [
+      { code: 'TWD', name: '新台幣', flag: '🇹🇼', symbol: 'NT$', decimals: 2 },
+      { code: 'JPY', name: '日圓', flag: '🇯🇵', symbol: '¥', decimals: 0 },
+      { code: 'USD', name: '美元', flag: '🇺🇸', symbol: '$', decimals: 2 },
+      { code: 'EUR', name: '歐元', flag: '🇪🇺', symbol: '€', decimals: 2 },
+      { code: 'KRW', name: '韓元', flag: '🇰🇷', symbol: '₩', decimals: 0 },
+      { code: 'CNY', name: '人民幣', flag: '🇨🇳', symbol: '¥', decimals: 2 },
+      { code: 'HKD', name: '港幣', flag: '🇭🇰', symbol: 'HK$', decimals: 2 },
+      { code: 'GBP', name: '英鎊', flag: '🇬🇧', symbol: '£', decimals: 2 },
+      { code: 'SGD', name: '新加坡幣', flag: '🇸🇬', symbol: 'S$', decimals: 2 },
+      { code: 'AUD', name: '澳幣', flag: '🇦🇺', symbol: 'A$', decimals: 2 },
+      { code: 'CAD', name: '加幣', flag: '🇨🇦', symbol: 'C$', decimals: 2 },
+      { code: 'THB', name: '泰銖', flag: '🇹🇭', symbol: '฿', decimals: 2 },
+      { code: 'VND', name: '越南盾', flag: '🇻🇳', symbol: '₫', decimals: 0 },
+      { code: 'CHF', name: '瑞士法郎', flag: '🇨🇭', symbol: 'Fr', decimals: 2 },
+      { code: 'MYR', name: '馬來西亞令吉', flag: '🇲🇾', symbol: 'RM', decimals: 2 }
+    ];
+
+    const CURRENCY_MAP = Object.fromEntries(CURRENCIES.map(c => [c.code, c]));
+    const BOARD_CODES = ['TWD', 'JPY', 'USD', 'EUR', 'KRW', 'HKD', 'CNY', 'GBP'];
+
+    // 內建離線參考匯率快照（1 TWD 對應各幣別）
+    const FALLBACK_RATES_TWD = {
+      TWD: 1,
+      JPY: 4.8344,
+      USD: 0.03032,
+      EUR: 0.02769,
+      KRW: 40.4856,
+      CNY: 0.2195,
+      HKD: 0.2361,
+      GBP: 0.02385,
+      SGD: 0.04065,
+      AUD: 0.04652,
+      CAD: 0.04245,
+      THB: 1.045,
+      VND: 770.5,
+      CHF: 0.02685,
+      MYR: 0.1348
+    };
+
+    const STORAGE_CACHE_KEY = 'wlc_fx_rates_cache_v1';
+    const STORAGE_PREF_KEY = 'wlc_fx_prefs_v1';
+
+    let ratesFromTWD = { ...FALLBACK_RATES_TWD };
+    let taxFreeEnabled = false;
+    let cardFeePct = 0;
+    let cashbackPct = 0;
+
+    // ==================== 數值格式化 ====================
+    function formatMoney(num, code, forcePrecision = false) {
+      if (!Number.isFinite(num)) return '--';
+      const meta = CURRENCY_MAP[code] || { decimals: 2 };
+      let maxDec = meta.decimals;
+      if (forcePrecision || (Math.abs(num) > 0 && Math.abs(num) < 1)) {
+        maxDec = Math.max(maxDec, 4);
+      }
+      return num.toLocaleString('en-US', {
+        minimumFractionDigits: Math.abs(num) >= 1000 && meta.decimals === 0 ? 0 : Math.min(2, maxDec),
+        maximumFractionDigits: maxDec
+      });
+    }
+
+    function formatUnitRate(rate) {
+      if (!Number.isFinite(rate)) return '--';
+      if (rate >= 100) return rate.toFixed(2);
+      if (rate >= 1) return rate.toFixed(4);
+      return rate.toFixed(5);
+    }
+
+    function convertAmount(amount, fromCode, toCode) {
+      const fromRate = ratesFromTWD[fromCode];
+      const toRate = ratesFromTWD[toCode];
+      if (!fromRate || !toRate) return NaN;
+      return (amount / fromRate) * toRate;
+    }
+
+    // ==================== 下拉選單與偏好設定 ====================
+    function populateSelectors() {
+      const fromSel = document.getElementById('fromCurrency');
+      const toSel = document.getElementById('toCurrency');
+      const optionsHtml = CURRENCIES.map(c =>
+        `<option value="${c.code}">${c.flag} ${c.code} ${c.name}</option>`
+      ).join('');
+      fromSel.innerHTML = optionsHtml;
+      toSel.innerHTML = optionsHtml;
+
+      let prefs = { from: 'JPY', to: 'TWD', amount: 1000 };
+      try {
+        const raw = localStorage.getItem(STORAGE_PREF_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (CURRENCY_MAP[parsed.from] && CURRENCY_MAP[parsed.to]) {
+            prefs = { ...prefs, ...parsed };
+          }
+        }
+      } catch (_) {}
+
+      fromSel.value = prefs.from;
+      toSel.value = prefs.to;
+      document.getElementById('amountInput').value = prefs.amount;
+    }
+
+    function savePrefs() {
+      try {
+        localStorage.setItem(STORAGE_PREF_KEY, JSON.stringify({
+          from: document.getElementById('fromCurrency').value,
+          to: document.getElementById('toCurrency').value,
+          amount: parseFloat(document.getElementById('amountInput').value) || 1000
+        }));
+      } catch (_) {}
+    }
+
+    // ==================== 即時匯率 API（雙重來源 + 快取 + 離線備援） ====================
+    function showBanner(msg) {
+      const el = document.getElementById('rateBanner');
+      document.getElementById('rateBannerText').textContent = msg;
+      el.classList.remove('hidden');
+    }
+
+    function hideBanner() {
+      document.getElementById('rateBanner').classList.add('hidden');
+    }
+
+    function updateRateMeta(badgeText, badgeClass, sourceText, updatedText) {
+      const badge = document.getElementById('rateStatusBadge');
+      badge.textContent = badgeText;
+      badge.className = badgeClass;
+      document.getElementById('rateSourceText').textContent = sourceText;
+      document.getElementById('rateUpdatedText').textContent = updatedText;
+    }
+
+    function updateMarquee() {
+      const usdToTwd = convertAmount(1, 'USD', 'TWD');
+      const jpyToTwd = convertAmount(1, 'JPY', 'TWD');
+      const eurToTwd = convertAmount(1, 'EUR', 'TWD');
+      const krwToTwd = convertAmount(1000, 'KRW', 'TWD');
+      const cnyToTwd = convertAmount(1, 'CNY', 'TWD');
+      document.getElementById('fxMarquee').textContent =
+        `💱 [LIVE FX TICKER] ✦ 1 USD = ${usdToTwd.toFixed(2)} TWD ✦ 1 JPY = ${jpyToTwd.toFixed(4)} TWD ✦ 1 EUR = ${eurToTwd.toFixed(2)} TWD ✦ 1,000 KRW = ${krwToTwd.toFixed(2)} TWD ✦ 1 CNY = ${cnyToTwd.toFixed(2)} TWD ✦ 即時參考匯率 💱`;
+    }
+
+    function formatLocalTime(dateObj) {
+      return `${dateObj.getFullYear()}/${String(dateObj.getMonth() + 1).padStart(2, '0')}/${String(dateObj.getDate()).padStart(2, '0')} ${String(dateObj.getHours()).padStart(2, '0')}:${String(dateObj.getMinutes()).padStart(2, '0')}`;
+    }
+
+    async function fetchRates(manual = false) {
+      const btn = document.getElementById('refreshRateBtn');
+      if (manual) playTone(660, 'triangle', 0.08);
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = '⏳ 同步中';
+      }
+      hideBanner();
+
+      // 1) 主要 API: open.er-api.com (無金鑰、CORS 完整支援)
+      try {
+        const res = await fetch('https://open.er-api.com/v6/latest/TWD');
+        if (!res.ok) throw new Error('Primary API HTTP ' + res.status);
+        const data = await res.json();
+        if (data && data.result === 'success' && data.rates) {
+          const merged = { ...FALLBACK_RATES_TWD };
+          CURRENCIES.forEach(c => {
+            if (typeof data.rates[c.code] === 'number') merged[c.code] = data.rates[c.code];
+          });
+          ratesFromTWD = merged;
+          const updatedAt = data.time_last_update_utc ? formatLocalTime(new Date(data.time_last_update_utc)) : formatLocalTime(new Date());
+          try {
+            localStorage.setItem(STORAGE_CACHE_KEY, JSON.stringify({
+              rates: ratesFromTWD,
+              source: 'ExchangeRate-API',
+              updatedAt
+            }));
+          } catch (_) {}
+          updateRateMeta('LIVE', 'bg-black text-y2k-green px-1.5 py-0.5', '資料來源：ExchangeRate-API（即時）', `匯率更新：${updatedAt}`);
+          updateMarquee();
+          recalculate();
+          if (btn) { btn.disabled = false; btn.textContent = '🔄 更新'; }
+          return;
+        }
+      } catch (_) {}
+
+      // 2) 備援 API: jsDelivr currency-api
+      try {
+        const res2 = await fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/twd.json');
+        if (!res2.ok) throw new Error('Backup API HTTP ' + res2.status);
+        const data2 = await res2.json();
+        if (data2 && data2.twd) {
+          const merged = { ...FALLBACK_RATES_TWD };
+          CURRENCIES.forEach(c => {
+            const k = c.code.toLowerCase();
+            if (typeof data2.twd[k] === 'number') merged[c.code] = data2.twd[k];
+          });
+          ratesFromTWD = merged;
+          const updatedAt = data2.date || formatLocalTime(new Date());
+          try {
+            localStorage.setItem(STORAGE_CACHE_KEY, JSON.stringify({
+              rates: ratesFromTWD,
+              source: 'Currency-API (CDN)',
+              updatedAt
+            }));
+          } catch (_) {}
+          updateRateMeta('LIVE', 'bg-black text-y2k-green px-1.5 py-0.5', '資料來源：Currency-API CDN（即時）', `匯率日期：${updatedAt}`);
+          updateMarquee();
+          recalculate();
+          if (btn) { btn.disabled = false; btn.textContent = '🔄 更新'; }
+          return;
+        }
+      } catch (_) {}
+
+      // 3) 離線快取或內建參考匯率備援
+      let usedCache = false;
+      try {
+        const raw = localStorage.getItem(STORAGE_CACHE_KEY);
+        if (raw) {
+          const cached = JSON.parse(raw);
+          if (cached && cached.rates) {
+            ratesFromTWD = { ...FALLBACK_RATES_TWD, ...cached.rates };
+            updateRateMeta('CACHED', 'bg-black text-y2k-yellow px-1.5 py-0.5', `資料來源：本機快取（${cached.source || '上次同步'}）`, `快取時間：${cached.updatedAt || '--'}`);
+            showBanner('⚠️ 目前無法連線至即時匯率伺服器，已自動切換為上次同步的本機快取匯率。');
+            usedCache = true;
+          }
+        }
+      } catch (_) {}
+
+      if (!usedCache) {
+        ratesFromTWD = { ...FALLBACK_RATES_TWD };
+        updateRateMeta('OFFLINE', 'bg-black text-y2k-pink px-1.5 py-0.5', '資料來源：內建離線參考匯率', '狀態：離線模式');
+        showBanner('⚠️ 目前無法連線至匯率 API，已載入內建參考匯率供離線估算。');
+      }
+
+      updateMarquee();
+      recalculate();
+      if (btn) { btn.disabled = false; btn.textContent = '🔄 更新'; }
+    }
+
+    // ==================== 核心換算與 UI 渲染 ====================
+    function renderQuickAmountChips(fromCode) {
+      const presets = ['USD', 'EUR', 'GBP', 'CHF', 'AUD', 'CAD', 'SGD'].includes(fromCode)
+        ? [1, 5, 10, 20, 50, 100, 500]
+        : ['KRW', 'VND'].includes(fromCode)
+        ? [1000, 5000, 10000, 30000, 50000, 100000, 500000]
+        : [100, 500, 1000, 3000, 5000, 10000, 50000];
+
+      const row = document.getElementById('quickAmountRow');
+      row.innerHTML = presets.map(v => `
+        <button type="button" onclick="setAmount(${v})" class="px-2 py-1 text-[11px] font-mono bg-black border border-gray-700 text-gray-200 hover:border-y2k-cyan hover:text-y2k-cyan transition">
+          ${v.toLocaleString('en-US')}
+        </button>
+      `).join('');
+    }
+
+    function recalculate() {
+      const fromCode = document.getElementById('fromCurrency').value;
+      const toCode = document.getElementById('toCurrency').value;
+      const rawVal = parseFloat(document.getElementById('amountInput').value);
+      const amount = Number.isFinite(rawVal) && rawVal >= 0 ? rawVal : 0;
+
+      const fromMeta = CURRENCY_MAP[fromCode];
+      const toMeta = CURRENCY_MAP[toCode];
+
+      document.getElementById('fromSymbol').textContent = fromMeta.symbol;
+      document.getElementById('toSymbol').textContent = toMeta.symbol;
+      document.getElementById('pairTitleTag').textContent = `${fromCode} → ${toCode}`;
+      document.getElementById('tableWindowTitle').textContent = `QUICK_REF_${fromCode}_${toCode}.DAT`;
+
+      const converted = convertAmount(amount, fromCode, toCode);
+      document.getElementById('resultValue').textContent = formatMoney(converted, toCode);
+
+      const fwd = convertAmount(1, fromCode, toCode);
+      const rev = convertAmount(1, toCode, fromCode);
+      document.getElementById('unitRateForward').textContent = `1 ${fromCode} = ${formatUnitRate(fwd)} ${toCode}`;
+      document.getElementById('unitRateReverse').textContent = `1 ${toCode} = ${formatUnitRate(rev)} ${fromCode}`;
+
+      // 更新海外刷卡與免稅實付試算
+      const taxFactor = taxFreeEnabled ? (1 / 1.1) : 1; // 日本含稅價 ÷ 1.1 = 免稅價
+      const netMultiplier = taxFactor * (1 + cardFeePct / 100) * (1 - cashbackPct / 100);
+      const finalEst = converted * netMultiplier;
+      const delta = finalEst - converted;
+
+      document.getElementById('estBase').textContent = `${toMeta.symbol} ${formatMoney(converted, toCode)}`;
+      const deltaSign = delta > 0.005 ? '+' : (delta < -0.005 ? '−' : '');
+      const deltaEl = document.getElementById('estDelta');
+      deltaEl.textContent = deltaSign ? `${deltaSign}${toMeta.symbol} ${formatMoney(Math.abs(delta), toCode)}` : `${toMeta.symbol} 0`;
+      deltaEl.className = delta < -0.005 ? 'text-y2k-green font-bold' : (delta > 0.005 ? 'text-y2k-pink font-bold' : 'text-y2k-cyan');
+      document.getElementById('estFinal').textContent = `${toMeta.symbol} ${formatMoney(finalEst, toCode)}`;
+
+      renderMultiBoard(amount, fromCode, toCode);
+      renderQuickTable(fromCode, toCode);
+      savePrefs();
+    }
+
+    function renderMultiBoard(amount, fromCode, activeToCode) {
+      const fromMeta = CURRENCY_MAP[fromCode];
+      document.getElementById('multiBoardCaption').textContent =
+        `目前輸入 ${fromMeta.symbol}${amount.toLocaleString('en-US')} ${fromCode} 相當於以下常用貨幣：`;
+
+      const grid = document.getElementById('multiBoardGrid');
+      grid.innerHTML = BOARD_CODES.map(code => {
+        const meta = CURRENCY_MAP[code];
+        const val = convertAmount(amount, fromCode, code);
+        const isSelected = code === activeToCode;
+        const borderCls = isSelected
+          ? 'border-y2k-green bg-emerald-950/50'
+          : 'border-gray-700 bg-black/80 hover:border-y2k-cyan';
+        return `
+          <button
+            type="button"
+            onclick="selectTargetCurrency('${code}')"
+            class="text-left border-2 ${borderCls} p-3 transition group"
+          >
+            <div class="flex items-center justify-between text-xs mb-1">
+              <span class="font-bold text-white">${meta.flag} ${code}</span>
+              <span class="text-[10px] text-gray-400">${meta.name}</span>
+            </div>
+            <div class="font-vt text-2xl sm:text-3xl ${isSelected ? 'text-y2k-green' : 'text-y2k-cyan group-hover:text-y2k-yellow'} truncate leading-tight">
+              ${meta.symbol}${formatMoney(val, code)}
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderQuickTable(fromCode, toCode) {
+      const fromMeta = CURRENCY_MAP[fromCode];
+      const toMeta = CURRENCY_MAP[toCode];
+      const steps = ['USD', 'EUR', 'GBP', 'CHF', 'AUD', 'CAD', 'SGD'].includes(fromCode)
+        ? [1, 5, 10, 20, 50, 100, 200, 500]
+        : ['KRW', 'VND'].includes(fromCode)
+        ? [1000, 3000, 5000, 10000, 30000, 50000, 100000, 300000]
+        : [100, 300, 500, 1000, 3000, 5000, 10000, 30000];
+
+      const grid = document.getElementById('quickTableGrid');
+      grid.innerHTML = steps.map(step => {
+        const converted = convertAmount(step, fromCode, toCode);
+        return `
+          <button
+            type="button"
+            onclick="setAmount(${step})"
+            class="bg-[#120b2e] border border-gray-700 hover:border-y2k-yellow px-3 py-2 text-left transition"
+          >
+            <div class="text-[11px] font-mono text-gray-400">${fromMeta.symbol}${step.toLocaleString('en-US')} ${fromCode}</div>
+            <div class="font-vt text-xl sm:text-2xl text-y2k-yellow leading-tight">
+              ${toMeta.symbol}${formatMoney(converted, toCode)}
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    // ==================== 互動操作 ====================
+    function onCurrencyChange() {
+      playTone(540, 'triangle', 0.05);
+      renderQuickAmountChips(document.getElementById('fromCurrency').value);
+      recalculate();
+    }
+
+    function applyPair(from, to, defaultAmt) {
+      playTone(640, 'square', 0.06);
+      document.getElementById('fromCurrency').value = from;
+      document.getElementById('toCurrency').value = to;
+      if (defaultAmt !== undefined) {
+        document.getElementById('amountInput').value = defaultAmt;
+      }
+      renderQuickAmountChips(from);
+      recalculate();
+    }
+
+    function setAmount(val) {
+      playTone(580, 'square', 0.045);
+      document.getElementById('amountInput').value = val;
+      recalculate();
+    }
+
+    function clearAmount() {
+      playTone(300, 'sawtooth', 0.05);
+      const input = document.getElementById('amountInput');
+      input.value = '';
+      input.focus();
+      recalculate();
+    }
+
+    function swapCurrencies() {
+      playTone(720, 'triangle', 0.07);
+      const fromSel = document.getElementById('fromCurrency');
+      const toSel = document.getElementById('toCurrency');
+      const tmp = fromSel.value;
+      fromSel.value = toSel.value;
+      toSel.value = tmp;
+
+      const icon = document.getElementById('swapIcon');
+      icon.classList.remove('swap-spin');
+      void icon.offsetWidth;
+      icon.classList.add('swap-spin');
+
+      renderQuickAmountChips(fromSel.value);
+      recalculate();
+    }
+
+    function selectTargetCurrency(code) {
+      playTone(600, 'triangle', 0.05);
+      document.getElementById('toCurrency').value = code;
+      recalculate();
+    }
+
+    function setTaxFree(enabled) {
+      playTone(580, 'square', 0.05);
+      taxFreeEnabled = enabled;
+      document.getElementById('taxNormalBtn').className =
+        `pixel-btn py-1.5 text-xs font-bold ${!enabled ? 'bg-y2k-cyan text-black' : 'bg-[#1c1238] text-gray-200'}`;
+      document.getElementById('taxFreeBtn').className =
+        `pixel-btn py-1.5 text-xs font-bold ${enabled ? 'bg-y2k-pink text-white' : 'bg-[#1c1238] text-gray-200'}`;
+      recalculate();
+    }
+
+    function setCardFee(pct) {
+      playTone(560, 'square', 0.05);
+      cardFeePct = pct;
+      document.querySelectorAll('[data-card-fee]').forEach(btn => {
+        const active = parseFloat(btn.getAttribute('data-card-fee')) === pct;
+        btn.className = `pixel-btn py-1.5 text-xs font-bold ${active ? 'bg-y2k-yellow text-black' : 'bg-[#1c1238] text-gray-200'}`;
+      });
+      recalculate();
+    }
+
+    function setCashback(pct) {
+      playTone(620, 'square', 0.05);
+      cashbackPct = pct;
+      document.querySelectorAll('[data-cashback]').forEach(btn => {
+        const active = parseFloat(btn.getAttribute('data-cashback')) === pct;
+        btn.className = `pixel-btn py-1 text-xs font-bold ${active ? 'bg-y2k-green text-black' : 'bg-[#1c1238] text-gray-200'}`;
+      });
+      recalculate();
+    }
+
+    // ==================== 剪貼簿與社群分享 ====================
+    async function copyText(str) {
+      try {
+        await navigator.clipboard.writeText(str);
+      } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = str;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+    }
+
+    async function copyConversionResult() {
+      playTone(760, 'triangle', 0.08);
+      const fromCode = document.getElementById('fromCurrency').value;
+      const toCode = document.getElementById('toCurrency').value;
+      const amount = parseFloat(document.getElementById('amountInput').value) || 0;
+      const resultText = document.getElementById('resultValue').textContent;
+      const fromMeta = CURRENCY_MAP[fromCode];
+      const toMeta = CURRENCY_MAP[toCode];
+      const line = `${fromMeta.symbol}${amount.toLocaleString('en-US')} ${fromCode} ≈ ${toMeta.symbol}${resultText} ${toCode}`;
+      await copyText(line);
+
+      const label = document.getElementById('copyResultLabel');
+      label.textContent = '已複製!';
+      setTimeout(() => { label.textContent = '複製結果'; }, 1800);
+    }
+
+    function isMobileDevice() {
+      return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+    }
+
+    function setupShareButtonLabel() {
+      const iconEl = document.getElementById('shareBtnIcon');
+      const labelEl = document.getElementById('shareBtnLabel');
+      if (isMobileDevice() && navigator.share) {
+        iconEl.textContent = '📲';
+        labelEl.textContent = '手機分享';
+      } else {
+        iconEl.textContent = '🔗';
+        labelEl.textContent = '複製網址';
+      }
+    }
+
+    function shareToLine() {
+      playTone(620, 'square', 0.07);
+      window.open('https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(TOOL_URL), '_blank', 'noopener,noreferrer');
+    }
+
+    function shareToFacebook() {
+      playTone(580, 'square', 0.07);
+      window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(TOOL_URL), '_blank', 'noopener,noreferrer');
+    }
+
+    async function handleDeviceShare() {
+      playTone(700, 'triangle', 0.09);
+      if (isMobileDevice() && navigator.share) {
+        try {
+          await navigator.share({ title: TOOL_TITLE, text: TOOL_DESC, url: TOOL_URL });
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      await copyText(TOOL_URL);
+      const toast = document.getElementById('shareToast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2400);
+    }
+
+    // ==================== 初始化 ====================
+    document.addEventListener('DOMContentLoaded', () => {
+      setupShareButtonLabel();
+      populateSelectors();
+      renderQuickAmountChips(document.getElementById('fromCurrency').value);
+      recalculate();
+      fetchRates(false);
+    });
+  </script>
+</body>
+</html>

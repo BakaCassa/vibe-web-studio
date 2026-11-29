@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER CALC 復古像素計算機 | Wei Lun Chien</title>
+  <meta name="description" content="Wei Lun Chien 製作的 Y2K／Win98 復古像素風格計算機，支援多款復古配色切換、鍵盤輸入、計算紙帶紀錄、含稅折扣速算與聚餐 AA 分帳。">
+  <link rel="canonical" href="https://bakacassa.github.io/vibe-web-studio/calc.html">
+
+  <!-- Favicon (32x32 Pixel SVG) & Mobile Home Screen Icon -->
+  <link rel="icon" type="image/svg+xml" href="favicon-calc.svg">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <!-- Open Graph (LINE / Facebook / Discord) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wei Lun Chien | Personal Homepage">
+  <meta property="og:title" content="CYBER CALC 復古像素計算機 | Wei Lun Chien">
+  <meta property="og:description" content="Y2K／Win98 復古像素風格計算機：支援 3 種復古機身配色、含稅折扣一鍵速算、計算歷史紙帶與聚餐 AA 分帳工具。">
+  <meta property="og:url" content="https://bakacassa.github.io/vibe-web-studio/calc.html">
+  <meta property="og:image" content="https://bakacassa.github.io/vibe-web-studio/og-calc.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_TW">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CYBER CALC 復古像素計算機 | Wei Lun Chien">
+  <meta name="twitter:description" content="Y2K／Win98 復古像素風格計算機：支援 3 種復古機身配色、含稅折扣一鍵速算、計算歷史紙帶與聚餐 AA 分帳工具。">
+  <meta name="twitter:image" content="https://bakacassa.github.io/vibe-web-studio/og-calc.jpg">
+
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q9Q721D0PL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Q9Q721D0PL');
+  </script>
+
+  <!-- Google Fonts: Retro Pixel & Monospace & TC Readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'y2k-bg': '#0c071e',
+            'y2k-card': '#160d33',
+            'y2k-cyan': '#00f3ff',
+            'y2k-pink': '#ff007f',
+            'y2k-green': '#39ff14',
+            'y2k-yellow': '#ffe600',
+            'y2k-win-gray': '#c3c7cb',
+            'y2k-win-blue': '#000080',
+          },
+          fontFamily: {
+            pixel: ['"Press Start 2P"', 'monospace'],
+            vt: ['"VT323"', 'monospace'],
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .pixel-box { box-shadow: 4px 4px 0px #000000; }
+    .pixel-box-cyan { box-shadow: 4px 4px 0px #00f3ff; }
+    .pixel-box-pink { box-shadow: 4px 4px 0px #ff007f; }
+    .pixel-box-yellow { box-shadow: 4px 4px 0px #ffe600; }
+
+    /* Windows 98 Beveled Edges */
+    .win98-window {
+      background: #c3c7cb;
+      box-shadow: inset -2px -2px #0a0a0a, inset 2px 2px #fff, inset -4px -4px #808080, inset 4px 4px #dfdfdf, 6px 6px 0px rgba(0, 0, 0, 0.6);
+    }
+    .win98-titlebar { background: linear-gradient(90deg, #000080, #1084d0); }
+    .win98-titlebar-pink { background: linear-gradient(90deg, #800040, #ff007f); }
+    .win98-titlebar-green { background: linear-gradient(90deg, #0b4f24, #1b8a42); }
+    .win98-btn {
+      box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+    }
+    .win98-btn:active {
+      box-shadow: inset 1px 1px #0a0a0a, inset -1px -1px #fff, inset 2px 2px #808080, inset -2px -2px #dfdfdf;
+    }
+    .win98-sunken {
+      box-shadow: inset 2px 2px #0a0a0a, inset -2px -2px #ffffff, inset 4px 4px #808080, inset -4px -4px #dfdfdf;
+    }
+
+    /* Pixel Button */
+    .pixel-btn {
+      position: relative;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0px #000;
+      transition: transform 0.06s ease, box-shadow 0.06s ease, background-color 0.1s ease;
+    }
+    .pixel-btn:hover:not(:disabled) {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0px #000;
+    }
+    .pixel-btn:active:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #000;
+    }
+
+    /* Anti-select touch keypad buttons */
+    .calc-key {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: manipulation;
+      border: 3px solid #000;
+      box-shadow: 3px 3px 0px #000;
+      transition: transform 0.05s ease, box-shadow 0.05s ease, filter 0.08s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      cursor: pointer;
+    }
+    .calc-key:hover { filter: brightness(1.08); }
+    .calc-key:active,
+    .calc-key.is-pressed {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #000;
+    }
+
+    /* Calculator 3 Retro Skins */
+    .calc-shell[data-skin="cyber"] {
+      --shell-bg: #160d33;
+      --shell-border: #00f3ff;
+      --lcd-bg: #070b18;
+      --lcd-border: #00f3ff;
+      --lcd-expr: #8be9fd;
+      --lcd-main: #ffffff;
+      --key-num-bg: #24174d;
+      --key-num-fg: #ffffff;
+      --key-op-bg: #00f3ff;
+      --key-op-fg: #000000;
+      --key-fn-bg: #362566;
+      --key-fn-fg: #ffe600;
+      --key-clear-bg: #ff007f;
+      --key-clear-fg: #ffffff;
+      --key-eq-bg: #39ff14;
+      --key-eq-fg: #000000;
+      --key-mem-bg: #130b2b;
+      --key-mem-fg: #00f3ff;
+    }
+    .calc-shell[data-skin="win98"] {
+      --shell-bg: #c3c7cb;
+      --shell-border: #000080;
+      --lcd-bg: #ffffff;
+      --lcd-border: #404040;
+      --lcd-expr: #4a5568;
+      --lcd-main: #000000;
+      --key-num-bg: #e2e4e6;
+      --key-num-fg: #000080;
+      --key-op-bg: #d4d0c8;
+      --key-op-fg: #b91c1c;
+      --key-fn-bg: #d4d0c8;
+      --key-fn-fg: #111827;
+      --key-clear-bg: #dc2626;
+      --key-clear-fg: #ffffff;
+      --key-eq-bg: #000080;
+      --key-eq-fg: #ffffff;
+      --key-mem-bg: #b8bcc0;
+      --key-mem-fg: #991b1b;
+    }
+    .calc-shell[data-skin="gameboy"] {
+      --shell-bg: #1d2220;
+      --shell-border: #39ff14;
+      --lcd-bg: #0c1f10;
+      --lcd-border: #39ff14;
+      --lcd-expr: #6ee787;
+      --lcd-main: #39ff14;
+      --key-num-bg: #2a332d;
+      --key-num-fg: #d9f99d;
+      --key-op-bg: #3f6212;
+      --key-op-fg: #ecfccb;
+      --key-fn-bg: #1f2922;
+      --key-fn-fg: #86efac;
+      --key-clear-bg: #9f1239;
+      --key-clear-fg: #ffffff;
+      --key-eq-bg: #39ff14;
+      --key-eq-fg: #052e16;
+      --key-mem-bg: #141a16;
+      --key-mem-fg: #4ade80;
+    }
+
+    .calc-body { background-color: var(--shell-bg); border-color: var(--shell-border); }
+    .calc-lcd { background-color: var(--lcd-bg); border-color: var(--lcd-border); }
+    .calc-lcd-expr { color: var(--lcd-expr); }
+    .calc-lcd-main { color: var(--lcd-main); }
+    .key-num { background-color: var(--key-num-bg); color: var(--key-num-fg); }
+    .key-op { background-color: var(--key-op-bg); color: var(--key-op-fg); }
+    .key-fn { background-color: var(--key-fn-bg); color: var(--key-fn-fg); }
+    .key-clear { background-color: var(--key-clear-bg); color: var(--key-clear-fg); }
+    .key-eq { background-color: var(--key-eq-bg); color: var(--key-eq-fg); }
+    .key-mem { background-color: var(--key-mem-bg); color: var(--key-mem-fg); min-height: 36px; }
+
+    /* Cyber grid background */
+    .cyber-grid {
+      background-size: 32px 32px;
+      background-image:
+        linear-gradient(to right, rgba(0, 243, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 0, 127, 0.07) 1px, transparent 1px);
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .animate-marquee {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marquee 24s linear infinite;
+    }
+    .animate-marquee:hover { animation-play-state: paused; }
+
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #0c071e; border-left: 2px solid #ff007f; }
+    ::-webkit-scrollbar-thumb { background: #00f3ff; border: 2px solid #000; }
+  </style>
+</head>
+<body class="bg-y2k-bg text-white font-sans min-h-screen cyber-grid relative overflow-x-hidden selection:bg-y2k-pink selection:text-white">
+
+  <!-- Y2K Retro Top Marquee Banner -->
+  <div class="bg-black border-b-2 border-y2k-pink text-y2k-yellow font-vt text-lg md:text-xl py-1 overflow-hidden sticky top-0 z-40 shadow-lg">
+    <div class="animate-marquee">
+      🧮 [TOOL 01: CYBER CALC ONLINE] ✦ Y2K 復古像素計算機 ✦ 支援 3 種復古主題切換 ✦ 鍵盤快捷輸入 ✦ 含稅／服務費／打折速算 ✦ 聚餐 AA 分帳一鍵複製 🧮
+    </div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="max-w-5xl mx-auto px-4 pt-4 pb-2 relative z-10">
+    <nav class="win98-window p-2 rounded-none border-2 border-black flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <a href="index.html" onclick="playTone(440)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-[#d4d0c8] hover:bg-y2k-cyan transition flex items-center gap-1 font-bold shrink-0">
+          ← 回首頁
+        </a>
+        <span class="font-pixel text-[10px] sm:text-xs text-black tracking-wider truncate">
+          CYBER_CALC.EXE
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <a href="currency.html" onclick="playTone(540)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-y2k-yellow hover:bg-white transition flex items-center gap-1 font-bold">
+          💱 匯率工具
+        </a>
+        <button id="soundToggleBtn" type="button" onclick="toggleAudio()" class="win98-btn px-2 py-1 text-xs font-pixel text-black bg-[#d4d0c8] flex items-center gap-1 hover:bg-white" title="切換 8-bit 按鍵音效">
+          <span id="soundIcon">🔊</span> <span class="hidden sm:inline">SFX: ON</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-5xl mx-auto px-4 py-5 space-y-8 relative z-10">
+
+    <!-- Page Intro & Theme Selector Bar -->
+    <section class="border-4 border-black bg-y2k-card p-4 sm:p-5 pixel-box-cyan">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1.5">
+          <div class="inline-flex items-center gap-2 bg-y2k-pink text-white font-pixel text-[10px] px-2.5 py-1 border border-black">
+            <span>WEB TOOL #01</span>
+            <span class="text-y2k-yellow">V2026</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-black font-pixel text-y2k-cyan tracking-wide drop-shadow-[2px_2px_0px_#000]">
+            CYBER CALC 復古計算機
+          </h1>
+          <p class="text-xs sm:text-sm text-gray-300">
+            支援標準運算、括號優先權、含稅／服務費／折扣一鍵速算、記憶鍵與聚餐 AA 分帳。可直接用鍵盤操作！
+          </p>
+        </div>
+
+        <!-- Skin Switcher -->
+        <div class="shrink-0">
+          <span class="block font-pixel text-[10px] text-y2k-yellow mb-1.5">🎨 切換復古配色 SKIN</span>
+          <div class="flex flex-wrap gap-1.5" role="group" aria-label="計算機配色切換">
+            <button type="button" data-skin-btn="cyber" onclick="setSkin('cyber')" class="pixel-btn px-2.5 py-1.5 text-[11px] font-bold bg-y2k-cyan text-black">
+              CYBER Y2K
+            </button>
+            <button type="button" data-skin-btn="win98" onclick="setSkin('win98')" class="pixel-btn px-2.5 py-1.5 text-[11px] font-bold bg-y2k-win-gray text-black">
+              WIN98 經典
+            </button>
+            <button type="button" data-skin-btn="gameboy" onclick="setSkin('gameboy')" class="pixel-btn px-2.5 py-1.5 text-[11px] font-bold bg-[#1d2220] text-y2k-green">
+              VFD 螢光綠
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 2-Column Layout: Calculator (Left) + History & AA Splitter (Right) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- LEFT COLUMN: Win98 Retro Calculator -->
+      <div class="lg:col-span-7">
+        <div id="calcShell" class="win98-window p-2.5 sm:p-3 border-2 border-black calc-shell" data-skin="cyber">
+          <!-- Titlebar -->
+          <div class="win98-titlebar px-2.5 py-1.5 flex justify-between items-center mb-2.5">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="inline-block w-3 h-3 bg-y2k-cyan border border-black shrink-0"></span>
+              <span class="text-white font-pixel text-[10px] sm:text-xs truncate">CALC_98_PRO.EXE</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <span id="memoryBadge" class="hidden bg-y2k-yellow text-black font-pixel text-[9px] px-1.5 py-0.5 border border-black">M</span>
+              <button type="button" id="proToggleBtn" onclick="toggleProRow()" class="win98-btn px-2 py-0.5 text-[10px] font-bold bg-[#d4d0c8] text-black hover:bg-white">
+                進階鍵 ▾
+              </button>
+            </div>
+          </div>
+
+          <!-- Inner Calculator Chassis -->
+          <div class="calc-body border-4 p-3 sm:p-4 space-y-3 transition-colors duration-150">
+
+            <!-- LCD Display -->
+            <div class="calc-lcd border-4 p-3 sm:p-4 win98-sunken relative">
+              <div class="flex items-center justify-between gap-2 text-[11px] font-mono mb-1">
+                <span id="statusTag" class="text-y2k-green font-pixel text-[9px]">READY</span>
+                <div class="flex items-center gap-1.5">
+                  <span id="memoryPreview" class="hidden text-[11px] text-y2k-yellow font-mono"></span>
+                  <button
+                    type="button"
+                    onclick="copyDisplayValue()"
+                    class="px-2 py-0.5 text-[10px] font-bold bg-black/70 text-y2k-cyan border border-y2k-cyan hover:bg-y2k-cyan hover:text-black transition flex items-center gap-1"
+                    title="複製目前結果"
+                  >
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="1"/>
+                      <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>
+                    </svg>
+                    <span id="copyValLabel">複製</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Expression History Line -->
+              <div id="exprDisplay" class="calc-lcd-expr font-vt text-xl sm:text-2xl text-right min-h-[28px] truncate tracking-wide opacity-90">
+                &nbsp;
+              </div>
+
+              <!-- Primary Result Line -->
+              <div
+                id="mainDisplay"
+                class="calc-lcd-main font-pixel text-2xl sm:text-3xl md:text-4xl text-right tracking-tight overflow-x-auto whitespace-nowrap py-1"
+                aria-live="polite"
+              >0</div>
+            </div>
+
+            <!-- Everyday Taiwan Quick Action Strip -->
+            <div class="grid grid-cols-4 gap-1.5" aria-label="生活常用速算捷徑">
+              <button type="button" onclick="applyQuickFactor(1.05, '+5% 含稅')" class="calc-key key-mem text-[11px] sm:text-xs font-bold py-1.5 px-1">
+                +5% 含稅
+              </button>
+              <button type="button" onclick="applyQuickFactor(1.10, '+10% 服務費')" class="calc-key key-mem text-[11px] sm:text-xs font-bold py-1.5 px-1">
+                +10% 服務費
+              </button>
+              <button type="button" onclick="applyQuickFactor(0.9, '9 折')" class="calc-key key-mem text-[11px] sm:text-xs font-bold py-1.5 px-1">
+                × 9 折
+              </button>
+              <button type="button" onclick="applyQuickFactor(0.85, '85 折')" class="calc-key key-mem text-[11px] sm:text-xs font-bold py-1.5 px-1">
+                × 85 折
+              </button>
+            </div>
+
+            <!-- Memory Keys Row -->
+            <div class="grid grid-cols-5 gap-1.5">
+              <button type="button" onclick="memClear()" class="calc-key key-mem font-pixel text-[10px]">MC</button>
+              <button type="button" onclick="memRecall()" class="calc-key key-mem font-pixel text-[10px]">MR</button>
+              <button type="button" onclick="memAdd()" class="calc-key key-mem font-pixel text-[10px]">M+</button>
+              <button type="button" onclick="memSub()" class="calc-key key-mem font-pixel text-[10px]">M-</button>
+              <button type="button" onclick="sendToSplitter()" class="calc-key bg-y2k-yellow text-black font-bold text-[11px] min-h-[36px]" title="將目前數值帶入右側 AA 分帳">
+                → 分帳
+              </button>
+            </div>
+
+            <!-- Optional Pro / Scientific Row -->
+            <div id="proRow" class="hidden grid grid-cols-6 gap-1.5">
+              <button type="button" data-key="(" onclick="appendToken('(')" class="calc-key key-fn font-pixel text-xs min-h-[44px]">(</button>
+              <button type="button" data-key=")" onclick="appendToken(')')" class="calc-key key-fn font-pixel text-xs min-h-[44px]">)</button>
+              <button type="button" onclick="applyUnary('sq')" class="calc-key key-fn font-bold text-sm min-h-[44px]">x²</button>
+              <button type="button" onclick="applyUnary('sqrt')" class="calc-key key-fn font-bold text-sm min-h-[44px]">√x</button>
+              <button type="button" onclick="applyUnary('inv')" class="calc-key key-fn font-bold text-xs min-h-[44px]">1/x</button>
+              <button type="button" onclick="applyUnary('neg')" class="calc-key key-fn font-bold text-sm min-h-[44px]">±</button>
+            </div>
+
+            <!-- Main 4x5 Keypad (All operator icons rendered as SVG to prevent mobile long-press selection) -->
+            <div id="calcKeypad" class="grid grid-cols-4 gap-2 sm:gap-2.5">
+              <!-- Row 1 -->
+              <button type="button" data-key="Escape" onclick="clearAll()" class="calc-key key-clear font-pixel text-xs sm:text-sm font-bold" aria-label="全部清除">
+                AC
+              </button>
+              <button type="button" data-key="Backspace" onclick="backspace()" class="calc-key key-fn" aria-label="退格刪除">
+                <svg class="w-6 h-6 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter">
+                  <path d="M21 5H9L3 12l6 7h12V5z"/>
+                  <path d="M12 9l6 6M18 9l-6 6"/>
+                </svg>
+              </button>
+              <button type="button" data-key="%" onclick="applyPercent()" class="calc-key key-fn" aria-label="百分比">
+                <svg class="w-5 h-5 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square">
+                  <line x1="19" y1="5" x2="5" y2="19"/>
+                  <circle cx="7" cy="7" r="2.2"/>
+                  <circle cx="17" cy="17" r="2.2"/>
+                </svg>
+              </button>
+              <button type="button" data-key="/" onclick="appendOperator('/')" class="calc-key key-op" aria-label="除以">
+                <svg class="w-6 h-6 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="4" y="10.5" width="16" height="3"/>
+                  <circle cx="12" cy="6" r="2.2"/>
+                  <circle cx="12" cy="18" r="2.2"/>
+                </svg>
+              </button>
+
+              <!-- Row 2 -->
+              <button type="button" data-key="7" onclick="appendDigit('7')" class="calc-key key-num font-pixel text-base sm:text-lg">7</button>
+              <button type="button" data-key="8" onclick="appendDigit('8')" class="calc-key key-num font-pixel text-base sm:text-lg">8</button>
+              <button type="button" data-key="9" onclick="appendDigit('9')" class="calc-key key-num font-pixel text-base sm:text-lg">9</button>
+              <button type="button" data-key="*" onclick="appendOperator('*')" class="calc-key key-op" aria-label="乘以">
+                <svg class="w-6 h-6 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square">
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                </svg>
+              </button>
+
+              <!-- Row 3 -->
+              <button type="button" data-key="4" onclick="appendDigit('4')" class="calc-key key-num font-pixel text-base sm:text-lg">4</button>
+              <button type="button" data-key="5" onclick="appendDigit('5')" class="calc-key key-num font-pixel text-base sm:text-lg">5</button>
+              <button type="button" data-key="6" onclick="appendDigit('6')" class="calc-key key-num font-pixel text-base sm:text-lg">6</button>
+              <button type="button" data-key="-" onclick="appendOperator('-')" class="calc-key key-op" aria-label="減去">
+                <svg class="w-6 h-6 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="4" y="10.5" width="16" height="3"/>
+                </svg>
+              </button>
+
+              <!-- Row 4 -->
+              <button type="button" data-key="1" onclick="appendDigit('1')" class="calc-key key-num font-pixel text-base sm:text-lg">1</button>
+              <button type="button" data-key="2" onclick="appendDigit('2')" class="calc-key key-num font-pixel text-base sm:text-lg">2</button>
+              <button type="button" data-key="3" onclick="appendDigit('3')" class="calc-key key-num font-pixel text-base sm:text-lg">3</button>
+              <button type="button" data-key="+" onclick="appendOperator('+')" class="calc-key key-op" aria-label="加上">
+                <svg class="w-6 h-6 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="4" y="10.5" width="16" height="3"/>
+                  <rect x="10.5" y="4" width="3" height="16"/>
+                </svg>
+              </button>
+
+              <!-- Row 5 -->
+              <button type="button" onclick="appendDoubleZero()" class="calc-key key-num font-pixel text-sm sm:text-base">00</button>
+              <button type="button" data-key="0" onclick="appendDigit('0')" class="calc-key key-num font-pixel text-base sm:text-lg">0</button>
+              <button type="button" data-key="." onclick="appendDot()" class="calc-key key-num font-pixel text-lg">.</button>
+              <button type="button" data-key="Enter" onclick="evaluateExpression()" class="calc-key key-eq" aria-label="等於">
+                <svg class="w-6 h-6 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="4" y="7.5" width="16" height="3"/>
+                  <rect x="4" y="13.5" width="16" height="3"/>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Keyboard Shortcut Legend -->
+            <div class="hidden sm:flex items-center justify-between text-[11px] font-mono text-gray-300 bg-black/50 px-2.5 py-1.5 border border-black">
+              <span>⌨️ 鍵盤支援：0-9 / + - * / ( ) / Enter(=) / Backspace / Esc(AC)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: History Tape & AA Bill Splitter -->
+      <div class="lg:col-span-5 space-y-5">
+
+        <!-- Side Panel Tabs -->
+        <div class="win98-window p-2.5 border-2 border-black">
+          <div class="win98-titlebar-pink px-2.5 py-1.5 flex justify-between items-center mb-2.5">
+            <span id="sideWindowTitle" class="text-white font-pixel text-[10px]">HISTORY_TAPE.LOG</span>
+            <div class="flex gap-1">
+              <button type="button" id="tabHistoryBtn" onclick="switchSideTab('history')" class="win98-btn px-2 py-0.5 text-[10px] font-bold bg-y2k-yellow text-black">
+                📜 紀錄紙帶
+              </button>
+              <button type="button" id="tabSplitBtn" onclick="switchSideTab('split')" class="win98-btn px-2 py-0.5 text-[10px] font-bold bg-[#d4d0c8] text-black">
+                🍜 AA 分帳
+              </button>
+            </div>
+          </div>
+
+          <!-- PANEL 1: History Tape -->
+          <div id="panelHistory" class="bg-[#090517] border-2 border-black p-3 space-y-3">
+            <div class="flex items-center justify-between text-xs border-b border-purple-900 pb-2">
+              <span class="font-mono text-y2k-cyan">點擊紀錄可帶回計算機</span>
+              <button type="button" onclick="clearHistory()" class="text-[11px] font-bold text-y2k-pink hover:underline">
+                🗑️ 清空
+              </button>
+            </div>
+
+            <div id="historyList" class="space-y-2 max-h-[380px] overflow-y-auto pr-1">
+              <div class="text-center py-10 text-xs font-mono text-gray-400">
+                尚無計算紀錄，開始按鍵運算吧！
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 2: AA Bill Splitter -->
+          <div id="panelSplit" class="hidden bg-[#090517] border-2 border-black p-3.5 space-y-4">
+            <div class="flex items-center justify-between gap-2 border-b border-purple-900 pb-2">
+              <span class="font-bold text-sm text-y2k-yellow">🍜 聚餐 AA 分帳速算</span>
+              <button type="button" onclick="pullFromCalc()" class="text-[11px] font-bold px-2 py-0.5 bg-y2k-cyan text-black border border-black hover:bg-white">
+                帶入計算機數值
+              </button>
+            </div>
+
+            <!-- Total Bill -->
+            <div class="space-y-1">
+              <label for="splitTotal" class="block text-xs font-bold text-gray-300">消費金額（未含服務費）</label>
+              <input
+                id="splitTotal"
+                type="number"
+                inputmode="decimal"
+                min="0"
+                step="any"
+                value="1200"
+                oninput="updateSplit()"
+                class="w-full bg-black border-2 border-y2k-cyan px-3 py-2 text-lg font-pixel text-white focus:outline-none focus:border-y2k-yellow"
+                placeholder="例如：1200"
+              >
+            </div>
+
+            <!-- Service Fee -->
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between text-xs">
+                <label for="splitFee" class="font-bold text-gray-300">服務費／稅金 (%)</label>
+                <div class="flex gap-1">
+                  <button type="button" onclick="setSplitFee(0)" class="px-2 py-0.5 text-[11px] bg-gray-800 border border-gray-600 text-gray-200 hover:border-y2k-cyan">0%</button>
+                  <button type="button" onclick="setSplitFee(5)" class="px-2 py-0.5 text-[11px] bg-gray-800 border border-gray-600 text-gray-200 hover:border-y2k-cyan">5%</button>
+                  <button type="button" onclick="setSplitFee(10)" class="px-2 py-0.5 text-[11px] bg-gray-800 border border-gray-600 text-y2k-yellow hover:border-y2k-yellow">10%</button>
+                </div>
+              </div>
+              <input
+                id="splitFee"
+                type="number"
+                inputmode="decimal"
+                min="0"
+                max="100"
+                step="0.5"
+                value="10"
+                oninput="updateSplit()"
+                class="w-full bg-black border-2 border-gray-700 px-3 py-1.5 text-base font-mono text-y2k-yellow focus:outline-none focus:border-y2k-yellow"
+              >
+            </div>
+
+            <!-- People Count -->
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between text-xs">
+                <label for="splitPeople" class="font-bold text-gray-300">分攤人數</label>
+                <div class="flex gap-1">
+                  <button type="button" onclick="setSplitPeople(2)" class="px-2 py-0.5 text-[11px] bg-gray-800 border border-gray-600 hover:border-y2k-pink">2人</button>
+                  <button type="button" onclick="setSplitPeople(3)" class="px-2 py-0.5 text-[11px] bg-gray-800 border border-gray-600 hover:border-y2k-pink">3人</button>
+                  <button type="button" onclick="setSplitPeople(4)" class="px-2 py-0.5 text-[11px] bg-gray-800 border border-gray-600 hover:border-y2k-pink">4人</button>
+                  <button type="button" onclick="setSplitPeople(6)" class="px-2 py-0.5 text-[11px] bg-gray-800 border border-gray-600 hover:border-y2k-pink">6人</button>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="stepPeople(-1)" class="pixel-btn bg-y2k-pink text-white font-pixel text-sm px-3.5 py-1.5">−</button>
+                <input
+                  id="splitPeople"
+                  type="number"
+                  inputmode="numeric"
+                  min="1"
+                  max="99"
+                  value="4"
+                  oninput="updateSplit()"
+                  class="flex-1 bg-black border-2 border-y2k-pink px-3 py-1.5 text-center text-lg font-pixel text-white focus:outline-none"
+                >
+                <button type="button" onclick="stepPeople(1)" class="pixel-btn bg-y2k-green text-black font-pixel text-sm px-3.5 py-1.5">+</button>
+              </div>
+            </div>
+
+            <!-- Split Result Card -->
+            <div class="bg-[#120b2e] border-2 border-y2k-green p-3.5 space-y-2">
+              <div class="flex justify-between text-xs text-gray-300">
+                <span>含服務費總額</span>
+                <span id="splitGrandTotal" class="font-mono font-bold text-white">$1,320</span>
+              </div>
+              <div class="flex justify-between items-baseline border-t border-gray-700 pt-2">
+                <span class="text-xs font-bold text-y2k-green">每人應付（精確）</span>
+                <span id="splitPerExact" class="font-pixel text-xl text-y2k-green">$330</span>
+              </div>
+              <div class="flex justify-between text-xs text-gray-300">
+                <span>無條件進位整數</span>
+                <span id="splitPerCeil" class="font-mono font-bold text-y2k-yellow">$330 / 人</span>
+              </div>
+              <div id="splitNote" class="text-[11px] font-mono text-gray-400">
+                剛好整除，零頭 0 元！
+              </div>
+            </div>
+
+            <button
+              type="button"
+              onclick="copySplitSummary()"
+              class="pixel-btn w-full bg-y2k-cyan text-black font-bold text-xs py-2.5 hover:bg-white flex items-center justify-center gap-2"
+            >
+              <span>📋</span> <span id="copySplitBtnText">一鍵複製分帳明細（貼 LINE 群組）</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Share Card -->
+        <div class="border-4 border-black bg-y2k-card p-4 pixel-box-yellow space-y-2.5">
+          <div class="font-pixel text-[10px] text-y2k-yellow">✦ SHARE THIS TOOL // 分享這款計算機</div>
+          <p class="text-xs text-gray-300">覺得這個復古計算機或 AA 分帳好用嗎？直接傳給朋友一起用！</p>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="shareToLine()" class="pixel-btn bg-[#06C755] text-black px-3 py-1.5 text-xs font-bold hover:bg-white">
+              💬 LINE 分享
+            </button>
+            <button type="button" onclick="shareToFacebook()" class="pixel-btn bg-[#1877F2] text-white px-3 py-1.5 text-xs font-bold hover:bg-y2k-cyan hover:text-black">
+              📘 Facebook
+            </button>
+            <button type="button" onclick="handleDeviceShare()" class="pixel-btn bg-y2k-win-gray text-black px-3 py-1.5 text-xs font-bold hover:bg-y2k-yellow flex items-center gap-1">
+              <span id="shareBtnIcon">🔗</span>
+              <span id="shareBtnLabel">複製網址</span>
+            </button>
+            <span id="shareToast" class="hidden text-xs font-pixel text-y2k-green bg-black px-2 py-1 border border-y2k-green">
+              ✓ 已複製！
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t-4 border-black bg-black text-gray-300 py-6 px-4 mt-12 font-mono text-xs relative z-10">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <div class="font-pixel text-xs text-y2k-cyan">Wei Lun Chien | CYBER CALC 復古像素計算機</div>
+        <div class="text-gray-400 mt-1">純靜態前端運算 ✦ 支援離線使用與自動儲存歷史紀錄</div>
+      </div>
+      <div class="flex items-center gap-2 flex-wrap justify-center">
+        <a href="currency.html" class="border border-y2k-yellow bg-yellow-950 text-y2k-yellow px-3 py-1 hover:bg-y2k-yellow hover:text-black transition font-bold">
+          💱 前往匯率工具
+        </a>
+        <a href="index.html" class="border border-y2k-cyan bg-cyan-950 text-y2k-cyan px-3 py-1 hover:bg-y2k-cyan hover:text-black transition font-bold">
+          ← 返回個人首頁
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ==================== 分享常數 ====================
+    const TOOL_URL = 'https://bakacassa.github.io/vibe-web-studio/calc.html';
+    const TOOL_TITLE = 'CYBER CALC 復古像素計算機 | Wei Lun Chien';
+    const TOOL_DESC = 'Y2K／Win98 復古像素風格計算機，支援多款復古配色切換、含稅折扣速算與聚餐 AA 分帳。';
+
+    // ==================== 8-Bit 音效引擎 ====================
+    let audioCtx = null;
+    let soundEnabled = true;
+
+    function initAudio() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+    }
+
+    function playTone(freq = 520, type = 'square', duration = 0.055, vol = 0.06) {
+      if (!soundEnabled) return;
+      try {
+        initAudio();
+        if (!audioCtx) return;
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (_) {}
+    }
+
+    function playEqualsChime() {
+      playTone(587, 'square', 0.06, 0.06);
+      setTimeout(() => playTone(880, 'triangle', 0.09, 0.07), 55);
+    }
+
+    function playErrorTone() {
+      playTone(180, 'sawtooth', 0.14, 0.08);
+    }
+
+    function toggleAudio() {
+      soundEnabled = !soundEnabled;
+      const icon = document.getElementById('soundIcon');
+      const btn = document.getElementById('soundToggleBtn');
+      const label = btn.querySelector('span:last-child');
+      if (soundEnabled) {
+        icon.textContent = '🔊';
+        if (label) label.textContent = 'SFX: ON';
+        playTone(660);
+      } else {
+        icon.textContent = '🔇';
+        if (label) label.textContent = 'SFX: OFF';
+      }
+    }
+
+    // ==================== 計算機核心狀態 ====================
+    const STORAGE_HIST_KEY = 'wlc_calc_history_v1';
+    const STORAGE_SKIN_KEY = 'wlc_calc_skin_v1';
+
+    let tokens = [];         // 已確認的運算式 token 陣列，例如 ['12', '+', '3']
+    let currentInput = '0';  // 目前正在輸入的數字字串
+    let justEvaluated = false;
+    let hasError = false;
+    let lastExprText = '';
+    let memoryValue = 0;
+    let hasMemory = false;
+    let historyItems = [];
+
+    function cleanFloat(num) {
+      if (!Number.isFinite(num)) return NaN;
+      const rounded = Number(num.toPrecision(12));
+      return Object.is(rounded, -0) ? 0 : rounded;
+    }
+
+    function formatNumber(val) {
+      if (typeof val === 'string') {
+        if (val === '無法除以 0' || val === '語法錯誤' || val === '數值無效') return val;
+        if (val.endsWith('.')) {
+          const base = Number(val.slice(0, -1));
+          return Number.isFinite(base) ? base.toLocaleString('en-US', { maximumFractionDigits: 12 }) + '.' : val;
+        }
+        if (val.includes('.')) {
+          const [intPart, decPart] = val.split('.');
+          const sign = intPart.startsWith('-') ? '-' : '';
+          const absInt = sign ? intPart.slice(1) : intPart;
+          const formattedInt = absInt ? Number(absInt).toLocaleString('en-US') : '0';
+          return `${sign}${formattedInt}.${decPart}`;
+        }
+        const n = Number(val);
+        if (!Number.isFinite(n)) return val;
+        if (Math.abs(n) >= 1e13) return n.toExponential(6);
+        return n.toLocaleString('en-US', { maximumFractionDigits: 10 });
+      }
+      if (!Number.isFinite(val)) return '數值無效';
+      const cleaned = cleanFloat(val);
+      if (Math.abs(cleaned) >= 1e13 || (cleaned !== 0 && Math.abs(cleaned) < 1e-8)) {
+        return cleaned.toExponential(6);
+      }
+      return cleaned.toLocaleString('en-US', { maximumFractionDigits: 10 });
+    }
+
+    function prettyOp(op) {
+      return { '+': '+', '-': '−', '*': '×', '/': '÷' }[op] || op;
+    }
+
+    function renderDisplay(status = 'READY') {
+      const exprEl = document.getElementById('exprDisplay');
+      const mainEl = document.getElementById('mainDisplay');
+      const statusEl = document.getElementById('statusTag');
+      const memBadge = document.getElementById('memoryBadge');
+      const memPreview = document.getElementById('memoryPreview');
+
+      if (hasError) {
+        exprEl.textContent = lastExprText || '\u00A0';
+        mainEl.textContent = currentInput;
+        statusEl.textContent = 'ERROR';
+        statusEl.className = 'text-y2k-pink font-pixel text-[9px]';
+      } else {
+        if (justEvaluated) {
+          exprEl.textContent = lastExprText || '\u00A0';
+        } else if (tokens.length > 0) {
+          const joined = tokens.map(t => (['+', '-', '*', '/'].includes(t) ? prettyOp(t) : t)).join(' ');
+          exprEl.textContent = joined;
+        } else {
+          exprEl.textContent = '\u00A0';
+        }
+        mainEl.textContent = formatNumber(currentInput);
+        statusEl.textContent = status;
+        statusEl.className = 'text-y2k-green font-pixel text-[9px]';
+      }
+
+      if (hasMemory) {
+        memBadge.classList.remove('hidden');
+        memPreview.classList.remove('hidden');
+        memPreview.textContent = `M=${formatNumber(memoryValue)}`;
+      } else {
+        memBadge.classList.add('hidden');
+        memPreview.classList.add('hidden');
+      }
+    }
+
+    function resetIfError() {
+      if (hasError) {
+        tokens = [];
+        currentInput = '0';
+        hasError = false;
+        justEvaluated = false;
+        lastExprText = '';
+      }
+    }
+
+    function appendDigit(d) {
+      playTone(480 + Number(d) * 22, 'square', 0.04);
+      resetIfError();
+      if (justEvaluated) {
+        tokens = [];
+        currentInput = d;
+        justEvaluated = false;
+        lastExprText = '';
+      } else if (currentInput === '0') {
+        currentInput = d;
+      } else if (currentInput === '-0') {
+        currentInput = '-' + d;
+      } else if (currentInput.replace(/[^0-9]/g, '').length < 15) {
+        currentInput += d;
+      }
+      renderDisplay('INPUT');
+    }
+
+    function appendDoubleZero() {
+      playTone(460, 'square', 0.045);
+      resetIfError();
+      if (justEvaluated) {
+        tokens = [];
+        currentInput = '0';
+        justEvaluated = false;
+        lastExprText = '';
+      } else if (currentInput !== '0' && currentInput.replace(/[^0-9]/g, '').length < 14) {
+        currentInput += '00';
+      }
+      renderDisplay('INPUT');
+    }
+
+    function appendDot() {
+      playTone(520, 'triangle', 0.045);
+      resetIfError();
+      if (justEvaluated) {
+        tokens = [];
+        currentInput = '0.';
+        justEvaluated = false;
+        lastExprText = '';
+      } else if (!currentInput.includes('.')) {
+        currentInput = (currentInput === '' ? '0' : currentInput) + '.';
+      }
+      renderDisplay('INPUT');
+    }
+
+    function appendOperator(op) {
+      playTone(620, 'triangle', 0.055);
+      resetIfError();
+      const ops = ['+', '-', '*', '/'];
+
+      if (justEvaluated) {
+        tokens = [currentInput, op];
+        currentInput = '';
+        justEvaluated = false;
+        lastExprText = '';
+        renderDisplay('OP');
+        return;
+      }
+
+      if (currentInput !== '') {
+        tokens.push(currentInput);
+        currentInput = '';
+        tokens.push(op);
+      } else if (tokens.length > 0) {
+        const last = tokens[tokens.length - 1];
+        if (ops.includes(last)) {
+          tokens[tokens.length - 1] = op;
+        } else if (last === ')') {
+          tokens.push(op);
+        } else if (last === '(' && op === '-') {
+          currentInput = '-';
+        }
+      } else {
+        tokens.push('0', op);
+      }
+      renderDisplay('OP');
+    }
+
+    function appendToken(paren) {
+      playTone(700, 'triangle', 0.05);
+      resetIfError();
+      const ops = ['+', '-', '*', '/'];
+      if (justEvaluated) {
+        tokens = [];
+        currentInput = '';
+        justEvaluated = false;
+      }
+      if (paren === '(') {
+        if (currentInput !== '' && currentInput !== '0') {
+          tokens.push(currentInput, '*');
+          currentInput = '';
+        } else if (tokens.length > 0 && tokens[tokens.length - 1] === ')') {
+          tokens.push('*');
+        } else {
+          currentInput = '';
+        }
+        tokens.push('(');
+      } else if (paren === ')') {
+        const openCount = tokens.filter(t => t === '(').length;
+        const closeCount = tokens.filter(t => t === ')').length;
+        if (openCount > closeCount) {
+          if (currentInput !== '') {
+            tokens.push(currentInput);
+            currentInput = '';
+          }
+          if (tokens.length > 0 && !ops.includes(tokens[tokens.length - 1]) && tokens[tokens.length - 1] !== '(') {
+            tokens.push(')');
+          }
+        }
+      }
+      renderDisplay('PAREN');
+    }
+
+    function backspace() {
+      playTone(340, 'square', 0.045);
+      if (hasError || justEvaluated) {
+        clearAll();
+        return;
+      }
+      if (currentInput.length > 1) {
+        currentInput = currentInput.slice(0, -1);
+        if (currentInput === '-') currentInput = '0';
+      } else if (currentInput.length === 1 && currentInput !== '0') {
+        currentInput = tokens.length > 0 ? '' : '0';
+      } else if (tokens.length > 0) {
+        const popped = tokens.pop();
+        if (!['+', '-', '*', '/', '(', ')'].includes(popped)) {
+          currentInput = popped;
+        }
+      }
+      if (currentInput === '' && tokens.length === 0) currentInput = '0';
+      renderDisplay('DEL');
+    }
+
+    function clearAll() {
+      playTone(260, 'sawtooth', 0.07);
+      tokens = [];
+      currentInput = '0';
+      justEvaluated = false;
+      hasError = false;
+      lastExprText = '';
+      renderDisplay('CLEARED');
+    }
+
+    function getCurrentNumericValue() {
+      if (currentInput !== '' && !isNaN(Number(currentInput))) {
+        return Number(currentInput);
+      }
+      if (tokens.length > 0) {
+        const last = tokens[tokens.length - 1];
+        if (!isNaN(Number(last))) return Number(last);
+      }
+      return 0;
+    }
+
+    function applyPercent() {
+      playTone(680, 'triangle', 0.055);
+      resetIfError();
+      if (currentInput === '' || isNaN(Number(currentInput))) return;
+      const val = Number(currentInput);
+      // 智慧百分比：例如 200 + 10% => 200 + 20；500 * 85% => 500 * 0.85
+      if (tokens.length >= 2) {
+        const op = tokens[tokens.length - 1];
+        const prevNum = Number(tokens[tokens.length - 2]);
+        if ((op === '+' || op === '-') && Number.isFinite(prevNum)) {
+          currentInput = String(cleanFloat(prevNum * (val / 100)));
+          renderDisplay('PCT');
+          return;
+        }
+      }
+      currentInput = String(cleanFloat(val / 100));
+      renderDisplay('PCT');
+    }
+
+    function applyUnary(fn) {
+      playTone(640, 'triangle', 0.06);
+      resetIfError();
+      const val = getCurrentNumericValue();
+      let result = val;
+      let label = '';
+
+      if (fn === 'neg') {
+        result = cleanFloat(-val);
+        currentInput = String(result);
+        justEvaluated = false;
+        renderDisplay('SIGN');
+        return;
+      } else if (fn === 'sq') {
+        result = cleanFloat(val * val);
+        label = `(${formatNumber(val)})² =`;
+      } else if (fn === 'sqrt') {
+        if (val < 0) {
+          triggerError('數值無效', `√(${formatNumber(val)})`);
+          return;
+        }
+        result = cleanFloat(Math.sqrt(val));
+        label = `√(${formatNumber(val)}) =`;
+      } else if (fn === 'inv') {
+        if (val === 0) {
+          triggerError('無法除以 0', `1 ÷ 0`);
+          return;
+        }
+        result = cleanFloat(1 / val);
+        label = `1 ÷ ${formatNumber(val)} =`;
+      }
+
+      tokens = [];
+      currentInput = String(result);
+      lastExprText = label;
+      justEvaluated = true;
+      pushHistory(label, result);
+      renderDisplay('DONE');
+    }
+
+    function applyQuickFactor(factor, tag) {
+      playEqualsChime();
+      resetIfError();
+      // 若正在輸入運算式，先結算再套用
+      if (tokens.length > 0 && !justEvaluated) {
+        evaluateExpression(true);
+        if (hasError) return;
+      }
+      const base = getCurrentNumericValue();
+      const result = cleanFloat(base * factor);
+      const exprText = `${formatNumber(base)} (${tag}) =`;
+      tokens = [];
+      currentInput = String(result);
+      lastExprText = exprText;
+      justEvaluated = true;
+      pushHistory(exprText, result);
+      renderDisplay(tag);
+    }
+
+    function triggerError(msg, exprText = '') {
+      playErrorTone();
+      hasError = true;
+      currentInput = msg;
+      lastExprText = exprText;
+      renderDisplay('ERROR');
+    }
+
+    // ==================== 安全運算式求值引擎（Shunting-Yard） ====================
+    function safeEvaluateTokens(rawTokens) {
+      const prec = { '+': 1, '-': 1, '*': 2, '/': 2 };
+      const output = [];
+      const opStack = [];
+
+      for (let i = 0; i < rawTokens.length; i++) {
+        const t = rawTokens[i];
+        if (!isNaN(Number(t))) {
+          output.push(Number(t));
+        } else if (t in prec) {
+          while (
+            opStack.length > 0 &&
+            opStack[opStack.length - 1] in prec &&
+            prec[opStack[opStack.length - 1]] >= prec[t]
+          ) {
+            output.push(opStack.pop());
+          }
+          opStack.push(t);
+        } else if (t === '(') {
+          opStack.push(t);
+        } else if (t === ')') {
+          while (opStack.length > 0 && opStack[opStack.length - 1] !== '(') {
+            output.push(opStack.pop());
+          }
+          if (opStack.length === 0) throw new Error('SYNTAX');
+          opStack.pop();
+        }
+      }
+
+      while (opStack.length > 0) {
+        const top = opStack.pop();
+        if (top === '(' || top === ')') throw new Error('SYNTAX');
+        output.push(top);
+      }
+
+      const stack = [];
+      for (const item of output) {
+        if (typeof item === 'number') {
+          stack.push(item);
+        } else {
+          if (stack.length < 2) throw new Error('SYNTAX');
+          const b = stack.pop();
+          const a = stack.pop();
+          if (item === '+') stack.push(a + b);
+          else if (item === '-') stack.push(a - b);
+          else if (item === '*') stack.push(a * b);
+          else if (item === '/') {
+            if (b === 0) throw new Error('DIV_ZERO');
+            stack.push(a / b);
+          }
+        }
+      }
+
+      if (stack.length !== 1 || !Number.isFinite(stack[0])) throw new Error('SYNTAX');
+      return cleanFloat(stack[0]);
+    }
+
+    function evaluateExpression(silent = false) {
+      resetIfError();
+      const exprTokens = [...tokens];
+      if (currentInput !== '') {
+        exprTokens.push(currentInput);
+      }
+
+      // 移除結尾懸空的運算子
+      const ops = ['+', '-', '*', '/'];
+      while (exprTokens.length > 0 && ops.includes(exprTokens[exprTokens.length - 1])) {
+        exprTokens.pop();
+      }
+      if (exprTokens.length === 0) return;
+
+      // 自動補齊未閉合右括號
+      const opens = exprTokens.filter(t => t === '(').length;
+      const closes = exprTokens.filter(t => t === ')').length;
+      for (let i = 0; i < opens - closes; i++) {
+        exprTokens.push(')');
+      }
+
+      const readableExpr = exprTokens
+        .map(t => (ops.includes(t) ? prettyOp(t) : (!isNaN(Number(t)) ? formatNumber(t) : t)))
+        .join(' ') + ' =';
+
+      try {
+        const result = safeEvaluateTokens(exprTokens);
+        if (!silent) playEqualsChime();
+        tokens = [];
+        currentInput = String(result);
+        lastExprText = readableExpr;
+        justEvaluated = true;
+        pushHistory(readableExpr, result);
+        renderDisplay('OK');
+      } catch (err) {
+        if (err && err.message === 'DIV_ZERO') {
+          triggerError('無法除以 0', readableExpr);
+        } else {
+          triggerError('語法錯誤', readableExpr);
+        }
+      }
+    }
+
+    // ==================== 記憶鍵 (MC / MR / M+ / M-) ====================
+    function memClear() {
+      playTone(300, 'square', 0.05);
+      memoryValue = 0;
+      hasMemory = false;
+      renderDisplay('M-CLR');
+    }
+    function memRecall() {
+      playTone(640, 'triangle', 0.06);
+      if (!hasMemory) return;
+      resetIfError();
+      currentInput = String(memoryValue);
+      justEvaluated = false;
+      renderDisplay('M-REC');
+    }
+    function memAdd() {
+      playTone(720, 'triangle', 0.06);
+      if (hasError) return;
+      memoryValue = cleanFloat(memoryValue + getCurrentNumericValue());
+      hasMemory = true;
+      renderDisplay('M+');
+    }
+    function memSub() {
+      playTone(540, 'triangle', 0.06);
+      if (hasError) return;
+      memoryValue = cleanFloat(memoryValue - getCurrentNumericValue());
+      hasMemory = true;
+      renderDisplay('M-');
+    }
+
+    // ==================== 歷史紙帶紀錄 ====================
+    function loadHistory() {
+      try {
+        const raw = localStorage.getItem(STORAGE_HIST_KEY);
+        if (raw) historyItems = JSON.parse(raw);
+      } catch (_) {
+        historyItems = [];
+      }
+      renderHistory();
+    }
+
+    function saveHistory() {
+      try {
+        localStorage.setItem(STORAGE_HIST_KEY, JSON.stringify(historyItems.slice(0, 25)));
+      } catch (_) {}
+    }
+
+    function pushHistory(expr, result) {
+      const now = new Date();
+      const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+      historyItems.unshift({ expr, result: String(result), time: timeStr });
+      if (historyItems.length > 25) historyItems.pop();
+      saveHistory();
+      renderHistory();
+    }
+
+    function escapeHTML(str) {
+      return String(str || '').replace(/[&<>'"]/g, t => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[t]));
+    }
+
+    function renderHistory() {
+      const list = document.getElementById('historyList');
+      if (!historyItems.length) {
+        list.innerHTML = '<div class="text-center py-10 text-xs font-mono text-gray-400">尚無計算紀錄，開始按鍵運算吧！</div>';
+        return;
+      }
+
+      list.innerHTML = historyItems.map((item, idx) => `
+        <div class="bg-[#140c2e] border border-gray-700 hover:border-y2k-cyan p-2.5 transition group">
+          <div class="flex items-center justify-between text-[11px] font-mono text-gray-400 mb-0.5">
+            <span class="truncate pr-2">${escapeHTML(item.expr)}</span>
+            <span class="shrink-0 text-[10px]">${escapeHTML(item.time)}</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <button
+              type="button"
+              onclick="useHistoryValue(${idx})"
+              class="text-left font-pixel text-sm sm:text-base text-y2k-cyan group-hover:text-y2k-yellow transition truncate"
+              title="點擊將此數值帶回計算機"
+            >
+              ${escapeHTML(formatNumber(item.result))}
+            </button>
+            <button
+              type="button"
+              onclick="copyText('${escapeHTML(item.result)}')"
+              class="text-[10px] font-bold px-2 py-0.5 bg-black border border-gray-600 text-gray-300 hover:border-y2k-green hover:text-y2k-green shrink-0"
+            >
+              複製
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function useHistoryValue(idx) {
+      const item = historyItems[idx];
+      if (!item) return;
+      playTone(660, 'triangle', 0.06);
+      resetIfError();
+      currentInput = item.result;
+      justEvaluated = false;
+      renderDisplay('LOAD');
+    }
+
+    function clearHistory() {
+      playTone(260, 'sawtooth', 0.06);
+      historyItems = [];
+      saveHistory();
+      renderHistory();
+    }
+
+    // ==================== 配色主題與進階列切換 ====================
+    function setSkin(skin) {
+      playTone(600, 'triangle', 0.06);
+      const shell = document.getElementById('calcShell');
+      shell.setAttribute('data-skin', skin);
+      try { localStorage.setItem(STORAGE_SKIN_KEY, skin); } catch (_) {}
+
+      document.querySelectorAll('[data-skin-btn]').forEach(btn => {
+        const active = btn.getAttribute('data-skin-btn') === skin;
+        btn.classList.toggle('ring-2', active);
+        btn.classList.toggle('ring-y2k-yellow', active);
+      });
+    }
+
+    function toggleProRow() {
+      playTone(540, 'square', 0.05);
+      const row = document.getElementById('proRow');
+      const btn = document.getElementById('proToggleBtn');
+      const isHidden = row.classList.toggle('hidden');
+      btn.textContent = isHidden ? '進階鍵 ▾' : '收合 ▴';
+    }
+
+    // ==================== 右側分頁切換 & AA 分帳 ====================
+    function switchSideTab(tab) {
+      playTone(580, 'square', 0.05);
+      const isHistory = tab === 'history';
+      document.getElementById('panelHistory').classList.toggle('hidden', !isHistory);
+      document.getElementById('panelSplit').classList.toggle('hidden', isHistory);
+      document.getElementById('sideWindowTitle').textContent = isHistory ? 'HISTORY_TAPE.LOG' : 'SPLIT_BILL_AA.EXE';
+
+      const hBtn = document.getElementById('tabHistoryBtn');
+      const sBtn = document.getElementById('tabSplitBtn');
+      hBtn.className = `win98-btn px-2 py-0.5 text-[10px] font-bold text-black ${isHistory ? 'bg-y2k-yellow' : 'bg-[#d4d0c8]'}`;
+      sBtn.className = `win98-btn px-2 py-0.5 text-[10px] font-bold text-black ${!isHistory ? 'bg-y2k-yellow' : 'bg-[#d4d0c8]'}`;
+
+      if (!isHistory) updateSplit();
+    }
+
+    function sendToSplitter() {
+      playTone(720, 'triangle', 0.07);
+      const val = Math.max(0, getCurrentNumericValue());
+      document.getElementById('splitTotal').value = cleanFloat(val);
+      switchSideTab('split');
+      updateSplit();
+    }
+
+    function pullFromCalc() {
+      playTone(680, 'triangle', 0.06);
+      const val = Math.max(0, getCurrentNumericValue());
+      document.getElementById('splitTotal').value = cleanFloat(val);
+      updateSplit();
+    }
+
+    function setSplitFee(pct) {
+      playTone(520, 'square', 0.04);
+      document.getElementById('splitFee').value = pct;
+      updateSplit();
+    }
+
+    function setSplitPeople(n) {
+      playTone(520, 'square', 0.04);
+      document.getElementById('splitPeople').value = n;
+      updateSplit();
+    }
+
+    function stepPeople(delta) {
+      playTone(540, 'square', 0.04);
+      const el = document.getElementById('splitPeople');
+      const next = Math.max(1, Math.min(99, (parseInt(el.value, 10) || 1) + delta));
+      el.value = next;
+      updateSplit();
+    }
+
+    function updateSplit() {
+      const subtotal = Math.max(0, parseFloat(document.getElementById('splitTotal').value) || 0);
+      const feePct = Math.max(0, parseFloat(document.getElementById('splitFee').value) || 0);
+      const people = Math.max(1, parseInt(document.getElementById('splitPeople').value, 10) || 1);
+
+      const grand = cleanFloat(subtotal * (1 + feePct / 100));
+      const exact = cleanFloat(grand / people);
+      const ceilPer = Math.ceil(exact);
+      const surplus = cleanFloat(ceilPer * people - grand);
+
+      document.getElementById('splitGrandTotal').textContent = `$${formatNumber(grand)}`;
+      document.getElementById('splitPerExact').textContent = `$${formatNumber(exact)}`;
+      document.getElementById('splitPerCeil').textContent = `$${ceilPer.toLocaleString('en-US')} / 人`;
+
+      const noteEl = document.getElementById('splitNote');
+      if (surplus === 0) {
+        noteEl.textContent = '剛好整除，無需找零！';
+      } else {
+        noteEl.textContent = `若每人付 $${ceilPer.toLocaleString('en-US')}，總計多出 $${formatNumber(surplus)}（可當公費或扣減付款人）`;
+      }
+    }
+
+    async function copySplitSummary() {
+      playEqualsChime();
+      const subtotal = Math.max(0, parseFloat(document.getElementById('splitTotal').value) || 0);
+      const feePct = Math.max(0, parseFloat(document.getElementById('splitFee').value) || 0);
+      const people = Math.max(1, parseInt(document.getElementById('splitPeople').value, 10) || 1);
+      const grand = cleanFloat(subtotal * (1 + feePct / 100));
+      const exact = cleanFloat(grand / people);
+      const ceilPer = Math.ceil(exact);
+
+      const summary = [
+        '🍜 聚餐 AA 分帳明細',
+        `• 消費金額：$${formatNumber(subtotal)}`,
+        `• 服務費：${feePct}%`,
+        `• 含服務費總計：$${formatNumber(grand)}`,
+        `• 分攤人數：${people} 人`,
+        `• 每人應付：$${formatNumber(exact)}（整數 $${ceilPer.toLocaleString('en-US')} / 人）`,
+        `— 使用 Wei Lun Chien CYBER CALC 計算`
+      ].join('\n');
+
+      await copyText(summary);
+      const btnText = document.getElementById('copySplitBtnText');
+      btnText.textContent = '✓ 已複製分帳明細！';
+      setTimeout(() => {
+        btnText.textContent = '一鍵複製分帳明細（貼 LINE 群組）';
+      }, 2200);
+    }
+
+    // ==================== 剪貼簿與社群分享 ====================
+    async function copyText(str) {
+      try {
+        await navigator.clipboard.writeText(str);
+      } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = str;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+    }
+
+    async function copyDisplayValue() {
+      if (hasError) return;
+      playTone(760, 'triangle', 0.08);
+      await copyText(String(getCurrentNumericValue()));
+      const label = document.getElementById('copyValLabel');
+      label.textContent = '已複製!';
+      setTimeout(() => { label.textContent = '複製'; }, 1600);
+    }
+
+    function isMobileDevice() {
+      return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+    }
+
+    function setupShareButtonLabel() {
+      const iconEl = document.getElementById('shareBtnIcon');
+      const labelEl = document.getElementById('shareBtnLabel');
+      if (isMobileDevice() && navigator.share) {
+        iconEl.textContent = '📲';
+        labelEl.textContent = '手機分享';
+      } else {
+        iconEl.textContent = '🔗';
+        labelEl.textContent = '複製網址';
+      }
+    }
+
+    function shareToLine() {
+      playTone(620, 'square', 0.07);
+      window.open('https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(TOOL_URL), '_blank', 'noopener,noreferrer');
+    }
+
+    function shareToFacebook() {
+      playTone(580, 'square', 0.07);
+      window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(TOOL_URL), '_blank', 'noopener,noreferrer');
+    }
+
+    async function handleDeviceShare() {
+      playTone(700, 'triangle', 0.09);
+      if (isMobileDevice() && navigator.share) {
+        try {
+          await navigator.share({ title: TOOL_TITLE, text: TOOL_DESC, url: TOOL_URL });
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      await copyText(TOOL_URL);
+      const toast = document.getElementById('shareToast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2400);
+    }
+
+    // ==================== 鍵盤監聽與觸控防選字 ====================
+    function flashKey(key) {
+      const btn = document.querySelector(`#calcKeypad [data-key="${CSS.escape(key)}"], #proRow [data-key="${CSS.escape(key)}"]`);
+      if (!btn) return;
+      btn.classList.add('is-pressed');
+      setTimeout(() => btn.classList.remove('is-pressed'), 110);
+    }
+
+    window.addEventListener('keydown', (e) => {
+      // 在 AA 分帳輸入框打字時，不搶走鍵盤事件
+      const tag = document.activeElement && document.activeElement.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+
+      const k = e.key;
+      if (/^[0-9]$/.test(k)) {
+        e.preventDefault();
+        appendDigit(k);
+        flashKey(k);
+      } else if (k === '.') {
+        e.preventDefault();
+        appendDot();
+        flashKey('.');
+      } else if (['+', '-', '*', '/'].includes(k)) {
+        e.preventDefault();
+        appendOperator(k);
+        flashKey(k);
+      } else if (k === 'Enter' || k === '=') {
+        e.preventDefault();
+        evaluateExpression();
+        flashKey('Enter');
+      } else if (k === 'Backspace') {
+        e.preventDefault();
+        backspace();
+        flashKey('Backspace');
+      } else if (k === 'Escape' || k === 'Delete') {
+        e.preventDefault();
+        clearAll();
+        flashKey('Escape');
+      } else if (k === '%') {
+        e.preventDefault();
+        applyPercent();
+        flashKey('%');
+      } else if (k === '(' || k === ')') {
+        e.preventDefault();
+        appendToken(k);
+        flashKey(k);
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setupShareButtonLabel();
+      loadHistory();
+      updateSplit();
+
+      // 恢復上次選擇的復古機身主題
+      let savedSkin = 'cyber';
+      try { savedSkin = localStorage.getItem(STORAGE_SKIN_KEY) || 'cyber'; } catch (_) {}
+      setSkin(savedSkin);
+
+      // 嚴格防止手機長按計算機按鍵觸發文字選取或右鍵選單
+      const keypad = document.getElementById('calcKeypad');
+      if (keypad) {
+        keypad.addEventListener('selectstart', (e) => e.preventDefault());
+        keypad.addEventListener('contextmenu', (e) => e.preventDefault());
+      }
+      renderDisplay('READY');
+    });
+  </script>
+</body>
+</html>

@@ -203,9 +203,9 @@
           News <span class="text-[9px] bg-emerald-700 text-white px-1 font-sans font-bold">LIVE</span>
         </a>
 
-        <button onclick="openComingSoon('Tools')" class="win98-btn px-2.5 py-1 text-xs font-pixel text-gray-800 bg-[#d4d0c8] hover:bg-y2k-green transition flex items-center gap-1">
-          Tools <span class="text-[9px] bg-red-600 text-white px-1 font-sans font-bold">SOON</span>
-        </button>
+        <a href="#web-tools" onclick="playBeep(580)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-y2k-green hover:bg-y2k-cyan transition flex items-center gap-1 font-bold">
+          Tools <span class="text-[9px] bg-black text-y2k-green px-1 font-sans font-bold">2 LIVE</span>
+        </a>
 
         <!-- 導覽至頁面內的遊戲機台中心 (#games) -->
         <a href="#games" onclick="playBeep(660)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-y2k-yellow hover:bg-y2k-pink hover:text-white transition flex items-center gap-1 font-bold">
@@ -356,6 +356,9 @@
               <button onclick="openContactModal()" class="pixel-btn bg-y2k-pink text-white px-3.5 py-2 font-pixel text-xs flex items-center gap-2 font-bold hover:bg-yellow-300 hover:text-black">
                 <span>✉️</span> 聯絡我
               </button>
+              <a href="#web-tools" onclick="playBeep(580)" class="pixel-btn bg-purple-700 text-white px-3.5 py-2 font-pixel text-xs flex items-center gap-2 font-bold hover:bg-y2k-cyan hover:text-black transition">
+                <span>🛠️</span> 實用小工具
+              </a>
               <a href="game.html" onclick="playBeep(660)" class="pixel-btn bg-y2k-yellow text-black px-3.5 py-2 font-pixel text-xs flex items-center gap-2 font-bold hover:bg-white transition">
                 <span>🏓</span> 霓虹乒乓
               </a>
@@ -487,7 +490,7 @@
     </section>
 
     <!-- TOOLS & SPECIALTIES (Y2K / RPG Inventory Equipment) -->
-    <section id="tools" class="space-y-3">
+    <section id="specialties" class="space-y-3">
       <!-- Section Header -->
       <div class="flex items-center gap-3">
         <span class="w-4 h-4 bg-y2k-green inline-block border-2 border-black"></span>
@@ -613,6 +616,102 @@
           </div>
 
         </div>
+      </div>
+    </section>
+
+    <!-- WEB TOOLS CENTER SECTION (第 12 週新增：2 款實用生活小工具取代 Coming Soon) -->
+    <section id="web-tools" class="space-y-3">
+      <!-- Section Header -->
+      <div class="flex items-center gap-3">
+        <span class="w-4 h-4 bg-y2k-cyan inline-block border-2 border-black"></span>
+        <h2 class="font-pixel text-lg sm:text-xl text-y2k-cyan tracking-wider">TOOLS // 實用網頁小工具</h2>
+        <div class="flex-1 h-0.5 bg-gradient-to-r from-y2k-cyan to-transparent"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Tool Card 1: Cyber Calc -->
+        <div class="win98-window p-3 border-2 border-black flex flex-col justify-between">
+          <div>
+            <div class="win98-titlebar px-2 py-1 flex justify-between items-center mb-3">
+              <span class="text-white font-pixel text-xs">TOOL_SLOT_01.EXE</span>
+              <span class="bg-y2k-green text-black font-pixel text-[9px] px-1.5 py-0.5 font-bold">3 SKINS + AA</span>
+            </div>
+
+            <div class="bg-black p-4 border border-gray-700 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-14 h-14 bg-cyan-950 border-2 border-y2k-cyan flex items-center justify-center text-3xl shadow-[2px_2px_0px_#000] shrink-0">
+                  🧮
+                </div>
+                <div>
+                  <h3 class="font-pixel text-sm sm:text-base text-y2k-cyan">CYBER CALC 像素計算機</h3>
+                  <span class="font-vt text-lg text-y2k-yellow">3 款復古機身 ✦ 含稅折扣 ✦ 聚餐分帳</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-gray-300 leading-relaxed border-t border-gray-800 pt-2.5">
+                結合 Y2K／Windows 98 經典手感的實用計算機！支援鍵盤快捷操作、歷史紙帶紀錄、一鍵 +5% 含稅／+10% 服務費／打折速算，並內建聚餐 AA 分帳明細複製。
+              </p>
+
+              <div class="flex items-center justify-between text-[11px] font-mono text-gray-400 bg-gray-900/90 px-2.5 py-1.5 border border-gray-800">
+                <span>TYPE: DAILY UTILITY</span>
+                <span class="text-y2k-green">OFFLINE READY</span>
+              </div>
+
+              <div class="pt-1">
+                <a
+                  href="calc.html"
+                  onclick="playBeep(620)"
+                  class="pixel-btn w-full bg-y2k-cyan text-black font-pixel text-xs py-3 flex items-center justify-center gap-2 font-bold hover:bg-white transition"
+                >
+                  <span>🧮</span> 開啟復古計算機 (OPEN CALC)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool Card 2: Cyber FX -->
+        <div class="win98-window p-3 border-2 border-black flex flex-col justify-between">
+          <div>
+            <div class="win98-titlebar-pink px-2 py-1 flex justify-between items-center mb-3">
+              <span class="text-white font-pixel text-xs">TOOL_SLOT_02.EXE</span>
+              <span class="bg-y2k-yellow text-black font-pixel text-[9px] px-1.5 py-0.5 font-bold">15 FX LIVE</span>
+            </div>
+
+            <div class="bg-black p-4 border border-gray-700 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-14 h-14 bg-pink-950 border-2 border-y2k-pink flex items-center justify-center text-3xl shadow-[2px_2px_0px_#000] shrink-0">
+                  💱
+                </div>
+                <div>
+                  <h3 class="font-pixel text-sm sm:text-base text-y2k-yellow">CYBER FX 匯率轉換器</h3>
+                  <span class="font-vt text-lg text-y2k-green">即時多國匯率 ✦ 免稅與刷卡實付試算</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-gray-300 leading-relaxed border-t border-gray-800 pt-2.5">
+                出國血拼、日本代購與海外網購必備！自動同步最新參考匯率，支援台幣、日圓、美元、韓元等 15 種貨幣雙向換算、多幣別即時對照看板與日本免稅／刷卡手續費試算。
+              </p>
+
+              <div class="flex items-center justify-between text-[11px] font-mono text-gray-400 bg-gray-900/90 px-2.5 py-1.5 border border-gray-800">
+                <span>TYPE: LIVE EXCHANGE</span>
+                <span class="text-y2k-yellow">AUTO SYNC: ON</span>
+              </div>
+
+              <div class="pt-1">
+                <a
+                  href="currency.html"
+                  onclick="playBeep(700)"
+                  class="pixel-btn w-full bg-y2k-yellow text-black font-pixel text-xs py-3 flex items-center justify-center gap-2 font-bold hover:bg-white transition"
+                >
+                  <span>💱</span> 開啟匯率轉換器 (OPEN FX)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
