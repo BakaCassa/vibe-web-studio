@@ -1,95 +1,95 @@
 {
-  "updatedAt": "2026-12-06 14:17:38",
+  "updatedAt": "2026-12-07 14:46:22",
   "items": [
     {
-      "title": "Chinese AI developers turn to Google to copy model capabilities, report says",
-      "link": "https://superpowerdaily.com/posts/chinese-ai-developers-turn-to-google-to-copy-model-capabilities-report-says",
+      "title": "Google rolls out seven new Android features in December update - Bangkok Post",
+      "link": "https://www.bangkokpost.com/life/tech/3367916/google-rolls-out-seven-new-android-features-in-december-update",
+      "date": "2026-12-07",
+      "summary": "Key highlights include expanding Tap to Share to third-party Android smartphones, enabling Gemini on Android Auto to manage emails via voice commands, ..."
+    },
+    {
+      "title": "Even paying 2.25 million VND per month, Gemini users still have their credit limit reduced by 40%.",
+      "link": "https://www.vietnam.vn/en/tra-2-25-trieu-dong-moi-thang-nguoi-dung-gemini-van-bi-giam-40-han-muc",
+      "date": "2026-12-07",
+      "summary": "Besides announcing two new products, Gemini 4 Live and Live Translate, Google also drew attention to significant changes regarding the usage limits of ..."
+    },
+    {
+      "title": "Hydrogen/Carbon/Neon: Meet the 3 Models of Google Gemini 4 - Jetstream BLOG",
+      "link": "https://jetstream.blog/en/google-gemini-4-models-summary/",
+      "date": "2026-12-07",
+      "summary": "Google Japan introduces the features of all three models in the latest \"Gemini 4\" series of \"Gemini\". The new-generation AI model lineup consists ..."
+    },
+    {
+      "title": "Google AI Defies Conventional Norms: Analyzes 28000 Human Academic Papers to Re ...",
+      "link": "https://eu.36kr.com/en/p/4101488137012224",
+      "date": "2026-12-07",
+      "summary": "Surprisingly, Google used Gemini 4 to convert 28000 mathematical and computer science papers into computer-verifiable mathematical code. There are ..."
+    },
+    {
+      "title": "This open source app lets you use Gemini without Google Play services - Yahoo Tech",
+      "link": "https://tech.yahoo.com/ai/gemini/articles/open-source-app-lets-gemini-140016211.html",
+      "date": "2026-12-07",
+      "summary": "Webmini gives Gemini's website an Android front door. So much for Google trying to keep them out. Installing Webmini via F-Droid."
+    },
+    {
+      "title": "Gemini 4 Neon boosts Google AI usage to record highs; paid subscribers more than double",
+      "link": "https://www.digitaltoday.co.kr/en/view/135802/gemini-4-neon-boosts-google-ai-usage-to-record-highs-paid-subscribers-more-than-double",
+      "date": "2026-12-07",
+      "summary": "Google's generative AI model Gemini 4 Neon has spread rapidly since launch, pushing Gemini app usage to an all-time high and lifting subscriptions ..."
+    },
+    {
+      "title": "Why Vibe Working Will Define the Agentic Enterprise | INSEAD Knowledge",
+      "link": "https://knowledge.insead.edu/technology-innovation/why-vibe-working-will-define-agentic-enterprise",
+      "date": "2026-12-07",
+      "summary": "... Google Gemini Enterprise, OpenAI's ChatGPT agent and Anthropic Claude Cowork. In this era of vibe working, the human describes the work and the ..."
+    },
+    {
+      "title": "Harvard: Just 2.9% of Americans pay for AI, and providers keep fewer than half their subscribers",
+      "link": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
+      "date": "2026-12-07",
+      "summary": "Integration may be the key to retention. At the start of 2026, Google began rolling out Personal Intelligence, which connects its Gemini chatbot to ..."
+    },
+    {
+      "title": "Google Drive AI File Organization: How Gemini Works - NeoTeo",
+      "link": "https://www.neoteo.com/en/google-drive-ai-file-organization-how-gemini-works",
+      "date": "2026-12-07",
+      "summary": "Google Drive's Gemini feature suggests folder moves and lets you refine or undo them. Google's June 2026 notice named eligible plans and settings."
+    },
+    {
+      "title": "Google's Hidden Gemini 4 Solves Fields Medal-Level Number Theory Problem - 36氪",
+      "link": "https://eu.36kr.com/en/p/4099030874768647",
+      "date": "2026-12-07",
+      "summary": "Google's In-House AI Breakthrough: Solving the 42-Year Unresolved Cohen–Lenstra 5-Torsion Conjecture That Stumped Mathematicians for Decades."
+    },
+    {
+      "title": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says - WSJ",
+      "link": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998",
+      "date": "2026-12-07",
+      "summary": "Google Gemini AI advertising displayed on large billboards in Times Square, New York, with Advertising for Google's Gemini AI was displayed in New ..."
+    },
+    {
+      "title": "Gemini-3.8-flash intermittently calls an unrelated tool when no matching tool exists (should decline)",
+      "link": "https://discuss.ai.google.dev/t/gemini-3-8-flash-intermittently-calls-an-unrelated-tool-when-no-matching-tool-exists-should-decline/210248",
+      "date": "2026-12-07",
+      "summary": "Model: gemini-3.8-flash, Gemini API with function calling, automatic tool choice, no tool_config ... Google AI Developers Forum · Gemini-3.8-flash ..."
+    },
+    {
+      "title": "日本の約6人に1人が「オタク」一番出費が多いのは何オタクなのか？一人当たり「年20万円超 ...",
+      "link": "https://news.yahoo.co.jp/articles/ab644e90c8f349606e3568af44a9da798a211f44",
       "date": "2026-12-06",
-      "summary": "Google DeepMind is reportedly preparing more safeguards, while employees at Chinese AI companies say their Gemini training efforts have yielded ..."
+      "summary": "音声合成（VOCALOID等）オタクが出費首位、ディズニーオタクも上位に. 一方、一人当たりの年間平均消費金額では、音声合成が20万7,600円で首位となった ..."
     },
     {
-      "title": "Chinese AI Distillation Targets Gemini 4: 2 Models - shattered.io",
-      "link": "https://shattered.io/chinese-ai-developers-gemini-4-distillation-carbon-neon-dec-6/",
+      "title": "Tech Mahindra to Deploy Google Gemini Enterprise Across 50k Employees to Accelerate ...",
+      "link": "https://www.thefastmode.com/technology-solutions/51694-tech-mahindra-to-deploy-google-gemini-enterprise-across-50k-employees-to-accelerate-global-agentic-ai-adoption",
       "date": "2026-12-06",
-      "summary": "Source: Google. Chinese AI developers are reportedly turning to Google's newest models to copy frontier capabilities. According to The Information, ..."
+      "summary": "Tech Mahindra to Deploy Google Gemini Enterprise Across 50k Employees to Accelerate Global Agentic AI Adoption. Date published Sunday, 06 December ..."
     },
     {
-      "title": "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks",
-      "link": "https://theopenpress.in/article/gemini-4-neon-100-trillion-tokens-two-weeks-pichai",
+      "title": "What happens to your personal data when AI companies go bust? The bankrupt chatbot ...",
+      "link": "https://www.facebook.com/deutschewellenews/videos/what-happens-to-your-personal-data-when-ai-companies-go-bust-the-bankrupt-chatbo/1938086547551247/",
       "date": "2026-12-06",
-      "summary": "Google CEO Sundar Pichai says Gemini 4 Neon crossed 100 trillion tokens on Google APIs in two weeks, with Gemini app usage at all-time highs."
-    },
-    {
-      "title": "Why Growing AI Adoption Raises Alarms About Privacy - Bloomberg",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
-      "date": "2026-12-06",
-      "summary": "Google's optional “personal intelligence” feature allows Gemini to draw on Gmail, photos, calendars and other Google services to provide more ..."
-    },
-    {
-      "title": "Gemini Enterprise CUI Agent: 4 Steps, Human Decides - shattered.io",
-      "link": "https://shattered.io/gemini-enterprise-cui-agent-cdw-four-steps-human-decides-dec-5/",
-      "date": "2026-12-06",
-      "summary": "CDW showed a Gemini Enterprise CUI agent at the Google Public Sector Summit. It masks data, scores CUI risk, and leaves the final call to a human."
-    },
-    {
-      "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
-      "link": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
-      "date": "2026-12-06",
-      "summary": "After sharing the latest Gemini 4 Neon metrics, Google on Saturday touted that Antigravity has reached 5 million weekly active users."
-    },
-    {
-      "title": "Quota is burning too fast! From ChatGPT to Gemini is exactly the same - Google Antigravity",
-      "link": "https://discuss.ai.google.dev/t/quota-is-burning-too-fast-from-chatgpt-to-gemini-is-exactly-the-same/209938",
-      "date": "2026-12-06",
-      "summary": "I decided to leave ChatGPT and switch to Google's AI ecosystem, hoping for a better experience, more reasonable usage limits, and a platform that ..."
-    },
-    {
-      "title": "クワガタP……挑戦と復活、2026年を彩ったボカロ黎明期の才能 - Real Sound｜リアルサウンド",
-      "link": "https://realsound.jp/2026/12/post-2602824_2.html",
-      "date": "2026-12-05",
-      "summary": "初音ミクの誕生20周年を翌年に控えた2026年、ボカロ黎明期を支えたクリエイターたちの活躍が目立った。OSTER project、鬱P、buzzG、マチゲリータ、クワガタP ..."
-    },
-    {
-      "title": "『ダンスロボットダンス』2026年12月6日で投稿10周年。ナユタン星人による初音ミクオリジナル ...",
-      "link": "https://news.nicovideo.jp/watch/nw20092002?news_ref=search_search",
-      "date": "2026-12-05",
-      "summary": "『ダンスロボットダンス』は、ナユタン星人による初音ミクオリジナル楽曲。他の楽曲MVも含めて単色背景が通例となっており、本楽曲では『エイリアンエイリアン』 ..."
-    },
-    {
-      "title": "Google Tucks Gemini 4 Neon Into Search for Paying Subscribers as Baird Lifts Alphabet Target",
-      "link": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/google-tucks-gemini-4-neon-into-search-for-paying-subscribers-as-baird-lifts-alphabet-target/70649805",
-      "date": "2026-12-05",
-      "summary": "Google reserves Gemini 4 Neon for AI Pro and Ultra subscribers in AI mode, while a study finds AI clicks up 1% and traditional clicks down 14%."
-    },
-    {
-      "title": "Google Adds Gemini 4 Neon to Search AI Mode | Wisevoter",
-      "link": "https://wisevoter.com/world/2026/12/05/google-gemini-4-neon-search-ai-mode",
-      "date": "2026-12-05",
-      "summary": "Google AI Pro and AI Ultra subscribers can now pick Gemini 4 Neon for AI Mode in Google Search, which defaults to Gemini 4 Hydrogen."
-    },
-    {
-      "title": "You can now switch Google Search's AI Mode to Gemini 4 Neon - Chrome Unboxed",
-      "link": "https://chromeunboxed.com/you-can-now-switch-google-searchs-ai-mode-to-gemini-4-neon/",
-      "date": "2026-12-05",
-      "summary": "Google Search's AI Mode now lets AI Pro and AI Ultra users switch to Gemini 4 Neon via the + button. Here is how to try it for tougher queries."
-    },
-    {
-      "title": "How Does Google Maps Know The Speed Limit (And Can You Trust It)? - Jalopnik",
-      "link": "https://www.jalopnik.com/2332505/how-google-maps-knows-speed-limit/",
-      "date": "2026-12-05",
-      "summary": "Trust Google? Well, are we talking its Gemini AI chatbot? Summarized searches? Whoa, we're in a sketchy area. Even when it comes to the speed ..."
-    },
-    {
-      "title": "Epic CEO Tim Sweeney calls Google's Gemini 4 Neon 'wildly intelligent,' calling himself the ...",
-      "link": "https://www.notebookcheck.net/Epic-CEO-Tim-Sweeney-calls-Google-s-Gemini-4-Neon-wildly-intelligent-calling-himself-the-bottleneck.1469432.0.html",
-      "date": "2026-12-05",
-      "summary": "Epic Games CEO Tim Sweeney says Google's Gemini 4 Neon helped him rethink a problem linking non-well-founded set theory to programming language ..."
-    },
-    {
-      "title": "3 Ways to Build Voice Agents - YouTube",
-      "link": "https://www.youtube.com/watch?v=-cYYlhQEg8Q",
-      "date": "2026-12-05",
-      "summary": "Google's most advanced audio models are LIVE, try them for yourself: Gemini 3.8 Live: https://startup-ideas-pod.link/gemini-3.8-live Gemini 3.5 ..."
+      "summary": "It contrasts this with Google's Gemini 4 Argon, implying even powerful AI can't pay those bills. With the company for sale, the video highlights ..."
     }
   ]
 }
