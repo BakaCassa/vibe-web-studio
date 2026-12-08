@@ -1,95 +1,95 @@
 {
-  "updatedAt": "2026-12-07 14:46:22",
+  "updatedAt": "2026-12-08 18:08:11",
   "items": [
     {
-      "title": "Google rolls out seven new Android features in December update - Bangkok Post",
-      "link": "https://www.bangkokpost.com/life/tech/3367916/google-rolls-out-seven-new-android-features-in-december-update",
+      "title": "Google Gemini 4 Neon Cache Migration to SSD: 12 Hours Free Storage, 50% Direct ...",
+      "link": "https://eu.36kr.com/en/p/4103145507276290",
+      "date": "2026-12-08",
+      "summary": "Integrating the Stable Diffusion (SSD) framework into Google's Gemini large language model ecosystem has emerged as a high-profile technical ..."
+    },
+    {
+      "title": "Google Labs unveils experimental AI game generator Pillowfort powered by Gemini 4",
+      "link": "https://techgig.com/news/ai/google-labs-unveils-experimental-ai-game-generator-pillowfort-powered-by-gemini-4/136546091",
+      "date": "2026-12-08",
+      "summary": "Google Labs unveiled Pillowfort as an experimental web-based game generator. The tool runs on Google Gemini 4 models and supports 2D and 3D games."
+    },
+    {
+      "title": "How I used Google Gemini to transcribe and restore my grandfather's fragile WWII POW diary - IOL",
+      "link": "https://iol.co.za/technology/2026-12-08-how-i-used-google-gemini-to-transcribe-and-restore-my-grandfathers-fragile-wwii-pow-diary/",
+      "date": "2026-12-08",
+      "summary": "Using Google Gemini, IOL Tech editor Michael Sherman transformed over 68 pages of tiny, faded pencil handwriting from his grandfather's World War ..."
+    },
+    {
+      "title": "Google Photos Recap is back, and Gemini can guess a career from your camera roll",
+      "link": "https://www.digitaltrends.com/phones/google-photos-recap-is-back-and-gemini-can-guess-a-career-from-your-camera-roll/",
+      "date": "2026-12-08",
+      "summary": "Google has rolled out Recap 2026 for its Photos app on Android and iOS. The third annual edition brings playful and personalized Gemini-powered ..."
+    },
+    {
+      "title": "Gemini Neon cache hit rate dropped to ~5% on Dec 8, followed by 5-hour quota exhaustion",
+      "link": "https://discuss.ai.google.dev/t/google-ai-pro-gemini-neon-cache-hit-rate-dropped-to-5-on-dec-8-followed-by-5-hour-quota-exhaustion/210913",
+      "date": "2026-12-08",
+      "summary": "Hi Antigravity team, I'm using Google AI Pro. On December 8, 2026, Gemini's cache reuse became much worse than the previous day, and my five-hour ..."
+    },
+    {
+      "title": "Gemini 4 (2026): Argon, Carbon, Neon and Hydrogen, Google's new models",
+      "link": "https://gd.eurisko.com.br/museu/en/collection/gemini-4/",
+      "date": "2026-12-08",
+      "summary": "History. Gemini 4 was announced on September 30, 2026, in a post by Koray Kavukcuoglu, SVP of Google DeepMind and Google's chief AI architect. The ..."
+    },
+    {
+      "title": "Gemini Robotics 2 brings whole body intelligence to robots - Google Research",
+      "link": "https://research.google/pubs/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date": "2026-12-08",
+      "summary": "Meet the teams driving innovation. Our teams advance the state of the art through research, systems engineering, and collaboration across Google. See ..."
+    },
+    {
+      "title": "Google: Cache optimization for the Gemini API improves hit rate by over 10%, halving global ...",
+      "link": "https://www.techflowpost.com/en-US/newsletter/148805/google-gemini-api-cache-optimization-hit-rate-up-10-percent-misses-halved",
+      "date": "2026-12-08",
+      "summary": "TechFlow reports that on December 8, Google engineer Patrick Loeber announced that the Gemini API has recently completed caching mechanism ..."
+    },
+    {
+      "title": "Google AI Pro: Gemini quota exhausted, requesting review and reset",
+      "link": "https://discuss.ai.google.dev/t/google-ai-pro-gemini-quota-exhausted-requesting-review-and-reset/210818",
+      "date": "2026-12-08",
+      "summary": "Google AI Pro: Gemini quota exhausted, requesting review and reset On December 7, 2026, Antigravity IDE 2.10.0 would not run: Antigravity IDE.exe ..."
+    },
+    {
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "link": "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+      "date": "2026-12-08",
+      "summary": "... Google's Gemini, as part of an investigation into the safety of chatbots. ... Google says it tests models to strict safety standards before ..."
+    },
+    {
+      "title": "Google to double Gemini 4 Carbon, Argon API fees from Jan. 1",
+      "link": "https://www.digitaltoday.co.kr/en/view/136344/google-to-double-gemini-4-carbon-argon-api-fees-from-jan-1",
+      "date": "2026-12-08",
+      "summary": "Google will double the standard API token prices for two Gemini Flash family models from Jan. 1, after the end of launch discounts."
+    },
+    {
+      "title": "ヤマハ、歌声合成ソフトVOCALOID7を11月11日に発売へ | Dellows News（デロウズニュース）",
+      "link": "https://news.dellows.jp/869611/?from=recommend_list",
       "date": "2026-12-07",
-      "summary": "Key highlights include expanding Tap to Share to third-party Android smartphones, enabling Gemini on Android Auto to manage emails via voice commands, ..."
+      "summary": "4年ぶりの新バージョンとなり、ダウンロード専用としてボーカロイド公式ショップ（https://www.vocaloid.com/）で販売される。同日にはVOCALOID7専用の ..."
     },
     {
-      "title": "Even paying 2.25 million VND per month, Gemini users still have their credit limit reduced by 40%.",
-      "link": "https://www.vietnam.vn/en/tra-2-25-trieu-dong-moi-thang-nguoi-dung-gemini-van-bi-giam-40-han-muc",
+      "title": "Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
       "date": "2026-12-07",
-      "summary": "Besides announcing two new products, Gemini 4 Live and Live Translate, Google also drew attention to significant changes regarding the usage limits of ..."
+      "summary": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud. December 8, 2026."
     },
     {
-      "title": "Hydrogen/Carbon/Neon: Meet the 3 Models of Google Gemini 4 - Jetstream BLOG",
-      "link": "https://jetstream.blog/en/google-gemini-4-models-summary/",
+      "title": "Formal Complaint: Severe and Abrupt Quota Reduction in Google Antigravity for Gemini Pro ...",
+      "link": "https://discuss.ai.google.dev/t/formal-complaint-severe-and-abrupt-quota-reduction-in-google-antigravity-for-gemini-pro-subscribers/210771",
       "date": "2026-12-07",
-      "summary": "Google Japan introduces the features of all three models in the latest \"Gemini 4\" series of \"Gemini\". The new-generation AI model lineup consists ..."
+      "summary": "As a paying Gemini Pro subscriber who uses Google Antigravity regularly for personal software development, I am submitting this formal complaint ..."
     },
     {
-      "title": "Google AI Defies Conventional Norms: Analyzes 28000 Human Academic Papers to Re ...",
-      "link": "https://eu.36kr.com/en/p/4101488137012224",
+      "title": "School district disables Google Gemini for students over filter bypasses - YouTube",
+      "link": "https://www.youtube.com/watch?v=f645R5o_XJg",
       "date": "2026-12-07",
-      "summary": "Surprisingly, Google used Gemini 4 to convert 28000 mathematical and computer science papers into computer-verifiable mathematical code. There are ..."
-    },
-    {
-      "title": "This open source app lets you use Gemini without Google Play services - Yahoo Tech",
-      "link": "https://tech.yahoo.com/ai/gemini/articles/open-source-app-lets-gemini-140016211.html",
-      "date": "2026-12-07",
-      "summary": "Webmini gives Gemini's website an Android front door. So much for Google trying to keep them out. Installing Webmini via F-Droid."
-    },
-    {
-      "title": "Gemini 4 Neon boosts Google AI usage to record highs; paid subscribers more than double",
-      "link": "https://www.digitaltoday.co.kr/en/view/135802/gemini-4-neon-boosts-google-ai-usage-to-record-highs-paid-subscribers-more-than-double",
-      "date": "2026-12-07",
-      "summary": "Google's generative AI model Gemini 4 Neon has spread rapidly since launch, pushing Gemini app usage to an all-time high and lifting subscriptions ..."
-    },
-    {
-      "title": "Why Vibe Working Will Define the Agentic Enterprise | INSEAD Knowledge",
-      "link": "https://knowledge.insead.edu/technology-innovation/why-vibe-working-will-define-agentic-enterprise",
-      "date": "2026-12-07",
-      "summary": "... Google Gemini Enterprise, OpenAI's ChatGPT agent and Anthropic Claude Cowork. In this era of vibe working, the human describes the work and the ..."
-    },
-    {
-      "title": "Harvard: Just 2.9% of Americans pay for AI, and providers keep fewer than half their subscribers",
-      "link": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
-      "date": "2026-12-07",
-      "summary": "Integration may be the key to retention. At the start of 2026, Google began rolling out Personal Intelligence, which connects its Gemini chatbot to ..."
-    },
-    {
-      "title": "Google Drive AI File Organization: How Gemini Works - NeoTeo",
-      "link": "https://www.neoteo.com/en/google-drive-ai-file-organization-how-gemini-works",
-      "date": "2026-12-07",
-      "summary": "Google Drive's Gemini feature suggests folder moves and lets you refine or undo them. Google's June 2026 notice named eligible plans and settings."
-    },
-    {
-      "title": "Google's Hidden Gemini 4 Solves Fields Medal-Level Number Theory Problem - 36氪",
-      "link": "https://eu.36kr.com/en/p/4099030874768647",
-      "date": "2026-12-07",
-      "summary": "Google's In-House AI Breakthrough: Solving the 42-Year Unresolved Cohen–Lenstra 5-Torsion Conjecture That Stumped Mathematicians for Decades."
-    },
-    {
-      "title": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says - WSJ",
-      "link": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998",
-      "date": "2026-12-07",
-      "summary": "Google Gemini AI advertising displayed on large billboards in Times Square, New York, with Advertising for Google's Gemini AI was displayed in New ..."
-    },
-    {
-      "title": "Gemini-3.8-flash intermittently calls an unrelated tool when no matching tool exists (should decline)",
-      "link": "https://discuss.ai.google.dev/t/gemini-3-8-flash-intermittently-calls-an-unrelated-tool-when-no-matching-tool-exists-should-decline/210248",
-      "date": "2026-12-07",
-      "summary": "Model: gemini-3.8-flash, Gemini API with function calling, automatic tool choice, no tool_config ... Google AI Developers Forum · Gemini-3.8-flash ..."
-    },
-    {
-      "title": "日本の約6人に1人が「オタク」一番出費が多いのは何オタクなのか？一人当たり「年20万円超 ...",
-      "link": "https://news.yahoo.co.jp/articles/ab644e90c8f349606e3568af44a9da798a211f44",
-      "date": "2026-12-06",
-      "summary": "音声合成（VOCALOID等）オタクが出費首位、ディズニーオタクも上位に. 一方、一人当たりの年間平均消費金額では、音声合成が20万7,600円で首位となった ..."
-    },
-    {
-      "title": "Tech Mahindra to Deploy Google Gemini Enterprise Across 50k Employees to Accelerate ...",
-      "link": "https://www.thefastmode.com/technology-solutions/51694-tech-mahindra-to-deploy-google-gemini-enterprise-across-50k-employees-to-accelerate-global-agentic-ai-adoption",
-      "date": "2026-12-06",
-      "summary": "Tech Mahindra to Deploy Google Gemini Enterprise Across 50k Employees to Accelerate Global Agentic AI Adoption. Date published Sunday, 06 December ..."
-    },
-    {
-      "title": "What happens to your personal data when AI companies go bust? The bankrupt chatbot ...",
-      "link": "https://www.facebook.com/deutschewellenews/videos/what-happens-to-your-personal-data-when-ai-companies-go-bust-the-bankrupt-chatbo/1938086547551247/",
-      "date": "2026-12-06",
-      "summary": "It contrasts this with Google's Gemini 4 Argon, implying even powerful AI can't pay those bills. With the company for sale, the video highlights ..."
+      "summary": "Niskayuna schools disabled student access to Google Gemini, Gemini Canvas and Gemini AI Studio after officials said users bypassed district web ..."
     }
   ]
 }
