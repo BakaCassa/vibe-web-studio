@@ -195,6 +195,9 @@
       </div>
 
       <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+        <button id="adminModeNavBadge" type="button" onclick="openSettingsModal('admin')" class="hidden win98-btn px-2 py-1 text-xs font-pixel text-white bg-y2k-pink hover:bg-y2k-yellow hover:text-black transition flex items-center gap-1 font-bold" title="管理員模式已解鎖，點擊管理文章">
+          🛡️ <span class="hidden sm:inline">ADMIN ON</span>
+        </button>
         <a href="calc.html" onclick="playTone(520)" class="win98-btn px-2 sm:px-2.5 py-1 text-xs font-pixel text-black bg-y2k-cyan hover:bg-white transition flex items-center gap-1 font-bold">
           🧮 <span class="hidden sm:inline">計算機</span>
         </a>
@@ -518,6 +521,9 @@
           <div class="text-gray-400">公開 RSS 快訊聚合 + AI 專題整理｜個人推流權重與 BYOK 金鑰僅儲存在本機瀏覽器 `localStorage`</div>
         </div>
         <div class="flex items-center gap-2 flex-wrap justify-center">
+          <button type="button" onclick="openSettingsModal('admin')" class="border border-y2k-yellow/70 bg-black text-y2k-yellow px-3 py-1 hover:bg-y2k-yellow hover:text-black transition font-bold">
+            🛡️ 管理員登入
+          </button>
           <a href="calc.html" class="border border-y2k-cyan bg-cyan-950 text-y2k-cyan px-3 py-1 hover:bg-y2k-cyan hover:text-black transition font-bold">
             🧮 計算機
           </a>
@@ -628,6 +634,7 @@
         <button type="button" role="tab" data-stab="sources" onclick="switchSettingsTab('sources')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">📡 News 來源網站</button>
         <button type="button" role="tab" data-stab="language" onclick="switchSettingsTab('language')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">🌐 語言傾向</button>
         <button type="button" role="tab" data-stab="style" onclick="switchSettingsTab('style')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">✍️ 專題風格 &amp; BYOK</button>
+        <button type="button" role="tab" data-stab="admin" onclick="switchSettingsTab('admin')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">🛡️ 管理員權限</button>
       </div>
 
       <div class="bg-[#0a061a] border-2 border-black p-4 sm:p-5 space-y-5 text-gray-100">
@@ -896,6 +903,11 @@
           </div>
         </div>
 
+        <!-- TAB 6: ADMIN PERMISSIONS & CONTENT MODERATION -->
+        <div id="stab-admin" class="settings-panel hidden space-y-4">
+          <div class="text-xs text-gray-400 py-4 text-center">載入管理員模組中...</div>
+        </div>
+
         <div class="border-t border-purple-900 pt-3 flex justify-end">
           <button type="button" onclick="closeSettingsModal()" class="pixel-btn bg-y2k-cyan text-black px-5 py-2 text-xs font-bold hover:bg-white">
             完成並關閉
@@ -920,7 +932,10 @@
       settings: 'cyber_acg_radar_settings_v2',
       userState: 'cyber_acg_radar_userstate_v2',
       customArticles: 'cyber_acg_radar_custom_articles_v2',
-      byokKey: 'cyber_acg_radar_gemini_key'
+      byokKey: 'cyber_acg_radar_gemini_key',
+      adminDeleted: 'wlc_radar_admin_deleted_v1',
+      adminConfig: 'wlc_radar_admin_cfg_v1',
+      adminSession: 'wlc_radar_admin_session_v1'
     };
 
     const FIREBASE_CONFIG = {
@@ -1239,6 +1254,10 @@
     let firebaseDb = null;
     let communityRatings = {};   // { safeKey: { sum, count } }
     let communityTagScores = {}; // { safeKey: { sum, count, label } }
+    let adminDeletedItems = loadAdminDeleted();
+    let adminConfig = loadAdminConfig();
+    let isAdmin = false;
+    let adminShowChangePwd = false;
 
     // UI 互動狀態
     let activeBoard = 'anime';       // 'anime' | 'manga' | 'game' | 'all'
@@ -1441,6 +1460,54 @@
       } catch (_) {}
     }
 
+    function loadAdminDeleted() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.adminDeleted);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch (_) {
+        return {};
+      }
+    }
+
+    function saveAdminDeletedLocal() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.adminDeleted, JSON.stringify(adminDeletedItems));
+      } catch (_) {}
+    }
+
+    function loadAdminConfig() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.adminConfig);
+        if (!raw) return { passHash: '', hideFallbackArticles: false };
+        const parsed = JSON.parse(raw);
+        return {
+          passHash: typeof parsed.passHash === 'string' ? parsed.passHash : '',
+          hideFallbackArticles: Boolean(parsed.hideFallbackArticles)
+        };
+      } catch (_) {
+        return { passHash: '', hideFallbackArticles: false };
+      }
+    }
+
+    function saveAdminConfigLocal() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.adminConfig, JSON.stringify(adminConfig));
+      } catch (_) {}
+    }
+
+    function syncAdminSessionState() {
+      try {
+        const sessHash = sessionStorage.getItem(STORAGE_KEYS.adminSession) || '';
+        isAdmin = Boolean(adminConfig.passHash && sessHash && sessHash === adminConfig.passHash);
+      } catch (_) {
+        isAdmin = false;
+      }
+      const badge = document.getElementById('adminModeNavBadge');
+      if (badge) badge.classList.toggle('hidden', !isAdmin);
+    }
+
     // ==================== Toast & Banner ====================
     function showToast(msg, variant = 'green') {
       const el = document.getElementById('neonToast');
@@ -1477,6 +1544,10 @@
     }
 
     function initFirebaseSync() {
+      if (new URLSearchParams(window.location.search).has('offline_qa')) {
+        updateFirebaseBadge('LOCAL MODE', 'bg-black text-y2k-yellow border-y2k-yellow');
+        return;
+      }
       if (typeof window.firebase === 'undefined' || !window.firebase.database) {
         updateFirebaseBadge('LOCAL MODE', 'bg-black text-y2k-yellow border-y2k-yellow');
         return;
@@ -1515,6 +1586,40 @@
           () => {
             // Silently keep local fallback
           }
+        );
+
+        firebaseDb.ref('acg_radar/deleted_items').on(
+          'value',
+          (snapshot) => {
+            const val = snapshot.val();
+            adminDeletedItems = (val && typeof val === 'object') ? val : {};
+            saveAdminDeletedLocal();
+            renderAll();
+            if (activeSettingsTab === 'admin' && !document.getElementById('settingsModal').classList.contains('hidden')) {
+              renderAdminSettingsPanel();
+            }
+          },
+          () => {}
+        );
+
+        firebaseDb.ref('acg_radar/admin_config').on(
+          'value',
+          (snapshot) => {
+            const val = snapshot.val();
+            if (val && typeof val === 'object') {
+              adminConfig = {
+                passHash: typeof val.passHash === 'string' ? val.passHash : '',
+                hideFallbackArticles: Boolean(val.hideFallbackArticles)
+              };
+              saveAdminConfigLocal();
+              syncAdminSessionState();
+              renderAll();
+              if (activeSettingsTab === 'admin' && !document.getElementById('settingsModal').classList.contains('hidden')) {
+                renderAdminSettingsPanel();
+              }
+            }
+          },
+          () => {}
         );
       } catch (_) {
         firebaseReady = false;
@@ -1673,10 +1778,37 @@
       handleDeepLinkOnLoad();
     }
 
-    function getAllArticles() {
+    function isFallbackWriter(writerUsed) {
+      return String(writerUsed || '').toLowerCase().includes('fallback');
+    }
+
+    function isItemAdminHidden(item) {
+      if (!item) return true;
+      const safeId = sanitizeFirebaseKey(item.id);
+      if (adminDeletedItems && adminDeletedItems[safeId]) return true;
+      if (
+        item._type === 'article' &&
+        !item._isCustomSynth &&
+        adminConfig.hideFallbackArticles &&
+        isFallbackWriter(item.writerUsed)
+      ) {
+        return true;
+      }
+      return false;
+    }
+
+    function getAllRawArticles() {
       const base = radarData ? radarData.articles : [];
       const customNorm = customArticles.map(a => ({ ...a, _type: 'article', _isCustomSynth: true }));
       return [...customNorm, ...base];
+    }
+
+    function getAllArticles() {
+      return getAllRawArticles().filter(a => !isItemAdminHidden(a));
+    }
+
+    function getVisibleNews() {
+      return (radarData ? radarData.news : []).filter(n => !isItemAdminHidden(n));
     }
 
     function getAllSources() {
@@ -1861,7 +1993,7 @@
 
     function getItemsForBoard(board, subBoard) {
       if (!radarData) return [];
-      const pool = subBoard === 'news' ? radarData.news : getAllArticles();
+      const pool = subBoard === 'news' ? getVisibleNews() : getAllArticles();
       return pool.filter(item => {
         if (board !== 'all' && item.board !== board) return false;
         if (!isItemSourceEnabled(item)) return false;
@@ -1995,17 +2127,18 @@
       document.getElementById('aiEngineInfo').textContent = `AI 引擎：${ai.classifier} / ${ai.writer}`;
       document.getElementById('updatedAtInfo').textContent = `更新時間：${radarData.updatedAt}`;
 
-      const totalNews = radarData.news.length;
+      const visNews = getVisibleNews();
+      const totalNews = visNews.length;
       const totalArt = getAllArticles().length;
       const boostTags = (ai.communityBoostTags || []).slice(0, 4).join('・') || 'RPG・文字冒險';
-      const topHeadline = radarData.news[0] ? radarData.news[0].title : '動漫與 RPG／ADV 情報持續更新';
+      const topHeadline = visNews[0] ? visNews[0].title : '動漫與 RPG／ADV 情報持續更新';
       document.getElementById('radarMarquee').textContent =
         `📡 [CYBER ACG RADAR LIVE] ✦ 已聚合 ${totalNews} 則即時快訊 & ${totalArt} 篇 AI 原創專題 ✦ 社群熱門傾向：${boostTags} ✦ 最新快訊：${topHeadline} 📡`;
     }
 
     function renderBoardCountsAndTabs() {
       if (!radarData) return;
-      const allNews = radarData.news.filter(isItemSourceEnabled);
+      const allNews = getVisibleNews().filter(isItemSourceEnabled);
       const allArt = getAllArticles().filter(isItemSourceEnabled);
 
       ['anime', 'manga', 'game'].forEach(b => {
@@ -2351,6 +2484,16 @@
                   <a href="${escapeHtml(safeUrl(item.link))}" target="_blank" rel="noopener noreferrer" onclick="playTone(620)" class="touch-safe px-2.5 py-1 text-[11px] font-bold bg-[#24164f] text-y2k-yellow border border-y2k-yellow/70 hover:bg-y2k-yellow hover:text-black">
                     閱讀原文 ↗
                   </a>
+                  ${isAdmin ? `
+                    <button
+                      type="button"
+                      onclick="adminDeleteItem(decodeURIComponent('${encodedId}'), 'news', event)"
+                      class="touch-safe px-2.5 py-1 text-[11px] font-bold bg-red-950 text-y2k-pink border border-y2k-pink hover:bg-y2k-pink hover:text-white"
+                      title="管理員刪除這則快訊"
+                    >
+                      🗑️ 刪除
+                    </button>
+                  ` : ''}
                 </div>
               </div>
 
@@ -2378,6 +2521,7 @@
                 <span class="px-2 py-0.5 font-bold border border-black ${styleBadgeCls}">${escapeHtml(STYLE_LABELS[item.style] || item.styleLabel)}</span>
                 <span class="bg-black ${bMeta.color} border border-purple-700 px-1.5 py-0.5 font-bold">${bMeta.icon} ${bMeta.short}</span>
                 ${item._isCustomSynth ? '<span class="bg-y2k-green text-black px-1.5 py-0.5 font-bold border border-black">✨ 個人即時合成</span>' : ''}
+                ${isFallbackWriter(item.writerUsed) ? '<span class="bg-red-950 text-y2k-pink px-1.5 py-0.5 font-bold border border-y2k-pink">⚠️ Fallback 模板</span>' : ''}
               </div>
               <span class="text-gray-400 shrink-0">${escapeHtml(formatShortTime(item.publishedAt))}</span>
             </div>
@@ -2416,6 +2560,16 @@
                 >
                   📖 閱讀全文
                 </button>
+                ${isAdmin ? `
+                  <button
+                    type="button"
+                    onclick="adminDeleteItem(decodeURIComponent('${encodedId}'), 'article', event)"
+                    class="pixel-btn bg-red-950 text-y2k-pink px-2.5 py-1 text-xs font-bold hover:bg-y2k-pink hover:text-white"
+                    title="管理員刪除這篇專題"
+                  >
+                    🗑️ 刪除
+                  </button>
+                ` : ''}
               </div>
             </div>
 
@@ -2776,7 +2930,7 @@
 
     // ==================== MODAL 1: ARTICLE READER ====================
     function openArticleModal(articleId) {
-      const article = getAllArticles().find(a => a.id === articleId);
+      const article = getAllRawArticles().find(a => a.id === articleId);
       if (!article) return;
       playTone(680, 'triangle', 0.075);
       activeArticleId = article.id;
@@ -2860,7 +3014,10 @@
               <button type="button" onclick="shareSingleItem(decodeURIComponent('${encodedId}'), 'article', event, 'fb')" class="pixel-btn bg-[#1877F2] text-white px-3 py-1.5 text-xs font-bold hover:bg-y2k-cyan hover:text-black">📘 Facebook</button>
               <button type="button" onclick="shareSingleItem(decodeURIComponent('${encodedId}'), 'article', event, 'copy')" class="pixel-btn bg-y2k-win-gray text-black px-3 py-1.5 text-xs font-bold hover:bg-y2k-yellow">🔗 複製本文直達連結</button>
             </div>
-            <button type="button" onclick="closeArticleModal()" class="pixel-btn bg-[#22144a] text-y2k-cyan hover:bg-y2k-cyan hover:text-black px-4 py-1.5 text-xs font-bold">關閉視窗</button>
+            <div class="flex flex-wrap items-center gap-2">
+              ${isAdmin ? `<button type="button" onclick="adminDeleteItem(decodeURIComponent('${encodedId}'), 'article', event, true)" class="pixel-btn bg-red-950 text-y2k-pink hover:bg-y2k-pink hover:text-white px-4 py-1.5 text-xs font-bold">🗑️ 刪除此專題</button>` : ''}
+              <button type="button" onclick="closeArticleModal()" class="pixel-btn bg-[#22144a] text-y2k-cyan hover:bg-y2k-cyan hover:text-black px-4 py-1.5 text-xs font-bold">關閉視窗</button>
+            </div>
           </div>
         </div>
       `;
@@ -2987,6 +3144,9 @@
       document.querySelectorAll('.settings-panel').forEach(panel => {
         panel.classList.toggle('hidden', panel.id !== `stab-${tab}`);
       });
+      if (tab === 'admin') {
+        renderAdminSettingsPanel();
+      }
     }
 
     function renderSettingsModalContent() {
@@ -3399,7 +3559,7 @@
           ).join('\n');
           const prompt = `你是專業繁體中文動漫與 RPG／文字冒險遊戲（ADV）主編。請根據以下新聞，以「${styleDesc}」風格撰寫一篇原創繁體中文專題（絕對不要提及任何與清單無關的遊戲類型）。請只回傳純 JSON，格式為：{"title":"標題","summary":"80字摘要","sections":[{"heading":"小標1","body":"內文1"},{"heading":"小標2","body":"內文2"}],"tags":["標籤1","標籤2"]}。\n\n新聞清單：\n${newsDigest}`;
 
-          const byokModels = ['gemini-flash-latest', 'gemini-2.5-flash'];
+          const byokModels = ['gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-2.5-flash'];
           let parsed = null;
           let usedModel = 'gemini-flash-latest';
 
@@ -3628,7 +3788,7 @@
         return;
       }
 
-      const newsItem = radarData.news.find(n => n.id === targetId);
+      const newsItem = getVisibleNews().find(n => n.id === targetId);
       if (newsItem) {
         focusOrOpenItem(newsItem.id, 'news');
       }
@@ -3656,8 +3816,378 @@
       else if (!document.getElementById('settingsModal').classList.contains('hidden')) closeSettingsModal();
     });
 
+    // ==================== 管理員權限與全站文章／快訊管理 ====================
+    async function hashAdminPasscode(raw) {
+      const salted = 'wlc-acg-radar-admin-v1:' + String(raw || '');
+      if (window.crypto && window.crypto.subtle && window.TextEncoder) {
+        const buf = await window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(salted));
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+      let h = 2166136261;
+      for (let i = 0; i < salted.length; i++) {
+        h ^= salted.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return 'fnv1a-' + (h >>> 0).toString(16).padStart(8, '0');
+    }
+
+    async function writeAdminConfigRemote(nextCfg) {
+      adminConfig = { ...adminConfig, ...nextCfg };
+      saveAdminConfigLocal();
+      if (firebaseDb && !firebaseBlocked) {
+        try {
+          await firebaseDb.ref('acg_radar/admin_config').set(adminConfig);
+        } catch (_) {}
+      }
+    }
+
+    async function adminSetPasscode(ev) {
+      if (ev) ev.preventDefault();
+      const p1 = (document.getElementById('adminNewPass1') || {}).value || '';
+      const p2 = (document.getElementById('adminNewPass2') || {}).value || '';
+      if (p1.length < 4) {
+        playTone(220, 'sawtooth', 0.12);
+        showToast('⚠️ 管理密碼至少需要 4 個字元！', 'pink');
+        return;
+      }
+      if (p1 !== p2) {
+        playTone(220, 'sawtooth', 0.12);
+        showToast('⚠️ 兩次輸入的密碼不一致，請重新確認！', 'pink');
+        return;
+      }
+      const hashed = await hashAdminPasscode(p1);
+      await writeAdminConfigRemote({ passHash: hashed });
+      try { sessionStorage.setItem(STORAGE_KEYS.adminSession, hashed); } catch (_) {}
+      adminShowChangePwd = false;
+      syncAdminSessionState();
+      playTone(760, 'triangle', 0.1);
+      showToast('🛡️ 站長管理密碼已設定並自動解鎖！', 'green');
+      renderAll();
+      renderAdminSettingsPanel();
+    }
+
+    async function adminUnlock(ev) {
+      if (ev) ev.preventDefault();
+      const input = document.getElementById('adminUnlockInput');
+      const raw = input ? input.value : '';
+      if (!raw) {
+        showToast('請輸入管理員密碼！', 'yellow');
+        return;
+      }
+      const hashed = await hashAdminPasscode(raw);
+      if (hashed !== adminConfig.passHash) {
+        playTone(190, 'sawtooth', 0.15);
+        showToast('✕ 管理密碼錯誤，無法解鎖！', 'pink');
+        if (input) { input.value = ''; input.focus(); }
+        return;
+      }
+      try { sessionStorage.setItem(STORAGE_KEYS.adminSession, hashed); } catch (_) {}
+      syncAdminSessionState();
+      playTone(760, 'triangle', 0.1);
+      showToast('🔓 管理員權限已解鎖！現在可直接刪除／還原全站文章與快訊。', 'green');
+      renderAll();
+      renderAdminSettingsPanel();
+    }
+
+    function adminLogout() {
+      playTone(320, 'square', 0.06);
+      try { sessionStorage.removeItem(STORAGE_KEYS.adminSession); } catch (_) {}
+      adminShowChangePwd = false;
+      syncAdminSessionState();
+      showToast('🔒 已登出管理員模式。', 'cyan');
+      renderAll();
+      renderAdminSettingsPanel();
+    }
+
+    function adminToggleChangePasswordForm() {
+      playTone(540, 'square', 0.05);
+      adminShowChangePwd = !adminShowChangePwd;
+      renderAdminSettingsPanel();
+    }
+
+    function adminPreviewArticle(articleId) {
+      closeSettingsModal();
+      openArticleModal(articleId);
+    }
+
+    async function adminDeleteItem(itemId, itemType, ev, closeReaderModal = false) {
+      if (ev) ev.stopPropagation();
+      if (!isAdmin) {
+        openSettingsModal('admin');
+        showToast('請先解鎖管理員權限！', 'yellow');
+        return;
+      }
+      if (itemType === 'article' && itemId.startsWith('byok-art-') || itemId.startsWith('local-art-')) {
+        customArticles = customArticles.filter(a => a.id !== itemId);
+        saveCustomArticles();
+        if (closeReaderModal) closeArticleModal();
+        playTone(340, 'sawtooth', 0.08);
+        showToast('🗑️ 已刪除這篇個人即時合成專題。', 'pink');
+        renderAll();
+        if (activeSettingsTab === 'admin') renderAdminSettingsPanel();
+        return;
+      }
+
+      const pool = itemType === 'article' ? getAllRawArticles() : (radarData ? radarData.news : []);
+      const target = pool.find(x => x.id === itemId);
+      const safeId = sanitizeFirebaseKey(itemId);
+      const entry = {
+        id: itemId,
+        type: itemType,
+        board: target ? target.board : 'game',
+        title: target ? target.title : itemId,
+        writerUsed: target ? (target.writerUsed || target.classifierUsed || '') : '',
+        deletedAt: new Date().toISOString()
+      };
+      adminDeletedItems[safeId] = entry;
+      saveAdminDeletedLocal();
+      if (firebaseDb && !firebaseBlocked) {
+        try {
+          await firebaseDb.ref(`acg_radar/deleted_items/${safeId}`).set(entry);
+        } catch (_) {}
+      }
+
+      if (closeReaderModal) closeArticleModal();
+      playTone(340, 'sawtooth', 0.08);
+      showToast(`🗑️ 已全站刪除「${(entry.title || '').slice(0, 22)}…」（可於管理頁回收桶還原）`, 'pink');
+      renderAll();
+      if (activeSettingsTab === 'admin' && !document.getElementById('settingsModal').classList.contains('hidden')) {
+        renderAdminSettingsPanel();
+      }
+    }
+
+    async function adminRestoreItem(safeKey) {
+      if (!isAdmin) return;
+      delete adminDeletedItems[safeKey];
+      saveAdminDeletedLocal();
+      if (firebaseDb && !firebaseBlocked) {
+        try {
+          await firebaseDb.ref(`acg_radar/deleted_items/${safeKey}`).remove();
+        } catch (_) {}
+      }
+      playTone(680, 'triangle', 0.08);
+      showToast('↩️ 已從回收桶還原項目！', 'green');
+      renderAll();
+      renderAdminSettingsPanel();
+    }
+
+    async function adminRestoreAll() {
+      if (!isAdmin) return;
+      adminDeletedItems = {};
+      saveAdminDeletedLocal();
+      if (firebaseDb && !firebaseBlocked) {
+        try {
+          await firebaseDb.ref('acg_radar/deleted_items').remove();
+        } catch (_) {}
+      }
+      playTone(740, 'triangle', 0.1);
+      showToast('♻️ 已還原全部回收桶內的項目！', 'green');
+      renderAll();
+      renderAdminSettingsPanel();
+    }
+
+    async function adminToggleHideFallback() {
+      if (!isAdmin) return;
+      const nextVal = !adminConfig.hideFallbackArticles;
+      await writeAdminConfigRemote({ hideFallbackArticles: nextVal });
+      playTone(nextVal ? 640 : 480, 'square', 0.07);
+      showToast(
+        nextVal ? '🚫 已啟用「全站自動隱藏 Fallback 模板專題」' : '👁️ 已恢復顯示 Fallback 模板專題',
+        nextVal ? 'yellow' : 'cyan'
+      );
+      renderAll();
+      renderAdminSettingsPanel();
+    }
+
+    async function adminBatchDeleteFallback() {
+      if (!isAdmin) return;
+      const targets = getAllRawArticles().filter(a =>
+        !a._isCustomSynth &&
+        isFallbackWriter(a.writerUsed) &&
+        !adminDeletedItems[sanitizeFirebaseKey(a.id)]
+      );
+      if (targets.length === 0) {
+        showToast('目前沒有可刪除的 Fallback 模板專題。', 'cyan');
+        return;
+      }
+      const updates = {};
+      const nowIso = new Date().toISOString();
+      targets.forEach(a => {
+        const safeId = sanitizeFirebaseKey(a.id);
+        const entry = {
+          id: a.id,
+          type: 'article',
+          board: a.board || 'game',
+          title: a.title || a.id,
+          writerUsed: a.writerUsed || 'structured-fallback',
+          deletedAt: nowIso
+        };
+        adminDeletedItems[safeId] = entry;
+        updates[safeId] = entry;
+      });
+      saveAdminDeletedLocal();
+      if (firebaseDb && !firebaseBlocked) {
+        try {
+          await firebaseDb.ref('acg_radar/deleted_items').update(updates);
+        } catch (_) {}
+      }
+      playTone(360, 'sawtooth', 0.1);
+      showToast(`🧹 已批次刪除 ${targets.length} 篇 Fallback 模板專題（皆可在回收桶還原）`, 'pink');
+      renderAll();
+      renderAdminSettingsPanel();
+    }
+
+    function renderAdminSettingsPanel() {
+      const box = document.getElementById('stab-admin');
+      if (!box) return;
+      syncAdminSessionState();
+      const cloudLabel = (firebaseReady && !firebaseBlocked) ? '☁️ Firebase 雲端同步（套用至所有訪客）' : '💾 本機模式（未連上雲端）';
+
+      if (!adminConfig.passHash) {
+        box.innerHTML = `
+          <div class="bg-[#140c2e] border-2 border-y2k-yellow p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-pixel text-xs sm:text-sm text-y2k-yellow">🔐 初次啟用：設定站長管理員密碼</h2>
+              <span class="text-[11px] font-mono text-y2k-cyan">${cloudLabel}</span>
+            </div>
+            <p class="text-xs text-gray-300 leading-relaxed">
+              尚未設定站長密碼。設定後（以 SHA-256 雜湊存於 Firebase <code>/acg_radar/admin_config</code>，絕不保存明碼），只有輸入正確密碼才能刪除或還原全站文章與快速隱藏低品質 Fallback 專題。
+            </p>
+            <form onsubmit="adminSetPasscode(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <input id="adminNewPass1" type="password" autocomplete="new-password" minlength="4" placeholder="設定新密碼（至少 4 碼）" class="bg-black border-2 border-y2k-yellow px-3 py-2 text-xs sm:text-sm text-white focus:outline-none">
+              <input id="adminNewPass2" type="password" autocomplete="new-password" minlength="4" placeholder="再次輸入密碼確認" class="bg-black border-2 border-y2k-yellow px-3 py-2 text-xs sm:text-sm text-white focus:outline-none">
+              <div class="sm:col-span-2 flex justify-end">
+                <button type="submit" class="pixel-btn bg-y2k-yellow text-black px-4 py-2 text-xs font-bold hover:bg-white">🛡️ 設定密碼並啟用管理員模式</button>
+              </div>
+            </form>
+          </div>
+        `;
+        return;
+      }
+
+      if (!isAdmin) {
+        box.innerHTML = `
+          <div class="bg-[#140c2e] border-2 border-y2k-pink p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-pixel text-xs sm:text-sm text-y2k-pink">🔒 站長身分驗證</h2>
+              <span class="text-[11px] font-mono text-y2k-cyan">${cloudLabel}</span>
+            </div>
+            <p class="text-xs text-gray-300">一般訪客僅能閱讀與評分。請輸入站長管理密碼以解鎖文章／快訊刪除、Fallback 專題隱藏與回收桶管理功能。</p>
+            <form onsubmit="adminUnlock(event)" class="flex flex-col sm:flex-row gap-2">
+              <input id="adminUnlockInput" type="password" autocomplete="current-password" placeholder="輸入管理員密碼..." class="flex-1 bg-black border-2 border-y2k-pink px-3 py-2 text-xs sm:text-sm text-white focus:outline-none">
+              <button type="submit" class="pixel-btn bg-y2k-pink text-white px-5 py-2 text-xs font-bold hover:bg-y2k-yellow hover:text-black shrink-0">🔓 解鎖管理權限</button>
+            </form>
+          </div>
+        `;
+        return;
+      }
+
+      const rawArticles = getAllRawArticles();
+      const activeArticles = rawArticles.filter(a => !adminDeletedItems[sanitizeFirebaseKey(a.id)]);
+      const fallbackCount = activeArticles.filter(a => !a._isCustomSynth && isFallbackWriter(a.writerUsed)).length;
+      const deletedEntries = Object.entries(adminDeletedItems || {}).sort((a, b) => String((b[1] || {}).deletedAt || '').localeCompare(String((a[1] || {}).deletedAt || '')));
+
+      const articleRowsHtml = activeArticles.length === 0
+        ? '<div class="text-xs text-gray-400 bg-black/60 border border-gray-800 p-3">目前沒有顯示中的專題文章。</div>'
+        : activeArticles.map(art => {
+            const isFb = isFallbackWriter(art.writerUsed);
+            const bMeta = BOARD_META[art.board] || BOARD_META.game;
+            const encId = encodeJsArg(art.id);
+            return `
+              <div class="bg-[#140c2e] border ${isFb ? 'border-y2k-pink/80' : 'border-emerald-700/80'} p-2.5 flex flex-wrap items-center justify-between gap-2">
+                <div class="min-w-0 flex-1 space-y-0.5">
+                  <div class="flex flex-wrap items-center gap-1.5 text-[10px] font-mono">
+                    <span class="${bMeta.color} font-bold">${bMeta.icon} ${bMeta.short}</span>
+                    <span class="px-1.5 py-0.5 border ${isFb ? 'bg-red-950 text-y2k-pink border-y2k-pink' : 'bg-emerald-950 text-y2k-green border-y2k-green'} font-bold">
+                      ${isFb ? '⚠️ ' : '🤖 '}${escapeHtml(art.writerUsed || 'unknown')}
+                    </span>
+                    ${adminConfig.hideFallbackArticles && isFb ? '<span class="text-y2k-yellow">（目前已被全站隱藏）</span>' : ''}
+                  </div>
+                  <div class="text-xs font-bold text-white break-words">${escapeHtml(art.title)}</div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" onclick="adminPreviewArticle(decodeURIComponent('${encId}'))" class="touch-safe px-2 py-1 text-[11px] font-bold bg-black border border-y2k-cyan text-y2k-cyan hover:bg-y2k-cyan hover:text-black">👁️ 檢視</button>
+                  <button type="button" onclick="adminDeleteItem(decodeURIComponent('${encId}'), 'article', event)" class="touch-safe px-2.5 py-1 text-[11px] font-bold bg-red-950 border border-y2k-pink text-y2k-pink hover:bg-y2k-pink hover:text-white">🗑️ 刪除</button>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+      const trashRowsHtml = deletedEntries.length === 0
+        ? '<div class="text-xs text-gray-400 bg-black/60 border border-gray-800 p-3">回收桶目前是空的。</div>'
+        : deletedEntries.map(([safeKey, info]) => {
+            const encKey = encodeJsArg(safeKey);
+            const itemTypeLabel = info.type === 'article' ? '專題' : '快訊';
+            return `
+              <div class="bg-black/80 border border-gray-700 p-2.5 flex flex-wrap items-center justify-between gap-2">
+                <div class="min-w-0 flex-1 space-y-0.5">
+                  <div class="text-[10px] font-mono text-gray-400">[${itemTypeLabel} / ${escapeHtml(info.board || '')}] ${escapeHtml(info.writerUsed || '')}</div>
+                  <div class="text-xs font-bold text-gray-200 break-words">${escapeHtml(info.title || safeKey)}</div>
+                </div>
+                <button type="button" onclick="adminRestoreItem(decodeURIComponent('${encKey}'))" class="touch-safe px-2.5 py-1 text-[11px] font-bold bg-emerald-950 border border-y2k-green text-y2k-green hover:bg-y2k-green hover:text-black shrink-0">
+                  ↩️ 還原
+                </button>
+              </div>
+            `;
+          }).join('');
+
+      box.innerHTML = `
+        <div class="bg-emerald-950/40 border-2 border-y2k-green p-3.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <div class="font-pixel text-xs text-y2k-green">🔓 管理員權限已解鎖</div>
+            <div class="text-[11px] font-mono text-gray-300 mt-0.5">${cloudLabel}（關閉分頁會自動上鎖）</div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="adminToggleChangePasswordForm()" class="pixel-btn bg-[#22144a] text-y2k-cyan px-3 py-1.5 text-xs font-bold hover:bg-y2k-cyan hover:text-black">🔑 修改密碼</button>
+            <button type="button" onclick="adminLogout()" class="pixel-btn bg-black text-y2k-pink px-3 py-1.5 text-xs font-bold hover:bg-y2k-pink hover:text-white">🔒 登出</button>
+          </div>
+        </div>
+
+        ${adminShowChangePwd ? `
+          <form onsubmit="adminSetPasscode(event)" class="bg-[#140c2e] border border-y2k-cyan p-3 grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <input id="adminNewPass1" type="password" autocomplete="new-password" minlength="4" placeholder="輸入新密碼（至少 4 碼）" class="bg-black border border-y2k-cyan px-2.5 py-1.5 text-xs text-white focus:outline-none">
+            <input id="adminNewPass2" type="password" autocomplete="new-password" minlength="4" placeholder="再次確認新密碼" class="bg-black border border-y2k-cyan px-2.5 py-1.5 text-xs text-white focus:outline-none">
+            <button type="submit" class="pixel-btn bg-y2k-cyan text-black px-3 py-1.5 text-xs font-bold hover:bg-white">確認更新密碼</button>
+          </form>
+        ` : ''}
+
+        <!-- Fallback Cleanup Controls -->
+        <div class="bg-[#190f3b] border-2 border-y2k-yellow p-3.5 space-y-2.5">
+          <div class="font-pixel text-[11px] text-y2k-yellow">⚠️ Fallback 模板專題快速控管（目前偵測到 ${fallbackCount} 篇）</div>
+          <p class="text-xs text-gray-300">當排程偶發觸及 AI 限流而產生 <code>structured-fallback</code> 模板文章時，可在此一鍵對全站訪客隱藏或批次移入回收桶。</p>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="adminToggleHideFallback()" class="pixel-btn px-3.5 py-2 text-xs font-bold ${adminConfig.hideFallbackArticles ? 'bg-y2k-yellow text-black' : 'bg-black text-y2k-yellow'}">
+              ${adminConfig.hideFallbackArticles ? '✓ 已啟用：全站自動隱藏所有 Fallback 專題（點擊關閉）' : '🚫 啟用：全站自動隱藏所有 Fallback 專題'}
+            </button>
+            <button type="button" onclick="adminBatchDeleteFallback()" class="pixel-btn bg-y2k-pink text-white px-3.5 py-2 text-xs font-bold hover:bg-white hover:text-black">
+              🧹 一鍵批次刪除目前 Fallback 專題（${fallbackCount} 篇）
+            </button>
+          </div>
+        </div>
+
+        <!-- Active Articles Manager -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <h3 class="font-pixel text-[11px] text-y2k-cyan">📚 現有專題文章管理清單（${activeArticles.length} 篇）</h3>
+            <span class="text-[11px] text-gray-400">卡片右上與閱讀器內亦可直接點擊「🗑️ 刪除」</span>
+          </div>
+          <div class="space-y-2 max-h-64 overflow-y-auto pr-1">${articleRowsHtml}</div>
+        </div>
+
+        <!-- Recycle Bin -->
+        <div class="space-y-2 border-t border-purple-900 pt-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-pixel text-[11px] text-y2k-green">♻️ 回收桶：已刪除文章／快訊（${deletedEntries.length} 項）</h3>
+            ${deletedEntries.length > 0 ? '<button type="button" onclick="adminRestoreAll()" class="text-xs font-bold text-y2k-green hover:underline">↩️ 全部還原</button>' : ''}
+          </div>
+          <div class="space-y-1.5 max-h-48 overflow-y-auto pr-1">${trashRowsHtml}</div>
+        </div>
+      `;
+    }
+
     // ==================== 啟動初始化 ====================
     document.addEventListener('DOMContentLoaded', () => {
+      syncAdminSessionState();
       setupShareButtonLabels();
       initFirebaseSync();
       loadRadarData(false);
