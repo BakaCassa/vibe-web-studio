@@ -74,7 +74,7 @@ FLASH_REST_URL_TMPL = (
 )
 
 DECISION_MODEL = "gemini-decision-1"
-WRITER_MODEL = os.environ.get("GEMINI_WRITER_MODEL", "gemini-flash-latest")
+WRITER_MODEL = os.environ.get("GEMINI_WRITER_MODEL", "gemini-3.5-flash-lite")
 WRITER_FALLBACK_MODEL = "gemini-2.5-flash"
 WRITER_MODEL_CANDIDATES = list(
     dict.fromkeys(
