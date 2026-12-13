@@ -1,0 +1,48 @@
+name: Update CYBER ACG RADAR Data
+
+on:
+  schedule:
+    # Run every 8 hours (00:00, 08:00, 16:00 UTC -> 08:00, 16:00, 00:00 Taipei Time)
+    - cron: '0 */8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-acg-radar
+  cancel-in-progress: false
+
+jobs:
+  update-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install optional Google GenAI SDK (Decisions API + Flash)
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -U "google-genai>=3.2.0" || echo "Proceeding with standard library REST / fallback pipeline"
+
+      - name: Fetch live ACG RSS & run AI Radar pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/update_acg_radar.py
+
+      - name: Commit and push updated acg-data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add acg-data.json
+          if git diff --staged --quiet; then
+            echo "No changes in acg-data.json; skipping commit."
+          else
+            git commit -m "chore(radar): auto-update CYBER ACG RADAR feed [skip ci]"
+            git push
+          fi
