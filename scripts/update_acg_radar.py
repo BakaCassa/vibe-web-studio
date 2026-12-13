@@ -60,6 +60,14 @@ FIREBASE_TAG_SCORES_URL = (
     "https://rps-411406147-default-rtdb.asia-southeast1.firebasedatabase.app"
     "/acg_radar/tag_scores.json"
 )
+FIREBASE_DELETED_ITEMS_URL = (
+    "https://rps-411406147-default-rtdb.asia-southeast1.firebasedatabase.app"
+    "/acg_radar/deleted_items.json"
+)
+FIREBASE_ADMIN_CONFIG_URL = (
+    "https://rps-411406147-default-rtdb.asia-southeast1.firebasedatabase.app"
+    "/acg_radar/admin_config.json"
+)
 DECISIONS_REST_URL = "https://generativelanguage.googleapis.com/v1beta/decisions"
 FLASH_REST_URL_TMPL = (
     "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -68,6 +76,17 @@ FLASH_REST_URL_TMPL = (
 DECISION_MODEL = "gemini-decision-1"
 WRITER_MODEL = os.environ.get("GEMINI_WRITER_MODEL", "gemini-flash-latest")
 WRITER_FALLBACK_MODEL = "gemini-2.5-flash"
+WRITER_MODEL_CANDIDATES = list(
+    dict.fromkeys(
+        [
+            WRITER_MODEL,
+            "gemini-3.5-flash-lite",
+            "gemini-flash-latest",
+            WRITER_FALLBACK_MODEL,
+            "gemini-flash-lite-latest",
+        ]
+    )
+)
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -734,6 +753,69 @@ def fetch_firebase_boost_tags(ctx: ssl.SSLContext) -> tuple[list[str], bool]:
     return boost_tags, True
 
 
+def sanitize_firebase_key(key: str) -> str:
+    cleaned = re.sub(r"[.#$\[\]/]", "_", str(key or "unknown").strip())
+    return cleaned[:120] or "unknown"
+
+
+def fetch_firebase_admin_state(ctx: ssl.SSLContext) -> tuple[set[str], bool]:
+    """Read admin deleted_items & hideFallbackArticles flag from Firebase gracefully."""
+    deleted_keys: set[str] = set()
+    hide_fallback = False
+
+    try:
+        req_del = urllib.request.Request(
+            FIREBASE_DELETED_ITEMS_URL,
+            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+        )
+        with urllib.request.urlopen(req_del, timeout=6, context=ctx) as resp:
+            if resp.status == 200:
+                payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
+                if isinstance(payload, dict):
+                    deleted_keys = {str(k) for k, v in payload.items() if v}
+                    if deleted_keys:
+                        print(f"[INFO] Loaded {len(deleted_keys)} admin deleted item(s) from Firebase.")
+    except Exception as exc:
+        print(f"[INFO] Firebase deleted_items unavailable ({exc}); skipping remote filter.")
+
+    try:
+        req_cfg = urllib.request.Request(
+            FIREBASE_ADMIN_CONFIG_URL,
+            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+        )
+        with urllib.request.urlopen(req_cfg, timeout=6, context=ctx) as resp:
+            if resp.status == 200:
+                cfg = json.loads(resp.read().decode("utf-8", errors="ignore"))
+                if isinstance(cfg, dict):
+                    hide_fallback = bool(cfg.get("hideFallbackArticles", False))
+                    if hide_fallback:
+                        print("[INFO] Admin config hideFallbackArticles=True -> will skip structured-fallback articles.")
+    except Exception as exc:
+        print(f"[INFO] Firebase admin_config unavailable ({exc}); using default visibility.")
+
+    return deleted_keys, hide_fallback
+
+
+def load_existing_real_articles(path: Path) -> dict[tuple[str, str], dict[str, Any]]:
+    """Preserve previously generated real Gemini articles if a later run hits temporary quota limits."""
+    preserved: dict[tuple[str, str], dict[str, Any]] = {}
+    if not path.exists():
+        return preserved
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for art in data.get("articles") or []:
+            if not isinstance(art, dict):
+                continue
+            writer = str(art.get("writerUsed") or "")
+            if writer and "fallback" not in writer.lower():
+                key = (str(art.get("board", "")), str(art.get("style", "")))
+                if key[0] and key[1] and key not in preserved:
+                    preserved[key] = art
+    except Exception:
+        pass
+    return preserved
+
+
 def deduplicate_raw_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     # Sort newest first so fresher / richer versions win
     raw_items.sort(key=lambda x: (x["publishedDt"], len(x["summary"])), reverse=True)
@@ -1164,7 +1246,7 @@ class GeminiPipelineClient:
             "required": ["title", "summary", "sections"],
         }
 
-        for model_name in (WRITER_MODEL, WRITER_FALLBACK_MODEL):
+        for model_name in WRITER_MODEL_CANDIDATES:
             try:
                 self.writer_calls += 1
                 raw_text = ""
@@ -1224,6 +1306,8 @@ class GeminiPipelineClient:
                     )
                     if is_excluded(check_blob):
                         return None
+                    # Polite pacing between sequential calls to respect free-tier RPM
+                    time.sleep(1.5)
                     return {
                         "title": parsed["title"].strip(),
                         "summary": parsed["summary"].strip(),
@@ -1239,15 +1323,21 @@ class GeminiPipelineClient:
                     }
             except urllib.error.HTTPError as exc:
                 print(f"  [WARN] Flash writer ({model_name}) HTTP {exc.code}: {exc.reason}")
-                if exc.code in (401, 403, 429):
+                if exc.code in (401, 403):
                     self.writer_disabled = True
                     return None
+                if exc.code == 429:
+                    time.sleep(4.0)
+                    continue
             except Exception as exc:
                 err_msg = str(exc)
-                print(f"  [WARN] Flash writer ({model_name}) error: {err_msg[:120]}")
-                if any(code in err_msg for code in ("429", "RESOURCE_EXHAUSTED", "401", "403", "API_KEY")):
+                print(f"  [WARN] Flash writer ({model_name}) error: {err_msg[:140]}")
+                if any(code in err_msg for code in ("401", "403", "API_KEY_INVALID")):
                     self.writer_disabled = True
                     return None
+                if any(code in err_msg for code in ("429", "RESOURCE_EXHAUSTED")):
+                    time.sleep(4.0)
+                    continue
         return None
 
 
@@ -1535,11 +1625,20 @@ def synthesize_articles_for_board(
     boost_tags: list[str],
     gemini: GeminiPipelineClient,
     now_dt: dt.datetime,
+    existing_real_articles: dict[tuple[str, str], dict[str, Any]] | None = None,
+    deleted_keys: set[str] | None = None,
+    hide_fallback: bool = False,
 ) -> list[dict[str, Any]]:
     articles: list[dict[str, Any]] = []
     used_primary_ids: set[str] = set()
+    existing_real = existing_real_articles or {}
+    deleted = deleted_keys or set()
 
     for idx, (style, style_label) in enumerate(ARTICLE_STYLES, 1):
+        art_id = f"article-{board}-{style}-1"
+        if sanitize_firebase_key(art_id) in deleted:
+            continue
+
         cluster = pick_cluster_for_style(board_news, style, boost_tags, used_primary_ids)
         if not cluster:
             continue
@@ -1552,6 +1651,12 @@ def synthesize_articles_for_board(
             boost_tags=boost_tags,
         )
         if generated is None:
+            preserved = existing_real.get((board, style))
+            if preserved is not None:
+                articles.append(preserved)
+                continue
+            if hide_fallback:
+                continue
             generated = build_structured_fallback_article(
                 board=board,
                 style=style,
@@ -1613,8 +1718,10 @@ def main() -> int:
     print("=== CYBER ACG RADAR // Pipeline Run ===")
     print(f"Timestamp (Taipei): {format_updated_at(now_dt)}")
 
-    # 1. Read optional Firebase community boost tags
+    # 1. Read optional Firebase community boost tags & admin moderation state
     community_boost_tags, firebase_live = fetch_firebase_boost_tags(ctx)
+    deleted_keys, hide_fallback = fetch_firebase_admin_state(ctx)
+    existing_real_articles = load_existing_real_articles(OUTPUT_PATH)
 
     # 2. Fetch live RSS/RDF/Atom feeds across zh-TW, ja, en
     print("\n[Stage 0] Fetching live multilingual ACG RSS feeds...")
@@ -1682,8 +1789,11 @@ def main() -> int:
         chosen = select_balanced_board_items(pre_scored, board, target=TARGET_PER_BOARD)
         formatted_list: list[dict[str, Any]] = []
         for it in chosen:
+            nid = assign_stable_news_id(board, it["link"])
+            if sanitize_firebase_key(nid) in deleted_keys:
+                continue
             news_obj = {
-                "id": assign_stable_news_id(board, it["link"]),
+                "id": nid,
                 "board": board,
                 "title": it["title"],
                 "summary": it["summary"],
@@ -1703,39 +1813,40 @@ def main() -> int:
         lang_dist = dict(Counter(n["lang"] for n in formatted_list))
         print(f"  Board '{board:5s}': {len(formatted_list):2d} news items | langs={lang_dist}")
 
-    # 5. Stage 2 Article Synthesis: Gemini Flash + structured zh-TW fallback
+    # 5. Stage 2 Article Synthesis: Sequential Gemini Flash cascade (respects free-tier RPM) + fallback
     print("\n[Stage 2] Synthesizing original Traditional Chinese Articles (3 styles x 3 boards)...")
     final_articles: list[dict[str, Any]] = []
     board_articles: dict[str, list[dict[str, Any]]] = {}
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        art_futs = {
-            pool.submit(
-                synthesize_articles_for_board,
-                board,
-                board_news_map[board],
-                community_boost_tags,
-                gemini,
-                now_dt,
-            ): board
-            for board in ("anime", "manga", "game")
-        }
-        for fut in as_completed(art_futs):
-            b = art_futs[fut]
-            board_articles[b] = fut.result()
+    for board in ("anime", "manga", "game"):
+        board_articles[board] = synthesize_articles_for_board(
+            board,
+            board_news_map[board],
+            community_boost_tags,
+            gemini,
+            now_dt,
+            existing_real_articles=existing_real_articles,
+            deleted_keys=deleted_keys,
+            hide_fallback=hide_fallback,
+        )
 
     for board in ("anime", "manga", "game"):
         arts = board_articles.get(board, [])
         final_articles.extend(arts)
         print(f"  Board '{board:5s}': {len(arts)} synthesized articles ({', '.join(a['writerUsed'] for a in arts)})")
 
-    flash_used = any(a["writerUsed"] in (WRITER_MODEL, WRITER_FALLBACK_MODEL) for a in final_articles)
+    real_writers = [
+        a["writerUsed"]
+        for a in final_articles
+        if a.get("writerUsed") and "fallback" not in a["writerUsed"].lower()
+    ]
+    flash_used = len(real_writers) > 0
     classifier_engine = (
         DECISION_MODEL
         if decision_success_count > 0
         else f"heuristic-multilingual (ready for {DECISION_MODEL})"
     )
     writer_engine = (
-        WRITER_MODEL
+        real_writers[0]
         if flash_used
         else f"structured-fallback (ready for {WRITER_MODEL})"
     )
