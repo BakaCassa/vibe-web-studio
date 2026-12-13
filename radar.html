@@ -1,0 +1,3667 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER ACG RADAR 動漫與 RPG／ADV 即時情報站 | Wei Lun Chien</title>
+  <meta name="description" content="Wei Lun Chien 打造的 Y2K／Win98 復古風格動漫與 RPG／文字冒險遊戲（ADV）即時情報站：整合動畫、漫畫、遊戲三大板塊即時新聞與 AI 原創專題、1–5★ 評分智慧推流、自訂 Tag 與來源過濾。">
+  <link rel="canonical" href="https://bakacassa.github.io/vibe-web-studio/radar.html">
+
+  <!-- Favicon (32x32 Pixel SVG) & Mobile Home Screen Icon -->
+  <link rel="icon" type="image/svg+xml" href="favicon-radar.svg">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <!-- Open Graph (LINE / Facebook / Discord) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wei Lun Chien | Personal Homepage">
+  <meta property="og:title" content="CYBER ACG RADAR 動漫與 RPG／ADV 即時情報站 | Wei Lun Chien">
+  <meta property="og:description" content="整合動畫、漫畫與 RPG／文字冒險遊戲（ADV）即時快訊與 AI 專題匯總，支援 1–5★ 開放評分動態推流、自訂 Tag 與來源網站管理！">
+  <meta property="og:url" content="https://bakacassa.github.io/vibe-web-studio/radar.html">
+  <meta property="og:image" content="https://bakacassa.github.io/vibe-web-studio/og-radar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_TW">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CYBER ACG RADAR 動漫與 RPG／ADV 即時情報站 | Wei Lun Chien">
+  <meta name="twitter:description" content="整合動畫、漫畫與 RPG／文字冒險遊戲（ADV）即時快訊與 AI 專題匯總，支援 1–5★ 開放評分動態推流、自訂 Tag 與來源網站管理！">
+  <meta name="twitter:image" content="https://bakacassa.github.io/vibe-web-studio/og-radar.jpg">
+
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q9Q721D0PL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Q9Q721D0PL');
+  </script>
+
+  <!-- Google Fonts: Retro Pixel & Monospace & TC Readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'y2k-bg': '#0c071e',
+            'y2k-card': '#160d33',
+            'y2k-cyan': '#00f3ff',
+            'y2k-pink': '#ff007f',
+            'y2k-green': '#39ff14',
+            'y2k-yellow': '#ffe600',
+            'y2k-win-gray': '#c3c7cb',
+            'y2k-win-blue': '#000080',
+          },
+          fontFamily: {
+            pixel: ['"Press Start 2P"', 'monospace'],
+            vt: ['"VT323"', 'monospace'],
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Firebase JS Compat v10.12.0 (Community Ratings & AI Tag Steering) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+
+  <style>
+    .pixel-box { box-shadow: 4px 4px 0px #000000; }
+    .pixel-box-cyan { box-shadow: 4px 4px 0px #00f3ff; }
+    .pixel-box-pink { box-shadow: 4px 4px 0px #ff007f; }
+    .pixel-box-yellow { box-shadow: 4px 4px 0px #ffe600; }
+    .pixel-box-green { box-shadow: 4px 4px 0px #39ff14; }
+
+    /* Windows 98 Beveled Edges */
+    .win98-window {
+      background: #c3c7cb;
+      box-shadow: inset -2px -2px #0a0a0a, inset 2px 2px #fff, inset -4px -4px #808080, inset 4px 4px #dfdfdf, 6px 6px 0px rgba(0, 0, 0, 0.6);
+    }
+    .win98-titlebar { background: linear-gradient(90deg, #000080, #1084d0); }
+    .win98-titlebar-pink { background: linear-gradient(90deg, #800040, #ff007f); }
+    .win98-titlebar-green { background: linear-gradient(90deg, #084d1a, #1d9a3e); }
+    .win98-btn {
+      box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #808080, inset 2px 2px #dfdfdf;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: manipulation;
+    }
+    .win98-btn:active {
+      box-shadow: inset 1px 1px #0a0a0a, inset -1px -1px #fff, inset 2px 2px #808080, inset -2px -2px #dfdfdf;
+    }
+
+    /* Pixel Button */
+    .pixel-btn {
+      position: relative;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0px #000;
+      transition: transform 0.06s ease, box-shadow 0.06s ease, background-color 0.1s ease;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: manipulation;
+    }
+    .pixel-btn:hover:not(:disabled) {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0px #000;
+    }
+    .pixel-btn:active:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px #000;
+    }
+
+    /* Anti-select touch-safe controls */
+    .touch-safe {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: manipulation;
+    }
+
+    /* Cyber grid background */
+    .cyber-grid {
+      background-size: 32px 32px;
+      background-image:
+        linear-gradient(to right, rgba(0, 243, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 0, 127, 0.07) 1px, transparent 1px);
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .animate-marquee {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marquee 30s linear infinite;
+    }
+    .animate-marquee:hover { animation-play-state: paused; }
+
+    /* Highlighted search match */
+    mark.search-hl {
+      background: #ffe600;
+      color: #000000;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    /* Deep-link focused card subtle neon outline */
+    @keyframes target-pulse {
+      0%, 100% { box-shadow: 0 0 0 3px #ffe600, 4px 4px 0px #000; }
+      50% { box-shadow: 0 0 0 5px #00f3ff, 4px 4px 0px #000; }
+    }
+    .card-targeted {
+      animation: target-pulse 1.1s ease 3;
+    }
+
+    /* Retro Range Input */
+    input[type="range"].cyber-slider {
+      accent-color: #00f3ff;
+      cursor: pointer;
+    }
+
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #0c071e; border-left: 2px solid #ff007f; }
+    ::-webkit-scrollbar-thumb { background: #00f3ff; border: 2px solid #000; }
+  </style>
+</head>
+<body class="bg-y2k-bg text-white font-sans min-h-screen cyber-grid relative overflow-x-hidden selection:bg-y2k-pink selection:text-white">
+
+  <!-- Y2K Retro Top Live ACG Ticker Marquee -->
+  <div class="bg-black border-b-2 border-y2k-pink text-y2k-yellow font-vt text-lg md:text-xl py-1 overflow-hidden sticky top-0 z-40 shadow-lg w-full">
+    <div id="radarMarquee" class="animate-marquee">
+      📡 [CYBER ACG RADAR: BOOTING FEED ENGINE...] ✦ 動畫 ANIME ✦ 漫畫 MANGA ✦ 遊戲 RPG／文字冒險 ADV ✦ AI 原創專題匯總與 1–5★ 智慧推流系統 📡
+    </div>
+  </div>
+
+  <!-- Top Win98 Navigation Bar -->
+  <header class="max-w-6xl mx-auto px-3 sm:px-4 pt-4 pb-2 relative z-10">
+    <nav class="win98-window p-2 rounded-none border-2 border-black flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <a href="index.html" onclick="playTone(440)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-[#d4d0c8] hover:bg-y2k-cyan transition flex items-center gap-1 font-bold shrink-0">
+          ← 回首頁
+        </a>
+        <span class="font-pixel text-[10px] sm:text-xs text-black tracking-wider truncate">
+          CYBER_ACG_RADAR.EXE
+        </span>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+        <a href="calc.html" onclick="playTone(520)" class="win98-btn px-2 sm:px-2.5 py-1 text-xs font-pixel text-black bg-y2k-cyan hover:bg-white transition flex items-center gap-1 font-bold">
+          🧮 <span class="hidden sm:inline">計算機</span>
+        </a>
+        <a href="currency.html" onclick="playTone(540)" class="win98-btn px-2 sm:px-2.5 py-1 text-xs font-pixel text-black bg-y2k-green hover:bg-white transition flex items-center gap-1 font-bold">
+          💱 <span class="hidden sm:inline">匯率</span>
+        </a>
+        <button id="openSettingsBtn" type="button" onclick="openSettingsModal('ranking')" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-y2k-yellow hover:bg-white transition flex items-center gap-1 font-bold" title="開啟推流、標籤與來源設定中心">
+          ⚙ <span>設定</span>
+        </button>
+        <button id="soundToggleBtn" type="button" onclick="toggleAudio()" class="win98-btn px-2 py-1 text-xs font-pixel text-black bg-[#d4d0c8] flex items-center gap-1 hover:bg-white" title="切換 8-bit 音效">
+          <span id="soundIcon">🔊</span> <span id="soundLabel" class="hidden sm:inline">SFX: ON</span>
+        </button>
+        <button id="refreshDataBtn" type="button" onclick="loadRadarData(true)" class="win98-btn px-2 py-1 text-xs font-pixel text-black bg-[#d4d0c8] hover:bg-y2k-pink hover:text-white transition font-bold" title="重新讀取最新 acg-data.json">
+          🔄
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-3 sm:px-4 py-4 sm:py-5 space-y-6 relative z-10">
+
+    <!-- Status / Notice Banner -->
+    <div id="statusBanner" class="hidden border-2 border-y2k-yellow bg-yellow-950/90 p-3 text-xs sm:text-sm text-yellow-100 pixel-box flex items-center justify-between gap-3">
+      <span id="statusBannerText" class="break-words min-w-0"></span>
+      <button type="button" onclick="hideBanner()" class="touch-safe font-pixel text-xs text-y2k-yellow px-2 py-1 border border-y2k-yellow hover:bg-y2k-yellow hover:text-black shrink-0" aria-label="關閉提示">✕</button>
+    </div>
+
+    <!-- HERO COMMAND HEADER & BOARD SWITCHER -->
+    <section class="border-4 border-black bg-y2k-card p-4 sm:p-5 pixel-box-pink space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b-2 border-purple-900/90 pb-3.5">
+        <div class="space-y-1.5 min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="bg-y2k-cyan text-black font-pixel text-[10px] px-2 py-0.5 border border-black font-bold">ACG RADAR // v2.0</span>
+            <span id="dataModeBadge" class="bg-black text-y2k-yellow border border-y2k-yellow font-pixel text-[9px] px-1.5 py-0.5">LOADING</span>
+            <span id="firebaseBadge" class="bg-black text-gray-300 border border-gray-600 font-pixel text-[9px] px-1.5 py-0.5">SYNCING DB</span>
+          </div>
+          <h1 class="text-lg sm:text-3xl font-black font-pixel text-y2k-yellow tracking-wide drop-shadow-[2px_2px_0px_#000] break-words">
+            CYBER ACG RADAR
+          </h1>
+          <p class="text-xs sm:text-sm text-gray-200 leading-relaxed">
+            動漫 × RPG × 文字冒險（ADV）即時情報站：聚合多語系 RSS 快訊與 AI 原創專題匯總，開放 1–5★ 評分即時驅動個人智慧推流排序與社群選題傾向。
+          </p>
+        </div>
+
+        <div class="text-left md:text-right font-mono text-xs text-gray-300 space-y-1 shrink-0 bg-black/50 border border-purple-900 px-3 py-2 max-w-full min-w-0">
+          <div id="aiEngineInfo" class="text-y2k-cyan font-bold break-words">AI 引擎：初始化中...</div>
+          <div id="updatedAtInfo" class="text-gray-300 break-words">更新時間：讀取中...</div>
+          <div id="userPrefSummary" class="text-[11px] text-y2k-green break-words">推流模式：智慧推薦排序</div>
+        </div>
+      </div>
+
+      <!-- 3 Boards + All Switcher -->
+      <div class="space-y-2">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <span class="font-pixel text-[10px] text-y2k-cyan">📡 SELECT BOARD // 切換主題板塊</span>
+          <span class="text-[11px] font-mono text-gray-400">每個板塊均含「實時快訊」與「AI 專題匯總」雙子區</span>
+        </div>
+        <div id="boardTabs" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5" role="tablist" aria-label="情報板塊切換">
+          <button type="button" role="tab" data-board="anime" onclick="switchBoard('anime')" class="board-tab pixel-btn px-3 py-2.5 text-left flex items-center justify-between gap-2 bg-y2k-cyan text-black font-bold">
+            <span class="flex items-center gap-1.5 text-xs sm:text-sm min-w-0 truncate">
+              <span aria-hidden="true">📺</span>
+              <span class="truncate">動畫 ANIME</span>
+            </span>
+            <span id="count-board-anime" class="font-mono text-xs bg-black text-y2k-cyan px-1.5 py-0.5 shrink-0">0</span>
+          </button>
+
+          <button type="button" role="tab" data-board="manga" onclick="switchBoard('manga')" class="board-tab pixel-btn px-3 py-2.5 text-left flex items-center justify-between gap-2 bg-[#22144a] text-white font-bold">
+            <span class="flex items-center gap-1.5 text-xs sm:text-sm min-w-0 truncate">
+              <span aria-hidden="true">📚</span>
+              <span class="truncate">漫畫 MANGA</span>
+            </span>
+            <span id="count-board-manga" class="font-mono text-xs bg-black text-y2k-pink px-1.5 py-0.5 shrink-0">0</span>
+          </button>
+
+          <button type="button" role="tab" data-board="game" onclick="switchBoard('game')" class="board-tab pixel-btn px-3 py-2.5 text-left flex items-center justify-between gap-2 bg-[#22144a] text-white font-bold">
+            <span class="flex items-center gap-1.5 text-xs sm:text-sm min-w-0 truncate">
+              <span aria-hidden="true">🎮</span>
+              <span class="truncate">遊戲 RPG/ADV</span>
+            </span>
+            <span id="count-board-game" class="font-mono text-xs bg-black text-y2k-green px-1.5 py-0.5 shrink-0">0</span>
+          </button>
+
+          <button type="button" role="tab" data-board="all" onclick="switchBoard('all')" class="board-tab pixel-btn px-3 py-2.5 text-left flex items-center justify-between gap-2 bg-[#22144a] text-y2k-yellow font-bold">
+            <span class="flex items-center gap-1.5 text-xs sm:text-sm min-w-0 truncate">
+              <span aria-hidden="true">🌐</span>
+              <span class="truncate">全部 ALL</span>
+            </span>
+            <span id="count-board-all" class="font-mono text-xs bg-black text-y2k-yellow px-1.5 py-0.5 shrink-0">0</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN 2-COLUMN WORKSPACE: Feed (Left 8 cols) + Sidebar (Right 4 cols) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- LEFT COLUMN: Sub-board, Search, Tags, and Feed Cards -->
+      <div class="lg:col-span-8 min-w-0 space-y-5">
+
+        <!-- Sub-board Switcher & Filter Terminal (Win98 Window) -->
+        <div class="win98-window p-2.5 sm:p-3 border-2 border-black">
+          <div class="win98-titlebar px-2.5 py-1.5 flex flex-wrap justify-between items-center gap-2 mb-2.5">
+            <span id="workspaceWindowTitle" class="text-white font-pixel text-[10px] sm:text-xs truncate min-w-0 max-w-full">ANIME_RADAR.EXE // 動畫板塊</span>
+            <div class="flex items-center gap-1.5">
+              <button type="button" onclick="openSettingsModal('tags')" class="win98-btn bg-[#d4d0c8] text-black text-[10px] font-bold px-2 py-0.5 hover:bg-y2k-yellow">🏷️ 標籤管理</button>
+              <button type="button" onclick="openSettingsModal('sources')" class="win98-btn bg-[#d4d0c8] text-black text-[10px] font-bold px-2 py-0.5 hover:bg-y2k-cyan">📡 來源設定</button>
+            </div>
+          </div>
+
+          <div class="bg-[#0a061a] border-2 border-black p-3 sm:p-4 space-y-4">
+
+            <!-- Sub-board Dual Switcher -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" role="tablist" aria-label="子板塊切換">
+              <button id="subTabNews" type="button" role="tab" onclick="switchSubBoard('news')" class="pixel-btn px-3.5 py-2.5 flex items-center justify-between gap-2 bg-y2k-pink text-white font-bold text-left">
+                <div class="min-w-0">
+                  <div class="text-xs sm:text-sm font-black">⚡ 新聞 News</div>
+                  <div class="text-[11px] opacity-90 font-normal">多語系 RSS 實時快訊</div>
+                </div>
+                <span id="count-sub-news" class="font-pixel text-xs bg-black text-y2k-cyan px-2 py-1 shrink-0">0</span>
+              </button>
+
+              <button id="subTabArticle" type="button" role="tab" onclick="switchSubBoard('article')" class="pixel-btn px-3.5 py-2.5 flex items-center justify-between gap-2 bg-[#1c1238] text-gray-200 font-bold text-left">
+                <div class="min-w-0">
+                  <div class="text-xs sm:text-sm font-black">🧠 文章匯總 Article</div>
+                  <div class="text-[11px] opacity-90 font-normal">AI 原創專題與綜合整理</div>
+                </div>
+                <span id="count-sub-article" class="font-pixel text-xs bg-black text-y2k-yellow px-2 py-1 shrink-0">0</span>
+              </button>
+            </div>
+
+            <!-- Search + Language Quick Filter + Sort Bar -->
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+              <div class="sm:col-span-6 relative">
+                <label for="searchInput" class="sr-only">板塊內關鍵字搜尋</label>
+                <span class="absolute left-2.5 top-1/2 -translate-y-1/2 text-y2k-cyan pointer-events-none" aria-hidden="true">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="M20 20l-4-4"/>
+                  </svg>
+                </span>
+                <input
+                  id="searchInput"
+                  type="text"
+                  oninput="onSearchInput(this.value)"
+                  placeholder="搜尋【動畫】標題、摘要、標籤或來源..."
+                  class="w-full bg-black border-2 border-y2k-cyan/80 focus:border-y2k-yellow pl-9 pr-8 py-2 text-xs sm:text-sm text-white placeholder-gray-400 focus:outline-none"
+                >
+                <button id="clearSearchBtn" type="button" onclick="clearSearch()" class="hidden touch-safe absolute right-2 top-1/2 -translate-y-1/2 text-gray-400 hover:text-y2k-pink px-1 font-bold text-sm" aria-label="清除搜尋">✕</button>
+              </div>
+
+              <div class="sm:col-span-3">
+                <label for="langQuickFilter" class="sr-only">語系快速篩選</label>
+                <select id="langQuickFilter" onchange="onLangQuickFilterChange(this.value)" class="w-full bg-black border-2 border-gray-600 focus:border-y2k-cyan text-white text-xs sm:text-sm font-bold px-2.5 py-2 focus:outline-none">
+                  <option value="all">🌐 全部語系</option>
+                  <option value="zh-TW">🇹🇼 繁體中文</option>
+                  <option value="ja">🇯🇵 日文原訊</option>
+                  <option value="en">🇺🇸 英文外媒</option>
+                </select>
+              </div>
+
+              <div class="sm:col-span-3">
+                <label for="sortSelector" class="sr-only">排序方式</label>
+                <select id="sortSelector" onchange="onSortChange(this.value)" class="w-full bg-black border-2 border-y2k-yellow/80 focus:border-y2k-cyan text-y2k-yellow text-xs sm:text-sm font-bold px-2.5 py-2 focus:outline-none">
+                  <option value="smart">🧠 智慧推薦排序</option>
+                  <option value="latest">🕒 最新發布</option>
+                  <option value="rating">★ 全站最高評分</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Article Style Quick Bar (Visible on Article sub-board) -->
+            <div id="articleStyleBar" class="hidden bg-[#140c2e] border border-purple-800 p-2.5 space-y-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-pixel text-[10px] text-y2k-yellow">✍️ ARTICLE STYLE // 專題風格與即時彙整</span>
+                <button id="quickSynthBtn" type="button" onclick="synthesizeCustomArticle()" class="pixel-btn bg-y2k-green text-black px-2.5 py-1 text-[11px] font-bold hover:bg-white flex items-center gap-1">
+                  <span>✨</span>
+                  <span id="quickSynthBtnText">AI 即時彙整目前新聞</span>
+                </button>
+              </div>
+              <div class="flex flex-wrap gap-1.5" id="stylePillRow">
+                <button type="button" data-style="all" onclick="setQuickStyle('all')" class="touch-safe px-2.5 py-1 text-xs font-bold border border-black bg-y2k-yellow text-black">全部風格</button>
+                <button type="button" data-style="deep" onclick="setQuickStyle('deep')" class="touch-safe px-2.5 py-1 text-xs font-bold border border-gray-700 bg-black text-gray-200 hover:border-y2k-cyan">🔬 深度系統分析</button>
+                <button type="button" data-style="digest" onclick="setQuickStyle('digest')" class="touch-safe px-2.5 py-1 text-xs font-bold border border-gray-700 bg-black text-gray-200 hover:border-y2k-cyan">📋 重點懶人包</button>
+                <button type="button" data-style="release" onclick="setQuickStyle('release')" class="touch-safe px-2.5 py-1 text-xs font-bold border border-gray-700 bg-black text-gray-200 hover:border-y2k-cyan">🗓️ 發售與特價情報</button>
+              </div>
+            </div>
+
+            <!-- Multi-Tag Filter Bar + AND/OR + Inline Custom Tag + Inline Edit Mode -->
+            <div class="bg-[#140c2e] border-2 border-purple-900 p-3 space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="font-pixel text-[10px] text-y2k-cyan">🏷️ TAG FILTERS</span>
+                  <div class="inline-flex border border-gray-600 bg-black text-[11px] font-mono">
+                    <button id="tagModeAndBtn" type="button" onclick="setTagMode('AND')" class="touch-safe px-2 py-0.5 font-bold bg-y2k-cyan text-black" title="必須同時符合所有已選 Tag">AND 交集</button>
+                    <button id="tagModeOrBtn" type="button" onclick="setTagMode('OR')" class="touch-safe px-2 py-0.5 font-bold text-gray-300 hover:text-white" title="符合任一已選 Tag 即可">OR 聯集</button>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <button id="clearTagsBtn" type="button" onclick="clearSelectedTags()" class="hidden touch-safe px-2 py-0.5 text-[11px] font-bold bg-black border border-y2k-pink text-y2k-pink hover:bg-y2k-pink hover:text-white">
+                    清除已選
+                  </button>
+                  <button id="toggleTagEditBtn" type="button" onclick="toggleInlineTagEdit()" class="touch-safe px-2 py-0.5 text-[11px] font-bold bg-black border border-gray-600 text-gray-200 hover:border-y2k-yellow hover:text-y2k-yellow">
+                    ✏️ 編輯／隱藏
+                  </button>
+                  <button type="button" onclick="openCustomTagModal()" class="touch-safe px-2.5 py-0.5 text-[11px] font-bold bg-y2k-yellow text-black border border-black hover:bg-white">
+                    + 自訂 Tag
+                  </button>
+                </div>
+              </div>
+
+              <div id="tagEditHint" class="hidden text-[11px] text-y2k-yellow bg-black/80 border border-y2k-yellow/60 px-2.5 py-1.5">
+                刪除／隱藏模式已開啟：點擊任一 Tag 右側的 <strong>✕</strong> 即可隱藏預設標籤或刪除自訂標籤（可至「⚙ 設定 → Tag 標籤管理」隨時還原）。
+              </div>
+
+              <div id="tagPillsContainer" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <!-- Active Status Strip -->
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-gray-300 pt-0.5">
+              <div id="feedResultMeta">載入情報中...</div>
+              <button id="resetFiltersBtn" type="button" onclick="resetAllFeedFilters()" class="hidden touch-safe text-y2k-cyan underline hover:text-y2k-yellow">
+                重置目前篩選條件
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- FEED CARDS CONTAINER -->
+        <div id="feedContainer" class="space-y-4"></div>
+
+        <!-- Load More Button -->
+        <div id="loadMoreWrap" class="hidden text-center pt-2">
+          <button type="button" onclick="loadMoreItems()" class="pixel-btn bg-[#22144a] text-y2k-cyan hover:bg-y2k-cyan hover:text-black px-6 py-2.5 font-pixel text-xs font-bold">
+            ▼ 載入更多情報
+          </button>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN: Community Leaderboard, AI Creative Steering, Personal Weights & Share -->
+      <aside class="lg:col-span-4 min-w-0 space-y-5">
+
+        <!-- 1. Top Rated Leaderboard -->
+        <div class="win98-window p-2.5 border-2 border-black">
+          <div class="win98-titlebar-pink px-2.5 py-1.5 flex justify-between items-center mb-2">
+            <span class="text-white font-pixel text-[10px]">🏆 TOP_RATED.EXE</span>
+            <span class="bg-y2k-yellow text-black font-bold text-[10px] px-1.5 py-0.5">全站高分榜</span>
+          </div>
+          <div class="bg-[#0a061a] border-2 border-black p-3 space-y-2.5">
+            <p class="text-[11px] text-gray-300 leading-relaxed">
+              目前板塊全站評分最高的情報與專題（整合社群 1–5★ 評分與 AI 品質基準）：
+            </p>
+            <div id="leaderboardList" class="space-y-2"></div>
+          </div>
+        </div>
+
+        <!-- 2. Community High-Score Creative Trends (AI Steering) -->
+        <div class="win98-window p-2.5 border-2 border-black">
+          <div class="win98-titlebar-green px-2.5 py-1.5 flex justify-between items-center mb-2">
+            <span class="text-white font-pixel text-[10px]">🔥 AI_STEERING.LOG</span>
+            <span class="bg-black text-y2k-green font-bold text-[10px] px-1.5 py-0.5 border border-y2k-green">社群創作傾向</span>
+          </div>
+          <div class="bg-[#0a061a] border-2 border-black p-3 space-y-3">
+            <p class="text-[11px] text-gray-300 leading-relaxed">
+              讀者的 1–5★ 評分將即時匯聚至高分標籤熱度榜，並在下一輪 GitHub Actions 自動更新時引導 AI 專題寫手鎖定社群最關注的議題！
+            </p>
+            <div id="communityTrendList" class="space-y-2"></div>
+          </div>
+        </div>
+
+        <!-- 3. Personal Recommendation Weights Snapshot -->
+        <div class="border-4 border-black bg-y2k-card p-3.5 pixel-box-yellow space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-pixel text-[10px] text-y2k-yellow">🧠 MY_RADAR_WEIGHTS</span>
+            <button type="button" onclick="openSettingsModal('ranking')" class="touch-safe text-[11px] font-bold text-y2k-cyan hover:text-white underline">
+              調整權重 →
+            </button>
+          </div>
+          <div id="sidebarWeightsSummary" class="grid grid-cols-2 gap-1.5 text-[11px] font-mono"></div>
+          <div class="border-t border-purple-900 pt-2.5 space-y-1.5">
+            <div class="text-[11px] font-bold text-gray-300">目前學習到的個人標籤偏好：</div>
+            <div id="sidebarLearnedTags" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div class="pt-1 flex gap-2">
+            <button type="button" onclick="resetRankingParameters()" class="pixel-btn flex-1 bg-[#22144a] text-y2k-pink hover:bg-y2k-pink hover:text-white py-1.5 text-xs font-bold">
+              🔄 一鍵重置推流參數
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. Share Card -->
+        <div class="border-4 border-black bg-y2k-card p-3.5 pixel-box-cyan space-y-2.5">
+          <div class="font-pixel text-[10px] text-y2k-cyan">✦ SHARE RADAR // 分享情報站</div>
+          <p class="text-xs text-gray-300">把動漫與 RPG／ADV 即時情報站分享給同好群組，文章也支援單篇直達連結！</p>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="shareToLine()" class="pixel-btn bg-[#06C755] text-black px-2.5 py-1.5 text-xs font-bold hover:bg-white">
+              💬 LINE
+            </button>
+            <button type="button" onclick="shareToFacebook()" class="pixel-btn bg-[#1877F2] text-white px-2.5 py-1.5 text-xs font-bold hover:bg-y2k-cyan hover:text-black">
+              📘 Facebook
+            </button>
+            <button type="button" onclick="handleDeviceShare()" class="pixel-btn bg-y2k-win-gray text-black px-2.5 py-1.5 text-xs font-bold hover:bg-y2k-yellow flex items-center gap-1">
+              <span class="share-btn-icon">🔗</span>
+              <span class="share-btn-label">複製網址</span>
+            </button>
+          </div>
+        </div>
+
+      </aside>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t-4 border-black bg-black text-gray-300 py-6 px-4 mt-12 font-mono text-xs relative z-10">
+    <div class="max-w-6xl mx-auto space-y-4">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <div class="space-y-1">
+          <div class="font-pixel text-xs text-y2k-yellow">Wei Lun Chien | CYBER ACG RADAR 動漫與 RPG／ADV 即時情報站</div>
+          <div class="text-gray-400">公開 RSS 快訊聚合 + AI 專題整理｜個人推流權重與 BYOK 金鑰僅儲存在本機瀏覽器 `localStorage`</div>
+        </div>
+        <div class="flex items-center gap-2 flex-wrap justify-center">
+          <a href="calc.html" class="border border-y2k-cyan bg-cyan-950 text-y2k-cyan px-3 py-1 hover:bg-y2k-cyan hover:text-black transition font-bold">
+            🧮 計算機
+          </a>
+          <a href="currency.html" class="border border-y2k-green bg-emerald-950 text-y2k-green px-3 py-1 hover:bg-y2k-green hover:text-black transition font-bold">
+            💱 匯率轉換
+          </a>
+          <a href="index.html" class="border border-y2k-pink bg-pink-950 text-y2k-pink px-3 py-1 hover:bg-y2k-pink hover:text-white transition font-bold">
+            ← 返回個人首頁
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Share Strip -->
+      <div class="border-t border-gray-800 pt-3 flex flex-wrap items-center justify-center sm:justify-between gap-2">
+        <span class="text-gray-400 text-[11px]">支援 `?item=&lt;id&gt;` 單篇情報直達分享：</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="shareToLine()" class="touch-safe border border-[#06C755] text-[#06C755] hover:bg-[#06C755] hover:text-black px-2.5 py-1 font-bold transition">💬 LINE 分享</button>
+          <button type="button" onclick="shareToFacebook()" class="touch-safe border border-[#1877F2] text-[#60a5fa] hover:bg-[#1877F2] hover:text-white px-2.5 py-1 font-bold transition">📘 Facebook</button>
+          <button type="button" onclick="handleDeviceShare()" class="touch-safe border border-y2k-yellow text-y2k-yellow hover:bg-y2k-yellow hover:text-black px-2.5 py-1 font-bold transition">
+            <span class="share-btn-icon">🔗</span> <span class="share-btn-label">手機分享／複製網址</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL 1: ARTICLE READER (`ARTICLE_VIEWER.EXE`) ==================== -->
+  <div id="articleModal" class="hidden fixed inset-0 z-50 bg-black/85 overflow-y-auto p-0 sm:p-4 md:p-6" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle" onclick="onModalBackdropClick(event, 'articleModal')">
+    <div class="win98-window w-full sm:max-w-3xl mx-auto min-h-screen sm:min-h-0 sm:my-4 p-2 sm:p-3 border-2 border-black">
+      <div class="win98-titlebar-pink px-2.5 py-1.5 flex items-center justify-between gap-2 mb-2.5 sticky top-0 z-10">
+        <span id="articleModalBarTitle" class="text-white font-pixel text-[10px] sm:text-xs truncate">ARTICLE_VIEWER.EXE</span>
+        <button type="button" onclick="closeArticleModal()" class="win98-btn bg-[#d4d0c8] text-black font-pixel text-xs px-2 py-0.5 hover:bg-y2k-yellow font-bold shrink-0" aria-label="關閉文章閱讀視窗">✕</button>
+      </div>
+
+      <div id="articleModalBody" class="bg-[#0e0824] border-2 border-black p-4 sm:p-6 space-y-5 text-gray-100">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: QUICK CUSTOM TAG CREATOR ==================== -->
+  <div id="customTagModal" class="hidden fixed inset-0 z-50 bg-black/85 overflow-y-auto p-0 sm:p-4 md:p-6" role="dialog" aria-modal="true" aria-labelledby="customTagModalHeading" onclick="onModalBackdropClick(event, 'customTagModal')">
+    <div class="win98-window w-full sm:max-w-xl mx-auto min-h-screen sm:min-h-0 sm:my-8 p-2.5 sm:p-3 border-2 border-black">
+      <div class="win98-titlebar px-2.5 py-1.5 flex items-center justify-between gap-2 mb-2.5">
+        <span id="customTagModalHeading" class="text-white font-pixel text-[10px] sm:text-xs">NEW_CUSTOM_TAG.EXE // 新增自訂標籤</span>
+        <button type="button" onclick="closeCustomTagModal()" class="win98-btn bg-[#d4d0c8] text-black font-pixel text-xs px-2 py-0.5 hover:bg-y2k-yellow font-bold shrink-0" aria-label="關閉自訂標籤視窗">✕</button>
+      </div>
+
+      <div class="bg-[#0a061a] border-2 border-black p-4 space-y-4">
+        <p class="text-xs text-gray-300 leading-relaxed">
+          建立屬於你的分類規則！只要新聞或專題符合你指定的<strong class="text-y2k-cyan">來源網站</strong>或<strong class="text-y2k-yellow">關鍵字</strong>，該標籤就會即時套用到情報卡片並納入個人推流權重計算。
+        </p>
+
+        <form id="quickCustomTagForm" onsubmit="handleCreateCustomTag(event, 'quick')" class="space-y-3.5">
+          <div>
+            <label for="qTagName" class="block text-xs font-bold text-y2k-cyan mb-1">1. 標籤名稱（必填）</label>
+            <input id="qTagName" type="text" required maxlength="24" placeholder="例如：法社RPG、推理ADV、Steam試玩" class="w-full bg-black border-2 border-gray-600 focus:border-y2k-cyan px-3 py-2 text-sm text-white focus:outline-none">
+          </div>
+
+          <div>
+            <span class="block text-xs font-bold text-y2k-cyan mb-1.5">2. 適用板塊（至少勾選一項）</span>
+            <div class="flex flex-wrap gap-2">
+              <label class="touch-safe inline-flex items-center gap-1.5 bg-[#160d33] border border-gray-700 px-2.5 py-1.5 text-xs cursor-pointer">
+                <input type="checkbox" name="qTagBoard" value="anime" class="accent-[#00f3ff]"> 📺 動畫 ANIME
+              </label>
+              <label class="touch-safe inline-flex items-center gap-1.5 bg-[#160d33] border border-gray-700 px-2.5 py-1.5 text-xs cursor-pointer">
+                <input type="checkbox" name="qTagBoard" value="manga" class="accent-[#00f3ff]"> 📚 漫畫 MANGA
+              </label>
+              <label class="touch-safe inline-flex items-center gap-1.5 bg-[#160d33] border border-gray-700 px-2.5 py-1.5 text-xs cursor-pointer">
+                <input type="checkbox" name="qTagBoard" value="game" class="accent-[#00f3ff]"> 🎮 遊戲 RPG/ADV
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <label for="qTagKeywords" class="block text-xs font-bold text-y2k-cyan mb-1">3. 關鍵字比對規則（以逗號分隔，大小寫不拘）</label>
+            <input id="qTagKeywords" type="text" placeholder="例如：RPG, 文字冒險, 視覺小說, Steam, 試玩" class="w-full bg-black border-2 border-gray-600 focus:border-y2k-yellow px-3 py-2 text-xs sm:text-sm text-white focus:outline-none">
+          </div>
+
+          <div>
+            <span class="block text-xs font-bold text-y2k-cyan mb-1.5">4. 比對來源網站（選填，可與關鍵字搭配）</span>
+            <div id="qTagSourcesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-36 overflow-y-auto bg-black/70 border border-gray-700 p-2"></div>
+          </div>
+
+          <div id="qTagError" class="hidden text-xs text-y2k-pink font-bold bg-pink-950/60 border border-y2k-pink px-2.5 py-1.5"></div>
+
+          <div class="flex flex-wrap items-center justify-end gap-2 pt-2 border-t border-purple-900">
+            <button type="button" onclick="closeCustomTagModal()" class="pixel-btn bg-[#22144a] text-gray-200 px-4 py-2 text-xs font-bold">取消</button>
+            <button type="submit" class="pixel-btn bg-y2k-green text-black px-5 py-2 text-xs font-bold hover:bg-white">✓ 立即套用自訂 Tag</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 3: FULL SETTINGS CENTER (`SETTINGS.EXE`) ==================== -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-black/85 overflow-y-auto p-0 sm:p-4 md:p-6" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle" onclick="onModalBackdropClick(event, 'settingsModal')">
+    <div class="win98-window w-full sm:max-w-4xl mx-auto min-h-screen sm:min-h-0 sm:my-4 p-2 sm:p-3 border-2 border-black">
+      <div class="win98-titlebar px-2.5 py-1.5 flex items-center justify-between gap-2 mb-2.5 sticky top-0 z-10">
+        <span id="settingsModalTitle" class="text-white font-pixel text-[10px] sm:text-xs">SETTINGS.EXE // CYBER ACG RADAR 控制中心</span>
+        <button type="button" onclick="closeSettingsModal()" class="win98-btn bg-[#d4d0c8] text-black font-pixel text-xs px-2 py-0.5 hover:bg-y2k-yellow font-bold shrink-0" aria-label="關閉設定視窗">✕</button>
+      </div>
+
+      <!-- Win98 Style Settings Tabs -->
+      <div class="flex flex-wrap gap-1.5 mb-2.5" role="tablist" aria-label="設定分頁">
+        <button type="button" role="tab" data-stab="ranking" onclick="switchSettingsTab('ranking')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-y2k-cyan text-black">🎚️ 推流參數與重置</button>
+        <button type="button" role="tab" data-stab="tags" onclick="switchSettingsTab('tags')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">🏷️ Tag 標籤管理</button>
+        <button type="button" role="tab" data-stab="sources" onclick="switchSettingsTab('sources')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">📡 News 來源網站</button>
+        <button type="button" role="tab" data-stab="language" onclick="switchSettingsTab('language')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">🌐 語言傾向</button>
+        <button type="button" role="tab" data-stab="style" onclick="switchSettingsTab('style')" class="settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold bg-[#d4d0c8] text-black">✍️ 專題風格 &amp; BYOK</button>
+      </div>
+
+      <div class="bg-[#0a061a] border-2 border-black p-4 sm:p-5 space-y-5 text-gray-100">
+
+        <!-- TAB 1: RANKING WEIGHTS & RESET -->
+        <div id="stab-ranking" class="settings-panel space-y-4">
+          <div class="border-b border-purple-900 pb-3 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-pixel text-xs sm:text-sm text-y2k-cyan">推流排序公式與權重設定</h2>
+              <p class="text-xs text-gray-300 mt-1 break-words">
+                透明公式：<code class="text-y2k-yellow bg-black px-1.5 py-0.5 break-words inline-block max-w-full">Score = wTime×時效 + wTag×個人標籤 + wCommunity×社群評分 + wSource×來源與語言</code>
+              </p>
+            </div>
+            <button type="button" onclick="resetRankingParameters()" class="pixel-btn bg-y2k-pink text-white px-3.5 py-2 text-xs font-bold hover:bg-white hover:text-black">
+              🔄 一鍵重置推流參數
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-[#140c2e] border border-purple-800 p-3 space-y-2">
+              <div class="flex justify-between text-xs font-bold">
+                <label for="sliderWTime" class="text-y2k-cyan">⏱️ 時效新鮮度 (wTime)</label>
+                <span id="valWTime" class="font-mono text-y2k-yellow">30%</span>
+              </div>
+              <input id="sliderWTime" type="range" min="0" max="100" step="5" value="30" oninput="onWeightSliderChange()" class="cyber-slider w-full">
+              <p class="text-[11px] text-gray-400">越高越優先把最新發布的快訊推上頂端。</p>
+            </div>
+
+            <div class="bg-[#140c2e] border border-purple-800 p-3 space-y-2">
+              <div class="flex justify-between text-xs font-bold">
+                <label for="sliderWTag" class="text-y2k-pink">🏷️ 個人標籤喜好 (wTag)</label>
+                <span id="valWTag" class="font-mono text-y2k-yellow">35%</span>
+              </div>
+              <input id="sliderWTag" type="range" min="0" max="100" step="5" value="35" oninput="onWeightSliderChange()" class="cyber-slider w-full">
+              <p class="text-[11px] text-gray-400">由你的 1–5★ 評分即時學習，強化喜愛題材並降低低分標籤權重。</p>
+            </div>
+
+            <div class="bg-[#140c2e] border border-purple-800 p-3 space-y-2">
+              <div class="flex justify-between text-xs font-bold">
+                <label for="sliderWCommunity" class="text-y2k-yellow">★ 全站社群評分 (wCommunity)</label>
+                <span id="valWCommunity" class="font-mono text-y2k-yellow">20%</span>
+              </div>
+              <input id="sliderWCommunity" type="range" min="0" max="100" step="5" value="20" oninput="onWeightSliderChange()" class="cyber-slider w-full">
+              <p class="text-[11px] text-gray-400">綜合 Firebase 全站讀者評分與 AI 初始品質評分。</p>
+            </div>
+
+            <div class="bg-[#140c2e] border border-purple-800 p-3 space-y-2">
+              <div class="flex justify-between text-xs font-bold">
+                <label for="sliderWSource" class="text-y2k-green">📡 來源與語言／風格傾向 (wSource)</label>
+                <span id="valWSource" class="font-mono text-y2k-yellow">15%</span>
+              </div>
+              <input id="sliderWSource" type="range" min="0" max="100" step="5" value="15" oninput="onWeightSliderChange()" class="cyber-slider w-full">
+              <p class="text-[11px] text-gray-400">結合你常給高分的媒體來源、語言傾向與專題風格偏好。</p>
+            </div>
+          </div>
+
+          <!-- Learned Tag Affinities Live Preview -->
+          <div class="bg-black border border-gray-700 p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="font-pixel text-[10px] text-y2k-green">📊 LEARNED TAG AFFINITIES // 即時標籤權重預覽</span>
+              <span id="ratedCountInfo" class="font-mono text-[11px] text-gray-400">已評分 0 則情報</span>
+            </div>
+            <div id="settingsLearnedTagsList" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+
+        <!-- TAB 2: TAG MANAGEMENT -->
+        <div id="stab-tags" class="settings-panel hidden space-y-5">
+          <!-- Create Custom Tag inside Settings -->
+          <div class="bg-[#140c2e] border-2 border-y2k-cyan/70 p-3.5 space-y-3">
+            <h2 class="font-pixel text-xs text-y2k-cyan">+ 新增個人自訂 Tag 規則</h2>
+            <form id="settingsCustomTagForm" onsubmit="handleCreateCustomTag(event, 'settings')" class="space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="sTagName" class="block text-xs font-bold text-gray-200 mb-1">標籤名稱</label>
+                  <input id="sTagName" type="text" required maxlength="24" placeholder="例如：獨立RPG、文字懸疑" class="w-full bg-black border border-gray-600 focus:border-y2k-cyan px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
+                </div>
+                <div>
+                  <label for="sTagKeywords" class="block text-xs font-bold text-gray-200 mb-1">關鍵字（逗號分隔）</label>
+                  <input id="sTagKeywords" type="text" placeholder="例如：RPG, ADV, 視覺小說, 繁中" class="w-full bg-black border border-gray-600 focus:border-y2k-yellow px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="font-bold text-gray-300">適用板塊：</span>
+                <label class="touch-safe inline-flex items-center gap-1 bg-black border border-gray-700 px-2 py-1 cursor-pointer">
+                  <input type="checkbox" name="sTagBoard" value="anime" checked class="accent-[#00f3ff]"> 📺 動畫
+                </label>
+                <label class="touch-safe inline-flex items-center gap-1 bg-black border border-gray-700 px-2 py-1 cursor-pointer">
+                  <input type="checkbox" name="sTagBoard" value="manga" checked class="accent-[#00f3ff]"> 📚 漫畫
+                </label>
+                <label class="touch-safe inline-flex items-center gap-1 bg-black border border-gray-700 px-2 py-1 cursor-pointer">
+                  <input type="checkbox" name="sTagBoard" value="game" checked class="accent-[#00f3ff]"> 🎮 遊戲
+                </label>
+              </div>
+
+              <div>
+                <span class="block text-xs font-bold text-gray-300 mb-1">比對來源網站（選填）：</span>
+                <div id="sTagSourcesGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-1.5 max-h-28 overflow-y-auto bg-black/70 border border-gray-700 p-2"></div>
+              </div>
+
+              <div id="sTagError" class="hidden text-xs text-y2k-pink font-bold"></div>
+
+              <div class="flex justify-end">
+                <button type="submit" class="pixel-btn bg-y2k-green text-black px-4 py-1.5 text-xs font-bold hover:bg-white">+ 建立並套用</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Custom Tags List -->
+          <div class="space-y-2">
+            <h3 class="font-pixel text-[11px] text-y2k-yellow">★ 我的自訂標籤（可隨時刪除）</h3>
+            <div id="settingsCustomTagsList" class="space-y-2"></div>
+          </div>
+
+          <!-- Default / AI Tags List -->
+          <div class="space-y-2 border-t border-purple-900 pt-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-pixel text-[11px] text-y2k-cyan">🤖 系統預設與 AI 標籤（可隱藏／刪除或還原）</h3>
+              <button type="button" onclick="restoreDefaultTags()" class="touch-safe text-xs font-bold bg-black border border-y2k-green text-y2k-green px-2.5 py-1 hover:bg-y2k-green hover:text-black">
+                ♻️ 還原所有預設 Tag
+              </button>
+            </div>
+            <div id="settingsDefaultTagsList" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+          </div>
+        </div>
+
+        <!-- TAB 3: NEWS SOURCES MANAGEMENT -->
+        <div id="stab-sources" class="settings-panel hidden space-y-4">
+          <div class="border-b border-purple-900 pb-3 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-pixel text-xs sm:text-sm text-y2k-cyan">News 來源網站開關與自訂 RSS</h2>
+              <p class="text-xs text-gray-300 mt-1">關閉任一媒體後，該來源的快訊會即時從列表隱藏；也可新增個人追蹤的 RSS 來源清單。</p>
+            </div>
+            <button type="button" onclick="enableAllSources()" class="touch-safe text-xs font-bold bg-black border border-y2k-cyan text-y2k-cyan px-2.5 py-1 hover:bg-y2k-cyan hover:text-black">
+              全部開啟
+            </button>
+          </div>
+
+          <div id="settingsBuiltInSourcesList" class="space-y-2"></div>
+
+          <!-- Add Custom RSS Source -->
+          <div class="bg-[#140c2e] border-2 border-y2k-yellow/70 p-3.5 space-y-3 mt-4">
+            <h3 class="font-pixel text-[11px] text-y2k-yellow">+ 新增自訂 RSS 來源 URL</h3>
+            <form onsubmit="handleAddCustomSource(event)" class="space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div>
+                  <label for="cSrcName" class="block text-xs font-bold text-gray-200 mb-1">媒體名稱</label>
+                  <input id="cSrcName" type="text" required maxlength="32" placeholder="例如：Fami通 RPG 專區" class="w-full bg-black border border-gray-600 focus:border-y2k-yellow px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
+                </div>
+                <div>
+                  <label for="cSrcLang" class="block text-xs font-bold text-gray-200 mb-1">語系</label>
+                  <select id="cSrcLang" class="w-full bg-black border border-gray-600 focus:border-y2k-yellow px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
+                    <option value="zh-TW">🇹🇼 繁體中文 (zh-TW)</option>
+                    <option value="ja">🇯🇵 日文 (ja)</option>
+                    <option value="en">🇺🇸 英文 (en)</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="cSrcUrl" class="block text-xs font-bold text-gray-200 mb-1">RSS Feed URL（https://...）</label>
+                <input id="cSrcUrl" type="url" required placeholder="https://example.com/rss.xml" class="w-full bg-black border border-gray-600 focus:border-y2k-yellow px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                  <span class="font-bold text-gray-300">板塊：</span>
+                  <label class="touch-safe inline-flex items-center gap-1"><input type="checkbox" name="cSrcBoard" value="anime" class="accent-[#ffe600]"> 動畫</label>
+                  <label class="touch-safe inline-flex items-center gap-1"><input type="checkbox" name="cSrcBoard" value="manga" class="accent-[#ffe600]"> 漫畫</label>
+                  <label class="touch-safe inline-flex items-center gap-1"><input type="checkbox" name="cSrcBoard" value="game" checked class="accent-[#ffe600]"> 遊戲</label>
+                </div>
+                <button type="submit" class="pixel-btn bg-y2k-yellow text-black px-3.5 py-1.5 text-xs font-bold hover:bg-white">+ 新增來源</button>
+              </div>
+            </form>
+            <div id="settingsCustomSourcesList" class="space-y-1.5 pt-2 border-t border-purple-900/70"></div>
+          </div>
+        </div>
+
+        <!-- TAB 4: LANGUAGE PREFERENCE -->
+        <div id="stab-language" class="settings-panel hidden space-y-4">
+          <div class="border-b border-purple-900 pb-3">
+            <h2 class="font-pixel text-xs sm:text-sm text-y2k-cyan">語言推流傾向設定</h2>
+            <p class="text-xs text-gray-300 mt-1">決定在「🧠 智慧推薦排序」時，哪一種語系的情報來源會獲得額外加權（仍保留多語系全覽，若需單語過濾可使用上方快篩）。</p>
+          </div>
+
+          <div id="langPrefCards" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button type="button" data-langpref="balanced" onclick="setLanguagePreference('balanced')" class="lang-pref-card pixel-btn p-3.5 text-left space-y-1 bg-y2k-cyan text-black">
+              <div class="font-bold text-sm">🌐 全部均衡（預設）</div>
+              <div class="text-xs opacity-90">繁中、日文一手源與英文外媒公平競爭，依時效與個人評分排序。</div>
+            </button>
+            <button type="button" data-langpref="zh-TW" onclick="setLanguagePreference('zh-TW')" class="lang-pref-card pixel-btn p-3.5 text-left space-y-1 bg-[#1c1238] text-gray-200">
+              <div class="font-bold text-sm">🇹🇼 繁體中文優先</div>
+              <div class="text-xs opacity-90">優先推送巴哈姆特 GNN、4Gamers 等繁中報導與繁中化快訊。</div>
+            </button>
+            <button type="button" data-langpref="ja" onclick="setLanguagePreference('ja')" class="lang-pref-card pixel-btn p-3.5 text-left space-y-1 bg-[#1c1238] text-gray-200">
+              <div class="font-bold text-sm">🇯🇵 日文一手源優先</div>
+              <div class="text-xs opacity-90">優先推送 4Gamer.net、Automaton、Comic Natalie 等日文第一手快訊。</div>
+            </button>
+            <button type="button" data-langpref="en" onclick="setLanguagePreference('en')" class="lang-pref-card pixel-btn p-3.5 text-left space-y-1 bg-[#1c1238] text-gray-200">
+              <div class="font-bold text-sm">🇺🇸 英文外媒優先</div>
+              <div class="text-xs opacity-90">優先推送 Anime News Network 等英文綜合動漫與國際發行快訊。</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 5: ARTICLE STYLE, BYOK GEMINI & BACKUP -->
+        <div id="stab-style" class="settings-panel hidden space-y-5">
+          <!-- Style Preference -->
+          <div class="space-y-3">
+            <h2 class="font-pixel text-xs sm:text-sm text-y2k-cyan">Article 創作風格傾向</h2>
+            <p class="text-xs text-gray-300">設定你偏好的 AI 原創專題風格，會同步加權專題列表並作為「即時合成專題」的預設模板。</p>
+            <div id="stylePrefCards" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <button type="button" data-stylepref="all" onclick="setStylePreference('all')" class="style-pref-card pixel-btn p-3 text-left bg-y2k-yellow text-black">
+                <div class="font-bold text-xs sm:text-sm">📚 全部均衡</div>
+                <div class="text-[11px] opacity-90 mt-0.5">同時瀏覽深度分析、懶人包與發售情報。</div>
+              </button>
+              <button type="button" data-stylepref="deep" onclick="setStylePreference('deep')" class="style-pref-card pixel-btn p-3 text-left bg-[#1c1238] text-gray-200">
+                <div class="font-bold text-xs sm:text-sm">🔬 深度系統分析 (deep)</div>
+                <div class="text-[11px] opacity-90 mt-0.5">側重劇情結構、RPG 戰鬥／系統設計與敘事脈絡剖析。</div>
+              </button>
+              <button type="button" data-stylepref="digest" onclick="setStylePreference('digest')" class="style-pref-card pixel-btn p-3 text-left bg-[#1c1238] text-gray-200">
+                <div class="font-bold text-xs sm:text-sm">📋 重點懶人包 (digest)</div>
+                <div class="text-[11px] opacity-90 mt-0.5">條列式重點速讀，三分鐘掌握當日關鍵動態。</div>
+              </button>
+              <button type="button" data-stylepref="release" onclick="setStylePreference('release')" class="style-pref-card pixel-btn p-3 text-left bg-[#1c1238] text-gray-200">
+                <div class="font-bold text-xs sm:text-sm">🗓️ 發售與特價情報 (release)</div>
+                <div class="text-[11px] opacity-90 mt-0.5">聚焦發售日期、Steam 特惠、繁中化與試玩版情報。</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- BYOK Local-Only Gemini Key + On-Demand Synthesizer -->
+          <div class="bg-[#140c2e] border-2 border-y2k-green/80 p-3.5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-pixel text-[11px] text-y2k-green">🤖 進階 BYOK：即時 AI 專題合成（Gemini Flash）</h3>
+              <span id="byokStatusBadge" class="font-mono text-[10px] bg-black border border-gray-600 px-2 py-0.5 text-gray-300">未設定金鑰（使用本機智慧彙整）</span>
+            </div>
+            <p class="text-xs text-gray-300 leading-relaxed">
+              🔒 <strong>隱私承諾</strong>：Gemini API Key <strong>僅儲存在你本機瀏覽器的 localStorage</strong>，絕對不會上傳至 GitHub、Firebase 或任何第三方伺服器，匯出設定檔時也會自動排除。留空仍可使用內建本機多新聞彙整引擎！
+            </p>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="byokKeyInput" type="password" autocomplete="off" placeholder="選填：貼上你的 Gemini API Key（AIza...）" class="flex-1 bg-black border-2 border-gray-600 focus:border-y2k-green px-3 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
+              <button type="button" onclick="saveByokKey()" class="pixel-btn bg-y2k-cyan text-black px-3.5 py-1.5 text-xs font-bold hover:bg-white shrink-0">💾 儲存本機金鑰</button>
+              <button type="button" onclick="clearByokKey()" class="pixel-btn bg-[#22144a] text-y2k-pink px-3 py-1.5 text-xs font-bold hover:bg-y2k-pink hover:text-white shrink-0">清除</button>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+              <span class="text-[11px] text-gray-400">將針對目前板塊與篩選條件下的快訊，生成一篇全新繁中專題並直接開啟閱讀器。</span>
+              <button type="button" onclick="synthesizeCustomArticle(true)" class="pixel-btn bg-y2k-green text-black px-4 py-2 text-xs font-bold hover:bg-white">
+                ✨ 立即生成客製化原創專題
+              </button>
+            </div>
+          </div>
+
+          <!-- Export / Import Settings JSON -->
+          <div class="bg-black border border-gray-700 p-3.5 space-y-2.5">
+            <h3 class="font-pixel text-[11px] text-y2k-yellow">💾 個人設定備份與還原（JSON）</h3>
+            <p class="text-xs text-gray-400">匯出推流權重、自訂 Tag、隱藏標籤、來源設定、語系與風格偏好（不含本機 API Key）。</p>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button type="button" onclick="exportSettingsJson()" class="pixel-btn bg-y2k-yellow text-black px-3.5 py-1.5 text-xs font-bold hover:bg-white">
+                📤 匯出設定 JSON
+              </button>
+              <label class="pixel-btn bg-[#22144a] text-y2k-cyan hover:bg-y2k-cyan hover:text-black px-3.5 py-1.5 text-xs font-bold cursor-pointer inline-flex items-center gap-1">
+                <span>📥 匯入設定 JSON</span>
+                <input id="importSettingsInput" type="file" accept=".json,application/json" onchange="importSettingsJson(event)" class="hidden">
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-purple-900 pt-3 flex justify-end">
+          <button type="button" onclick="closeSettingsModal()" class="pixel-btn bg-y2k-cyan text-black px-5 py-2 text-xs font-bold hover:bg-white">
+            完成並關閉
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING NEON TOAST NOTIFICATION -->
+  <div id="neonToast" class="hidden fixed bottom-4 right-4 left-4 sm:left-auto sm:max-w-md z-50 bg-black border-2 border-y2k-green text-y2k-green px-4 py-3 pixel-box-green text-xs sm:text-sm font-bold leading-snug pointer-events-none">
+    <div id="neonToastText"></div>
+  </div>
+
+  <script>
+    // ==================== 常數與設定 ====================
+    const SITE_BASE_URL = 'https://bakacassa.github.io/vibe-web-studio/radar.html';
+    const SITE_TITLE = 'CYBER ACG RADAR 動漫與 RPG／ADV 即時情報站 | Wei Lun Chien';
+    const SITE_DESC = '整合動畫、漫畫與 RPG／文字冒險遊戲（ADV）即時快訊與 AI 專題匯總，支援 1–5★ 開放評分動態推流、自訂 Tag 與來源網站管理！';
+
+    const STORAGE_KEYS = {
+      settings: 'cyber_acg_radar_settings_v2',
+      userState: 'cyber_acg_radar_userstate_v2',
+      customArticles: 'cyber_acg_radar_custom_articles_v2',
+      byokKey: 'cyber_acg_radar_gemini_key'
+    };
+
+    const FIREBASE_CONFIG = {
+      apiKey: 'AIzaSyAH9EhrVCOCnJgWV-jFXf182Gk8TXAUNoI',
+      authDomain: 'rps-411406147.firebaseapp.com',
+      databaseURL: 'https://rps-411406147-default-rtdb.asia-southeast1.firebasedatabase.app',
+      projectId: 'rps-411406147',
+      storageBucket: 'rps-411406147.firebasestorage.app',
+      messagingSenderId: '473939209271',
+      appId: '1:473939209271:web:29ba1ba6e5a56b73e8a3b2'
+    };
+
+    const BOARD_META = {
+      anime: { label: '動畫 ANIME', short: '動畫', icon: '📺', color: 'text-y2k-cyan', border: 'border-y2k-cyan', winTitle: 'ANIME_RADAR.EXE // 動畫板塊' },
+      manga: { label: '漫畫 MANGA', short: '漫畫', icon: '📚', color: 'text-y2k-pink', border: 'border-y2k-pink', winTitle: 'MANGA_RADAR.EXE // 漫畫板塊' },
+      game: { label: '遊戲 RPG / ADV', short: '遊戲 RPG/ADV', icon: '🎮', color: 'text-y2k-green', border: 'border-y2k-green', winTitle: 'RPG_ADV_RADAR.EXE // 遊戲板塊' },
+      all: { label: '全部 ALL', short: '全部板塊', icon: '🌐', color: 'text-y2k-yellow', border: 'border-y2k-yellow', winTitle: 'ALL_RADAR.EXE // 全板塊總覽' }
+    };
+
+    const STYLE_LABELS = {
+      deep: '🔬 深度系統分析',
+      digest: '📋 重點懶人包',
+      release: '🗓️ 發售與特價情報'
+    };
+
+    const LANG_LABELS = {
+      'zh-TW': '🇹🇼 繁中',
+      'ja': '🇯🇵 日文',
+      'en': '🇺🇸 英文'
+    };
+
+    const DEFAULT_WEIGHTS = { wTime: 30, wTag: 35, wCommunity: 20, wSource: 15 };
+
+    function createDefaultSettings() {
+      return {
+        weights: { ...DEFAULT_WEIGHTS },
+        customTags: [],         // [{ id, label, boards: [...], sourceIds: [...], keywords: [...] }]
+        hiddenDefaultTags: [],  // ['標籤名']
+        disabledSourceIds: [],  // ['source-id']
+        customSources: [],      // [{ id, name, url, lang, boards }]
+        langPref: 'balanced',   // 'balanced' | 'zh-TW' | 'ja' | 'en'
+        stylePref: 'all'        // 'all' | 'deep' | 'digest' | 'release'
+      };
+    }
+
+    function createDefaultUserState() {
+      return {
+        ratings: {},       // { itemId: 1..5 }
+        tagWeights: {},    // { tagLabel: number (-2.5..2.5) }
+        sourceWeights: {}  // { sourceId: number (-2.0..2.0) }
+      };
+    }
+
+    // ==================== 內建離線 Demo 資料（開檔即用、符合精確 Schema） ====================
+    const DEMO_DATA = {
+      updatedAt: '2026-12-01 20:00:00',
+      aiEngine: {
+        classifier: 'gemini-decision-1 (Demo Snapshot)',
+        writer: 'gemini-2.5-flash (Demo Snapshot)',
+        communityBoostTags: ['RPG', '文字冒險', '繁中化', '新番情報', '動畫化']
+      },
+      sources: [
+        { id: 'bahamut-gnn', name: '巴哈姆特 GNN', lang: 'zh-TW', boards: ['anime', 'manga', 'game'], url: 'https://gnn.gamer.com.tw/rss.xml' },
+        { id: '4gamers-tw', name: '4Gamers 繁中', lang: 'zh-TW', boards: ['anime', 'manga', 'game'], url: 'https://www.4gamers.com.tw/rss/latest-news' },
+        { id: 'ann-en', name: 'Anime News Network', lang: 'en', boards: ['anime', 'manga'], url: 'https://www.animenewsnetwork.com/all/rss.xml' },
+        { id: 'comic-natalie', name: 'Comic Natalie', lang: 'ja', boards: ['anime', 'manga'], url: 'https://natalie.mu/comic/feed/news' },
+        { id: '4gamer-jp', name: '4Gamer.net', lang: 'ja', boards: ['game'], url: 'https://www.4gamer.net/rss/index.xml' },
+        { id: 'automaton-jp', name: 'AUTOMATON JP', lang: 'ja', boards: ['game'], url: 'https://automaton-media.com/feed/' }
+      ],
+      defaultTags: [
+        { id: 'tag-rpg', label: 'RPG', boards: ['game'] },
+        { id: 'tag-adv', label: '文字冒險', boards: ['game'] },
+        { id: 'tag-release', label: '發售日', boards: ['game', 'manga'] },
+        { id: 'tag-zhtw', label: '繁中化', boards: ['game', 'anime', 'manga'] },
+        { id: 'tag-steam', label: 'Steam', boards: ['game'] },
+        { id: 'tag-newanime', label: '新番情報', boards: ['anime'] },
+        { id: 'tag-adapt', label: '動畫化', boards: ['anime', 'manga'] },
+        { id: 'tag-pv', label: 'PV預告', boards: ['anime', 'game'] },
+        { id: 'tag-serial', label: '連載動態', boards: ['manga'] },
+        { id: 'tag-volume', label: '單行本', boards: ['manga'] },
+        { id: 'tag-official', label: '官方公告', boards: ['anime', 'manga', 'game'] },
+        { id: 'tag-demo', label: '特價試玩', boards: ['game'] }
+      ],
+      news: [
+        {
+          id: 'demo-anime-1', board: 'anime',
+          title: '原創奇幻旅途動畫《星界編年史》公開最新正式 PV 與 2027 冬季開播日程',
+          summary: '官方釋出第二波正式預告片，揭露主角群跨越大圖書館遺跡的世界觀設定與主題曲片段，繁體中文代理確定同步跟播。',
+          link: 'https://gnn.gamer.com.tw/', sourceId: 'bahamut-gnn', sourceName: '巴哈姆特 GNN', lang: 'zh-TW',
+          publishedAt: '2026-12-01 18:30:00', tags: ['新番情報', 'PV預告', '繁中化'], aiConfidence: 0.94, aiQualityScore: 4.5, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-anime-2', board: 'anime',
+          title: '人氣輕小說《無盡時鐘塔的書記官》宣布電視動畫化決定，前導視覺圖公開',
+          summary: '融合懸疑解謎與異世界考據要素的人氣小說正式動畫化，製作團隊表示將忠實還原原作精密的伏筆推演。',
+          link: 'https://natalie.mu/comic', sourceId: 'comic-natalie', sourceName: 'Comic Natalie', lang: 'ja',
+          publishedAt: '2026-12-01 15:10:00', tags: ['動畫化', '官方公告'], aiConfidence: 0.91, aiQualityScore: 4.3, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-anime-3', board: 'anime',
+          title: 'Winter Anime Showcase Reveals Staff Lineup for Sci-Fi Mystery Series "Archive Zero"',
+          summary: 'Key animation directors and music composer announced alongside a new teaser trailer focusing on atmospheric storytelling.',
+          link: 'https://www.animenewsnetwork.com/', sourceId: 'ann-en', sourceName: 'Anime News Network', lang: 'en',
+          publishedAt: '2026-12-01 11:45:00', tags: ['新番情報', 'PV預告'], aiConfidence: 0.89, aiQualityScore: 4.1, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-anime-4', board: 'anime',
+          title: '劇場版動畫《蒼穹迴響》宣布台灣跨年檔期上映並推出首週特典設定集',
+          summary: '代理商公開中文配音與日語原音場次資訊，入場特典收錄導演訪談與全彩美術草稿。',
+          link: 'https://www.4gamers.com.tw/', sourceId: '4gamers-tw', sourceName: '4Gamers 繁中', lang: 'zh-TW',
+          publishedAt: '2026-11-30 20:15:00', tags: ['繁中化', '官方公告'], aiConfidence: 0.90, aiQualityScore: 4.0, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-manga-1', board: 'manga',
+          title: '推理冒險漫畫《霧都書頁的見證者》單行本第 10 集繁中版發售日確定',
+          summary: '本卷收錄「鐘樓密室篇」完整收尾與作者特別加筆後記，並附首刷限定典藏書卡。',
+          link: 'https://gnn.gamer.com.tw/', sourceId: 'bahamut-gnn', sourceName: '巴哈姆特 GNN', lang: 'zh-TW',
+          publishedAt: '2026-12-01 17:40:00', tags: ['單行本', '發售日', '繁中化'], aiConfidence: 0.93, aiQualityScore: 4.4, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-manga-2', board: 'manga',
+          title: '幻想冒険コミック『迷宮地図師の記録』新章連載開始、記念カラー扉絵を公開',
+          summary: '古代地下遺跡の謎に迫る新章が今週号より開幕。既刊1〜3巻の期間限定無料公開キャンペーンも実施中。',
+          link: 'https://natalie.mu/comic', sourceId: 'comic-natalie', sourceName: 'Comic Natalie', lang: 'ja',
+          publishedAt: '2026-12-01 13:20:00', tags: ['連載動態', '官方公告'], aiConfidence: 0.92, aiQualityScore: 4.2, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-manga-3', board: 'manga',
+          title: 'Award-Winning Fantasy Manga "Lantern Keepers" Celebrates 3 Million Copies & Anime Teaser',
+          summary: 'The quiet world-building fantasy series marks a major print milestone as its upcoming TV adaptation enters production.',
+          link: 'https://www.animenewsnetwork.com/', sourceId: 'ann-en', sourceName: 'Anime News Network', lang: 'en',
+          publishedAt: '2026-11-30 22:00:00', tags: ['動畫化', '單行本'], aiConfidence: 0.88, aiQualityScore: 4.1, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-manga-4', board: 'manga',
+          title: '經典敘事漫畫《白銀航線》宣布推出完全版套書，收錄未公開短篇番外',
+          summary: '全新修訂分鏡與燙銀書盒設計同步公開，預購期間將贈送世界觀航線折頁海報。',
+          link: 'https://www.4gamers.com.tw/', sourceId: '4gamers-tw', sourceName: '4Gamers 繁中', lang: 'zh-TW',
+          publishedAt: '2026-11-30 16:05:00', tags: ['單行本', '發售日'], aiConfidence: 0.87, aiQualityScore: 3.9, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-game-1', board: 'game',
+          title: '經典回合制奇幻 RPG《星紋傳說 Re:Birth》Steam 繁體中文免費試玩版今日開放下載',
+          summary: '試玩版完整收錄序章至第一章約 4 小時流程，支援存檔繼承至正式版，展現全新行動順序連攜與戰術指令系統。',
+          link: 'https://gnn.gamer.com.tw/', sourceId: 'bahamut-gnn', sourceName: '巴哈姆特 GNN', lang: 'zh-TW',
+          publishedAt: '2026-12-01 19:20:00', tags: ['RPG', 'Steam', '繁中化', '特價試玩'], aiConfidence: 0.96, aiQualityScore: 4.8, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-game-2', board: 'game',
+          title: '多重分支懸疑文字冒險遊戲《終點站 04:17》公布發售日與全語音宣傳影片',
+          summary: '玩家將透過時間迴圈與對話關鍵字推理揭開深夜列車之謎，收錄超過 12 條分支路線與流程圖跳轉功能，確定支援繁體中文。',
+          link: 'https://www.4gamers.com.tw/', sourceId: '4gamers-tw', sourceName: '4Gamers 繁中', lang: 'zh-TW',
+          publishedAt: '2026-12-01 16:50:00', tags: ['文字冒險', '發售日', '繁中化', 'PV預告'], aiConfidence: 0.95, aiQualityScore: 4.7, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-game-3', board: 'game',
+          title: '本格派コマンドRPG『アストラル・クロニクル』最新システム紹介：職業ビルドと探索要素を詳報',
+          summary: 'サブクラス組み合わせによる自由度の高いパーティ編成と、ダンジョン内のギミック探索システムが公開。Steam版も同時発売予定。',
+          link: 'https://www.4gamer.net/', sourceId: '4gamer-jp', sourceName: '4Gamer.net', lang: 'ja',
+          publishedAt: '2026-12-01 14:15:00', tags: ['RPG', 'Steam', '官方公告'], aiConfidence: 0.93, aiQualityScore: 4.5, classifierUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-game-4', board: 'game',
+          title: '推理アドベンチャー『硝子窓の証言』Steamにて週末セール開始、体験版レビューは「圧倒的に好評」',
+          summary: 'テキスト読解と証拠突きつけを融合させた本格文字冒險作品が30%オフ。日本語・繁体字中国語に対応。',
+          link: 'https://automaton-media.com/', sourceId: 'automaton-jp', sourceName: 'AUTOMATON JP', lang: 'ja',
+          publishedAt: '2026-11-30 21:30:00', tags: ['文字冒險', 'Steam', '特價試玩', '繁中化'], aiConfidence: 0.94, aiQualityScore: 4.6, classifierUsed: 'demo-fallback'
+        }
+      ],
+      articles: [
+        {
+          id: 'demo-art-anime-deep', board: 'anime',
+          title: '【深度剖析】冬季奇幻與懸疑新番趨勢：為何「考據型世界觀」成為本季黑馬關鍵？',
+          style: 'deep', styleLabel: '深度系統分析',
+          summary: '從《星界編年史》到《無盡時鐘塔的書記官》，解析近期多部話題動畫如何透過精密設定與慢熱敘事拉升觀眾黏著度。',
+          sections: [
+            { heading: '一、從直球王道轉向「資訊密度與伏筆回收」', body: '對照近期公開的《星界編年史》正式 PV 與《無盡時鐘塔的書記官》動畫化消息，可以發現製作委員會更加重視文本細節與世界觀自洽性，讓觀眾在每週播出後都有足夠線索能在社群展開推理討論。' },
+            { heading: '二、製作體制與跨語系同步跟播帶來的長尾效應', body: '繁體中文代理同步跟播加上高品質美術概念釋出，使原本偏小眾的考據系奇幻作品更容易在首週建立口碑，後續配合劇場版與設定集進一步延長作品熱度。' },
+            { heading: '三、本季追番建議與觀察重點', body: '喜愛文字冒險與慢熱世界觀鋪陳的觀眾，建議優先追蹤前兩話節奏穩定且音樂氛圍突出的原創作品，特別留意配樂與分鏡是否能支撐懸疑張力。' }
+          ],
+          tags: ['新番情報', '動畫化', 'PV預告'], sourceIds: ['bahamut-gnn', 'comic-natalie', 'ann-en'], relatedNewsIds: ['demo-anime-1', 'demo-anime-2', 'demo-anime-3'],
+          relatedLinks: [
+            { title: '原創奇幻旅途動畫《星界編年史》公開最新正式 PV', url: 'https://gnn.gamer.com.tw/', sourceName: '巴哈姆特 GNN' },
+            { title: '輕小說《無盡時鐘塔的書記官》動畫化決定', url: 'https://natalie.mu/comic', sourceName: 'Comic Natalie' }
+          ],
+          lang: 'zh-TW', publishedAt: '2026-12-01 19:00:00', aiQualityScore: 4.6, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-anime-digest', board: 'anime',
+          title: '【動畫速讀懶人包】本週 4 大必追新番 PV、輕小說動畫化與台灣劇場版上映重點',
+          style: 'digest', styleLabel: '重點懶人包',
+          summary: '三分鐘快速掌握今日台日英三語動畫快訊：包含冬季原創新番檔期、話題小說改編消息與台灣劇場版入場特典整理。',
+          sections: [
+            { heading: '⚡ 今日頭條快訊摘要', body: '《星界編年史》釋出第二波 PV 並確定繁中同步跟播；日方宣布《無盡時鐘塔的書記官》TV 動畫化；英文外媒同步揭露科幻懸疑新番 Archive Zero 主創團隊名單。' },
+            { heading: '🎬 台灣院線與繁中同步情報', body: '劇場版《蒼穹迴響》定檔台灣跨年上映並附首週美術草稿特典，建議提早留意影城劃位與原音場次排程。' }
+          ],
+          tags: ['新番情報', '繁中化', '官方公告'], sourceIds: ['bahamut-gnn', '4gamers-tw', 'ann-en'], relatedNewsIds: ['demo-anime-1', 'demo-anime-3', 'demo-anime-4'],
+          relatedLinks: [
+            { title: '劇場版《蒼穹迴響》台灣跨年上映資訊', url: 'https://www.4gamers.com.tw/', sourceName: '4Gamers 繁中' }
+          ],
+          lang: 'zh-TW', publishedAt: '2026-12-01 18:10:00', aiQualityScore: 4.3, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-anime-release', board: 'anime',
+          title: '【檔期與上映整理】冬季同步跟播清單與劇場版特典時程一覽',
+          style: 'release', styleLabel: '發售與特價情報',
+          summary: '彙整最新確認開播時段與台灣上映資訊的動畫焦點作品，方便排入追番行事曆。',
+          sections: [
+            { heading: '🗓️ 已確認時程重點', body: '《星界編年史》排定 2027 冬季同步開播，《蒼穹迴響》搶先於跨年檔期登陸台灣院線，其餘兩部新公開企劃預計於下月釋出確切播出月份。' }
+          ],
+          tags: ['新番情報', '繁中化', 'PV預告'], sourceIds: ['bahamut-gnn', '4gamers-tw'], relatedNewsIds: ['demo-anime-1', 'demo-anime-4'],
+          relatedLinks: [{ title: '巴哈姆特 GNN 動畫快訊', url: 'https://gnn.gamer.com.tw/', sourceName: '巴哈姆特 GNN' }],
+          lang: 'zh-TW', publishedAt: '2026-12-01 16:40:00', aiQualityScore: 4.1, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-manga-deep', board: 'manga',
+          title: '【漫畫敘事觀察】當解謎與迷宮考據遇上長篇連載：近期口碑漫畫如何經營讀者期待？',
+          style: 'deep', styleLabel: '深度系統分析',
+          summary: '由《霧都書頁的見證者》與《迷宮地図師の記録》新章出發，分析資訊架構清晰且重視視覺線索的漫畫分鏡策略。',
+          sections: [
+            { heading: '一、視覺線索與文字量平衡的敘事節奏', body: '現代推理與奇幻冒險漫畫不再只靠大段台詞解釋規則，而是將地圖、書頁物件與角色表情細膩融入分鏡中，讓單行本重讀價值大幅提高。' },
+            { heading: '二、免費公開前幾卷與跨媒體動畫化的正向循環', body: '結合日方新章開幕限時免費試閱與 300 萬冊突破後的動畫化宣布，口碑慢熱型作品正透過數位試閱有效觸及海外繁中讀者群。' }
+          ],
+          tags: ['連載動態', '單行本', '動畫化'], sourceIds: ['bahamut-gnn', 'comic-natalie', 'ann-en'], relatedNewsIds: ['demo-manga-1', 'demo-manga-2', 'demo-manga-3'],
+          relatedLinks: [
+            { title: '《霧都書頁的見證者》第 10 集發售情報', url: 'https://gnn.gamer.com.tw/', sourceName: '巴哈姆特 GNN' },
+            { title: '『迷宮地図師の記録』新章連載開始', url: 'https://natalie.mu/comic', sourceName: 'Comic Natalie' }
+          ],
+          lang: 'zh-TW', publishedAt: '2026-12-01 17:50:00', aiQualityScore: 4.4, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-manga-digest', board: 'manga',
+          title: '【漫畫重點懶人包】本週單行本發售、日方新章連載與破三百萬冊話題作速覽',
+          style: 'digest', styleLabel: '重點懶人包',
+          summary: '一次整理繁中單行本新品、日文連載最新進度與完全版套書預購資訊。',
+          sections: [
+            { heading: '📚 本週必看動態', body: '《霧都書頁的見證者》第 10 集確認附首刷典藏書卡；《迷宮地図師の記録》開啟新章並開放 1–3 卷限時免費；《Lantern Keepers》突破 300 萬冊並推進動畫製作。' }
+          ],
+          tags: ['單行本', '連載動態', '繁中化'], sourceIds: ['bahamut-gnn', 'comic-natalie', 'ann-en'], relatedNewsIds: ['demo-manga-1', 'demo-manga-2', 'demo-manga-3'],
+          relatedLinks: [{ title: 'Comic Natalie 漫畫新聞', url: 'https://natalie.mu/comic', sourceName: 'Comic Natalie' }],
+          lang: 'zh-TW', publishedAt: '2026-12-01 16:00:00', aiQualityScore: 4.2, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-manga-release', board: 'manga',
+          title: '【漫畫發售與收書清單】繁中單行本新刊與完全版珍藏套書入手指南',
+          style: 'release', styleLabel: '發售與特價情報',
+          summary: '聚焦首刷特典與未公開番外收錄內容，協助收藏派讀者掌握本週新書發售重點。',
+          sections: [
+            { heading: '🛒 本週收藏推薦', body: '《霧都書頁的見證者》第 10 集為密室篇高潮完結卷，而《白銀航線》完全版套書除修訂分鏡外更加贈航線折頁海報，適合喜愛長篇敘事的讀者收藏。' }
+          ],
+          tags: ['單行本', '發售日', '繁中化'], sourceIds: ['bahamut-gnn', '4gamers-tw'], relatedNewsIds: ['demo-manga-1', 'demo-manga-4'],
+          relatedLinks: [{ title: '《白銀航線》完全版套書情報', url: 'https://www.4gamers.com.tw/', sourceName: '4Gamers 繁中' }],
+          lang: 'zh-TW', publishedAt: '2026-12-01 14:30:00', aiQualityScore: 4.1, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-game-deep', board: 'game',
+          title: '【RPG × 文字冒險深度系統評析】從指令連攜到分支流程圖：本週焦點新作設計亮點全解析',
+          style: 'deep', styleLabel: '深度系統分析',
+          summary: '深入拆解《星紋傳說 Re:Birth》的行動順序戰術系統、《アストラル・クロニクル》副職業構築與《終點站 04:17》時間迴圈分支設計。',
+          sections: [
+            { heading: '一、現代指令式 RPG 的節奏革新', body: '《星紋傳說 Re:Birth》試玩版把傳統回合制與行動軸連攜結合，讓破防與輔助技能具備高度戰術連動；搭配日廠《アストラル・クロニクル》的副職業配點自由度，玩家能打造截然不同的隊伍流派。' },
+            { heading: '二、文字冒險（ADV）體驗升級：流程圖與關鍵字推理', body: '《終點站 04:17》與《硝子窓の証言》同樣將便利的分支流程圖與證據比對系統列為標配，大幅降低重跑多結局的重複疲勞，讓玩家專注於沉浸式文本推敲。' },
+            { heading: '三、繁體中文與 Steam 試玩策略成為入坑最佳推手', body: '4 小時可繼承存檔試玩版加上發售即支援繁體中文，使玩家能在零風險下確認戰鬥手感與翻譯品質，對 RPG 與文字冒險這類重文本作品尤為關鍵。' }
+          ],
+          tags: ['RPG', '文字冒險', 'Steam', '繁中化'], sourceIds: ['bahamut-gnn', '4gamers-tw', '4gamer-jp', 'automaton-jp'], relatedNewsIds: ['demo-game-1', 'demo-game-2', 'demo-game-3', 'demo-game-4'],
+          relatedLinks: [
+            { title: '《星紋傳說 Re:Birth》Steam 繁中試玩版開放', url: 'https://gnn.gamer.com.tw/', sourceName: '巴哈姆特 GNN' },
+            { title: '懸疑文字冒險《終點站 04:17》發售日與全語音 PV', url: 'https://www.4gamers.com.tw/', sourceName: '4Gamers 繁中' },
+            { title: '『アストラル・クロニクル』職業構築系統詳報', url: 'https://www.4gamer.net/', sourceName: '4Gamer.net' }
+          ],
+          lang: 'zh-TW', publishedAt: '2026-12-01 19:35:00', aiQualityScore: 4.9, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-game-digest', board: 'game',
+          title: '【RPG／ADV 遊戲懶人包】本週 4 款必關注角色扮演與推理文字冒險重點總整理',
+          style: 'digest', styleLabel: '重點懶人包',
+          summary: '精選本週台日媒體最受矚目的 RPG 與文字冒險（ADV）新作動態，涵蓋免費試玩、發售日公開與壓倒性好評折扣。',
+          sections: [
+            { heading: '🎮 回合制 RPG 焦點', body: '《星紋傳說 Re:Birth》已於 Steam 推出可繼承存檔的 4 小時繁中試玩版；《アストラル・クロニクル》詳解副職業配點與迷宮解謎機制。' },
+            { heading: '📖 文字冒險 ADV 焦點', body: '《終點站 04:17》確定 12 條分支與繁中全語音；推理佳作《硝子窓の証言》展開週末 7 折優惠且同步支援繁中。' }
+          ],
+          tags: ['RPG', '文字冒險', '繁中化', 'Steam'], sourceIds: ['bahamut-gnn', '4gamers-tw', '4gamer-jp', 'automaton-jp'], relatedNewsIds: ['demo-game-1', 'demo-game-2', 'demo-game-3', 'demo-game-4'],
+          relatedLinks: [
+            { title: '推理文字冒險『硝子窓の証言』週末特價情報', url: 'https://automaton-media.com/', sourceName: 'AUTOMATON JP' }
+          ],
+          lang: 'zh-TW', publishedAt: '2026-12-01 18:45:00', aiQualityScore: 4.7, writerUsed: 'demo-fallback'
+        },
+        {
+          id: 'demo-art-game-release', board: 'game',
+          title: '【Steam 特價與試玩情報】免費 RPG 試玩下載＋壓倒性好評文字冒險限時 30% OFF',
+          style: 'release', styleLabel: '發售與特價情報',
+          summary: '彙整本週能立刻免費試玩或趁折扣入手的高評價 Steam RPG／文字冒險遊戲清單。',
+          sections: [
+            { heading: '🆓 立即免費試玩', body: '《星紋傳說 Re:Birth》繁體中文試玩版提供約 4 小時序章體驗，進度可直接沿用至正式版，適合週末搶先體驗戰術連攜系統。' },
+            { heading: '🏷️ 限時特惠與發售鎖定', body: '《硝子窓の証言》週末 30% OFF 特賣進行中；《終點站 04:17》已公布發售檔期，建議先行加入願望清單。' }
+          ],
+          tags: ['RPG', '文字冒險', 'Steam', '特價試玩', '發售日'], sourceIds: ['bahamut-gnn', '4gamers-tw', 'automaton-jp'], relatedNewsIds: ['demo-game-1', 'demo-game-2', 'demo-game-4'],
+          relatedLinks: [
+            { title: '巴哈姆特 GNN Steam 試玩報導', url: 'https://gnn.gamer.com.tw/', sourceName: '巴哈姆特 GNN' }
+          ],
+          lang: 'zh-TW', publishedAt: '2026-12-01 17:15:00', aiQualityScore: 4.6, writerUsed: 'demo-fallback'
+        }
+      ]
+    };
+
+    // ==================== 全域狀態 ====================
+    let radarData = null;
+    let isLiveData = false;
+    let settings = loadSettings();
+    let userState = loadUserState();
+    let customArticles = loadCustomArticles();
+
+    // Firebase 社群即時狀態
+    let firebaseReady = false;
+    let firebaseBlocked = false;
+    let firebaseDb = null;
+    let communityRatings = {};   // { safeKey: { sum, count } }
+    let communityTagScores = {}; // { safeKey: { sum, count, label } }
+
+    // UI 互動狀態
+    let activeBoard = 'anime';       // 'anime' | 'manga' | 'game' | 'all'
+    let activeSubBoard = 'news';     // 'news' | 'article'
+    let searchQuery = '';
+    let langQuickFilter = 'all';     // 'all' | 'zh-TW' | 'ja' | 'en'
+    let sortMode = 'smart';          // 'smart' | 'latest' | 'rating'
+    let quickStyleFilter = settings.stylePref || 'all';
+    let selectedTags = new Set();
+    let tagMatchMode = 'AND';        // 'AND' | 'OR'
+    let inlineTagEditMode = false;
+    let visibleLimit = 24;
+    let expandedScoreIds = new Set();
+    let activeArticleId = null;
+    let activeSettingsTab = 'ranking';
+    let toastTimer = null;
+
+    // ==================== 工具函式（安全跳脫、日期、GA4、8-bit 音效） ====================
+    function escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function safeUrl(url) {
+      if (!url || typeof url !== 'string') return '#';
+      const trimmed = url.trim();
+      if (/^https?:\/\//i.test(trimmed)) return trimmed;
+      return '#';
+    }
+
+    function highlightText(rawText, query) {
+      const escaped = escapeHtml(rawText);
+      const q = (query || '').trim();
+      if (!q) return escaped;
+      const escapedQuery = escapeHtml(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      try {
+        const re = new RegExp(`(${escapedQuery})`, 'gi');
+        return escaped.replace(re, '<mark class="search-hl">$1</mark>');
+      } catch (_) {
+        return escaped;
+      }
+    }
+
+    function encodeJsArg(str) {
+      return encodeURIComponent(String(str == null ? '' : str)).replace(/'/g, '%27');
+    }
+
+    function sanitizeFirebaseKey(key) {
+      return String(key || 'unknown')
+        .trim()
+        .replace(/[.#$\[\]\/]/g, '_')
+        .slice(0, 120) || 'unknown';
+    }
+
+    function parseTimestampMs(str) {
+      if (!str) return 0;
+      const s = String(str).trim();
+      const isoCandidate = /^\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}/.test(s) ? s.replace(/\s+/, 'T') : s;
+      const d = new Date(isoCandidate);
+      if (!isNaN(d.getTime())) return d.getTime();
+      const d2 = new Date(s);
+      return isNaN(d2.getTime()) ? 0 : d2.getTime();
+    }
+
+    function formatShortTime(str) {
+      if (!str) return '--';
+      const ms = parseTimestampMs(str);
+      if (!ms) return String(str).slice(0, 16);
+      const d = new Date(ms);
+      const mm = String(d.getMonth() + 1).padStart(2, '0');
+      const dd = String(d.getDate()).padStart(2, '0');
+      const hh = String(d.getHours()).padStart(2, '0');
+      const mi = String(d.getMinutes()).padStart(2, '0');
+      return `${d.getFullYear()}-${mm}-${dd} ${hh}:${mi}`;
+    }
+
+    function clamp(v, min, max) {
+      return Math.min(max, Math.max(min, v));
+    }
+
+    function trackEvent(name, params = {}) {
+      try {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', name, params);
+        }
+      } catch (_) {}
+    }
+
+    // ==================== 8-Bit Web Audio 音效引擎 ====================
+    let audioCtx = null;
+    let soundEnabled = true;
+
+    function initAudio() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+    }
+
+    function playTone(freq = 540, type = 'square', duration = 0.055, vol = 0.055) {
+      if (!soundEnabled) return;
+      try {
+        initAudio();
+        if (!audioCtx) return;
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (_) {}
+    }
+
+    function toggleAudio() {
+      soundEnabled = !soundEnabled;
+      const icon = document.getElementById('soundIcon');
+      const label = document.getElementById('soundLabel');
+      if (soundEnabled) {
+        icon.textContent = '🔊';
+        if (label) label.textContent = 'SFX: ON';
+        playTone(680, 'square', 0.07);
+      } else {
+        icon.textContent = '🔇';
+        if (label) label.textContent = 'SFX: OFF';
+      }
+    }
+
+    // ==================== LocalStorage 持久化 ====================
+    function loadSettings() {
+      const def = createDefaultSettings();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.settings);
+        if (!raw) return def;
+        const parsed = JSON.parse(raw);
+        return {
+          ...def,
+          ...parsed,
+          weights: { ...DEFAULT_WEIGHTS, ...(parsed.weights || {}) },
+          customTags: Array.isArray(parsed.customTags) ? parsed.customTags : [],
+          hiddenDefaultTags: Array.isArray(parsed.hiddenDefaultTags) ? parsed.hiddenDefaultTags : [],
+          disabledSourceIds: Array.isArray(parsed.disabledSourceIds) ? parsed.disabledSourceIds : [],
+          customSources: Array.isArray(parsed.customSources) ? parsed.customSources : []
+        };
+      } catch (_) {
+        return def;
+      }
+    }
+
+    function saveSettings() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.settings, JSON.stringify(settings));
+      } catch (_) {}
+    }
+
+    function loadUserState() {
+      const def = createDefaultUserState();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.userState);
+        if (!raw) return def;
+        const parsed = JSON.parse(raw);
+        return {
+          ratings: parsed.ratings && typeof parsed.ratings === 'object' ? parsed.ratings : {},
+          tagWeights: parsed.tagWeights && typeof parsed.tagWeights === 'object' ? parsed.tagWeights : {},
+          sourceWeights: parsed.sourceWeights && typeof parsed.sourceWeights === 'object' ? parsed.sourceWeights : {}
+        };
+      } catch (_) {
+        return def;
+      }
+    }
+
+    function saveUserState() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.userState, JSON.stringify(userState));
+      } catch (_) {}
+    }
+
+    function loadCustomArticles() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.customArticles);
+        if (!raw) return [];
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (_) {
+        return [];
+      }
+    }
+
+    function saveCustomArticles() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.customArticles, JSON.stringify(customArticles.slice(0, 12)));
+      } catch (_) {}
+    }
+
+    // ==================== Toast & Banner ====================
+    function showToast(msg, variant = 'green') {
+      const el = document.getElementById('neonToast');
+      const textEl = document.getElementById('neonToastText');
+      textEl.textContent = msg;
+      const styles = {
+        green: 'border-y2k-green text-y2k-green pixel-box-green',
+        cyan: 'border-y2k-cyan text-y2k-cyan pixel-box-cyan',
+        yellow: 'border-y2k-yellow text-y2k-yellow pixel-box-yellow',
+        pink: 'border-y2k-pink text-y2k-pink pixel-box-pink'
+      };
+      el.className = `fixed bottom-4 right-4 left-4 sm:left-auto sm:max-w-md z-50 bg-black border-2 px-4 py-3 text-xs sm:text-sm font-bold leading-snug pointer-events-none ${styles[variant] || styles.green}`;
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('hidden');
+      }, 4200);
+    }
+
+    function showBanner(msg) {
+      document.getElementById('statusBannerText').textContent = msg;
+      document.getElementById('statusBanner').classList.remove('hidden');
+    }
+
+    function hideBanner() {
+      document.getElementById('statusBanner').classList.add('hidden');
+    }
+
+    // ==================== Firebase Realtime Database（嚴格僅限 /acg_radar/*） ====================
+    function updateFirebaseBadge(statusText, cls) {
+      const badge = document.getElementById('firebaseBadge');
+      if (!badge) return;
+      badge.textContent = statusText;
+      badge.className = `font-pixel text-[9px] px-1.5 py-0.5 border ${cls}`;
+    }
+
+    function initFirebaseSync() {
+      if (typeof window.firebase === 'undefined' || !window.firebase.database) {
+        updateFirebaseBadge('LOCAL MODE', 'bg-black text-y2k-yellow border-y2k-yellow');
+        return;
+      }
+      try {
+        if (!firebase.apps || !firebase.apps.length) {
+          firebase.initializeApp(FIREBASE_CONFIG);
+        }
+        firebaseDb = firebase.database();
+
+        const ratingsRef = firebaseDb.ref('acg_radar/ratings');
+        const tagScoresRef = firebaseDb.ref('acg_radar/tag_scores');
+
+        ratingsRef.on(
+          'value',
+          (snapshot) => {
+            firebaseReady = true;
+            firebaseBlocked = false;
+            communityRatings = snapshot.val() || {};
+            updateFirebaseBadge('CLOUD SYNC', 'bg-black text-y2k-green border-y2k-green');
+            renderAll();
+          },
+          () => {
+            firebaseReady = false;
+            firebaseBlocked = true;
+            updateFirebaseBadge('LOCAL MODE', 'bg-black text-y2k-yellow border-y2k-yellow');
+          }
+        );
+
+        tagScoresRef.on(
+          'value',
+          (snapshot) => {
+            communityTagScores = snapshot.val() || {};
+            renderCommunityTrends();
+          },
+          () => {
+            // Silently keep local fallback
+          }
+        );
+      } catch (_) {
+        firebaseReady = false;
+        firebaseBlocked = true;
+        updateFirebaseBadge('LOCAL MODE', 'bg-black text-y2k-yellow border-y2k-yellow');
+      }
+    }
+
+    function syncRatingToFirebase(item, newRating, prevRating) {
+      if (!firebaseDb || firebaseBlocked) return;
+      const safeItemId = sanitizeFirebaseKey(item.id);
+      const deltaSum = prevRating ? (newRating - prevRating) : newRating;
+      const deltaCount = prevRating ? 0 : 1;
+
+      try {
+        const itemRef = firebaseDb.ref(`acg_radar/ratings/${safeItemId}`);
+        const itemTx = itemRef.transaction(
+          (current) => {
+            const cur = current && typeof current === 'object' ? current : { sum: 0, count: 0 };
+            return {
+              sum: Math.max(0, (Number(cur.sum) || 0) + deltaSum),
+              count: Math.max(0, (Number(cur.count) || 0) + deltaCount),
+              board: item.board || 'game',
+              updatedAt: Date.now()
+            };
+          },
+          (err) => {
+            if (err) {
+              firebaseReady = false;
+              firebaseBlocked = true;
+              updateFirebaseBadge('LOCAL MODE', 'bg-black text-y2k-yellow border-y2k-yellow');
+            }
+          }
+        );
+        if (itemTx && typeof itemTx.catch === 'function') {
+          itemTx.catch(() => {
+            firebaseReady = false;
+            firebaseBlocked = true;
+            updateFirebaseBadge('LOCAL MODE', 'bg-black text-y2k-yellow border-y2k-yellow');
+          });
+        }
+
+        const tags = getEffectiveTags(item);
+        tags.forEach((tagLabel) => {
+          const safeTag = sanitizeFirebaseKey(tagLabel);
+          const tRef = firebaseDb.ref(`acg_radar/tag_scores/${safeTag}`);
+          const tagTx = tRef.transaction(
+            (current) => {
+              const cur = current && typeof current === 'object' ? current : { sum: 0, count: 0, label: tagLabel };
+              return {
+                sum: Math.max(0, (Number(cur.sum) || 0) + deltaSum),
+                count: Math.max(0, (Number(cur.count) || 0) + deltaCount),
+                label: tagLabel,
+                updatedAt: Date.now()
+              };
+            },
+            () => {}
+          );
+          if (tagTx && typeof tagTx.catch === 'function') {
+            tagTx.catch(() => {});
+          }
+        });
+      } catch (_) {}
+    }
+
+    // ==================== 資料載入與標準化 ====================
+    function normalizeRadarData(raw) {
+      const sources = Array.isArray(raw.sources) ? raw.sources : [];
+      const defaultTags = Array.isArray(raw.defaultTags) ? raw.defaultTags : [];
+      const news = Array.isArray(raw.news) ? raw.news.map((n, idx) => ({
+        id: String(n.id || `news-${idx}`),
+        board: ['anime', 'manga', 'game'].includes(n.board) ? n.board : 'game',
+        title: String(n.title || '未命名快訊'),
+        summary: String(n.summary || ''),
+        link: safeUrl(n.link),
+        sourceId: String(n.sourceId || 'unknown'),
+        sourceName: String(n.sourceName || n.sourceId || '外部來源'),
+        lang: n.lang || 'zh-TW',
+        publishedAt: String(n.publishedAt || raw.updatedAt || ''),
+        tags: Array.isArray(n.tags) ? n.tags.map(String) : [],
+        aiConfidence: Number.isFinite(Number(n.aiConfidence)) ? Number(n.aiConfidence) : 0.85,
+        aiQualityScore: clamp(Number(n.aiQualityScore) || 3.8, 1, 5),
+        classifierUsed: String(n.classifierUsed || 'rule-based'),
+        _type: 'news'
+      })) : [];
+
+      const articles = Array.isArray(raw.articles) ? raw.articles.map((a, idx) => ({
+        id: String(a.id || `article-${idx}`),
+        board: ['anime', 'manga', 'game'].includes(a.board) ? a.board : 'game',
+        title: String(a.title || '未命名專題'),
+        style: ['deep', 'digest', 'release'].includes(a.style) ? a.style : 'digest',
+        styleLabel: String(a.styleLabel || STYLE_LABELS[a.style] || '綜合專題'),
+        summary: String(a.summary || ''),
+        sections: Array.isArray(a.sections) ? a.sections.map(s => ({
+          heading: String(s.heading || '重點整理'),
+          body: String(s.body || '')
+        })) : [],
+        tags: Array.isArray(a.tags) ? a.tags.map(String) : [],
+        sourceIds: Array.isArray(a.sourceIds) ? a.sourceIds.map(String) : [],
+        relatedNewsIds: Array.isArray(a.relatedNewsIds) ? a.relatedNewsIds.map(String) : [],
+        relatedLinks: Array.isArray(a.relatedLinks) ? a.relatedLinks.map(l => ({
+          title: String(l.title || '相關來源'),
+          url: safeUrl(l.url),
+          sourceName: String(l.sourceName || '參考媒體')
+        })) : [],
+        lang: a.lang || 'zh-TW',
+        publishedAt: String(a.publishedAt || raw.updatedAt || ''),
+        aiQualityScore: clamp(Number(a.aiQualityScore) || 4.2, 1, 5),
+        writerUsed: String(a.writerUsed || 'ai-synthesizer'),
+        _type: 'article'
+      })) : [];
+
+      return {
+        updatedAt: String(raw.updatedAt || '--'),
+        aiEngine: {
+          classifier: (raw.aiEngine && raw.aiEngine.classifier) || 'gemini-decision-1',
+          writer: (raw.aiEngine && raw.aiEngine.writer) || 'gemini-2.5-flash',
+          communityBoostTags: (raw.aiEngine && Array.isArray(raw.aiEngine.communityBoostTags)) ? raw.aiEngine.communityBoostTags : []
+        },
+        sources,
+        defaultTags,
+        news,
+        articles
+      };
+    }
+
+    async function loadRadarData(manual = false) {
+      if (manual) playTone(660, 'triangle', 0.08);
+      const badge = document.getElementById('dataModeBadge');
+      badge.textContent = 'SYNCING';
+      badge.className = 'bg-black text-y2k-yellow border border-y2k-yellow font-pixel text-[9px] px-1.5 py-0.5';
+
+      try {
+        const res = await fetch('acg-data.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const json = await res.json();
+        if (!json || (!Array.isArray(json.news) && !Array.isArray(json.articles))) {
+          throw new Error('Invalid acg-data.json schema');
+        }
+        radarData = normalizeRadarData(json);
+        isLiveData = true;
+        badge.textContent = 'LIVE JSON';
+        badge.className = 'bg-black text-y2k-green border border-y2k-green font-pixel text-[9px] px-1.5 py-0.5';
+        hideBanner();
+        if (manual) showToast('✓ 已重新同步最新 acg-data.json 情報資料！', 'cyan');
+      } catch (_) {
+        radarData = normalizeRadarData(DEMO_DATA);
+        isLiveData = false;
+        badge.textContent = 'DEMO DATA';
+        badge.className = 'bg-black text-y2k-pink border border-y2k-pink font-pixel text-[9px] px-1.5 py-0.5';
+        showBanner('ℹ️ 目前處於本機離線／Demo 展示模式（無法讀取同層 acg-data.json，已自動載入內建完整範例資料供體驗全部功能）。');
+      }
+
+      updateHeaderMeta();
+      renderAll();
+      handleDeepLinkOnLoad();
+    }
+
+    function getAllArticles() {
+      const base = radarData ? radarData.articles : [];
+      const customNorm = customArticles.map(a => ({ ...a, _type: 'article', _isCustomSynth: true }));
+      return [...customNorm, ...base];
+    }
+
+    function getAllSources() {
+      const base = radarData ? radarData.sources : [];
+      return [...base, ...settings.customSources];
+    }
+
+    // ==================== 動態自訂 Tag 計算與隱藏 Tag 過濾 ====================
+    function matchesCustomTag(item, cTag) {
+      if (Array.isArray(cTag.boards) && cTag.boards.length > 0 && !cTag.boards.includes(item.board)) {
+        return false;
+      }
+      const hasSources = Array.isArray(cTag.sourceIds) && cTag.sourceIds.length > 0;
+      const hasKeywords = Array.isArray(cTag.keywords) && cTag.keywords.length > 0;
+      if (!hasSources && !hasKeywords) return false;
+
+      let sourceMatched = false;
+      if (hasSources) {
+        if (item._type === 'news') {
+          sourceMatched = cTag.sourceIds.includes(item.sourceId);
+        } else {
+          sourceMatched = Array.isArray(item.sourceIds) && item.sourceIds.some(sid => cTag.sourceIds.includes(sid));
+        }
+      }
+
+      let keywordMatched = false;
+      if (hasKeywords) {
+        const corpus = [
+          item.title,
+          item.summary,
+          item.sourceName || '',
+          ...(item.tags || []),
+          ...(item.sections ? item.sections.map(s => `${s.heading} ${s.body}`) : [])
+        ].join(' ').toLowerCase();
+        keywordMatched = cTag.keywords.some(kw => kw && corpus.includes(kw.toLowerCase()));
+      }
+
+      // If both specified, match either source or keyword (inclusive custom rule); if one specified, require that one
+      if (hasSources && hasKeywords) return sourceMatched || keywordMatched;
+      return hasSources ? sourceMatched : keywordMatched;
+    }
+
+    function getEffectiveTags(item) {
+      const hidden = new Set(settings.hiddenDefaultTags);
+      const result = [];
+      const seen = new Set();
+
+      (item.tags || []).forEach(t => {
+        if (!hidden.has(t) && !seen.has(t)) {
+          seen.add(t);
+          result.push(t);
+        }
+      });
+
+      settings.customTags.forEach(ct => {
+        if (matchesCustomTag(item, ct) && !seen.has(ct.label)) {
+          seen.add(ct.label);
+          result.push(ct.label);
+        }
+      });
+
+      return result;
+    }
+
+    function isCustomTagLabel(label) {
+      return settings.customTags.some(ct => ct.label === label);
+    }
+
+    // ==================== 社群評分與透明智慧推薦演算法 ====================
+    function getCommunityStats(item) {
+      const safeId = sanitizeFirebaseKey(item.id);
+      const fb = communityRatings[safeId];
+      const localRating = userState.ratings[item.id] || 0;
+
+      if (fb && Number(fb.count) > 0) {
+        const count = Number(fb.count);
+        const sum = Number(fb.sum) || 0;
+        const avg = clamp(sum / count, 1, 5);
+        return { avg, count, source: 'firebase' };
+      }
+
+      if (localRating > 0) {
+        return { avg: localRating, count: 1, source: 'local' };
+      }
+
+      return { avg: 0, count: 0, source: 'none' };
+    }
+
+    function getLatestTimestampInPool(items) {
+      let maxMs = Date.now();
+      items.forEach(it => {
+        const ms = parseTimestampMs(it.publishedAt);
+        if (ms > maxMs) maxMs = ms;
+      });
+      return maxMs;
+    }
+
+    function computeRecommendationScore(item, refNowMs) {
+      const w = settings.weights || DEFAULT_WEIGHTS;
+      const sumW = (Number(w.wTime) + Number(w.wTag) + Number(w.wCommunity) + Number(w.wSource)) || 100;
+      const nTime = Number(w.wTime) / sumW;
+      const nTag = Number(w.wTag) / sumW;
+      const nComm = Number(w.wCommunity) / sumW;
+      const nSource = Number(w.wSource) / sumW;
+
+      // 1. Freshness (0..100)
+      const pubMs = parseTimestampMs(item.publishedAt);
+      const hoursAgo = pubMs ? Math.max(0, (refNowMs - pubMs) / 3600000) : 48;
+      const freshness = clamp(100 * Math.exp(-hoursAgo / 72), 10, 100);
+
+      // 2. Personal Tag Affinity (0..100)
+      const tags = getEffectiveTags(item);
+      const boostSet = new Set((radarData && radarData.aiEngine && radarData.aiEngine.communityBoostTags) || []);
+      let tagDeltaSum = 0;
+      if (tags.length > 0) {
+        tags.forEach(t => {
+          const personal = Number(userState.tagWeights[t]) || 0;
+          const commBoost = boostSet.has(t) ? 0.25 : 0;
+          const customBoost = isCustomTagLabel(t) ? 0.35 : 0;
+          tagDeltaSum += (personal + commBoost + customBoost);
+        });
+      }
+      const avgTagDelta = tags.length > 0 ? (tagDeltaSum / tags.length) : 0;
+      const personalTagAffinity = clamp(50 + avgTagDelta * 24, 5, 100);
+
+      // 3. Community Rating + AI Quality Prior (0..100)
+      const stats = getCommunityStats(item);
+      const priorStars = clamp(Number(item.aiQualityScore) || 3.8, 1, 5);
+      const priorWeight = 2;
+      const bayesianStars = (priorStars * priorWeight + stats.avg * stats.count) / (priorWeight + stats.count);
+      const communityScore = clamp((bayesianStars / 5) * 100, 20, 100);
+
+      // 4. Source, Language & Style Weight (0..100)
+      let srcScore = 55;
+      if (item._type === 'news') {
+        srcScore += (Number(userState.sourceWeights[item.sourceId]) || 0) * 18;
+      } else if (Array.isArray(item.sourceIds) && item.sourceIds.length > 0) {
+        const avgSw = item.sourceIds.reduce((acc, sid) => acc + (Number(userState.sourceWeights[sid]) || 0), 0) / item.sourceIds.length;
+        srcScore += avgSw * 15;
+      }
+
+      if (settings.langPref && settings.langPref !== 'balanced') {
+        srcScore += (item.lang === settings.langPref) ? 26 : -8;
+      }
+
+      if (item._type === 'article' && settings.stylePref && settings.stylePref !== 'all') {
+        srcScore += (item.style === settings.stylePref) ? 22 : -10;
+      }
+      const sourceAndLangWeight = clamp(srcScore, 5, 100);
+
+      const total = nTime * freshness + nTag * personalTagAffinity + nComm * communityScore + nSource * sourceAndLangWeight;
+
+      return {
+        total: Math.round(total * 10) / 10,
+        bayesianStars: Math.round(bayesianStars * 100) / 100,
+        breakdown: {
+          freshness: Math.round(freshness),
+          personalTagAffinity: Math.round(personalTagAffinity),
+          communityScore: Math.round(communityScore),
+          sourceAndLangWeight: Math.round(sourceAndLangWeight),
+          pctTime: Math.round(nTime * 100),
+          pctTag: Math.round(nTag * 100),
+          pctComm: Math.round(nComm * 100),
+          pctSource: Math.round(nSource * 100)
+        }
+      };
+    }
+
+    // ==================== 篩選與排序管線 ====================
+    function isItemSourceEnabled(item) {
+      const disabled = new Set(settings.disabledSourceIds);
+      if (disabled.size === 0) return true;
+      if (item._type === 'news') {
+        return !disabled.has(item.sourceId);
+      }
+      if (Array.isArray(item.sourceIds) && item.sourceIds.length > 0) {
+        // Hide article only if ALL of its cited sources are disabled
+        return item.sourceIds.some(sid => !disabled.has(sid));
+      }
+      return true;
+    }
+
+    function getItemsForBoard(board, subBoard) {
+      if (!radarData) return [];
+      const pool = subBoard === 'news' ? radarData.news : getAllArticles();
+      return pool.filter(item => {
+        if (board !== 'all' && item.board !== board) return false;
+        if (!isItemSourceEnabled(item)) return false;
+        return true;
+      });
+    }
+
+    function getFilteredAndSortedItems() {
+      const basePool = getItemsForBoard(activeBoard, activeSubBoard);
+      const q = searchQuery.trim().toLowerCase();
+      const selTags = Array.from(selectedTags);
+
+      const filtered = basePool.filter(item => {
+        // Quick language filter
+        if (langQuickFilter !== 'all' && item.lang !== langQuickFilter) return false;
+
+        // Article style quick filter
+        if (activeSubBoard === 'article' && quickStyleFilter !== 'all' && item.style !== quickStyleFilter) return false;
+
+        // Tag multi-select filter (AND / OR)
+        if (selTags.length > 0) {
+          const effTags = getEffectiveTags(item);
+          if (tagMatchMode === 'AND') {
+            if (!selTags.every(t => effTags.includes(t))) return false;
+          } else {
+            if (!selTags.some(t => effTags.includes(t))) return false;
+          }
+        }
+
+        // Keyword search
+        if (q) {
+          const effTags = getEffectiveTags(item);
+          const haystack = [
+            item.title,
+            item.summary,
+            item.sourceName || '',
+            item.styleLabel || '',
+            ...effTags,
+            ...(item.sections ? item.sections.map(s => `${s.heading} ${s.body}`) : [])
+          ].join(' ').toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+
+        return true;
+      });
+
+      const refNowMs = getLatestTimestampInPool(filtered.length ? filtered : basePool);
+      const scored = filtered.map(item => ({
+        item,
+        scoreObj: computeRecommendationScore(item, refNowMs),
+        stats: getCommunityStats(item),
+        pubMs: parseTimestampMs(item.publishedAt)
+      }));
+
+      if (sortMode === 'latest') {
+        scored.sort((a, b) => b.pubMs - a.pubMs || b.scoreObj.total - a.scoreObj.total);
+      } else if (sortMode === 'rating') {
+        scored.sort((a, b) => b.scoreObj.bayesianStars - a.scoreObj.bayesianStars || b.stats.count - a.stats.count || b.pubMs - a.pubMs);
+      } else {
+        // smart ranking (custom synthesized articles still compete fairly, slight freshness boost if brand new)
+        scored.sort((a, b) => b.scoreObj.total - a.scoreObj.total || b.pubMs - a.pubMs);
+      }
+
+      return scored;
+    }
+
+    // ==================== 互動評分引擎 ====================
+    function rateItem(itemId, itemType, ratingValue, ev) {
+      if (ev) {
+        ev.stopPropagation();
+        ev.preventDefault();
+      }
+      const r = clamp(Number(ratingValue) || 3, 1, 5);
+      const pool = itemType === 'article' ? getAllArticles() : (radarData ? radarData.news : []);
+      const item = pool.find(x => x.id === itemId);
+      if (!item) return;
+
+      playTone(400 + r * 85, 'triangle', 0.085, 0.065);
+
+      const prevRating = Number(userState.ratings[item.id]) || 0;
+      const weightDelta = prevRating ? (r - prevRating) * 0.35 : (r - 3) * 0.35;
+      userState.ratings[item.id] = r;
+
+      const tags = getEffectiveTags(item);
+      const shiftedSummaries = [];
+      tags.forEach(tag => {
+        const oldVal = Number(userState.tagWeights[tag]) || 0;
+        const newVal = clamp(Math.round((oldVal + weightDelta) * 100) / 100, -2.5, 2.5);
+        userState.tagWeights[tag] = newVal;
+        if (Math.abs(weightDelta) > 0.001 && shiftedSummaries.length < 3) {
+          const sign = weightDelta > 0 ? '+' : '';
+          shiftedSummaries.push(`${tag} ${sign}${weightDelta.toFixed(2)}`);
+        }
+      });
+
+      // Source weight update
+      if (item._type === 'news' && item.sourceId) {
+        const oldSw = Number(userState.sourceWeights[item.sourceId]) || 0;
+        userState.sourceWeights[item.sourceId] = clamp(Math.round((oldSw + weightDelta * 0.6) * 100) / 100, -2.0, 2.0);
+      } else if (Array.isArray(item.sourceIds)) {
+        item.sourceIds.forEach(sid => {
+          const oldSw = Number(userState.sourceWeights[sid]) || 0;
+          userState.sourceWeights[sid] = clamp(Math.round((oldSw + weightDelta * 0.35) * 100) / 100, -2.0, 2.0);
+        });
+      }
+
+      saveUserState();
+      syncRatingToFirebase(item, r, prevRating);
+      trackEvent('radar_rate_item', { board: item.board, item_type: item._type, rating: r });
+
+      // Neon toast feedback
+      if (prevRating === r) {
+        showToast(`★ 你已將此情報維持在 ${r}★ 評價！`, 'cyan');
+      } else if (shiftedSummaries.length > 0) {
+        const sortNote = sortMode === 'smart' ? '，智慧推薦列表已即時重排！' : '（切換至智慧推薦排序可見重排效果）';
+        showToast(`★ 已給予 ${r}★ 評分！個人推流權重更新：${shiftedSummaries.join('、')}${sortNote}`, r >= 4 ? 'green' : (r <= 2 ? 'pink' : 'yellow'));
+      } else {
+        showToast(`★ 已紀錄 ${r}★ 評分並同步偏好！`, 'green');
+      }
+
+      renderAll();
+      if (activeArticleId === item.id) {
+        renderArticleModalContent(item);
+      }
+    }
+
+    // ==================== UI 渲染函式 ====================
+    function updateHeaderMeta() {
+      if (!radarData) return;
+      const ai = radarData.aiEngine || {};
+      document.getElementById('aiEngineInfo').textContent = `AI 引擎：${ai.classifier} / ${ai.writer}`;
+      document.getElementById('updatedAtInfo').textContent = `更新時間：${radarData.updatedAt}`;
+
+      const totalNews = radarData.news.length;
+      const totalArt = getAllArticles().length;
+      const boostTags = (ai.communityBoostTags || []).slice(0, 4).join('・') || 'RPG・文字冒險';
+      const topHeadline = radarData.news[0] ? radarData.news[0].title : '動漫與 RPG／ADV 情報持續更新';
+      document.getElementById('radarMarquee').textContent =
+        `📡 [CYBER ACG RADAR LIVE] ✦ 已聚合 ${totalNews} 則即時快訊 & ${totalArt} 篇 AI 原創專題 ✦ 社群熱門傾向：${boostTags} ✦ 最新快訊：${topHeadline} 📡`;
+    }
+
+    function renderBoardCountsAndTabs() {
+      if (!radarData) return;
+      const allNews = radarData.news.filter(isItemSourceEnabled);
+      const allArt = getAllArticles().filter(isItemSourceEnabled);
+
+      ['anime', 'manga', 'game'].forEach(b => {
+        const cnt = allNews.filter(x => x.board === b).length + allArt.filter(x => x.board === b).length;
+        const el = document.getElementById(`count-board-${b}`);
+        if (el) el.textContent = cnt;
+      });
+      const totalAll = allNews.length + allArt.length;
+      const elAll = document.getElementById('count-board-all');
+      if (elAll) elAll.textContent = totalAll;
+
+      // Active tab styling
+      document.querySelectorAll('.board-tab').forEach(btn => {
+        const b = btn.getAttribute('data-board');
+        const active = b === activeBoard;
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        const activeClasses = {
+          anime: 'bg-y2k-cyan text-black',
+          manga: 'bg-y2k-pink text-white',
+          game: 'bg-y2k-green text-black',
+          all: 'bg-y2k-yellow text-black'
+        };
+        btn.className = `board-tab pixel-btn px-3 py-2.5 text-left flex items-center justify-between gap-2 font-bold ${
+          active ? activeClasses[b] : 'bg-[#22144a] text-gray-100 hover:bg-[#311e68]'
+        }`;
+      });
+
+      // Sub-board counts for activeBoard
+      const newsInBoard = getItemsForBoard(activeBoard, 'news').length;
+      const artInBoard = getItemsForBoard(activeBoard, 'article').length;
+      document.getElementById('count-sub-news').textContent = newsInBoard;
+      document.getElementById('count-sub-article').textContent = artInBoard;
+
+      const newsBtn = document.getElementById('subTabNews');
+      const artBtn = document.getElementById('subTabArticle');
+      newsBtn.setAttribute('aria-selected', activeSubBoard === 'news' ? 'true' : 'false');
+      artBtn.setAttribute('aria-selected', activeSubBoard === 'article' ? 'true' : 'false');
+
+      newsBtn.className = `pixel-btn px-3.5 py-2.5 flex items-center justify-between gap-2 font-bold text-left ${
+        activeSubBoard === 'news' ? 'bg-y2k-pink text-white' : 'bg-[#1c1238] text-gray-200 hover:bg-[#2a1c52]'
+      }`;
+      artBtn.className = `pixel-btn px-3.5 py-2.5 flex items-center justify-between gap-2 font-bold text-left ${
+        activeSubBoard === 'article' ? 'bg-y2k-cyan text-black' : 'bg-[#1c1238] text-gray-200 hover:bg-[#2a1c52]'
+      }`;
+
+      // Window title & search placeholder
+      const meta = BOARD_META[activeBoard];
+      document.getElementById('workspaceWindowTitle').textContent = meta.winTitle;
+      document.getElementById('searchInput').placeholder = `搜尋【${meta.short}】標題、摘要、標籤或來源...`;
+
+      // Show/hide article style bar
+      const styleBar = document.getElementById('articleStyleBar');
+      if (activeSubBoard === 'article') {
+        styleBar.classList.remove('hidden');
+        renderQuickStylePills();
+      } else {
+        styleBar.classList.add('hidden');
+      }
+
+      // User Pref Summary
+      const sortNames = { smart: '智慧推薦排序', latest: '最新發布', rating: '全站最高評分' };
+      const langNames = { balanced: '語系均衡', 'zh-TW': '繁中優先', ja: '日文優先', en: '英文優先' };
+      document.getElementById('userPrefSummary').textContent = `排序：${sortNames[sortMode]} ｜ ${langNames[settings.langPref] || '語系均衡'}`;
+    }
+
+    function renderQuickStylePills() {
+      document.querySelectorAll('#stylePillRow button[data-style]').forEach(btn => {
+        const st = btn.getAttribute('data-style');
+        const active = st === quickStyleFilter;
+        btn.className = `touch-safe px-2.5 py-1 text-xs font-bold border transition ${
+          active ? 'border-black bg-y2k-yellow text-black' : 'border-gray-700 bg-black text-gray-200 hover:border-y2k-cyan'
+        }`;
+      });
+    }
+
+    function renderTagPills() {
+      const container = document.getElementById('tagPillsContainer');
+      const pool = getItemsForBoard(activeBoard, activeSubBoard);
+      const hidden = new Set(settings.hiddenDefaultTags);
+
+      // Count occurrences of every effective tag in current board+subBoard
+      const tagCounts = new Map();
+      pool.forEach(item => {
+        getEffectiveTags(item).forEach(tag => {
+          tagCounts.set(tag, (tagCounts.get(tag) || 0) + 1);
+        });
+      });
+
+      // Also include defaultTags for this board & customTags for this board so user always sees their tags
+      const orderedLabels = [];
+      const seen = new Set();
+
+      // 1. Custom tags first (so newly created tags are immediately prominent!)
+      settings.customTags.forEach(ct => {
+        if (activeBoard === 'all' || !ct.boards.length || ct.boards.includes(activeBoard)) {
+          if (!seen.has(ct.label)) {
+            seen.add(ct.label);
+            orderedLabels.push({ label: ct.label, isCustom: true, count: tagCounts.get(ct.label) || 0 });
+          }
+        }
+      });
+
+      // 2. Default tags for this board (excluding hidden)
+      ((radarData && radarData.defaultTags) || []).forEach(dt => {
+        if (hidden.has(dt.label)) return;
+        if (activeBoard === 'all' || !Array.isArray(dt.boards) || dt.boards.includes(activeBoard)) {
+          if (!seen.has(dt.label)) {
+            seen.add(dt.label);
+            orderedLabels.push({ label: dt.label, isCustom: false, count: tagCounts.get(dt.label) || 0 });
+          }
+        }
+      });
+
+      // 3. Any extra tags discovered in items (excluding hidden)
+      tagCounts.forEach((cnt, label) => {
+        if (!hidden.has(label) && !seen.has(label)) {
+          seen.add(label);
+          orderedLabels.push({ label, isCustom: false, count: cnt });
+        }
+      });
+
+      // Remove any selected tag that was hidden or deleted
+      Array.from(selectedTags).forEach(t => {
+        if (!seen.has(t)) selectedTags.delete(t);
+      });
+
+      // Update AND/OR & Clear buttons
+      document.getElementById('tagModeAndBtn').className = `touch-safe px-2 py-0.5 font-bold ${tagMatchMode === 'AND' ? 'bg-y2k-cyan text-black' : 'text-gray-300 hover:text-white'}`;
+      document.getElementById('tagModeOrBtn').className = `touch-safe px-2 py-0.5 font-bold ${tagMatchMode === 'OR' ? 'bg-y2k-pink text-white' : 'text-gray-300 hover:text-white'}`;
+
+      const clearBtn = document.getElementById('clearTagsBtn');
+      clearBtn.classList.toggle('hidden', selectedTags.size === 0);
+
+      const editBtn = document.getElementById('toggleTagEditBtn');
+      const editHint = document.getElementById('tagEditHint');
+      editHint.classList.toggle('hidden', !inlineTagEditMode);
+      editBtn.className = `touch-safe px-2 py-0.5 text-[11px] font-bold border ${
+        inlineTagEditMode ? 'bg-y2k-pink text-white border-black' : 'bg-black border-gray-600 text-gray-200 hover:border-y2k-yellow hover:text-y2k-yellow'
+      }`;
+      editBtn.textContent = inlineTagEditMode ? '✓ 完成編輯' : '✏️ 編輯／隱藏';
+
+      if (orderedLabels.length === 0) {
+        container.innerHTML = '<span class="text-xs text-gray-400">目前此板塊尚無顯示中的標籤，可點擊「+ 自訂 Tag」或於設定還原預設標籤。</span>';
+        return;
+      }
+
+      container.innerHTML = orderedLabels.map(({ label, isCustom, count }) => {
+        const active = selectedTags.has(label);
+        const safeLabel = escapeHtml(label);
+        const attrLabel = encodeJsArg(label);
+        const baseCls = active
+          ? (isCustom ? 'bg-y2k-yellow text-black border-black' : 'bg-y2k-cyan text-black border-black')
+          : (isCustom ? 'bg-[#2a174f] text-y2k-yellow border-y2k-yellow/80 hover:bg-y2k-yellow hover:text-black' : 'bg-black text-gray-200 border-gray-700 hover:border-y2k-cyan hover:text-y2k-cyan');
+
+        const deleteBtnHtml = inlineTagEditMode
+          ? `<button type="button" onclick="removeOrHideTagByEncoded('${attrLabel}', ${isCustom}, event)" class="touch-safe ml-1 px-1 text-[10px] font-bold bg-y2k-pink text-white hover:bg-red-600" title="${isCustom ? '刪除此自訂標籤' : '隱藏此系統標籤'}" aria-label="移除標籤 ${safeLabel}">✕</button>`
+          : '';
+
+        return `
+          <div class="inline-flex items-center border ${baseCls} transition">
+            <button type="button" onclick="toggleTagFilterByEncoded('${attrLabel}')" class="touch-safe px-2 py-1 text-xs font-bold flex items-center gap-1">
+              <span>${isCustom ? '★ ' : '#'}${safeLabel}</span>
+              <span class="font-mono text-[10px] opacity-80">(${count})</span>
+            </button>
+            ${deleteBtnHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderStarRatingBar(item, inModal = false) {
+      const userRating = Number(userState.ratings[item.id]) || 0;
+      const stats = getCommunityStats(item);
+      const encodedId = encodeJsArg(item.id);
+      const type = item._type;
+
+      const starsHtml = [1, 2, 3, 4, 5].map(val => {
+        const filled = val <= userRating;
+        return `
+          <button
+            type="button"
+            onclick="rateItem(decodeURIComponent('${encodedId}'), '${type}', ${val}, event)"
+            oncontextmenu="return false;"
+            class="touch-safe p-1 transition transform hover:scale-110 focus:outline-none ${filled ? 'text-y2k-yellow' : 'text-gray-500 hover:text-y2k-yellow'}"
+            title="給予 ${val} 星評價"
+            aria-label="給予 ${val} 星評價"
+          >
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 pointer-events-none" viewBox="0 0 24 24" fill="${filled ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </button>
+        `;
+      }).join('');
+
+      const myText = userRating > 0
+        ? `<span class="text-y2k-yellow font-bold">你的評分 ${userRating}★</span>`
+        : `<span class="text-gray-400">點星評分</span>`;
+
+      const commText = stats.count > 0
+        ? `<span class="text-y2k-green font-mono">全站 ${stats.avg.toFixed(1)}★ (${stats.count})</span>`
+        : `<span class="text-gray-400 font-mono">AI 基準 ${item.aiQualityScore.toFixed(1)}★</span>`;
+
+      return `
+        <div class="star-rating-group touch-safe flex flex-wrap items-center gap-x-2.5 gap-y-1 ${inModal ? 'bg-black/80 border border-y2k-yellow/60 px-3 py-2' : ''}" onselectstart="return false;">
+          <div class="inline-flex items-center -ml-1">${starsHtml}</div>
+          <div class="text-[11px] flex flex-wrap items-center gap-2">
+            ${myText}
+            <span class="text-gray-600">|</span>
+            ${commText}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderScoreBreakdownDrawer(itemId, scoreObj) {
+      if (!expandedScoreIds.has(itemId)) return '';
+      const b = scoreObj.breakdown;
+      return `
+        <div class="mt-2.5 bg-black/90 border border-y2k-cyan/70 p-2.5 text-[11px] font-mono space-y-1.5">
+          <div class="flex items-center justify-between text-y2k-cyan font-bold">
+            <span>🧠 透明推流評分拆解（總分 ${scoreObj.total.toFixed(1)}）</span>
+            <span class="text-gray-400">可於設定調整比例</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-gray-200">
+            <div class="bg-[#140c2e] px-2 py-1 border border-gray-800">
+              <div class="text-[10px] text-gray-400">時效 (${b.pctTime}%)</div>
+              <div class="text-y2k-cyan font-bold">${b.freshness} 分</div>
+            </div>
+            <div class="bg-[#140c2e] px-2 py-1 border border-gray-800">
+              <div class="text-[10px] text-gray-400">個人Tag (${b.pctTag}%)</div>
+              <div class="text-y2k-pink font-bold">${b.personalTagAffinity} 分</div>
+            </div>
+            <div class="bg-[#140c2e] px-2 py-1 border border-gray-800">
+              <div class="text-[10px] text-gray-400">社群品質 (${b.pctComm}%)</div>
+              <div class="text-y2k-yellow font-bold">${b.communityScore} 分</div>
+            </div>
+            <div class="bg-[#140c2e] px-2 py-1 border border-gray-800">
+              <div class="text-[10px] text-gray-400">來源語系 (${b.pctSource}%)</div>
+              <div class="text-y2k-green font-bold">${b.sourceAndLangWeight} 分</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderFeed() {
+      const container = document.getElementById('feedContainer');
+      const loadMoreWrap = document.getElementById('loadMoreWrap');
+      const resultMeta = document.getElementById('feedResultMeta');
+      const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+
+      const scoredList = getFilteredAndSortedItems();
+      const hasActiveFilters = Boolean(
+        searchQuery.trim() ||
+        langQuickFilter !== 'all' ||
+        selectedTags.size > 0 ||
+        (activeSubBoard === 'article' && quickStyleFilter !== 'all')
+      );
+      resetFiltersBtn.classList.toggle('hidden', !hasActiveFilters);
+
+      const subLabel = activeSubBoard === 'news' ? '則實時快訊' : '篇 AI 原創專題';
+      resultMeta.textContent = `顯示 ${Math.min(visibleLimit, scoredList.length)} / 共 ${scoredList.length} ${subLabel}`;
+
+      if (scoredList.length === 0) {
+        loadMoreWrap.classList.add('hidden');
+        container.innerHTML = `
+          <div class="border-4 border-black bg-y2k-card p-6 text-center space-y-3 pixel-box">
+            <div class="font-pixel text-sm text-y2k-yellow">NO SIGNALS FOUND // 查無符合條件的情報</div>
+            <p class="text-xs sm:text-sm text-gray-300">目前篩選條件（關鍵字、語系、Tag 交集或已停用的來源網站）沒有相符項目。</p>
+            <div class="flex flex-wrap justify-center gap-2 pt-1">
+              <button type="button" onclick="resetAllFeedFilters()" class="pixel-btn bg-y2k-cyan text-black px-4 py-2 text-xs font-bold">清除篩選條件</button>
+              <button type="button" onclick="openSettingsModal('sources')" class="pixel-btn bg-[#22144a] text-y2k-yellow px-4 py-2 text-xs font-bold">檢查來源設定</button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const slice = scoredList.slice(0, visibleLimit);
+      loadMoreWrap.classList.toggle('hidden', scoredList.length <= visibleLimit);
+
+      container.innerHTML = slice.map(({ item, scoreObj }, idx) => {
+        const bMeta = BOARD_META[item.board] || BOARD_META.game;
+        const effTags = getEffectiveTags(item);
+        const encodedId = encodeJsArg(item.id);
+        const rankNum = idx + 1;
+        const scoreOpen = expandedScoreIds.has(item.id);
+
+        const tagsHtml = effTags.map(t => {
+          const isCustom = isCustomTagLabel(t);
+          const isSel = selectedTags.has(t);
+          const attrT = encodeJsArg(t);
+          const cls = isSel
+            ? 'bg-y2k-cyan text-black border-black'
+            : (isCustom ? 'bg-[#2a174f] text-y2k-yellow border-y2k-yellow/70' : 'bg-black/80 text-gray-200 border-gray-700 hover:border-y2k-cyan');
+          return `<button type="button" onclick="toggleTagFilterByEncoded('${attrT}', event)" class="touch-safe text-[11px] px-2 py-0.5 border font-bold ${cls}">${isCustom ? '★ ' : '#'}${escapeHtml(t)}</button>`;
+        }).join('');
+
+        if (item._type === 'news') {
+          return `
+            <article id="card-${escapeHtml(sanitizeFirebaseKey(item.id))}" class="border-4 border-black bg-y2k-card hover:border-y2k-cyan/90 transition p-3.5 sm:p-4 pixel-box space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
+                <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+                  <span class="bg-black text-y2k-cyan border border-y2k-cyan/70 px-1.5 py-0.5 font-bold">#${rankNum}</span>
+                  <span class="bg-[#24164f] ${bMeta.color} border border-purple-700 px-1.5 py-0.5 font-bold">${bMeta.icon} ${bMeta.short}</span>
+                  <span class="bg-black text-gray-200 border border-gray-700 px-1.5 py-0.5">${escapeHtml(LANG_LABELS[item.lang] || item.lang)}</span>
+                  <span class="text-y2k-yellow font-bold truncate max-w-[160px] sm:max-w-none">${highlightText(item.sourceName, searchQuery)}</span>
+                </div>
+                <span class="text-gray-400 shrink-0">${escapeHtml(formatShortTime(item.publishedAt))}</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold leading-snug break-words">
+                <a href="${escapeHtml(safeUrl(item.link))}" target="_blank" rel="noopener noreferrer" onclick="playTone(580)" class="text-white hover:text-y2k-cyan transition inline-flex items-start gap-1.5">
+                  <span>${highlightText(item.title, searchQuery)}</span>
+                  <span class="text-y2k-cyan text-xs shrink-0 mt-1" aria-hidden="true">↗</span>
+                </a>
+              </h3>
+
+              ${item.summary ? `<p class="text-xs sm:text-sm text-gray-300 leading-relaxed break-words">${highlightText(item.summary, searchQuery)}</p>` : ''}
+
+              <div class="flex flex-wrap gap-1.5 pt-0.5">${tagsHtml}</div>
+
+              <div class="border-t border-purple-900/90 pt-2.5 flex flex-wrap items-center justify-between gap-2">
+                ${renderStarRatingBar(item, false)}
+
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onclick="toggleScoreBreakdown('${encodedId}', event)"
+                    class="touch-safe px-2 py-1 text-[11px] font-mono font-bold border ${scoreOpen ? 'bg-y2k-cyan text-black border-black' : 'bg-black text-y2k-cyan border-y2k-cyan/70 hover:bg-y2k-cyan hover:text-black'}"
+                    title="點擊展開透明推流公式明細"
+                  >
+                    推薦分 ${scoreObj.total.toFixed(1)} ${scoreOpen ? '▲' : '▼'}
+                  </button>
+                  <button
+                    type="button"
+                    onclick="shareSingleItem(decodeURIComponent('${encodedId}'), 'news', event)"
+                    class="touch-safe px-2 py-1 text-[11px] font-bold bg-black text-gray-200 border border-gray-600 hover:border-y2k-yellow hover:text-y2k-yellow"
+                    title="複製此情報連結"
+                  >
+                    🔗 分享
+                  </button>
+                  <a href="${escapeHtml(safeUrl(item.link))}" target="_blank" rel="noopener noreferrer" onclick="playTone(620)" class="touch-safe px-2.5 py-1 text-[11px] font-bold bg-[#24164f] text-y2k-yellow border border-y2k-yellow/70 hover:bg-y2k-yellow hover:text-black">
+                    閱讀原文 ↗
+                  </a>
+                </div>
+              </div>
+
+              ${renderScoreBreakdownDrawer(item.id, scoreObj)}
+            </article>
+          `;
+        }
+
+        // ARTICLE CARD (clickable to open Win98 Full-Article Reader Modal)
+        const styleBadgeCls = item.style === 'deep'
+          ? 'bg-y2k-pink text-white'
+          : (item.style === 'release' ? 'bg-y2k-green text-black' : 'bg-y2k-yellow text-black');
+        const sectionCount = Array.isArray(item.sections) ? item.sections.length : 0;
+        const linkCount = Array.isArray(item.relatedLinks) ? item.relatedLinks.length : 0;
+
+        return `
+          <article
+            id="card-${escapeHtml(sanitizeFirebaseKey(item.id))}"
+            onclick="openArticleModal(decodeURIComponent('${encodedId}'))"
+            class="cursor-pointer border-4 border-black bg-[#190f3b] hover:border-y2k-yellow transition p-4 pixel-box-cyan space-y-3 group"
+          >
+            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
+              <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+                <span class="bg-black text-y2k-yellow border border-y2k-yellow/80 px-1.5 py-0.5 font-bold">#${rankNum}</span>
+                <span class="px-2 py-0.5 font-bold border border-black ${styleBadgeCls}">${escapeHtml(STYLE_LABELS[item.style] || item.styleLabel)}</span>
+                <span class="bg-black ${bMeta.color} border border-purple-700 px-1.5 py-0.5 font-bold">${bMeta.icon} ${bMeta.short}</span>
+                ${item._isCustomSynth ? '<span class="bg-y2k-green text-black px-1.5 py-0.5 font-bold border border-black">✨ 個人即時合成</span>' : ''}
+              </div>
+              <span class="text-gray-400 shrink-0">${escapeHtml(formatShortTime(item.publishedAt))}</span>
+            </div>
+
+            <h3 class="text-base sm:text-xl font-black text-white group-hover:text-y2k-yellow transition leading-snug break-words">
+              ${highlightText(item.title, searchQuery)}
+            </h3>
+
+            <p class="text-xs sm:text-sm text-gray-200 leading-relaxed break-words">
+              ${highlightText(item.summary, searchQuery)}
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 text-[11px] font-mono text-gray-400">
+              <span>📑 ${sectionCount} 個深度章節</span>
+              <span>🔗 ${linkCount} 篇引用來源</span>
+              <span>🤖 ${escapeHtml(item.writerUsed)}</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">${tagsHtml}</div>
+
+            <div class="border-t border-purple-800 pt-2.5 flex flex-wrap items-center justify-between gap-2" onclick="event.stopPropagation()">
+              ${renderStarRatingBar(item, false)}
+
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button
+                  type="button"
+                  onclick="toggleScoreBreakdown('${encodedId}', event)"
+                  class="touch-safe px-2 py-1 text-[11px] font-mono font-bold border ${scoreOpen ? 'bg-y2k-cyan text-black border-black' : 'bg-black text-y2k-cyan border-y2k-cyan/70 hover:bg-y2k-cyan hover:text-black'}"
+                >
+                  推薦分 ${scoreObj.total.toFixed(1)} ${scoreOpen ? '▲' : '▼'}
+                </button>
+                <button
+                  type="button"
+                  onclick="openArticleModal(decodeURIComponent('${encodedId}'))"
+                  class="pixel-btn bg-y2k-yellow text-black px-3 py-1 text-xs font-bold hover:bg-white"
+                >
+                  📖 閱讀全文
+                </button>
+              </div>
+            </div>
+
+            <div onclick="event.stopPropagation()">
+              ${renderScoreBreakdownDrawer(item.id, scoreObj)}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderLeaderboard() {
+      const container = document.getElementById('leaderboardList');
+      if (!radarData) return;
+
+      const combined = [
+        ...getItemsForBoard(activeBoard, 'article'),
+        ...getItemsForBoard(activeBoard, 'news')
+      ];
+      const refNowMs = getLatestTimestampInPool(combined);
+      const ranked = combined.map(item => ({
+        item,
+        scoreObj: computeRecommendationScore(item, refNowMs),
+        stats: getCommunityStats(item)
+      })).sort((a, b) => b.scoreObj.bayesianStars - a.scoreObj.bayesianStars || b.stats.count - a.stats.count || b.scoreObj.total - a.scoreObj.total)
+        .slice(0, 5);
+
+      if (ranked.length === 0) {
+        container.innerHTML = '<div class="text-xs text-gray-400">目前此板塊無可排行項目。</div>';
+        return;
+      }
+
+      container.innerHTML = ranked.map(({ item, scoreObj, stats }, idx) => {
+        const medal = idx === 0 ? '🥇' : (idx === 1 ? '🥈' : (idx === 2 ? '🥉' : `#${idx + 1}`));
+        const encodedId = encodeJsArg(item.id);
+        const typeBadge = item._type === 'article'
+          ? '<span class="text-[10px] bg-y2k-cyan text-black px-1 font-bold">專題</span>'
+          : '<span class="text-[10px] bg-y2k-pink text-white px-1 font-bold">快訊</span>';
+        const ratingBadge = stats.count > 0
+          ? `${stats.avg.toFixed(1)}★ (${stats.count})`
+          : `${scoreObj.bayesianStars.toFixed(1)}★ AI`;
+
+        return `
+          <button
+            type="button"
+            onclick="focusOrOpenItem(decodeURIComponent('${encodedId}'), '${item._type}')"
+            class="w-full text-left bg-[#140c2e] hover:bg-[#22144a] border border-purple-900 hover:border-y2k-yellow p-2.5 transition space-y-1"
+          >
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono">
+              <div class="flex items-center gap-1.5">
+                <span class="font-bold text-y2k-yellow">${medal}</span>
+                ${typeBadge}
+              </div>
+              <span class="text-y2k-green font-bold">${ratingBadge}</span>
+            </div>
+            <div class="text-xs font-bold text-gray-100 line-clamp-2 break-words leading-snug">${escapeHtml(item.title)}</div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderCommunityTrends() {
+      const container = document.getElementById('communityTrendList');
+      if (!radarData) return;
+
+      const trendMap = new Map();
+
+      // 1. Seed from aiEngine.communityBoostTags
+      ((radarData.aiEngine && radarData.aiEngine.communityBoostTags) || []).forEach((tag, i) => {
+        trendMap.set(tag, { label: tag, score: 4.5 - i * 0.15, votes: 0, fromPipeline: true });
+      });
+
+      // 2. Merge Firebase community tag_scores
+      Object.values(communityTagScores || {}).forEach(entry => {
+        if (!entry || !entry.label) return;
+        const count = Number(entry.count) || 0;
+        const sum = Number(entry.sum) || 0;
+        if (count > 0) {
+          const avg = clamp(sum / count, 1, 5);
+          const prev = trendMap.get(entry.label);
+          trendMap.set(entry.label, {
+            label: entry.label,
+            score: avg,
+            votes: count,
+            fromPipeline: prev ? prev.fromPipeline : false
+          });
+        }
+      });
+
+      // 3. Merge local positive tag weights if Firebase has no votes for them yet
+      Object.entries(userState.tagWeights || {}).forEach(([tag, w]) => {
+        if (w > 0.1) {
+          const prev = trendMap.get(tag);
+          if (!prev || prev.votes === 0) {
+            trendMap.set(tag, {
+              label: tag,
+              score: clamp(3.6 + w * 0.6, 3.0, 5.0),
+              votes: prev ? prev.votes : 0,
+              fromPipeline: prev ? prev.fromPipeline : false,
+              localBoost: true
+            });
+          }
+        }
+      });
+
+      const list = Array.from(trendMap.values())
+        .sort((a, b) => (b.score * 10 + Math.min(b.votes, 10)) - (a.score * 10 + Math.min(a.votes, 10)))
+        .slice(0, 6);
+
+      if (list.length === 0) {
+        container.innerHTML = '<div class="text-xs text-gray-400">尚未累積足夠社群高分標籤，點擊任一情報 5★ 即可啟動趨勢計算！</div>';
+        return;
+      }
+
+      container.innerHTML = list.map(entry => {
+        const pct = clamp(Math.round((entry.score / 5) * 100), 20, 100);
+        const attrLabel = encodeJsArg(entry.label);
+        const metaTxt = entry.votes > 0
+          ? `${entry.score.toFixed(1)}★ · ${entry.votes} 票`
+          : (entry.fromPipeline ? 'AI 下輪優先選題' : '個人高分偏好');
+
+        return `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between text-xs gap-2">
+              <button type="button" onclick="quickFilterTagFromSidebar('${attrLabel}')" class="touch-safe font-bold text-y2k-cyan hover:text-y2k-yellow truncate">
+                #${escapeHtml(entry.label)}
+              </button>
+              <span class="font-mono text-[10px] text-y2k-green shrink-0">${metaTxt}</span>
+            </div>
+            <div class="w-full h-2 bg-black border border-gray-700 overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-y2k-cyan via-y2k-green to-y2k-yellow" style="width:${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderSidebarProfile() {
+      const w = settings.weights || DEFAULT_WEIGHTS;
+      const sumW = (Number(w.wTime) + Number(w.wTag) + Number(w.wCommunity) + Number(w.wSource)) || 100;
+      const pTime = Math.round((w.wTime / sumW) * 100);
+      const pTag = Math.round((w.wTag / sumW) * 100);
+      const pComm = Math.round((w.wCommunity / sumW) * 100);
+      const pSrc = Math.round((w.wSource / sumW) * 100);
+
+      document.getElementById('sidebarWeightsSummary').innerHTML = `
+        <div class="bg-black border border-gray-800 px-2 py-1 flex justify-between"><span class="text-gray-400">時效</span><span class="text-y2k-cyan font-bold">${pTime}%</span></div>
+        <div class="bg-black border border-gray-800 px-2 py-1 flex justify-between"><span class="text-gray-400">個人Tag</span><span class="text-y2k-pink font-bold">${pTag}%</span></div>
+        <div class="bg-black border border-gray-800 px-2 py-1 flex justify-between"><span class="text-gray-400">社群分</span><span class="text-y2k-yellow font-bold">${pComm}%</span></div>
+        <div class="bg-black border border-gray-800 px-2 py-1 flex justify-between"><span class="text-gray-400">來源語系</span><span class="text-y2k-green font-bold">${pSrc}%</span></div>
+      `;
+
+      const entries = Object.entries(userState.tagWeights || {})
+        .filter(([, val]) => Math.abs(val) >= 0.05)
+        .sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]))
+        .slice(0, 8);
+
+      const tagsBox = document.getElementById('sidebarLearnedTags');
+      if (entries.length === 0) {
+        tagsBox.innerHTML = '<span class="text-[11px] text-gray-400">尚無個人評分紀錄：幫喜歡的情報點 4–5★ 立即訓練你的推流！</span>';
+      } else {
+        tagsBox.innerHTML = entries.map(([tag, val]) => {
+          const pos = val > 0;
+          return `<span class="text-[11px] font-mono px-1.5 py-0.5 border ${pos ? 'bg-emerald-950/80 border-y2k-green text-y2k-green' : 'bg-pink-950/80 border-y2k-pink text-y2k-pink'}">${escapeHtml(tag)} ${pos ? '+' : ''}${val.toFixed(2)}</span>`;
+        }).join('');
+      }
+    }
+
+    function renderAll() {
+      if (!radarData) return;
+      renderBoardCountsAndTabs();
+      renderTagPills();
+      renderFeed();
+      renderLeaderboard();
+      renderCommunityTrends();
+      renderSidebarProfile();
+    }
+
+    // ==================== 互動切換事件 ====================
+    function switchBoard(board) {
+      if (!BOARD_META[board]) return;
+      playTone(580, 'square', 0.055);
+      activeBoard = board;
+      selectedTags.clear();
+      visibleLimit = 24;
+      trackEvent('radar_board_switch', { board });
+      renderAll();
+    }
+
+    function switchSubBoard(sub) {
+      playTone(620, 'triangle', 0.06);
+      activeSubBoard = sub === 'article' ? 'article' : 'news';
+      visibleLimit = 24;
+      trackEvent('radar_subboard_switch', { board: activeBoard, sub_board: activeSubBoard });
+      renderAll();
+    }
+
+    function onSearchInput(val) {
+      searchQuery = val || '';
+      document.getElementById('clearSearchBtn').classList.toggle('hidden', !searchQuery.trim());
+      visibleLimit = 24;
+      renderFeed();
+    }
+
+    function clearSearch() {
+      playTone(360, 'sawtooth', 0.045);
+      searchQuery = '';
+      const inp = document.getElementById('searchInput');
+      inp.value = '';
+      inp.focus();
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      renderFeed();
+    }
+
+    function onLangQuickFilterChange(val) {
+      playTone(520, 'triangle', 0.05);
+      langQuickFilter = val || 'all';
+      visibleLimit = 24;
+      renderFeed();
+    }
+
+    function onSortChange(val) {
+      playTone(640, 'triangle', 0.055);
+      sortMode = val || 'smart';
+      renderBoardCountsAndTabs();
+      renderFeed();
+    }
+
+    function setQuickStyle(st) {
+      playTone(580, 'square', 0.05);
+      quickStyleFilter = st || 'all';
+      renderQuickStylePills();
+      renderFeed();
+    }
+
+    function setTagMode(mode) {
+      playTone(560, 'square', 0.05);
+      tagMatchMode = mode === 'OR' ? 'OR' : 'AND';
+      renderTagPills();
+      renderFeed();
+    }
+
+    function toggleTagFilterByEncoded(encodedLabel, ev) {
+      if (ev) ev.stopPropagation();
+      playTone(600, 'square', 0.045);
+      const label = decodeURIComponent(encodedLabel);
+      if (selectedTags.has(label)) {
+        selectedTags.delete(label);
+      } else {
+        selectedTags.add(label);
+      }
+      visibleLimit = 24;
+      renderTagPills();
+      renderFeed();
+    }
+
+    function quickFilterTagFromSidebar(encodedLabel) {
+      playTone(620, 'triangle', 0.055);
+      const label = decodeURIComponent(encodedLabel);
+      selectedTags.clear();
+      selectedTags.add(label);
+      visibleLimit = 24;
+      renderTagPills();
+      renderFeed();
+      window.scrollTo({ top: 180, behavior: 'smooth' });
+    }
+
+    function clearSelectedTags() {
+      playTone(400, 'triangle', 0.05);
+      selectedTags.clear();
+      renderTagPills();
+      renderFeed();
+    }
+
+    function toggleInlineTagEdit() {
+      playTone(540, 'square', 0.05);
+      inlineTagEditMode = !inlineTagEditMode;
+      renderTagPills();
+    }
+
+    function removeOrHideTagByEncoded(encodedLabel, isCustom, ev) {
+      if (ev) ev.stopPropagation();
+      const label = decodeURIComponent(encodedLabel);
+      playTone(340, 'sawtooth', 0.06);
+      if (isCustom) {
+        settings.customTags = settings.customTags.filter(ct => ct.label !== label);
+        showToast(`🗑️ 已刪除自訂標籤「${label}」`, 'pink');
+      } else {
+        if (!settings.hiddenDefaultTags.includes(label)) {
+          settings.hiddenDefaultTags.push(label);
+        }
+        showToast(`🙈 已隱藏預設標籤「${label}」（可於設定還原）`, 'yellow');
+      }
+      selectedTags.delete(label);
+      saveSettings();
+      trackEvent('radar_settings_change', { action: isCustom ? 'delete_custom_tag' : 'hide_default_tag', tag: label });
+      renderAll();
+      if (!document.getElementById('settingsModal').classList.contains('hidden')) {
+        renderSettingsModalContent();
+      }
+    }
+
+    function resetAllFeedFilters() {
+      playTone(460, 'triangle', 0.06);
+      searchQuery = '';
+      langQuickFilter = 'all';
+      quickStyleFilter = 'all';
+      selectedTags.clear();
+      document.getElementById('searchInput').value = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      document.getElementById('langQuickFilter').value = 'all';
+      visibleLimit = 24;
+      renderAll();
+    }
+
+    function loadMoreItems() {
+      playTone(580, 'triangle', 0.06);
+      visibleLimit += 24;
+      renderFeed();
+    }
+
+    function toggleScoreBreakdown(encodedId, ev) {
+      if (ev) ev.stopPropagation();
+      playTone(520, 'square', 0.045);
+      const id = decodeURIComponent(encodedId);
+      if (expandedScoreIds.has(id)) {
+        expandedScoreIds.delete(id);
+      } else {
+        expandedScoreIds.add(id);
+      }
+      renderFeed();
+    }
+
+    function focusOrOpenItem(itemId, itemType) {
+      if (itemType === 'article') {
+        openArticleModal(itemId);
+        return;
+      }
+      const item = (radarData ? radarData.news : []).find(x => x.id === itemId);
+      if (!item) return;
+      activeSubBoard = 'news';
+      if (activeBoard !== 'all' && activeBoard !== item.board) {
+        activeBoard = item.board;
+      }
+      selectedTags.clear();
+      searchQuery = '';
+      document.getElementById('searchInput').value = '';
+      visibleLimit = Math.max(visibleLimit, 60);
+      renderAll();
+      const cardEl = document.getElementById(`card-${sanitizeFirebaseKey(item.id)}`);
+      if (cardEl) {
+        cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        cardEl.classList.remove('card-targeted');
+        void cardEl.offsetWidth;
+        cardEl.classList.add('card-targeted');
+      }
+    }
+
+    // ==================== MODAL 1: ARTICLE READER ====================
+    function openArticleModal(articleId) {
+      const article = getAllArticles().find(a => a.id === articleId);
+      if (!article) return;
+      playTone(680, 'triangle', 0.075);
+      activeArticleId = article.id;
+      renderArticleModalContent(article);
+      document.getElementById('articleModal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      trackEvent('radar_article_open', { board: article.board, style: article.style, article_id: article.id });
+    }
+
+    function renderArticleModalContent(article) {
+      const bMeta = BOARD_META[article.board] || BOARD_META.game;
+      const effTags = getEffectiveTags(article);
+      const encodedId = encodeJsArg(article.id);
+      document.getElementById('articleModalBarTitle').textContent = `ARTICLE_VIEWER.EXE // ${bMeta.short}專題`;
+
+      const sectionsHtml = (article.sections || []).map(sec => `
+        <section class="space-y-2">
+          <h3 class="text-base sm:text-lg font-bold text-y2k-cyan border-l-4 border-y2k-pink pl-3 leading-snug">
+            ${escapeHtml(sec.heading)}
+          </h3>
+          <p class="text-sm sm:text-[15px] text-gray-100 leading-relaxed whitespace-pre-line break-words">
+            ${escapeHtml(sec.body)}
+          </p>
+        </section>
+      `).join('');
+
+      const linksHtml = (article.relatedLinks && article.relatedLinks.length > 0)
+        ? `
+          <div class="bg-black/80 border-2 border-purple-800 p-3.5 space-y-2">
+            <div class="font-pixel text-[10px] text-y2k-yellow">🔗 SOURCE REFERENCES // 參考原始新聞來源</div>
+            <ul class="space-y-1.5 text-xs sm:text-sm">
+              ${article.relatedLinks.map(l => `
+                <li class="flex items-start gap-2">
+                  <span class="text-y2k-cyan shrink-0">▸</span>
+                  <a href="${escapeHtml(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer" class="text-y2k-cyan hover:text-y2k-yellow underline break-words">
+                    ${escapeHtml(l.title)} <span class="text-gray-400 no-underline">（${escapeHtml(l.sourceName)}）</span> ↗
+                  </a>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+        `
+        : '';
+
+      const tagsHtml = effTags.map(t => `<span class="text-xs font-bold px-2 py-0.5 bg-black border border-y2k-cyan/70 text-y2k-cyan">#${escapeHtml(t)}</span>`).join('');
+
+      document.getElementById('articleModalBody').innerHTML = `
+        <div class="space-y-3 border-b-2 border-purple-900 pb-4">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+            <span class="bg-y2k-yellow text-black px-2 py-0.5 font-bold border border-black">${escapeHtml(STYLE_LABELS[article.style] || article.styleLabel)}</span>
+            <span class="bg-black ${bMeta.color} border border-purple-700 px-2 py-0.5 font-bold">${bMeta.icon} ${bMeta.label}</span>
+            <span class="text-gray-400">📅 ${escapeHtml(formatShortTime(article.publishedAt))}</span>
+            <span class="text-gray-400">🤖 ${escapeHtml(article.writerUsed)}</span>
+          </div>
+
+          <h2 id="articleModalTitle" class="text-xl sm:text-2xl font-black text-white leading-snug break-words">
+            ${escapeHtml(article.title)}
+          </h2>
+
+          <div class="bg-[#180e3a] border-l-4 border-y2k-yellow p-3 text-sm text-gray-200 leading-relaxed">
+            ${escapeHtml(article.summary)}
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">${tagsHtml}</div>
+        </div>
+
+        <div class="space-y-5">
+          ${sectionsHtml}
+        </div>
+
+        ${linksHtml}
+
+        <!-- Rating & One-Click Deep-Link Share Bar -->
+        <div class="border-t-2 border-purple-900 pt-4 space-y-3">
+          <div class="text-xs font-bold text-y2k-yellow">★ 覺得這篇 AI 專題對你有幫助嗎？給星評分會即時調整個人推流並影響下一輪選題！</div>
+          ${renderStarRatingBar(article, true)}
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="shareSingleItem(decodeURIComponent('${encodedId}'), 'article', event, 'line')" class="pixel-btn bg-[#06C755] text-black px-3 py-1.5 text-xs font-bold hover:bg-white">💬 LINE 分享本文</button>
+              <button type="button" onclick="shareSingleItem(decodeURIComponent('${encodedId}'), 'article', event, 'fb')" class="pixel-btn bg-[#1877F2] text-white px-3 py-1.5 text-xs font-bold hover:bg-y2k-cyan hover:text-black">📘 Facebook</button>
+              <button type="button" onclick="shareSingleItem(decodeURIComponent('${encodedId}'), 'article', event, 'copy')" class="pixel-btn bg-y2k-win-gray text-black px-3 py-1.5 text-xs font-bold hover:bg-y2k-yellow">🔗 複製本文直達連結</button>
+            </div>
+            <button type="button" onclick="closeArticleModal()" class="pixel-btn bg-[#22144a] text-y2k-cyan hover:bg-y2k-cyan hover:text-black px-4 py-1.5 text-xs font-bold">關閉視窗</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function closeArticleModal() {
+      playTone(420, 'square', 0.045);
+      activeArticleId = null;
+      document.getElementById('articleModal').classList.add('hidden');
+      restoreBodyScrollIfNoModal();
+    }
+
+    // ==================== MODAL 2: QUICK CUSTOM TAG CREATOR ====================
+    function populateSourceCheckboxes(containerId, checkboxName) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      const allSrc = getAllSources();
+      container.innerHTML = allSrc.map(s => `
+        <label class="touch-safe inline-flex items-center gap-1.5 text-[11px] text-gray-200 cursor-pointer hover:text-y2k-cyan truncate">
+          <input type="checkbox" name="${checkboxName}" value="${escapeHtml(s.id)}" class="accent-[#00f3ff] shrink-0">
+          <span class="truncate">${escapeHtml(s.name)} (${escapeHtml(s.lang)})</span>
+        </label>
+      `).join('');
+    }
+
+    function openCustomTagModal() {
+      playTone(620, 'square', 0.06);
+      document.getElementById('qTagName').value = '';
+      document.getElementById('qTagKeywords').value = '';
+      document.getElementById('qTagError').classList.add('hidden');
+
+      document.querySelectorAll('input[name="qTagBoard"]').forEach(cb => {
+        cb.checked = activeBoard === 'all' ? true : (cb.value === activeBoard);
+      });
+      populateSourceCheckboxes('qTagSourcesGrid', 'qTagSource');
+      document.getElementById('customTagModal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+      setTimeout(() => document.getElementById('qTagName').focus(), 50);
+    }
+
+    function closeCustomTagModal() {
+      playTone(400, 'square', 0.045);
+      document.getElementById('customTagModal').classList.add('hidden');
+      restoreBodyScrollIfNoModal();
+    }
+
+    function handleCreateCustomTag(ev, origin) {
+      ev.preventDefault();
+      const prefix = origin === 'quick' ? 'q' : 's';
+      const nameEl = document.getElementById(`${prefix}TagName`);
+      const kwEl = document.getElementById(`${prefix}TagKeywords`);
+      const errEl = document.getElementById(`${prefix}TagError`);
+
+      const label = (nameEl.value || '').trim();
+      const boards = Array.from(document.querySelectorAll(`input[name="${prefix}TagBoard"]:checked`)).map(el => el.value);
+      const sourceIds = Array.from(document.querySelectorAll(`input[name="${prefix}TagSource"]:checked`)).map(el => el.value);
+      const keywords = (kwEl.value || '').split(/[,，、;\n]+/).map(s => s.trim()).filter(Boolean);
+
+      const showError = (msg) => {
+        errEl.textContent = msg;
+        errEl.classList.remove('hidden');
+        playTone(260, 'sawtooth', 0.08);
+      };
+
+      if (!label) return showError('請輸入標籤名稱！');
+      if (boards.length === 0) return showError('請至少勾選一個適用板塊！');
+      if (sourceIds.length === 0 && keywords.length === 0) {
+        return showError('請至少填寫一個關鍵字或勾選一個比對來源網站！');
+      }
+      if (settings.customTags.some(ct => ct.label.toLowerCase() === label.toLowerCase())) {
+        return showError(`已存在同名的自訂標籤「${label}」，請更換名稱或先刪除舊標籤。`);
+      }
+
+      errEl.classList.add('hidden');
+      settings.customTags.push({
+        id: 'ctag-' + Date.now(),
+        label,
+        boards,
+        sourceIds,
+        keywords
+      });
+      // Ensure not hidden
+      settings.hiddenDefaultTags = settings.hiddenDefaultTags.filter(t => t !== label);
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'create_custom_tag', tag: label });
+      playTone(760, 'triangle', 0.09);
+
+      if (origin === 'quick') {
+        closeCustomTagModal();
+      } else {
+        nameEl.value = '';
+        kwEl.value = '';
+        renderSettingsModalContent();
+      }
+
+      renderAll();
+      showToast(`★ 已建立自訂 Tag「${label}」並即時套用至相符情報！`, 'yellow');
+    }
+
+    // ==================== MODAL 3: SETTINGS CENTER (`SETTINGS.EXE`) ====================
+    function openSettingsModal(tab = 'ranking') {
+      playTone(640, 'square', 0.06);
+      activeSettingsTab = tab;
+      renderSettingsModalContent();
+      switchSettingsTab(tab, true);
+      document.getElementById('settingsModal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeSettingsModal() {
+      playTone(420, 'square', 0.045);
+      document.getElementById('settingsModal').classList.add('hidden');
+      restoreBodyScrollIfNoModal();
+    }
+
+    function switchSettingsTab(tab, silent = false) {
+      if (!silent) playTone(560, 'square', 0.045);
+      activeSettingsTab = tab;
+      document.querySelectorAll('.settings-tab').forEach(btn => {
+        const active = btn.getAttribute('data-stab') === tab;
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        btn.className = `settings-tab win98-btn px-2.5 py-1.5 text-xs font-bold ${active ? 'bg-y2k-cyan text-black' : 'bg-[#d4d0c8] text-black hover:bg-white'}`;
+      });
+      document.querySelectorAll('.settings-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== `stab-${tab}`);
+      });
+    }
+
+    function renderSettingsModalContent() {
+      // 1. Sliders & Learned Tags
+      const w = settings.weights || DEFAULT_WEIGHTS;
+      document.getElementById('sliderWTime').value = w.wTime;
+      document.getElementById('sliderWTag').value = w.wTag;
+      document.getElementById('sliderWCommunity').value = w.wCommunity;
+      document.getElementById('sliderWSource').value = w.wSource;
+      updateWeightSliderLabels();
+
+      const ratedCount = Object.keys(userState.ratings || {}).length;
+      document.getElementById('ratedCountInfo').textContent = `已評分 ${ratedCount} 則情報`;
+
+      const learnedBox = document.getElementById('settingsLearnedTagsList');
+      const tagEntries = Object.entries(userState.tagWeights || {})
+        .filter(([, val]) => Math.abs(val) >= 0.05)
+        .sort((a, b) => b[1] - a[1]);
+      if (tagEntries.length === 0) {
+        learnedBox.innerHTML = '<span class="text-xs text-gray-400">尚未學習到個人標籤偏好（評分任何情報 1–5★ 即可即時看到數值變化）。</span>';
+      } else {
+        learnedBox.innerHTML = tagEntries.map(([tag, val]) => {
+          const pos = val > 0;
+          return `<span class="text-xs font-mono px-2 py-0.5 border ${pos ? 'bg-emerald-950 border-y2k-green text-y2k-green' : 'bg-pink-950 border-y2k-pink text-y2k-pink'}">#${escapeHtml(tag)} ${pos ? '+' : ''}${val.toFixed(2)}</span>`;
+        }).join('');
+      }
+
+      // 2. Tag Management
+      populateSourceCheckboxes('sTagSourcesGrid', 'sTagSource');
+      const customTagsBox = document.getElementById('settingsCustomTagsList');
+      if (settings.customTags.length === 0) {
+        customTagsBox.innerHTML = '<div class="text-xs text-gray-400 bg-black/60 border border-gray-800 p-2.5">尚未建立自訂 Tag，可從上方表單立即新增！</div>';
+      } else {
+        customTagsBox.innerHTML = settings.customTags.map(ct => {
+          const boardsTxt = (ct.boards || []).map(b => (BOARD_META[b] ? BOARD_META[b].short : b)).join('、');
+          const kwTxt = (ct.keywords || []).length ? `關鍵字：${ct.keywords.join(', ')}` : '';
+          const srcTxt = (ct.sourceIds || []).length ? `來源：${ct.sourceIds.join(', ')}` : '';
+          const attrLabel = encodeJsArg(ct.label);
+          return `
+            <div class="bg-[#140c2e] border border-y2k-yellow/70 p-2.5 flex flex-wrap items-center justify-between gap-2">
+              <div class="min-w-0 space-y-0.5">
+                <div class="text-xs sm:text-sm font-bold text-y2k-yellow">★ ${escapeHtml(ct.label)} <span class="text-[11px] text-gray-400 font-normal">（${escapeHtml(boardsTxt)}）</span></div>
+                <div class="text-[11px] font-mono text-gray-300 break-words">${escapeHtml([kwTxt, srcTxt].filter(Boolean).join(' ｜ '))}</div>
+              </div>
+              <button type="button" onclick="removeOrHideTagByEncoded('${attrLabel}', true)" class="touch-safe px-2.5 py-1 text-xs font-bold bg-black border border-y2k-pink text-y2k-pink hover:bg-y2k-pink hover:text-white shrink-0">
+                🗑️ 刪除
+              </button>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Default + AI discovered tags
+      const hiddenSet = new Set(settings.hiddenDefaultTags);
+      const discovered = new Map();
+      ((radarData && radarData.defaultTags) || []).forEach(dt => {
+        discovered.set(dt.label, (dt.boards || []).map(b => BOARD_META[b] ? BOARD_META[b].short : b).join('/'));
+      });
+      if (radarData) {
+        [...radarData.news, ...radarData.articles].forEach(it => {
+          (it.tags || []).forEach(t => {
+            if (!discovered.has(t)) discovered.set(t, BOARD_META[it.board] ? BOARD_META[it.board].short : '綜合');
+          });
+        });
+      }
+
+      document.getElementById('settingsDefaultTagsList').innerHTML = Array.from(discovered.entries()).map(([label, boardInfo]) => {
+        const isHidden = hiddenSet.has(label);
+        const attrLabel = encodeJsArg(label);
+        return `
+          <div class="bg-black/80 border ${isHidden ? 'border-gray-800 opacity-65' : 'border-gray-700'} px-3 py-2 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-xs font-bold ${isHidden ? 'line-through text-gray-400' : 'text-white'}">#${escapeHtml(label)}</div>
+              <div class="text-[10px] text-gray-400">${escapeHtml(boardInfo)}</div>
+            </div>
+            <button type="button" onclick="toggleDefaultTagVisibility('${attrLabel}')" class="touch-safe px-2.5 py-1 text-[11px] font-bold border shrink-0 ${
+              isHidden ? 'bg-y2k-green text-black border-black' : 'bg-[#22144a] text-y2k-pink border-y2k-pink hover:bg-y2k-pink hover:text-white'
+            }">
+              ${isHidden ? '復原顯示' : '隱藏刪除'}
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      // 3. News Sources
+      const disabledSet = new Set(settings.disabledSourceIds);
+      const builtInSrc = (radarData && radarData.sources) || [];
+      document.getElementById('settingsBuiltInSourcesList').innerHTML = builtInSrc.map(s => {
+        const enabled = !disabledSet.has(s.id);
+        const boardsTxt = (s.boards || []).map(b => BOARD_META[b] ? BOARD_META[b].short : b).join(' / ');
+        return `
+          <div class="bg-[#140c2e] border ${enabled ? 'border-y2k-cyan/60' : 'border-gray-800 opacity-65'} p-3 flex flex-wrap items-center justify-between gap-2">
+            <div class="min-w-0 space-y-0.5">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="text-xs sm:text-sm font-bold text-white">${escapeHtml(s.name)}</span>
+                <span class="text-[10px] font-mono bg-black border border-gray-700 px-1.5 py-0.5 text-y2k-cyan">${escapeHtml(LANG_LABELS[s.lang] || s.lang)}</span>
+                <span class="text-[10px] text-gray-400">${escapeHtml(boardsTxt)}</span>
+              </div>
+              <div class="text-[11px] font-mono text-gray-400 break-all">${escapeHtml(s.url)}</div>
+            </div>
+            <button type="button" onclick="toggleSourceEnabled('${encodeJsArg(s.id)}')" class="pixel-btn px-3 py-1 text-xs font-bold shrink-0 ${
+              enabled ? 'bg-y2k-green text-black' : 'bg-gray-800 text-gray-300'
+            }">
+              ${enabled ? 'ON 開啟' : 'OFF 停用'}
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      const customSrcBox = document.getElementById('settingsCustomSourcesList');
+      if (settings.customSources.length === 0) {
+        customSrcBox.innerHTML = '<div class="text-[11px] text-gray-400">尚未新增個人自訂 RSS 來源。新增後將保存在個人設定中並可用於自訂 Tag 比對。</div>';
+      } else {
+        customSrcBox.innerHTML = settings.customSources.map(cs => `
+          <div class="bg-black border border-y2k-yellow/60 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-xs font-bold text-y2k-yellow">${escapeHtml(cs.name)} <span class="text-gray-400 font-normal">(${escapeHtml(cs.lang)})</span></div>
+              <div class="text-[11px] font-mono text-gray-400 break-all">${escapeHtml(cs.url)}</div>
+            </div>
+            <button type="button" onclick="deleteCustomSource('${encodeJsArg(cs.id)}')" class="touch-safe px-2 py-1 text-[11px] font-bold border border-y2k-pink text-y2k-pink hover:bg-y2k-pink hover:text-white shrink-0">移除</button>
+          </div>
+        `).join('');
+      }
+
+      // 4. Language preference cards
+      document.querySelectorAll('.lang-pref-card').forEach(btn => {
+        const active = btn.getAttribute('data-langpref') === settings.langPref;
+        btn.className = `lang-pref-card pixel-btn p-3.5 text-left space-y-1 ${active ? 'bg-y2k-cyan text-black' : 'bg-[#1c1238] text-gray-200 hover:bg-[#2a1c52]'}`;
+      });
+
+      // 5. Style preference cards + BYOK state
+      document.querySelectorAll('.style-pref-card').forEach(btn => {
+        const active = btn.getAttribute('data-stylepref') === settings.stylePref;
+        btn.className = `style-pref-card pixel-btn p-3 text-left ${active ? 'bg-y2k-yellow text-black' : 'bg-[#1c1238] text-gray-200 hover:bg-[#2a1c52]'}`;
+      });
+
+      const savedKey = getSavedByokKey();
+      document.getElementById('byokKeyInput').value = savedKey;
+      const byokBadge = document.getElementById('byokStatusBadge');
+      if (savedKey) {
+        byokBadge.textContent = '✓ 已啟用本機 Gemini Flash (BYOK)';
+        byokBadge.className = 'font-mono text-[10px] bg-black border border-y2k-green px-2 py-0.5 text-y2k-green';
+      } else {
+        byokBadge.textContent = '未設定金鑰（使用本機智慧彙整）';
+        byokBadge.className = 'font-mono text-[10px] bg-black border border-gray-600 px-2 py-0.5 text-gray-300';
+      }
+    }
+
+    function updateWeightSliderLabels() {
+      const wTime = Number(document.getElementById('sliderWTime').value) || 0;
+      const wTag = Number(document.getElementById('sliderWTag').value) || 0;
+      const wComm = Number(document.getElementById('sliderWCommunity').value) || 0;
+      const wSrc = Number(document.getElementById('sliderWSource').value) || 0;
+      const sum = (wTime + wTag + wComm + wSrc) || 1;
+      document.getElementById('valWTime').textContent = `${Math.round((wTime / sum) * 100)}%`;
+      document.getElementById('valWTag').textContent = `${Math.round((wTag / sum) * 100)}%`;
+      document.getElementById('valWCommunity').textContent = `${Math.round((wComm / sum) * 100)}%`;
+      document.getElementById('valWSource').textContent = `${Math.round((wSrc / sum) * 100)}%`;
+    }
+
+    function onWeightSliderChange() {
+      settings.weights = {
+        wTime: Number(document.getElementById('sliderWTime').value) || 0,
+        wTag: Number(document.getElementById('sliderWTag').value) || 0,
+        wCommunity: Number(document.getElementById('sliderWCommunity').value) || 0,
+        wSource: Number(document.getElementById('sliderWSource').value) || 0
+      };
+      updateWeightSliderLabels();
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'adjust_weights' });
+      renderAll();
+    }
+
+    function resetRankingParameters() {
+      playTone(480, 'triangle', 0.085);
+      settings.weights = { ...DEFAULT_WEIGHTS };
+      userState.tagWeights = {};
+      userState.sourceWeights = {};
+      saveSettings();
+      saveUserState();
+      trackEvent('radar_settings_change', { action: 'reset_ranking_params' });
+      renderAll();
+      if (!document.getElementById('settingsModal').classList.contains('hidden')) {
+        renderSettingsModalContent();
+      }
+      showToast('🔄 已一鍵重置 4 項推流權重與個人標籤學習分數為預設值！', 'cyan');
+    }
+
+    function toggleDefaultTagVisibility(encodedLabel) {
+      playTone(540, 'square', 0.05);
+      const label = decodeURIComponent(encodedLabel);
+      if (settings.hiddenDefaultTags.includes(label)) {
+        settings.hiddenDefaultTags = settings.hiddenDefaultTags.filter(t => t !== label);
+      } else {
+        settings.hiddenDefaultTags.push(label);
+        selectedTags.delete(label);
+      }
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'toggle_default_tag', tag: label });
+      renderSettingsModalContent();
+      renderAll();
+    }
+
+    function restoreDefaultTags() {
+      playTone(680, 'triangle', 0.08);
+      settings.hiddenDefaultTags = [];
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'restore_default_tags' });
+      renderSettingsModalContent();
+      renderAll();
+      showToast('♻️ 已還原所有系統預設與 AI 標籤！', 'green');
+    }
+
+    function toggleSourceEnabled(encodedId) {
+      playTone(560, 'square', 0.055);
+      const id = decodeURIComponent(encodedId);
+      if (settings.disabledSourceIds.includes(id)) {
+        settings.disabledSourceIds = settings.disabledSourceIds.filter(x => x !== id);
+      } else {
+        settings.disabledSourceIds.push(id);
+      }
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'toggle_source', source_id: id });
+      renderSettingsModalContent();
+      renderAll();
+    }
+
+    function enableAllSources() {
+      playTone(660, 'triangle', 0.07);
+      settings.disabledSourceIds = [];
+      saveSettings();
+      renderSettingsModalContent();
+      renderAll();
+      showToast('📡 已重新啟用全部內建新聞來源網站！', 'cyan');
+    }
+
+    function handleAddCustomSource(ev) {
+      ev.preventDefault();
+      const name = (document.getElementById('cSrcName').value || '').trim();
+      const url = safeUrl(document.getElementById('cSrcUrl').value || '');
+      const lang = document.getElementById('cSrcLang').value || 'zh-TW';
+      const boards = Array.from(document.querySelectorAll('input[name="cSrcBoard"]:checked')).map(el => el.value);
+      if (!name || url === '#') {
+        showToast('請輸入有效的媒體名稱與 https:// 開頭的 RSS 網址！', 'pink');
+        return;
+      }
+      settings.customSources.push({
+        id: 'csrc-' + Date.now(),
+        name,
+        url,
+        lang,
+        boards: boards.length ? boards : ['game']
+      });
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'add_custom_source' });
+      document.getElementById('cSrcName').value = '';
+      document.getElementById('cSrcUrl').value = '';
+      playTone(720, 'triangle', 0.08);
+      renderSettingsModalContent();
+      showToast(`📡 已儲存自訂 RSS 來源「${name}」！`, 'yellow');
+    }
+
+    function deleteCustomSource(encodedId) {
+      playTone(340, 'sawtooth', 0.055);
+      const id = decodeURIComponent(encodedId);
+      settings.customSources = settings.customSources.filter(s => s.id !== id);
+      saveSettings();
+      renderSettingsModalContent();
+      showToast('已移除該自訂 RSS 來源。', 'pink');
+    }
+
+    function setLanguagePreference(pref) {
+      playTone(600, 'square', 0.055);
+      settings.langPref = pref;
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'language_pref', value: pref });
+      renderSettingsModalContent();
+      renderAll();
+      showToast('🌐 語言推流傾向已更新，智慧推薦排序已同步重算！', 'cyan');
+    }
+
+    function setStylePreference(pref) {
+      playTone(600, 'square', 0.055);
+      settings.stylePref = pref;
+      quickStyleFilter = pref;
+      saveSettings();
+      trackEvent('radar_settings_change', { action: 'style_pref', value: pref });
+      renderSettingsModalContent();
+      renderAll();
+      showToast('✍️ 專題創作風格傾向已更新！', 'yellow');
+    }
+
+    // ==================== BYOK Gemini 2.5 Flash & Local Fallback On-Demand Article Synthesizer ====================
+    function getSavedByokKey() {
+      try {
+        return localStorage.getItem(STORAGE_KEYS.byokKey) || '';
+      } catch (_) {
+        return '';
+      }
+    }
+
+    function saveByokKey() {
+      const val = (document.getElementById('byokKeyInput').value || '').trim();
+      try {
+        if (val) {
+          localStorage.setItem(STORAGE_KEYS.byokKey, val);
+          showToast('🔒 Gemini API Key 已安全儲存於本機瀏覽器！', 'green');
+        } else {
+          localStorage.removeItem(STORAGE_KEYS.byokKey);
+          showToast('已清除本機金鑰，將使用內建本機彙整模式。', 'yellow');
+        }
+      } catch (_) {}
+      playTone(700, 'triangle', 0.07);
+      renderSettingsModalContent();
+    }
+
+    function clearByokKey() {
+      try { localStorage.removeItem(STORAGE_KEYS.byokKey); } catch (_) {}
+      document.getElementById('byokKeyInput').value = '';
+      playTone(360, 'sawtooth', 0.05);
+      renderSettingsModalContent();
+      showToast('已從本機移除 Gemini API Key。', 'pink');
+    }
+
+    function buildLocalSynthesizedArticle(newsItems, board, style) {
+      const bMeta = BOARD_META[board] || BOARD_META.game;
+      const effectiveStyle = ['deep', 'digest', 'release'].includes(style) ? style : 'digest';
+      const styleTitlePrefix = {
+        deep: '【客製深度剖析】',
+        digest: '【客製重點懶人包】',
+        release: '【客製發售與特惠情報】'
+      }[effectiveStyle];
+
+      const topTags = Array.from(
+        new Set(newsItems.flatMap(n => getEffectiveTags(n)))
+      ).slice(0, 5);
+      const sourceNames = Array.from(new Set(newsItems.map(n => n.sourceName)));
+      const focusKeyword = searchQuery.trim() ? `「${searchQuery.trim()}」` : `${bMeta.short}`;
+
+      const bulletHighlights = newsItems.slice(0, 5).map((n, i) =>
+        `${i + 1}. 《${n.title}》（${n.sourceName}）：${n.summary || '詳見原始報導連結。'}`
+      ).join('\n');
+
+      const sections = [
+        {
+          heading: `一、${focusKeyword}焦點快訊即時盤點（共彙整 ${newsItems.length} 則）`,
+          body: bulletHighlights
+        },
+        {
+          heading: effectiveStyle === 'deep'
+            ? '二、系統與內容趨勢觀察'
+            : (effectiveStyle === 'release' ? '二、發售檔期、繁中化與試玩觀察' : '二、跨來源核心關鍵詞解析'),
+          body: `本次綜合 ${sourceNames.join('、')} 等多語系媒體情報，核心討論聚焦在 ${topTags.map(t => `#${t}`).join(' ')}。` +
+            (effectiveStyle === 'deep'
+              ? '從各則快訊的敘事與玩法資訊可見，高完成度世界觀建構、繁體中文化支援與流暢系統體驗仍是近期讀者評分最高的關鍵。'
+              : effectiveStyle === 'release'
+              ? '建議優先關注已開放試玩版或明確排定檔期之重點新作，並善用上方 1–5★ 評分紀錄你的關注清單。'
+              : '透過這份即時彙整可迅速比對台、日、英不同媒體的報導切入點，點擊下方參考連結即可直達第一手來源。')
+        }
+      ];
+
+      const nowStr = new Date().toISOString().replace('T', ' ').slice(0, 19);
+      return {
+        id: `custom-art-${Date.now()}`,
+        board: board === 'all' ? (newsItems[0].board || 'game') : board,
+        title: `${styleTitlePrefix}${focusKeyword}最新 ${newsItems.length} 則情報綜合整理`,
+        style: effectiveStyle,
+        styleLabel: STYLE_LABELS[effectiveStyle],
+        summary: `依你目前的篩選條件即時整合 ${sourceNames.slice(0, 3).join('、')} 等來源共 ${newsItems.length} 則最新快訊，歸納 ${topTags.slice(0, 3).join('、') || bMeta.short} 重點脈絡。`,
+        sections,
+        tags: topTags.length ? topTags : [bMeta.short],
+        sourceIds: Array.from(new Set(newsItems.map(n => n.sourceId))),
+        relatedNewsIds: newsItems.map(n => n.id),
+        relatedLinks: newsItems.slice(0, 6).map(n => ({ title: n.title, url: n.link, sourceName: n.sourceName })),
+        lang: 'zh-TW',
+        publishedAt: nowStr,
+        aiQualityScore: 4.5,
+        writerUsed: 'local-smart-synthesizer',
+        _type: 'article',
+        _isCustomSynth: true
+      };
+    }
+
+    async function synthesizeCustomArticle(fromSettings = false) {
+      const btnText = document.getElementById('quickSynthBtnText');
+      if (btnText) btnText.textContent = '⏳ 彙整中...';
+      playTone(640, 'triangle', 0.08);
+
+      // Gather news matching current board & search/tags
+      const prevSub = activeSubBoard;
+      activeSubBoard = 'news';
+      const matchingNews = getFilteredAndSortedItems().slice(0, 6).map(x => x.item);
+      activeSubBoard = prevSub;
+
+      if (matchingNews.length === 0) {
+        if (btnText) btnText.textContent = 'AI 即時彙整目前新聞';
+        showToast('目前篩選條件下沒有可用於彙整的新聞，請先放寬搜尋或切換板塊！', 'pink');
+        return;
+      }
+
+      const style = settings.stylePref !== 'all' ? settings.stylePref : (quickStyleFilter !== 'all' ? quickStyleFilter : 'deep');
+      const apiKey = getSavedByokKey();
+      let article = null;
+
+      if (apiKey) {
+        try {
+          const styleDesc = STYLE_LABELS[style] || '深度系統分析';
+          const newsDigest = matchingNews.map((n, i) =>
+            `[${i + 1}] (${n.sourceName} / ${n.lang}) ${n.title} — ${n.summary}`
+          ).join('\n');
+          const prompt = `你是專業繁體中文動漫與 RPG／文字冒險遊戲（ADV）主編。請根據以下新聞，以「${styleDesc}」風格撰寫一篇原創繁體中文專題（絕對不要提及任何與清單無關的遊戲類型）。請只回傳純 JSON，格式為：{"title":"標題","summary":"80字摘要","sections":[{"heading":"小標1","body":"內文1"},{"heading":"小標2","body":"內文2"}],"tags":["標籤1","標籤2"]}。\n\n新聞清單：\n${newsDigest}`;
+
+          const byokModels = ['gemini-flash-latest', 'gemini-2.5-flash'];
+          let parsed = null;
+          let usedModel = 'gemini-flash-latest';
+
+          for (const modelName of byokModels) {
+            try {
+              const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(apiKey)}`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  contents: [{ parts: [{ text: prompt }] }],
+                  generationConfig: { responseMimeType: 'application/json', temperature: 0.7 }
+                })
+              });
+              if (!resp.ok) continue;
+              const data = await resp.json();
+              const rawText = data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts && data.candidates[0].content.parts[0] && data.candidates[0].content.parts[0].text;
+              const candidate = JSON.parse(rawText);
+              if (candidate && candidate.title && Array.isArray(candidate.sections) && candidate.sections.length > 0) {
+                parsed = candidate;
+                usedModel = modelName;
+                break;
+              }
+            } catch (_) {
+              // Try next fallback model
+            }
+          }
+
+          if (parsed) {
+            const nowStr = new Date().toISOString().replace('T', ' ').slice(0, 19);
+            article = {
+              id: `byok-art-${Date.now()}`,
+              board: activeBoard === 'all' ? (matchingNews[0].board || 'game') : activeBoard,
+              title: String(parsed.title),
+              style,
+              styleLabel: STYLE_LABELS[style],
+              summary: String(parsed.summary || ''),
+              sections: parsed.sections.map(s => ({ heading: String(s.heading || '重點分析'), body: String(s.body || '') })),
+              tags: Array.isArray(parsed.tags) && parsed.tags.length ? parsed.tags.map(String) : ['RPG', '文字冒險'],
+              sourceIds: Array.from(new Set(matchingNews.map(n => n.sourceId))),
+              relatedNewsIds: matchingNews.map(n => n.id),
+              relatedLinks: matchingNews.map(n => ({ title: n.title, url: n.link, sourceName: n.sourceName })),
+              lang: 'zh-TW',
+              publishedAt: nowStr,
+              aiQualityScore: 4.8,
+              writerUsed: `${usedModel} (BYOK)`,
+              _type: 'article',
+              _isCustomSynth: true
+            };
+          } else {
+            throw new Error('All BYOK models failed');
+          }
+        } catch (_) {
+          // Graceful fallback to local builder
+          showToast('⚠️ Gemini API 呼叫失敗或額度受限，已自動改用本機智慧彙整引擎！', 'yellow');
+        }
+      }
+
+      if (!article) {
+        article = buildLocalSynthesizedArticle(matchingNews, activeBoard, style);
+      }
+
+      customArticles.unshift(article);
+      saveCustomArticles();
+      trackEvent('radar_custom_synthesis', { mode: article.writerUsed, board: article.board });
+      if (btnText) btnText.textContent = 'AI 即時彙整目前新聞';
+
+      if (fromSettings) closeSettingsModal();
+      activeSubBoard = 'article';
+      quickStyleFilter = 'all';
+      renderAll();
+      openArticleModal(article.id);
+      showToast(`✨ 已完成原創專題合成（${article.writerUsed}）！`, 'green');
+    }
+
+    // ==================== 匯出 / 匯入設定 JSON ====================
+    function exportSettingsJson() {
+      playTone(680, 'triangle', 0.08);
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        version: 2,
+        settings,
+        userState
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'cyber-acg-radar-settings.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('📤 已匯出設定備份 JSON（已自動排除 API Key）！', 'cyan');
+    }
+
+    function importSettingsJson(ev) {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || ''));
+          if (!parsed || typeof parsed !== 'object' || !parsed.settings) {
+            throw new Error('格式不符');
+          }
+          const def = createDefaultSettings();
+          settings = {
+            ...def,
+            ...parsed.settings,
+            weights: { ...DEFAULT_WEIGHTS, ...(parsed.settings.weights || {}) },
+            customTags: Array.isArray(parsed.settings.customTags) ? parsed.settings.customTags : [],
+            hiddenDefaultTags: Array.isArray(parsed.settings.hiddenDefaultTags) ? parsed.settings.hiddenDefaultTags : [],
+            disabledSourceIds: Array.isArray(parsed.settings.disabledSourceIds) ? parsed.settings.disabledSourceIds : [],
+            customSources: Array.isArray(parsed.settings.customSources) ? parsed.settings.customSources : []
+          };
+          if (parsed.userState && typeof parsed.userState === 'object') {
+            userState = {
+              ratings: parsed.userState.ratings || {},
+              tagWeights: parsed.userState.tagWeights || {},
+              sourceWeights: parsed.userState.sourceWeights || {}
+            };
+          }
+          quickStyleFilter = settings.stylePref || 'all';
+          saveSettings();
+          saveUserState();
+          renderSettingsModalContent();
+          renderAll();
+          playTone(760, 'triangle', 0.09);
+          showToast('📥 設定檔匯入成功，所有標籤與推流權重已即時生效！', 'green');
+        } catch (_) {
+          playTone(240, 'sawtooth', 0.08);
+          showToast('❌ 匯入失敗：請確認檔案為本站匯出的有效 JSON 設定檔。', 'pink');
+        } finally {
+          ev.target.value = '';
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    // ==================== 分享與 Deep-Link (`?item=<id>`) ====================
+    async function copyText(str) {
+      try {
+        await navigator.clipboard.writeText(str);
+      } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = str;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+    }
+
+    function isMobileDevice() {
+      return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+    }
+
+    function setupShareButtonLabels() {
+      const mobileShare = isMobileDevice() && Boolean(navigator.share);
+      document.querySelectorAll('.share-btn-icon').forEach(el => { el.textContent = mobileShare ? '📲' : '🔗'; });
+      document.querySelectorAll('.share-btn-label').forEach(el => { el.textContent = mobileShare ? '手機分享' : '複製網址'; });
+    }
+
+    function getShareUrl(itemId = null) {
+      const base = (location.protocol === 'http:' || location.protocol === 'https:')
+        ? `${location.origin}${location.pathname}`
+        : SITE_BASE_URL;
+      const canonicalBase = base.includes('localhost') || base.includes('127.0.0.1') ? SITE_BASE_URL : base;
+      return itemId ? `${canonicalBase}?item=${encodeURIComponent(itemId)}` : canonicalBase;
+    }
+
+    function shareToLine(customUrl = null) {
+      playTone(620, 'square', 0.07);
+      const url = customUrl || getShareUrl();
+      window.open('https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(url), '_blank', 'noopener,noreferrer');
+    }
+
+    function shareToFacebook(customUrl = null) {
+      playTone(580, 'square', 0.07);
+      const url = customUrl || getShareUrl();
+      window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url), '_blank', 'noopener,noreferrer');
+    }
+
+    async function handleDeviceShare(customUrl = null, customTitle = null) {
+      playTone(700, 'triangle', 0.09);
+      const url = customUrl || getShareUrl();
+      const title = customTitle || SITE_TITLE;
+      if (isMobileDevice() && navigator.share) {
+        try {
+          await navigator.share({ title, text: SITE_DESC, url });
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      await copyText(url);
+      showToast('🔗 已複製情報站網址到剪貼簿！', 'cyan');
+    }
+
+    async function shareSingleItem(itemId, itemType, ev, channel = 'copy') {
+      if (ev) ev.stopPropagation();
+      const pool = itemType === 'article' ? getAllArticles() : (radarData ? radarData.news : []);
+      const item = pool.find(x => x.id === itemId);
+      const url = getShareUrl(itemId);
+      const title = item ? `${item.title} | CYBER ACG RADAR` : SITE_TITLE;
+
+      if (channel === 'line') return shareToLine(url);
+      if (channel === 'fb') return shareToFacebook(url);
+      await handleDeviceShare(url, title);
+    }
+
+    let deepLinkHandled = false;
+    function handleDeepLinkOnLoad() {
+      if (deepLinkHandled || !radarData) return;
+      const params = new URLSearchParams(window.location.search);
+      const targetId = params.get('item');
+      if (!targetId) return;
+      deepLinkHandled = true;
+
+      const art = getAllArticles().find(a => a.id === targetId);
+      if (art) {
+        activeBoard = art.board;
+        activeSubBoard = 'article';
+        renderAll();
+        openArticleModal(art.id);
+        return;
+      }
+
+      const newsItem = radarData.news.find(n => n.id === targetId);
+      if (newsItem) {
+        focusOrOpenItem(newsItem.id, 'news');
+      }
+    }
+
+    // ==================== Modal Backdrop & ESC 關閉輔助 ====================
+    function restoreBodyScrollIfNoModal() {
+      const anyOpen = ['articleModal', 'customTagModal', 'settingsModal'].some(id =>
+        !document.getElementById(id).classList.contains('hidden')
+      );
+      if (!anyOpen) document.body.classList.remove('overflow-hidden');
+    }
+
+    function onModalBackdropClick(ev, modalId) {
+      if (ev.target.id !== modalId) return;
+      if (modalId === 'articleModal') closeArticleModal();
+      else if (modalId === 'customTagModal') closeCustomTagModal();
+      else if (modalId === 'settingsModal') closeSettingsModal();
+    }
+
+    document.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'Escape') return;
+      if (!document.getElementById('customTagModal').classList.contains('hidden')) closeCustomTagModal();
+      else if (!document.getElementById('articleModal').classList.contains('hidden')) closeArticleModal();
+      else if (!document.getElementById('settingsModal').classList.contains('hidden')) closeSettingsModal();
+    });
+
+    // ==================== 啟動初始化 ====================
+    document.addEventListener('DOMContentLoaded', () => {
+      setupShareButtonLabels();
+      initFirebaseSync();
+      loadRadarData(false);
+    });
+  </script>
+</body>
+</html>

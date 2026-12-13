@@ -3,9 +3,17 @@
   <!-- 個人網站首頁 (index.html) -->
   <url>
     <loc>https://bakacassa.github.io/vibe-web-studio/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+
+  <!-- CYBER ACG RADAR 動漫 × RPG / ADV 即時情報站 (radar.html) -->
+  <url>
+    <loc>https://bakacassa.github.io/vibe-web-studio/radar.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
   </url>
 
   <!-- 復古像素計算機 (calc.html) -->

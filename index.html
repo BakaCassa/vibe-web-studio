@@ -204,7 +204,7 @@
         </a>
 
         <a href="#web-tools" onclick="playBeep(580)" class="win98-btn px-2.5 py-1 text-xs font-pixel text-black bg-y2k-green hover:bg-y2k-cyan transition flex items-center gap-1 font-bold">
-          Tools <span class="text-[9px] bg-black text-y2k-green px-1 font-sans font-bold">2 LIVE</span>
+          Tools <span class="text-[9px] bg-black text-y2k-green px-1 font-sans font-bold">3 LIVE</span>
         </a>
 
         <!-- 導覽至頁面內的遊戲機台中心 (#games) -->
@@ -358,6 +358,9 @@
               </button>
               <a href="#web-tools" onclick="playBeep(580)" class="pixel-btn bg-purple-700 text-white px-3.5 py-2 font-pixel text-xs flex items-center gap-2 font-bold hover:bg-y2k-cyan hover:text-black transition">
                 <span>🛠️</span> 實用小工具
+              </a>
+              <a href="radar.html" onclick="playBeep(620)" class="pixel-btn bg-gradient-to-r from-y2k-cyan via-y2k-green to-y2k-yellow text-black px-3.5 py-2 font-pixel text-xs flex items-center gap-2 font-bold hover:from-white hover:via-white hover:to-white transition">
+                <span>📡</span> ACG 情報站
               </a>
               <a href="game.html" onclick="playBeep(660)" class="pixel-btn bg-y2k-yellow text-black px-3.5 py-2 font-pixel text-xs flex items-center gap-2 font-bold hover:bg-white transition">
                 <span>🏓</span> 霓虹乒乓
@@ -619,7 +622,7 @@
       </div>
     </section>
 
-    <!-- WEB TOOLS CENTER SECTION (第 12 週新增：2 款實用生活小工具取代 Coming Soon) -->
+    <!-- WEB TOOLS & FEATURED PROJECT SECTION (第 12–16 週：期末主軸 CYBER ACG RADAR + 2 款生活小工具) -->
     <section id="web-tools" class="space-y-3">
       <!-- Section Header -->
       <div class="flex items-center gap-3">
@@ -629,6 +632,68 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Featured Project Showcase Card: CYBER ACG RADAR -->
+        <div class="win98-window p-3 border-2 border-black md:col-span-2">
+          <div class="px-2.5 py-1.5 flex flex-wrap justify-between items-center gap-2 mb-3" style="background: linear-gradient(90deg, #000080, #6d28d9, #ff007f);">
+            <span class="text-white font-pixel text-xs tracking-wide">FEATURED_PROJECT.EXE</span>
+            <span class="bg-y2k-yellow text-black font-pixel text-[9px] px-2 py-0.5 font-bold border border-black">★ 期末主軸 // LIVE</span>
+          </div>
+
+          <div class="bg-[#0a061a] p-4 sm:p-5 border-2 border-y2k-cyan space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3.5">
+              <div class="w-16 h-16 bg-[#0c071e] border-2 border-y2k-cyan flex items-center justify-center shadow-[3px_3px_0px_#000] shrink-0">
+                <img src="favicon-radar.svg" alt="CYBER ACG RADAR" class="w-12 h-12" style="image-rendering: pixelated;" />
+              </div>
+              <div class="min-w-0 space-y-1">
+                <h3 class="font-pixel text-sm sm:text-lg text-y2k-cyan leading-snug break-words">
+                  CYBER ACG RADAR 動漫 × RPG / ADV 情報站
+                </h3>
+                <span class="font-vt text-lg sm:text-xl text-y2k-yellow block">
+                  動畫／漫畫／遊戲三大板塊 ✦ 實時 News &amp; AI 原創 Article
+                </span>
+              </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-gray-200 leading-relaxed border-t border-gray-800 pt-3">
+              結合 GitHub Actions 公開 RSS 自動彙整與 Gemini AI 雙階段管線的動漫與 RPG／文字冒險（ADV）專屬情報雷達！涵蓋動畫／漫畫／遊戲三大板塊與實時 News &amp; AI 原創 Article 雙子板塊，透過 Gemini Decision 1 自動分類與多標籤辨識，並提供每板塊獨立搜尋、自訂 Tag 管理、開放式 1–5★ 評分即時驅動推流排序與完整設定中心。
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+              <div class="bg-gray-900/90 border border-y2k-cyan/50 p-2.5">
+                <div class="font-bold text-y2k-cyan">📺📚🎮 三大板塊</div>
+                <div class="text-[11px] text-gray-300 mt-0.5">動畫・漫畫・RPG / ADV</div>
+              </div>
+              <div class="bg-gray-900/90 border border-y2k-pink/50 p-2.5">
+                <div class="font-bold text-y2k-pink">⚡🧠 雙子板塊</div>
+                <div class="text-[11px] text-gray-300 mt-0.5">實時 News &amp; AI 原創 Article</div>
+              </div>
+              <div class="bg-gray-900/90 border border-y2k-green/50 p-2.5">
+                <div class="font-bold text-y2k-green">💎 Gemini Decision 1</div>
+                <div class="text-[11px] text-gray-300 mt-0.5">自動分類・多標籤品質評分</div>
+              </div>
+              <div class="bg-gray-900/90 border border-y2k-yellow/50 p-2.5">
+                <div class="font-bold text-y2k-yellow">★ 評分驅動推流</div>
+                <div class="text-[11px] text-gray-300 mt-0.5">個人化權重與設定中心</div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-gray-400 bg-gray-900/90 px-3 py-1.5 border border-gray-800">
+              <span>TYPE: AI ACG RADAR // 3 BOARDS × 2 SUB-BOARDS</span>
+              <span class="text-y2k-green">GEMINI AI + FIREBASE SYNC</span>
+            </div>
+
+            <div class="pt-1">
+              <a
+                href="radar.html"
+                onclick="playBeep(720)"
+                class="pixel-btn w-full bg-y2k-green text-black font-pixel text-xs sm:text-sm py-3.5 flex items-center justify-center gap-2 font-bold hover:bg-y2k-cyan transition"
+              >
+                <span>📡</span> 進入 CYBER ACG RADAR
+              </a>
+            </div>
+          </div>
+        </div>
 
         <!-- Tool Card 1: Cyber Calc -->
         <div class="win98-window p-3 border-2 border-black flex flex-col justify-between">
