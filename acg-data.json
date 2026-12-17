@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 13:14:43",
+  "updatedAt": "2026-12-17 22:57:32",
   "aiEngine": {
     "classifier": "gemini-decision-1",
     "writer": "gemini-3.5-flash-lite",
@@ -229,39 +229,194 @@
   ],
   "news": [
     {
-      "id": "news-anime-80705b91c4",
+      "id": "news-anime-b882638a0b",
       "board": "anime",
-      "title": "新海誠の新作アニメ映画「窓」2027年に公開 稲垣来泉がヒロインのイナホ役",
-      "summary": "新海誠が原作・監督・脚本を務める新作アニメーション映画「窓」が、2027年に公開される。また、同作のヒロイン・イナホ役を稲垣来泉が務めることも発表された。【画像】「窓」ロゴ（他1件）これは、本日12月",
-      "link": "https://news.yahoo.co.jp/articles/37e5271f3c6d7a9129631839d783900c4911d595?source=rss",
+      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
+      "summary": "The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a teaser…",
+      "link": "https://myanimelist.net/news/75063997?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2026-12-17T19:45:17+08:00",
+      "tags": [
+        "新番情報",
+        "PV預告",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 4.02,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-1ac722e89e",
+      "board": "anime",
+      "title": "直擊《魔獸世界》20 週年音樂會在高雄 獨家專訪自稱狂粉的幕後靈魂人物、一封長信催生世界巡演",
+      "summary": "《魔獸世界》20 週年音樂會（World of Warcraft：20 Years of Music）自瑞士洛桑首演後展開世界巡演、週末正式在高雄登場，吸引眾多《魔獸世界》粉絲到場聆聽。巴哈姆特 GNN 除現場直擊音樂會盛況外，也獨家專訪到音樂會幕後靈魂人物、Helvepic 執行長暨藝術總監 Alexandr....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317040",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-17T19:29:06+08:00",
+      "tags": [
+        "新番情報"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 3.85,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-9bf8621665",
+      "board": "anime",
+      "title": "「治癒魔法の間違った使い方」第2期は来年7月、ローズ役は田中敦子から井上喜久子へ",
+      "summary": "TVアニメ「治癒魔法の間違った使い方 Season2」が、2027年7月に放送決定。同作のティザービジュアルとティザーPVが公開された。また第1期で田中敦子が演じていたローズ役は、井上喜久子が引き継ぐ",
+      "link": "https://news.yahoo.co.jp/articles/395ca5a9f76cc69dbc518f1b2bcccc490c38238b?source=rss",
       "sourceId": "natalie-comic",
       "sourceName": "Comic Natalie",
       "lang": "ja",
-      "publishedAt": "2026-12-17T12:51:11+08:00",
+      "publishedAt": "2026-12-17T19:00:15+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "官方公告",
+        "PV預告"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 3.99,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-31cc6986fb",
+      "board": "anime",
+      "title": "「BanG Dream! MyGO!!!!! // Ave Mujica」メインPV、キービジュアル公開",
+      "summary": "TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」のメインPVとキービジュアルが公開された。【動画】TVアニメ「BanG Dream! MyGO!!!!! // Av",
+      "link": "https://news.yahoo.co.jp/articles/9044b9e96b9c5d5f1262648c8d85b5d1760830ad?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T18:18:13+08:00",
+      "tags": [
+        "PV預告",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.59,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-442544d86b",
+      "board": "anime",
+      "title": "全新《航海王》動畫交響音樂會明年 3 月台北小巨蛋登場",
+      "summary": "草帽海賊團的冒險，即將以全新篇章登場。近年巡迴臺灣北、中、南各地的《航海王》動畫交響音樂會，將於 2027 年 3 月 17 日帶著全新內容首度登上臺北小巨蛋。現場交響樂團磅礡演奏，草帽一行人的熱血冒險將席捲大銀幕，除了經典曲目回歸外，最新篇章全新樂曲也將首度登場。 【以下內容為....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317017",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-17T17:45:16+08:00",
+      "tags": [
+        "官方公告"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 3.46,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-54a8822675",
+      "board": "anime",
+      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
+      "summary": "Mainichi Broadcasting System opened an official website for a television anime adaptation of Sakana Sakatsuki's Hoshi Tabi Shounen (Star Tripper) manga on Thursday, revealing the lead cast, main staff, a…",
+      "link": "https://myanimelist.net/news/75063822?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2026-12-17T17:43:37+08:00",
+      "tags": [
+        "動畫化",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 3.92,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-4ec3c8b100",
+      "board": "anime",
+      "title": "星際間的侘寂之旅《星旅少年》宣布改編動畫 預定 2027 年推出",
+      "summary": "由坂月魚（坂月さかな）所著作品《星旅少年》，官方於今日宣布將改編電視動畫的消息，目前動畫預定將於 2027 年開播。與此同時，官方也公開了前導視覺圖、宣傳影片以及主角將由潘惠美飾演的消息。 本作故事描述，任職於宇宙大型企業「星辰魂遊旅行社」（Planeta....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317012",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-17T17:33:18+08:00",
+      "tags": [
+        "動畫化",
+        "新番情報",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.07,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-db659c2c26",
+      "board": "anime",
+      "title": "「星旅少年」2027年TVアニメ化、303役は潘めぐみ 原作の雰囲気漂うビジュアル＆PV",
+      "summary": "坂月さかな「星旅少年」が2027年にTVアニメ化。同作のティザービジュアルと、ティザーPVが公開された。主人公・303役は、潘めぐみが演じる。【動画】静寂の中、少年が星の文化を記録するティザーPV「星",
+      "link": "https://news.yahoo.co.jp/articles/24025be88d363896e80a449911bda5f265ec54e3?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T17:00:48+08:00",
+      "tags": [
+        "動畫化",
+        "新番情報",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.09,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-c07d279807",
+      "board": "anime",
+      "title": "SFファンタジー「星旅少年」TVアニメ化&27年放送！主人公303役は潘めぐみ PV公開",
+      "summary": "マンガ『星旅少年』がTVアニメ化され、2027年に放送されることがわかった。村野佑太が監督・シリーズ構成を務め、アニメーション制作は亜細亜堂が手掛ける。発表に伴いティザービジュアルとPVが公開され、主人公303役は潘めぐみが演じることが明らかになった。",
+      "link": "https://animeanime.jp/article/2026/12/17/105706.html",
+      "sourceId": "animeanime",
+      "sourceName": "Anime!Anime!",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T17:00:03+08:00",
+      "tags": [
+        "動畫化",
+        "新番情報",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 4.25,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-1961749f46",
+      "board": "anime",
+      "title": "睽違5年 新海誠動畫電影新作《窗》2027年上映",
+      "summary": "新海誠原作、劇本、導演全新動畫電影《窗》（暫譯，原名：窓）確定於 2027 年上映。電影首波宣傳海報以及女主角配音人選已公開，主角 INAHO（イナホ）將由童星出身的稻垣來泉聲演。",
+      "link": "https://www.4gamers.com.tw/news/detail/84047/akoto-shinkai-new-animation-flim-window",
+      "sourceId": "4gamers",
+      "sourceName": "4Gamers",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-17T15:17:35+08:00",
       "tags": [
         "新番情報",
         "發售日",
         "官方公告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.81,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-f37ba73433",
-      "board": "anime",
-      "title": "《死亡筆記本》快閃店即日起於西門地下市開幕 限定抽卡機、多重滿額好禮同步登場",
-      "summary": "經典懸疑動畫《DEATH NOTE 死亡筆記本》，將推出《死亡筆記本》期間限定快閃店。活動自即日（12/17）起至 2027 年 1 月 24 日（日），在台北「西門地下市第三廣場」（直通捷運西門站）登場。現場以作品經典元素打造主題拍照打卡區，並推出全新角色抽卡機、豐富限定周邊及多重消費滿額贈禮。 ....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316979",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-17T12:36:33+08:00",
-      "tags": [
-        "官方公告"
-      ],
-      "aiConfidence": 0.75,
-      "aiQualityScore": 3.19,
+      "aiQualityScore": 4.12,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -282,23 +437,6 @@
       ],
       "aiConfidence": 0.94,
       "aiQualityScore": 3.72,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-67b5fea426",
-      "board": "anime",
-      "title": "【TiCA27】《七龍珠超》主題曲原唱冰川清志 宣布登上 2027 台北國際動漫節與粉絲相見",
-      "summary": "日本人氣歌手冰川清志（氷川きよし）於 2000 年以歌曲〈箱根八里の半次郎〉正式出道，同年橫掃各大音樂獎項的新人獎，奠定了在日本歌壇的重要地位。近年更以「KIINA.（キイナ）」為暱稱，展現不受音樂類型所限的獨特個人風格，迅速拓展年輕世代的粉絲族群。 此外，冰川....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316978",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-17T12:29:57+08:00",
-      "tags": [
-        "新番情報"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 3.44,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -337,44 +475,6 @@
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 3.6,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-1a824d548b",
-      "board": "anime",
-      "title": "「お前、タヌキにならねーか？」7月放送開始 こがね丸役は矢野奨吾、雪役は鈴代紗弓",
-      "summary": "奈川トモ原作によるTVアニメ「お前、タヌキにならねーか？」が、2027年7月に放送開始。主人公のこがね丸役を矢野奨吾、野々原雪役を鈴代紗弓が務めるほか、キービジュアル第1弾が公開された。【動画】TVア",
-      "link": "https://news.yahoo.co.jp/articles/9a5dbca3ffcfa54bae8e940f3210ba3c7515803c?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T11:00:34+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "動畫化",
-        "官方公告"
-      ],
-      "aiConfidence": 0.97,
-      "aiQualityScore": 3.79,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-bea9281b46",
-      "board": "anime",
-      "title": "「ヴィジランテ」コーイチの生き様が詰め込まれたPV",
-      "summary": "堀越耕平、古橋秀之、別天荒人原作によるTVアニメ「ヴィジランテ -僕のヒーローアカデミア ILLEGALS-」より、ザ・クロウラーこと灰廻航一の成長と活躍を描いたPV「灰廻航一 -Crawl to H",
-      "link": "https://news.yahoo.co.jp/articles/d412ceecc02a44e93466fff0880cc6576d43dc9e?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T11:00:11+08:00",
-      "tags": [
-        "PV預告",
-        "新番情報"
-      ],
-      "aiConfidence": 0.89,
-      "aiQualityScore": 3.46,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -453,26 +553,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-anime-73335784e1",
-      "board": "anime",
-      "title": "New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates",
-      "summary": "Anime to screen in 4 parts in Japan on March 5, April 2, April 30, May 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-16T17:00:00+08:00",
-      "tags": [
-        "新番情報",
-        "PV預告",
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 4.23,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-anime-ca81c13f0f",
       "board": "anime",
       "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
@@ -493,97 +573,129 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-anime-ba958b82ad",
-      "board": "anime",
-      "title": "YouTube代碼曝光NVIDIA SHIELD 2電視機上盒，支援AV1影體解碼與杜比視界視訊輸出",
-      "summary": "YouTube 開發者程式碼中出現了一款代號「darcy_nova」的裝置 NVIDIA 裝置，後續又有開發者將其命名為 SHIELD 2，這也許意味著 NVIDIA 將推出新一代電視機上盒 NVIDIA SHIELD 2。",
-      "link": "https://www.4gamers.com.tw/news/detail/84020/nvidia-shield-2-appears-in-youtube-code",
-      "sourceId": "4gamers",
-      "sourceName": "4Gamers",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-16T01:00:00+08:00",
-      "tags": [
-        "新番情報"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-fbff1a1b79",
-      "board": "anime",
-      "title": "Heavily Armed High School Girls TV Anime's New Video Unveils Cast, More Staff, Opening Song, April 2027 Debut",
-      "summary": "Inori Minase, Yuri Fujishiro, Hikaru Tōno, Mariya Ise, Megumi Han, Fūko Mori star in anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-15T19:51:00+08:00",
-      "tags": [
-        "新番情報",
-        "PV預告",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 4.01,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-d1d21da1fb",
-      "board": "anime",
-      "title": "'Juuheisou-gata Joshikousei' Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
-      "summary": "The official website for the television anime adaptation of illustrator neco's Juuheisou-gata Joshikousei (Heavily Armed High School Girls) multimedia franchise revealed main cast, additional staff, opening…",
-      "link": "https://myanimelist.net/news/75058237?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-15T19:18:18+08:00",
-      "tags": [
-        "新番情報",
-        "PV預告",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 4.04,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-520b135234",
-      "board": "anime",
-      "title": "不是學園偶像《數碼寶貝 藍之證》2027年4月公開",
-      "summary": "東映動畫公布《數碼寶貝》系列全新作品兼 30 週年紀念作《數碼寶貝 藍之證》（暫譯，原名：デジモンアオノアカシ，Digimon Crest Azul）將於 2027 年 4 月 4 日開播。",
-      "link": "https://www.4gamers.com.tw/news/detail/84012/new-animation-series-digimon-ao-no-akashi",
-      "sourceId": "4gamers",
-      "sourceName": "4Gamers",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-15T17:35:25+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.11,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-bfe83193f9",
+      "id": "news-manga-794f7e4ef6",
       "board": "manga",
-      "title": "18歳の悪役令嬢が4歳の見た目になって隣国へ嫁ぐ「見た目幼女な悪役令嬢」1巻",
-      "summary": "斎木白「見た目幼女な悪役令嬢は、氷の皇太子（時々可愛い）の腕の中。」1巻が本日12月17日に発売された。卯崎瑛珠の小説を原作とするコミカライズ作品だ。【画像】「見た目幼女な悪役令嬢は、氷の皇太子（時々",
-      "link": "https://news.yahoo.co.jp/articles/15b79d3dc6f63f723cb70eafc4c8c713a28bc005?source=rss",
+      "title": "事故って霊になったら推しに認知されました 「奏くんの守護霊やります！」1巻",
+      "summary": "柊一葉原作によるmimita「奏くんの守護霊やります！」の1巻が、本日12月17日に発売された。クラシック界の王子として注目を集める少年・斎木奏を、全身全霊で推している女子高校生の春瀬いろは。昔訪れた",
+      "link": "https://news.yahoo.co.jp/articles/9c31887e4a3575e25cd302c7aa7b327e7930ebe7?source=rss",
       "sourceId": "natalie-comic",
       "sourceName": "Comic Natalie",
       "lang": "ja",
-      "publishedAt": "2026-12-17T12:00:21+08:00",
+      "publishedAt": "2026-12-17T20:54:11+08:00",
       "tags": [
         "單行本",
         "發售日"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 2.86,
+      "aiQualityScore": 2.92,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-b3e491a974",
+      "board": "manga",
+      "title": "食いしん坊な毒見役が、味覚と食の知識で内裏の怪事件を解決 平安謎解き物語1巻",
+      "summary": "みつき和美「平安後宮の鬼食い姫平 黒弾正と内裏の鬼」の1巻が本日12月17日に発売された。真帆路祝の小説を原作とするコミカライズ作品だ。同作は貧乏貴族の娘・明乃が味覚と食の知識を活かして事件を解決する",
+      "link": "https://news.yahoo.co.jp/articles/a70e946dd8b22073403d9c46caf0163880206c8b?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T19:49:10+08:00",
+      "tags": [
+        "單行本",
+        "發售日"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.05,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-a69e65b877",
+      "board": "manga",
+      "title": "“薄い聖典”を執筆するオタク聖女が推しの王太子に求婚されるラブコメ1巻",
+      "summary": "路玖乃きみ「かりそめ聖女は今日も王太子（推し）に求婚される 私との結婚は【解釈違い】なのでお断りします！」1巻が本日12月17日に発売された。夕鷺かのうの小説を原作とするコミカライズ作品だ。聖術に長け",
+      "link": "https://news.yahoo.co.jp/articles/335246fc9fe6ac72238233f53e8ab55e3c479478?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T19:34:11+08:00",
+      "tags": [
+        "單行本",
+        "發售日"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 2.9,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-ae806aacc6",
+      "board": "manga",
+      "title": "親友が死んだ理由を、死が見える少女と探る「女の子を天国に連れていくには」上巻",
+      "summary": "高見奈緒「女の子を天国に連れていくには」の上巻が、本日12月17日に発売された。親友の雄一が鉄橋から飛び降りて死んでしまい、ショックを受けている高校生の光文。死ぬ直前まで普段通りに見えた雄一がなぜ死ん",
+      "link": "https://news.yahoo.co.jp/articles/1513383f26c5ae9116e95f6777b3646e10e78850?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T19:20:11+08:00",
+      "tags": [
+        "發售日",
+        "單行本"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.0,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-3b4cb56ae0",
+      "board": "manga",
+      "title": "優しい騎士と純情な魔女によるハプニングラブ「魔女の媚薬はいかがでしょう？」1巻",
+      "summary": "氷雨そら原作による椎名明「魔女の媚薬はいかがでしょう？」の1巻が、本日12月17日に発売された。主人公・レイラは、香りで魔力を読み取る魔女。彼女が営む魔法薬店では、恋に悩む貴婦人たちに効き目抜群の媚薬",
+      "link": "https://news.yahoo.co.jp/articles/7c31d776c303798ade43d7ebcb03cfa010ae7d83?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T19:02:10+08:00",
+      "tags": [
+        "單行本",
+        "發售日"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.0,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-ab6e763883",
+      "board": "manga",
+      "title": "「この世は戦う価値がある」のこだまはつみによる中学教師の奮闘記1巻",
+      "summary": "「この世は戦う価値がある」を手がけたこだまはつみの新作「ザ・ウェイ・ユー・アー」の1巻が、本日12月17日に発売された。【画像】こだまはつみの作品集「レイト・ショー こだまはつみ作品集」も発売中学校の",
+      "link": "https://news.yahoo.co.jp/articles/9e0a381b25c36da7151a421641cd62d61f5aaa10?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T18:50:10+08:00",
+      "tags": [
+        "發售日",
+        "單行本"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 2.95,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-f98027d1a5",
+      "board": "manga",
+      "title": "「SAO」「リゼロ」「このすば」…KADOKAWAの人気ラノベが渋谷に集結！「ライトノベル展2027」2月20日より開催",
+      "summary": "KADOKAWAの人気ライトノベル作品が一同に集う大型イベント「ライトノベル展2027」が、2027年2月20日から2月28日までの9日間にわたり東京・渋谷のSHIBUYA TSUTAYAで開催されることがわかった。新企画として豪華クリエイター陣のサイン会も実施されるもので、開催に先立ち人気キャラクターの描き下ろしイラスト16点が公開された。",
+      "link": "https://animeanime.jp/article/2026/12/17/105710.html",
+      "sourceId": "animeanime",
+      "sourceName": "Anime!Anime!",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T18:15:03+08:00",
+      "tags": [
+        "官方公告",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 3.48,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -623,93 +735,20 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-manga-2ada839dcb",
+      "id": "news-manga-8fc05fcd53",
       "board": "manga",
-      "title": "母性たっぷりママがいるスナックが舞台のコメディ「寧々子ママのお気に召すまま」",
-      "summary": "寅尾あかまる「寧々子ママのお気に召すまま」の1巻が、本日12月17日に発売された。「寧々子ママのお気に召すまま」はスナックを舞台に描くコメディ。同僚とのコミュニケーションに悩む会社員・孤高籠は、ある日",
-      "link": "https://news.yahoo.co.jp/articles/bc52acc14dc8840c7383f7588694baea820873e5?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T11:15:11+08:00",
-      "tags": [
-        "單行本",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 2.71,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-1996ad8c6e",
-      "board": "manga",
-      "title": "「勇者遺族」を「桃源暗鬼」の漆原侑来が「早く動いて喋って下さい」と推薦",
-      "summary": "となりのヤングジャンプで連載中の印牧巻「勇者遺族」の4巻が、本日12月17日に発売された。単行本の帯には「桃源暗鬼」の漆原侑来が「怠惰でチャラい金髪エルフなんて大好物です。絶対アニメ化しますよね？早く",
-      "link": "https://news.yahoo.co.jp/articles/4b588417f43fb8eceb363657bab34fd892242a82?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T10:45:10+08:00",
-      "tags": [
-        "單行本",
-        "發售日"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 2.6,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-9ffd9bc936",
-      "board": "manga",
-      "title": "「この世は戦う価値がある」こだまはつみの作品集、不登校の娘と母を描く表題作など5編",
-      "summary": "「この世は戦う価値がある」のこだまはつみによる作品集「レイト・ショー こだまはつみ作品集」が、本日12月17日に発売された。【画像】「レイト・ショー こだまはつみ作品集」（他10件）表題作の「レイト・",
-      "link": "https://news.yahoo.co.jp/articles/322f424771801b5e1e7df23471c448051bfce8ad?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T10:00:12+08:00",
-      "tags": [
-        "單行本",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.17,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-60c84c3d78",
-      "board": "manga",
-      "title": "「ワンダラスト」2巻発売でカバーイラストを使った図書カードが当たる",
-      "summary": "ウルトラジャンプ（集英社）で連載されている、オニグンソウ「ワンダラスト」の2巻が本日12月17日に発売された。【ポスト】「ワンダラスト」図書カードプレゼントの告知ポスト（他2件）刊行を記念し、集英社は",
-      "link": "https://news.yahoo.co.jp/articles/e916c6d55023039f16cd3a055ec58d86b4d395a0?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T09:39:10+08:00",
-      "tags": [
-        "單行本",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 2.73,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-e2cb95cd8e",
-      "board": "manga",
-      "title": "Mushoku Tensei Tops BookWalker’s Best-Selling eBooks of 2026 as Witch Hat Atelier Takes First Place in Manga",
-      "summary": "Digital bookstore BookWalker has revealed its annual best-selling eBook rankings for 2026, with Rifujin na Magonote’s Mushoku Tensei: Jobless Reincarnation taking the top spot overall and Kamome Shirahama’s…",
-      "link": "https://noisypixel.net/bookwalker-2026-best-selling-manga-light-novels/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
+      "title": "Real Account's Okushō Launches Duel Masters Loop Manga",
+      "summary": "Story of boy who travels in time from 2027 to Duel Master's launch in 2002",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
       "lang": "en",
-      "publishedAt": "2026-12-17T07:35:36+08:00",
+      "publishedAt": "2026-12-17T11:37:24+08:00",
       "tags": [
         "連載動態"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.08,
+      "aiQualityScore": 3.12,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -804,22 +843,22 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-manga-2f61cd1dbf",
+      "id": "news-manga-1d9533196f",
       "board": "manga",
-      "title": "林士平が編集長を務める新漫画メディア「6B」始動！「地獄楽」賀来ゆうじ「BLACK TORCH」タカキツヨシら注目作家の新連載が集結",
-      "summary": "編集者・林士平が編集長を務める新しい漫画メディア「6B（ロクビー）」の提供がスタート。2026年12月21日（月）のローンチを前に、展開予定のオリジナル連載作品、全11作品のラインナップが発表された。",
-      "link": "https://animeanime.jp/article/2026/12/16/105676.html",
-      "sourceId": "animeanime",
-      "sourceName": "Anime!Anime!",
-      "lang": "ja",
-      "publishedAt": "2026-12-16T11:45:32+08:00",
+      "title": "Make a Girl Manga Ends, With Final Volume Offered Digital-Only",
+      "summary": "Manga ended on September 25, with 3rd volume offered on December 24",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-15/make-a-girl-manga-ends-with-final-volume-offered-digital-only/.244844",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-16T10:03:48+08:00",
       "tags": [
         "連載動態",
         "發售日",
-        "官方公告"
+        "單行本"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 4.01,
+      "aiQualityScore": 3.24,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -841,43 +880,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-manga-fc8d6cc3ec",
-      "board": "manga",
-      "title": "HarperCollins' KAZÉ Manga Imprint to Release Iori Tamaki's Narnia Manga",
-      "summary": "The Magician's Nephew offered in hardcover omnibus, paperback volumes in 1st half of 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/harpercollins-kaze-manga-imprint-to-release-iori-tamaki-narnia-manga/.244792",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-15T21:16:17+08:00",
-      "tags": [
-        "單行本",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.6,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-71470cd95a",
-      "board": "manga",
-      "title": "《日本三國》作者曾因二創表態掀論戰 官方開放「有限範圍內的二次創作」",
-      "summary": "漫畫《日本三國》作者松木いっか自今年 6 月宣布因身體不適暫停連載後，官方宣布將於 16 日發售的小學館期刊 MANGA ONE／裏 SUNDAY 恢復連載，更公布關於漫畫版與動畫版的二次創作指南。",
-      "link": "https://www.4gamers.com.tw/news/detail/84017/nihon-sangoku-a-official-guidelines-now-allow-fan-creations-within-certain-limits",
-      "sourceId": "4gamers",
-      "sourceName": "4Gamers",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-15T19:50:47+08:00",
-      "tags": [
-        "連載動態",
-        "官方公告"
-      ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 3.29,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-manga-ea7379dbd1",
       "board": "manga",
       "title": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization",
@@ -895,310 +897,326 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-3b2d5c5920",
+      "id": "news-game-cdad6681a0",
       "board": "game",
-      "title": "《信長之野望 飛翔》公開色情塗鴉聯動主題曲介紹影片與「大義名分」等系統資訊",
-      "summary": "臺灣光榮特庫摩宣布，作為「KOU SHIBUSAWA」品牌 45 週年紀念作品，系列新作《信長之野望 飛翔》（PlayStation 5／Nintendo Switch 2／Steam）已公開和日本知名搖滾樂團色情塗鴉（Porno Graffitti）的聯動主題曲《劍之舞》介紹影片。並公開「大義名分」等遊戲相關資....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316985",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-17T13:00:11+08:00",
+      "title": "Bloodstained: The Scarlet Engagement ‘ArtPlay Presents Episode 1: Story and Characters’ video",
+      "summary": "Publisher 505 Games and developer ArtPlay have released the first video in the the “ArtPlay …",
+      "link": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "lang": "en",
+      "publishedAt": "2026-12-17T22:15:22+08:00",
       "tags": [
-        "官方公告",
+        "RPG",
         "PV預告",
-        "Steam",
-        "繁中化"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.6,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-98722e2283",
-      "board": "game",
-      "title": "『英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-』発表、来年発売へ。『黎の軌跡』から続く「カルバード共和国編」がついに完結",
-      "summary": "日本ファルコムは12月17日、ストーリーRPG『英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-』を発表した。本作は『英雄伝説 界の軌跡 -Farewell, O Zemuria-』の続編であり、裏解決屋ヴァンの最後の物語が描かれるという。",
-      "link": "https://automaton-media.com/articles/newsjp/20261217-485529/",
-      "sourceId": "automaton-ja",
-      "sourceName": "AUTOMATON JP",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T13:00:03+08:00",
-      "tags": [
-        "RPG",
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.96,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-25fe28258f",
-      "board": "game",
-      "title": "「英雄伝説 界の軌跡II -Welcome to NO WORLD-」，2027年に発売決定。カルバード共和国編の完結作で，ヴァン・アークライドの最後の旅を描く",
-      "summary": "日本ファルコムは本日，ストーリーRPG「英雄伝説界の軌跡II-WelcometoNOWORLD-」を2027年に発売すると発表した。2021年に発売された「英雄伝説黎の軌跡」から続くカルバード共和国編の完結作で，ヴァン・アークライドの最後の旅が描かれる。",
-      "link": "https://www.4gamer.net/games/067/G106739/20261215042/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T13:00:00+08:00",
-      "tags": [
-        "RPG",
-        "發售日",
         "官方公告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.9,
+      "aiQualityScore": 3.58,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-d20a1d2f4b",
+      "id": "news-game-8a547e7ef4",
       "board": "game",
-      "title": "《Another Eden：穿越時空的貓》發布 Ver 3.18.10 更新 「莎薩卡」的 Another Style 登場",
-      "summary": "超時空手遊冒險 RPG《Another Eden：穿越時空的貓》（Steam / App Store / Google Play 上架中）於 2026 年 12 月 17 日發布 Ver 3.18.10 更新。「莎薩卡（CV：赤崎千夏）」的 Another Style 登場，「燕（CV：齋藤千和）」的 5★職....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316983",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-17T12:56:17+08:00",
+      "title": "The Detectorist Guild launches February 25, 2027",
+      "summary": "The Detectorist Guild, a “low-pressure” detective RPG experience set in a peaceful English village in …",
+      "link": "https://www.gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027",
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "lang": "en",
+      "publishedAt": "2026-12-17T22:08:48+08:00",
       "tags": [
+        "發售日",
         "RPG",
-        "官方公告",
-        "繁中化"
+        "PV預告",
+        "Steam"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.07,
+      "aiQualityScore": 3.36,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-39c2ca99bb",
+      "id": "news-game-30da4234f4",
       "board": "game",
-      "title": "The Legend of Heroes: Beyond the Horizon II announced for PS5, Switch 2, & Steam release in Japan",
-      "summary": "Falcom just announced it during its shareholder meeting and the Steam page is now live.",
-      "link": "https://www.rpgsite.net/news/21972-trails-beyond-the-horizon-2-welcome-to-no-world-kai-no-kiseki-sequel-ps5-switch-2-steam-pc",
+      "title": "Curse Warrior Launches on PC February 4, 2027, Alongside Echoes in Abyss Update Featuring an Endless Dungeon and New Story Content",
+      "summary": "Publisher Nippon Ichi Software and developer guruguru have announced that their dungeon-crawling RPG Curse Warrior will launch for PC via Steam and Nippon Ichi PC Games on February 4, 2027. The release will…",
+      "link": "https://noisypixel.net/curse-warrior-pc-steam-release-date-echoes-in-abyss-update/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-17T21:50:40+08:00",
+      "tags": [
+        "發售日",
+        "RPG",
+        "Steam",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.94,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-220c810acd",
+      "board": "game",
+      "title": "Disgaea 7 gets 4 new DLC packs on PS5, PS4, Switch 1, and Steam with discounted DLC bundles and more",
+      "summary": "This brings the Disgaea 7 Complete DLC to other platforms in the West after a delay with it being Switch 2-exclusive initially.",
+      "link": "https://www.rpgsite.net/news/21977-disgaea-7-complete-pc-ps5-release-dlc-even-more-bonus-stories-discount-bundle-price",
       "sourceId": "rpgsite",
       "sourceName": "RPG Site",
       "lang": "en",
-      "publishedAt": "2026-12-17T12:53:00+08:00",
+      "publishedAt": "2026-12-17T21:41:00+08:00",
       "tags": [
-        "Steam",
         "RPG",
-        "官方公告"
+        "Steam"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.63,
+      "aiQualityScore": 3.28,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-1ab81702b2",
+      "id": "news-game-0fd2510e89",
       "board": "game",
-      "title": "「アニメ リラックマ ごゆるりキャラクロス」，Switch2/Switch向けに2027年3月18日発売。530問以上を収録したお絵かきパズル",
-      "summary": "イマジニアは本日，新作タイトル「アニメリラックマごゆるりキャラクロス」（Switch2/Switch）を2027年3月18日に発売すると発表した。本作は，アニメ「リラックマ」を題材にしたお絵かきパズルゲームだ。数字をヒントにマスを塗っていくと，キャラクターやアイテムのドット絵が完成する。",
-      "link": "https://www.4gamer.net/games/067/G106797/20261217013/",
+      "title": "あらゆるテクノロジーが停止した極寒の世界を生き延びるサバイバルACT「Blackfrost: The Long Dark II」，約20分間のゲームプレイ映像を公開",
+      "summary": "HinterlandStudioは本日（2026年12月17日），開発中の新作タイトル「Blackfrost:TheLongDarkII」のゲームプレイトレイラーを公開した。本作は，極寒の雪山で厳しい自然に耐えながら生き残るサバイバルアドベンチャー「TheLongDark」の続編だ。",
+      "link": "https://www.4gamer.net/games/865/G086586/20261217050/",
       "sourceId": "4gamer",
       "sourceName": "4Gamer.net",
       "lang": "ja",
-      "publishedAt": "2026-12-17T12:31:51+08:00",
+      "publishedAt": "2026-12-17T19:31:06+08:00",
       "tags": [
-        "發售日",
+        "PV預告",
         "官方公告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.33,
+      "aiQualityScore": 3.47,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-38fc60275c",
+      "id": "news-game-1a55cd46ca",
       "board": "game",
-      "title": "『紅の砂漠』開発元の新作オープンワールド『DokeV（ドケビ）』5年ぶりの新映像、いよいよ全貌明らかに。車にスケボーに“傘”で飛行まで、何でもありの大都市フシギ冒険",
-      "summary": "Pearl Abyssは12月16日、『DokeV（ドケビ）』の最新映像を公開した。本作は人々の夢から力を得て成長する生き物ドケビを収集するオープンワールドアクションアドベンチャーゲームだ。",
-      "link": "https://automaton-media.com/articles/newsjp/20261217-485463/",
-      "sourceId": "automaton-ja",
-      "sourceName": "AUTOMATON JP",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T11:32:45+08:00",
-      "tags": [
-        "PV預告",
-        "官方公告",
-        "RPG"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.67,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-c106fb09e2",
-      "board": "game",
-      "title": "《追逐卡蕾多》全球「心跳測試」行動版、PC 版同步開放 新增主線劇情與卡蕾多騎士羈絆玩法",
-      "summary": "由 Fizzglee Studio 開發的美少女 × 機車 3D 心跳 RPG《追逐卡蕾多》宣布，今（17）日 10:00（UTC+8）起於全球正式啟動限時心跳測試，開放行動版及 PC 版供玩家體驗，測試期間至 2027 年 01 月 20 日止。 &n....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316967",
+      "title": "《新楓之谷：經典版》新改版「薪火」上線 殘暴炎魔、原創任務「昏暗坑道」齊開",
+      "summary": "遊戲橘子旗下，由韓國遊戲公司 Nexon 打造《新楓之谷：經典版》今（17）日推出年度改版「薪火」，象徵傳承經典熱血與點燃新篇章。本次不僅開放等級上限至 Lv. 150、解鎖傳奇首領「殘暴炎魔」與 30 人大型遠征隊系統，更祭出原創組隊任務「昏暗坑道」。 《新楓之谷：經典版》年度最大改....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317034",
       "sourceId": "gnn",
       "sourceName": "巴哈姆特 GNN",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T11:08:11+08:00",
+      "publishedAt": "2026-12-17T18:34:50+08:00",
       "tags": [
         "RPG",
-        "特價試玩",
         "官方公告",
+        "發售日",
         "繁中化"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.64,
+      "aiQualityScore": 3.85,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-a66f2d4a86",
+      "id": "news-game-42371a15f7",
       "board": "game",
-      "title": "《Horizon Walker 地平線行者》全新角色「克拉拉」與「夏洛特」亮相",
-      "summary": "專注於次文化遊戲開發的 Gentlemaniac（各自代表：卜奎銅、李泰雄）宣布，由其開發並營運的手機寫實戰略 SRPG《Horizon Walker 地平線行者》已於 12 月 17 日推出全新更新內容，加入新角色「克拉拉」與「夏洛特」，並同步開放冬季活動。 &n....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316966",
+      "title": "經典視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版正式發售",
+      "summary": "Shiravune（白舟）宣布，由美少女遊戲開發商 Makura（枕社）開發的視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版今（17）日正式在 Steam 平台發售。 《櫻之詩 於櫻之森上飛舞》由 SCA - 自、狗神煌、籠目、基 4 等知名創作陣容共同打造，以「....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317033",
       "sourceId": "gnn",
       "sourceName": "巴哈姆特 GNN",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T11:00:01+08:00",
+      "publishedAt": "2026-12-17T18:28:25+08:00",
       "tags": [
-        "RPG",
-        "官方公告"
+        "Steam",
+        "繁中化",
+        "文字冒險",
+        "發售日"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.1,
+      "aiQualityScore": 4.17,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-da644aeee2",
+      "id": "news-game-505e2db41f",
       "board": "game",
-      "title": "オープンワールドアクションADV「ドケビ」，2028年の発売を目指す。韓国をモチーフにした街をスケートボードで駆け巡る新映像が公開",
-      "summary": "PearlAbyssは本日，PC/コンシューマ機向けに開発中の新作タイトル「ドケビ」について，2028年の全世界同時発売を目指すと発表した。あわせて，新たなゲームプレイ映像が公開されている。本作は，「ドケビ」と呼ばれる生き物を探し集めながら旅をするオープンワールドのアクションアドベンチャーゲームだ。",
-      "link": "https://www.4gamer.net/games/591/G059119/20261217007/",
+      "title": "「Gothic 1 Remake」の販売本数が100万本を突破。Steamにて40％オフになるセールを実施中",
+      "summary": "THQNordicは本日（2026年12月17日），アクションRPG「Gothic1Remake」の販売本数が100万本を突破したことを明かした。本作は，2001年に発売された「Gothic」をリメイクした作品だ。",
+      "link": "https://www.4gamer.net/games/492/G049207/20261217046/",
       "sourceId": "4gamer",
       "sourceName": "4Gamer.net",
       "lang": "ja",
-      "publishedAt": "2026-12-17T10:46:22+08:00",
+      "publishedAt": "2026-12-17T18:21:05+08:00",
       "tags": [
-        "發售日",
-        "PV預告",
-        "官方公告",
-        "RPG"
+        "RPG",
+        "Steam",
+        "特價試玩"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.68,
+      "aiQualityScore": 3.06,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-888754bfa3",
+      "id": "news-game-0e683cb681",
       "board": "game",
-      "title": "相隔五年公開新畫面！《多可比》曝光最新實機影片 展現電話亭秘境與《赤血沙漠》街機小遊戲等內容",
-      "summary": "相隔五年後，《黑色沙漠》開發商珍艾碧絲昨日夜間再次揭露旗下開放世界線上遊戲《多可比》最新實機遊玩影片，遊戲目前仍處於開發階段，預定 2028 年問世。 《多可比》是一款描述著尋找從人們的夢想中獲得力量而成長的冒險旅程開放世界動作冒險遊戲，以收集多可比為核心玩法，故事在一個獨特又充滿活力的世....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316965",
+      "title": "《釣了個詭》免費試玩版開放體驗 獲 GameMaker Awards 2026「最受期待遊戲」獎",
+      "summary": "日本遊戲公司 Pocketpair, Inc. 旗下發行品牌 Pocketpair Publishing 今（17）日宣布，由英國獨立遊戲開發團隊 The Bworg 打造的復古風格恐怖冒險遊戲《釣了個詭（Normal Fishing）》獲「GameMaker Awards 2026」的「最受期待遊戲（Most....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317023",
       "sourceId": "gnn",
       "sourceName": "巴哈姆特 GNN",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T09:44:51+08:00",
+      "publishedAt": "2026-12-17T17:52:54+08:00",
       "tags": [
-        "PV預告",
-        "RPG",
-        "發售日",
+        "特價試玩",
         "官方公告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.96,
+      "aiQualityScore": 3.19,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-98393b87ec",
+      "id": "news-game-fc7188f30e",
       "board": "game",
-      "title": "Curse of the Crimson Stag launches January 18, 2027",
-      "summary": "Story-driven mystery adventure game Curse of the Crimson Stag will launch for PlayStation 5, Xbox …",
-      "link": "https://www.gematsu.com/2026/12/curse-of-the-crimson-stag-launches-january-18-2027",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "lang": "en",
-      "publishedAt": "2026-12-16T22:17:28+08:00",
-      "tags": [
-        "發售日",
-        "文字冒險",
-        "官方公告",
-        "PV預告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.42,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-5d8b0c5379",
-      "board": "game",
-      "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer",
-      "summary": "Open-world action adventure game DokeV will launch for PlayStation 5, Xbox Series, and PC in …",
-      "link": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "lang": "en",
-      "publishedAt": "2026-12-16T22:00:42+08:00",
-      "tags": [
-        "PV預告",
-        "發售日",
-        "官方公告",
-        "RPG"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.91,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-a1e261044a",
-      "board": "game",
-      "title": "《女神異聞錄 4 Revival》公開首部服裝展示影片 同步釋出中文版遊戲截圖",
-      "summary": "SEGA 世雅今（16）日公開了 ATLUS 預定於 2027 年 2 月推出的角色扮演遊戲《女神異聞錄 4 Revival（Persona 4 Revival）》主角一行人換上各式各樣服裝投入戰鬥的「服裝展示影片 Vol.1」之外，也同步釋出一系列主角將在稻羽市邂逅的角色之中文截圖。 《....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=316958",
+      "title": "Roguelite 連鎖動作遊戲《劍擲者》Switch 版今日發售 發售紀念限時 7 折優惠",
+      "summary": "株式會社 TOM CREATE 宣布，目前在 Steam 平台廣受好評的 Roguelite 連鎖動作遊戲《劍擲者》，已於今日（12/17）正式登陸 Nintendo Switch 平台。為紀念 Nintendo Switch 版正式發售，即日起至 2027 年 1 月 12 日（二）期間將提供限時 7 折優惠（....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317021",
       "sourceId": "gnn",
       "sourceName": "巴哈姆特 GNN",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-16T19:24:22+08:00",
+      "publishedAt": "2026-12-17T17:52:10+08:00",
       "tags": [
-        "RPG",
-        "PV預告",
+        "發售日",
+        "特價試玩",
         "繁中化",
         "官方公告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 4.11,
+      "aiQualityScore": 3.36,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-24238b240e",
+      "id": "news-game-277b2b298a",
       "board": "game",
-      "title": "Fate/EXTRA Record ‘Combat Guide: Caster’ trailer",
-      "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record …",
-      "link": "https://www.gematsu.com/2026/12/fate-extra-record-combat-guide-caster-trailer",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "lang": "en",
-      "publishedAt": "2026-12-16T19:00:56+08:00",
+      "title": "《我獨自升級：崛起》推出全新暗屬性 SSR 獵人「謊言的祭品崔鍾仁」",
+      "summary": "全球手機遊戲開發與發行公司的網石集團 (Netmarble Corporation) 宣布，旗下動作 RPG《我獨自升級：崛起》推出全新更新，加入一名嶄新 SSR 獵人、全新挑戰模式及多項遊戲體驗改善。 「謊言的祭品崔鍾仁」是一名暗屬性突擊手，能在戰鬥中....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317019",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-17T17:47:13+08:00",
       "tags": [
-        "PV預告",
-        "RPG"
+        "RPG",
+        "官方公告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.79,
+      "aiQualityScore": 2.93,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-eb9a4898d4",
+      "id": "news-game-b8217570a4",
       "board": "game",
-      "title": "Muramasa: Revenant Blades ‘The Tale of Kisuke’ gameplay",
+      "title": "Muramasa: Revenant Blades ‘The Tale of Bakaneko / the White Snake’ gameplay",
       "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
-      "link": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-kisuke-gameplay",
+      "link": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-bakaneko-the-white-snake-gameplay",
       "sourceId": "gematsu",
       "sourceName": "Gematsu",
       "lang": "en",
-      "publishedAt": "2026-12-16T17:00:42+08:00",
+      "publishedAt": "2026-12-17T17:00:18+08:00",
       "tags": [
         "RPG",
         "PV預告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.66,
+      "aiQualityScore": 3.73,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-69bab38d49",
+      "board": "game",
+      "title": "俳句を詠みながら日本各地を旅するADV「OKU」，2027年にSteamとGoogle Playで同時発売。Google Play版はPCとAndroidで進行状況を引き継ぎ可能",
+      "summary": "松竹ゲームズは本日，俳句アドベンチャーゲーム「OKU」を2027年にSteamとGooglePlayで同時発売すると発表した。GooglePlay版は一度の購入でAndroid端末と対応するWindowsPCの両方で遊べるうえ，ゲームの進行状況も引き継げる。",
+      "link": "https://www.4gamer.net/games/939/G093968/20261217031/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T17:00:00+08:00",
+      "tags": [
+        "發售日",
+        "Steam",
+        "官方公告",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.48,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-f3721585b8",
+      "board": "game",
+      "title": "DRAPLINE coming to Switch in 2027, version 1.1.0 update announced",
+      "summary": "Publisher and developer Vaka Game Magazine, and developer Kanawo will release “dragon daughter raising roguelite” …",
+      "link": "https://www.gematsu.com/2026/12/drapline-coming-to-switch-in-2027-version-1-1-0-update-announced",
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "lang": "en",
+      "publishedAt": "2026-12-17T16:00:46+08:00",
+      "tags": [
+        "發售日",
+        "官方公告",
+        "RPG"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.45,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-715226dd8c",
+      "board": "game",
+      "title": "「エストポリス伝記 I&II」，2027年4月22日の発売に向けて予約受付を開始。1990年代のRPG2作に，経験値を増やせるモードや巻き戻し機能を追加",
+      "summary": "タイトーは本日，「エストポリス伝記I&II」（PC/Switch2/PS5/Switch）について，2027年4月22日の発売に向けてパッケージ版の予約受付を開始した。本作は，1993年発売のRPG「エストポリス伝記」と1995年発売の「エストポリス伝記II」に，遊びやすくなる機能を追加して1本に収録したタイトルだ。",
+      "link": "https://www.4gamer.net/games/044/G104457/20261217022/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T14:26:21+08:00",
+      "tags": [
+        "RPG",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.94,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-845e1b5289",
+      "board": "game",
+      "title": "Warhammer 40,000: Dark Heresy introduces Touma Ortos in a new companion trailer",
+      "summary": "The disgraced ex-Interrogator Touma Ortos is the newest companion Owlcat has revealed with a new trailer.",
+      "link": "https://www.rpgsite.net/news/21974-warhammer-40k-dark-heresy-touma-ortos-new-companion-trailer",
+      "sourceId": "rpgsite",
+      "sourceName": "RPG Site",
+      "lang": "en",
+      "publishedAt": "2026-12-17T13:51:00+08:00",
+      "tags": [
+        "PV預告",
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.48,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-ac9955bb79",
+      "board": "game",
+      "title": "「Soulframe」，冬季限定アップデート「色鳥鶏なソータイド」を無料配信。雪が降るフィールドで冒険を楽しみ，限定装備を手に入れよう",
+      "summary": "DigitalExtremesは，開発中のPC向けファンタジーアクションRPG「Soulframe」の初期テスト版向けに，冬季限定アップデート「色鳥鶏なソータイド」を無料配信した。2027年1月28日まで，季節限定の願掛けに挑み，武器や防具などを獲得できる。",
+      "link": "https://www.4gamer.net/games/645/G064501/20261217024/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T13:44:38+08:00",
+      "tags": [
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.23,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -1219,196 +1237,173 @@
       "aiConfidence": 0.99,
       "aiQualityScore": 3.32,
       "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-5f4895886d",
-      "board": "game",
-      "title": "Danganronpa 2x2 is Steam Deck Verified and Steam Machine Verified ahead of its launch on January 14",
-      "summary": "Valve notes that Danganronpa 2x2 does not default to external Bluetooth/USB controllers on Deck, and may require manually switching the active controller via the Quick Access Menu",
-      "link": "https://www.rpgsite.net/news/21952-danganronpa-2x2-steam-deck-verified-steam-machine-steamos-performance",
-      "sourceId": "rpgsite",
-      "sourceName": "RPG Site",
-      "lang": "en",
-      "publishedAt": "2026-12-15T14:07:00+08:00",
-      "tags": [
-        "Steam",
-        "發售日",
-        "文字冒險"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.28,
-      "classifierUsed": "gemini-decision-1"
     }
   ],
   "articles": [
     {
       "id": "article-anime-deep-1",
       "board": "anime",
-      "title": "2027動漫新番與劇場版戰局解析：排球少年春高決戰與魅力新作情報大公開",
+      "title": "星際侘寂美學的深度解構：《星旅少年》動畫化與2027新番情報全解析",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "CYBER ACG RADAR 深入剖析 2027 年動漫界最新動態，聚焦《劇場版排球少年！！VS 小小巨人》春高準決賽激戰畫面，以及漫畫改編動畫《要不要來變成狸貓？》的聲優陣容與夏季開播情報，為熱愛動漫與跨媒體娛樂的玩家帶來最前沿的系統化深度解構。",
+      "summary": "由坂月魚所著的人氣漫畫《星旅少年》正式宣布將於2027年改編為電視動畫，並由實力派聲優潘惠美聲演主角303。本作結合獨特的宇宙旅行世界觀與靜謐美學，透過亞細亜堂的動畫化製作與堅強的監督陣容，將為喜愛探索系敘事的玩家與觀眾帶來一場心靈沉澱的星際冒險旅程。",
       "sections": [
         {
-          "heading": "《劇場版排球少年！！VS 小小巨人》春高宿命對決的視覺震撼",
-          "body": "備受矚目的《劇場版排球少年！！VS 小小巨人》官方正式宣布將於 2027 年在全國劇場公開上映，並同步公開了春高準決賽中烏野高校對決鷗台高校的激突瞬間前導視覺圖。這部作品不僅延續了原作漫畫的高人氣，更透過劇場版的大銀幕製作規格，將球場上每一次扣殺與防守的張力推向極致，對於長期追隨這部作品的粉絲與觀眾而言，這場宿命之戰的動畫化無疑是年度最受矚目的視覺盛宴。"
+          "heading": "漫步宇宙的侘寂之旅：《星旅少年》世界觀與原作魅力解析",
+          "body": "由漫畫家坂月魚所創作的《星旅少年》，以其獨特的科幻奇幻風格與孤獨而美麗的星際氛圍贏得廣大讀者喜愛。故事描述主角303任職於宇宙大型企業「星辰魂遊旅行社」，穿梭於各個星球之間。這種帶有文字冒險遊戲般探索感的敘事結構，讓觀眾彷彿化身為旅人，在靜謐的宇宙中記錄與追尋已失落的星際文化。作品所散發出的侘寂美學，不僅為快節奏的當代動漫市場注入一股清流，更深深吸引喜愛沉浸式世界觀的硬核玩家關注。"
         },
         {
-          "heading": "《要不要來變成狸貓？》豪華聲優陣容與 2027 年夏季開播情報",
-          "body": "由奈川トモ原作改編的 TV 動畫《要不要來變成狸貓？》確認將於 2027 年 7 月正式開播，官方同時釋出了第一彈主視覺圖與核心角色聲優名單。本作主角こがね丸確定由矢野奨吾擔綱聲優演出，而野々原雪一角則交由鈴代紗弓負責，兩位實力派聲優的組合將為這部充滿奇幻色彩與獨特世界觀的作品注入鮮活靈魂，為 2027 年夏季新番市場投下一顆備受期待的震撼彈。"
+          "heading": "頂尖製作團隊與豪華聲優陣容：2027年TV動畫化情報直擊",
+          "body": "隨著官方於近日正式解禁，《星旅少年》已確定將於2027年正式開播電視動畫。在製作陣容方面，監督與系列構成確定由村野佑太擔綱，並交由知名動畫公司亞細亜堂負責動畫製作。而在核心角色表現上，備受矚目的主角303將由實力派聲優潘惠美賦予靈魂。從目前同步公開的前導視覺圖與宣傳影片中可以看出，動畫完美捕捉了原作那種在靜寂中流轉的獨特光影與孤獨感，預期將為觀眾帶來極具藝術張力的視聽饗宴。"
         },
         {
-          "heading": "全球串流平台布局與 2027 冬季新番放送時程展望",
-          "body": "隨著 2027 年冬季新番播映季的到來，各大動畫串流與發行平台也陸續公開了詳細的播出日程。除了多部強檔續作與話題新作如《Mashle: Magic and Muscles》第三季等作品蓄勢待發， Crunchyroll 等國際平台也積極規劃排期。這種全球同步的跨媒體播送策略，不僅大幅縮短了觀眾的等待時間，也讓全球動漫迷能夠在第一時間掌握最新、最完整的動態情報。"
+          "heading": "跨媒體延伸與動漫迷的期待：從靜態閱讀到動態星際冒險",
+          "body": "對於喜愛RPG與文字冒險敘事的粉絲而言，《星旅少年》的動畫化無疑是近年最具潛力的跨媒體改編焦點。原作中那種透過主角視角在各星球間移動、觀察與記錄的過程，本身就具備極高的高沉浸感潛力。隨著2027年播出的腳步逼近，官方陸續釋出前導視覺圖與PV預告，不僅成功炒熱社群話題，也讓這部結合了科幻想像與深層情感的作品，成為未來動漫界備受矚目的指標性新番情報之一。"
         }
       ],
       "tags": [
+        "動畫化",
         "新番情報",
         "官方公告",
-        "發售日",
-        "動畫化"
+        "PV預告"
       ],
       "sourceIds": [
+        "gnn",
         "animeanime",
         "natalie-comic",
-        "ann",
-        "mal",
-        "4gamers"
+        "mal"
       ],
       "relatedNewsIds": [
-        "news-anime-54042f0c07",
-        "news-anime-1a824d548b",
-        "news-anime-ca81c13f0f",
-        "news-anime-fc821a4901",
-        "news-anime-ba958b82ad"
+        "news-anime-4ec3c8b100",
+        "news-anime-c07d279807",
+        "news-anime-db659c2c26",
+        "news-anime-54a8822675",
+        "news-anime-54042f0c07"
       ],
       "relatedLinks": [
+        {
+          "title": "星際間的侘寂之旅《星旅少年》宣布改編動畫 預定 2027 年推出",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317012",
+          "sourceName": "巴哈姆特 GNN"
+        },
+        {
+          "title": "SFファンタジー「星旅少年」TVアニメ化&27年放送！主人公303役は潘めぐみ PV公開",
+          "url": "https://animeanime.jp/article/2026/12/17/105706.html",
+          "sourceName": "Anime!Anime!"
+        },
+        {
+          "title": "「星旅少年」2027年TVアニメ化、303役は潘めぐみ 原作の雰囲気漂うビジュアル＆PV",
+          "url": "https://news.yahoo.co.jp/articles/24025be88d363896e80a449911bda5f265ec54e3?source=rss",
+          "sourceName": "Comic Natalie"
+        },
+        {
+          "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
+          "url": "https://myanimelist.net/news/75063822?_location=rss",
+          "sourceName": "MyAnimeList News"
+        },
         {
           "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
           "url": "https://animeanime.jp/article/2026/12/16/105687.html",
           "sourceName": "Anime!Anime!"
-        },
-        {
-          "title": "「お前、タヌキにならねーか？」7月放送開始 こがね丸役は矢野奨吾、雪役は鈴代紗弓",
-          "url": "https://news.yahoo.co.jp/articles/9a5dbca3ffcfa54bae8e940f3210ba3c7515803c?source=rss",
-          "sourceName": "Comic Natalie"
-        },
-        {
-          "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
-          "sourceName": "Anime News Network"
-        },
-        {
-          "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
-          "url": "https://myanimelist.net/news/75063379?_location=rss",
-          "sourceName": "MyAnimeList News"
-        },
-        {
-          "title": "YouTube代碼曝光NVIDIA SHIELD 2電視機上盒，支援AV1影體解碼與杜比視界視訊輸出",
-          "url": "https://www.4gamers.com.tw/news/detail/84020/nvidia-shield-2-appears-in-youtube-code",
-          "sourceName": "4Gamers"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T13:14:43+08:00",
-      "aiQualityScore": 4.16,
+      "publishedAt": "2026-12-17T22:57:32+08:00",
+      "aiQualityScore": 4.31,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-digest-1",
       "board": "anime",
-      "title": "2027動漫新番情報速報：新海誠新作《窓》、重裝JK動畫化與強檔連發懶人包",
+      "title": "2027動漫新番懶人包：《星旅少年》與《治癒魔法》動畫化，新海誠新作《窗》震撼曝光",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "為各位動漫迷整理2027年最受矚目的動畫情報懶人包！包含新海誠最新動畫電影《窓》鎖定2027年公開、人氣企劃《重裝高中女生》與《你，要不要變成狸貓？》的聲優與檔期公開，還有《Code Geass》系列新作與Crunchyroll冬季強檔排程，帶你一次掌握最新必追趨勢。",
+      "summary": "為各位動漫迷整理最新一波2027年強檔情報！質感科幻作品《星旅少年》宣布電視動畫化並釋出前導PV，人氣續作《治癒魔法的錯誤使用方式》第二季也公開最新陣容；此外，知名導演新海誠睽違五年的動畫電影新作《窗》更確定於同年的2027年正式上映，帶來滿滿的視聽期待。",
       "sections": [
         {
-          "heading": "大師回歸！新海誠全新動畫電影《窓》2027年重磅登場",
-          "body": "備受全球影迷期待的動畫大師新海誠，官方正式宣布其擔任原作、監督與腳本的全新動畫電影《窓》將於2027年正式公開。同時官方也揭曉了女主角「イナホ（Inaho）」將由新生代演員稻垣来泉擔綱配音，這部備受矚目的原創作品預計將再度以其細膩唯美的視覺風格與情感刻畫席捲各大影院，成為2027年動畫界最具話題性的殿堂級作品。"
+          "heading": "《星旅少年》2027年電視動畫化確定，潘惠美聲演主角303",
+          "body": "由坂月魚所創作的SF奇幻漫畫作品《星旅少年》，官方正式宣布將於2027年改編為電視動畫開播。本作描述任職於宇宙大型企業旅行社的主角在靜寂宇宙中記錄星際文化的獨特旅程。在同步公開的前導視覺圖與宣傳影片中，展現出原作獨有的寂靜美學氛圍。動畫監督與系列構成由村野佑太擔任，動畫製作則交由亞細亜堂負責，核心主角「303」確定由實力派聲優潘惠美飾演，帶領觀眾展開一段充滿侘寂美感的星際間心靈旅行。"
         },
         {
-          "heading": "人氣企劃跨界出擊：《重裝高中女生》與多部強檔新番情報解禁",
-          "body": "由知名插畫家neco所打造的跨媒體企劃《重裝高中女生》，官方近日正式公開了電視動畫的主演聲優陣容、製作團隊以及片頭曲情報，確定將於2027年春季正式開播。此外，融合獨特敘事風格的《你，要不要變成狸貓？》也確認將於2027年7月開播，並宣布由矢野奨吾與鈴代紗弓分別聲演こがね丸與野々原雪，為喜愛細緻角色劇情的粉絲帶來豐富的視聽饗宴。"
+          "heading": "人氣異世界續作《治癒魔法的錯誤使用方式》第二季情報釋出",
+          "body": "備受動漫迷關注的異世界奇幻改編作品《治癒魔法的錯誤使用方式》第二季（Chiyu Mahou no Machigatta Tsukaikata 2nd Season），官方網站近日正式公開了全新的製作團隊名單、聲優陣容以及首支前導宣傳短片。這部延續獨特治癒魔法設定的熱血作品，預定將於2027年夏季正式開播。隨著前導視覺圖與更多幕後製作人員的陸續解禁，也讓喜愛這部作品的粉絲們紛紛關注後續的冒險展開與劇情發展。"
         },
         {
-          "heading": "經典IP持續擴張：《Code Geass》系列新作採四部曲上映",
-          "body": "經典科幻機甲與政治權謀名作《Code Geass》系列推出全新作品《Star Chaser Aspal》，官方近日一口氣釋出了最新的前導預告片、追加聲優名單以及詳細的上映檔期。本作將採用特別的四部曲形式在日本上映，分別排定於3月5日、4月2日、4月30日以及5月28日接連推出，緊湊的上映節奏勢必將再次掀起龐大的機戰與文字冒險般的懸疑討論熱潮。"
-        },
-        {
-          "heading": "串流平台冬季陣容齊發：熱門新作與冒險題材蓄勢待發",
-          "body": "隨著各大平台陸續公開播映藍圖，海外知名串流平台Crunchyroll也正式揭曉了2027年冬季新番的強檔發行時程。其中包括了備受期待的《The Guy She Was Interested In Wasn't a Guy at All》、《Sekiro: No Defeat》以及《肌肉魔法使-MASHLE-》第三季等多部人氣作品。喜愛冒險、獨特設定與豐富故事劇情的ACG玩家與動漫迷們，這季絕對有滿滿的精彩好作可以加入追番清單。"
+          "heading": "新海誠睽違五年全新動畫電影作品《窗》敲定2027年上映",
+          "body": "日本知名動畫導演新海誠在眾所期待下，終於發表了原作、劇本與導演一手包辦的全新動畫電影大作《窗》（暫譯，原名：窓），並確定將於2027年正式登上大銀幕。這也是繼多部現象級作品之後，新海誠睽違五年的最新原創電影企劃。隨著上映消息的公開，官方同步釋出了首波宣傳海報，並揭曉核心女主角「INAHO（イナホ）」將由曾以童星出道的實力派演員稻垣來泉擔任配音，消息一出立刻在社群間引發極高的關注與討論熱潮。"
         }
       ],
       "tags": [
         "新番情報",
         "官方公告",
-        "發售日",
-        "PV預告"
+        "PV預告",
+        "動畫化"
       ],
       "sourceIds": [
-        "ann",
-        "mal",
         "natalie-comic",
+        "mal",
+        "gnn",
+        "4gamers",
         "animeanime"
       ],
       "relatedNewsIds": [
-        "news-anime-73335784e1",
-        "news-anime-d1d21da1fb",
-        "news-anime-80705b91c4",
-        "news-anime-c11008a986",
-        "news-anime-ca81c13f0f"
+        "news-anime-db659c2c26",
+        "news-anime-b882638a0b",
+        "news-anime-4ec3c8b100",
+        "news-anime-1961749f46",
+        "news-anime-c07d279807"
       ],
       "relatedLinks": [
         {
-          "title": "New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
-          "sourceName": "Anime News Network"
-        },
-        {
-          "title": "'Juuheisou-gata Joshikousei' Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
-          "url": "https://myanimelist.net/news/75058237?_location=rss",
-          "sourceName": "MyAnimeList News"
-        },
-        {
-          "title": "新海誠の新作アニメ映画「窓」2027年に公開 稲垣来泉がヒロインのイナホ役",
-          "url": "https://news.yahoo.co.jp/articles/37e5271f3c6d7a9129631839d783900c4911d595?source=rss",
+          "title": "「星旅少年」2027年TVアニメ化、303役は潘めぐみ 原作の雰囲気漂うビジュアル＆PV",
+          "url": "https://news.yahoo.co.jp/articles/24025be88d363896e80a449911bda5f265ec54e3?source=rss",
           "sourceName": "Comic Natalie"
         },
         {
-          "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
-          "url": "https://animeanime.jp/article/2026/12/17/105701.html",
-          "sourceName": "Anime!Anime!"
+          "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
+          "url": "https://myanimelist.net/news/75063997?_location=rss",
+          "sourceName": "MyAnimeList News"
         },
         {
-          "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
-          "sourceName": "Anime News Network"
+          "title": "星際間的侘寂之旅《星旅少年》宣布改編動畫 預定 2027 年推出",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317012",
+          "sourceName": "巴哈姆特 GNN"
+        },
+        {
+          "title": "睽違5年 新海誠動畫電影新作《窗》2027年上映",
+          "url": "https://www.4gamers.com.tw/news/detail/84047/akoto-shinkai-new-animation-flim-window",
+          "sourceName": "4Gamers"
+        },
+        {
+          "title": "SFファンタジー「星旅少年」TVアニメ化&27年放送！主人公303役は潘めぐみ PV公開",
+          "url": "https://animeanime.jp/article/2026/12/17/105706.html",
+          "sourceName": "Anime!Anime!"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T13:02:43+08:00",
-      "aiQualityScore": 4.2,
+      "publishedAt": "2026-12-17T22:45:32+08:00",
+      "aiQualityScore": 4.39,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-release-1",
       "board": "anime",
-      "title": "2027年動漫強檔與舞台劇情報總覽：神隱少女台北首演及新番發售直擊",
+      "title": "2027動漫新番與劇場版情報全解析：新海誠新作《窗》與人氣續作檔期一次看",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "為您全面解析2027年最受矚目的動漫發售與演出情報！從吉卜力經典動畫改編《神隱少女》真人舞台劇震撼登台台北國家戲劇院，到新海誠最新動畫電影《窓》與多部人氣新番的播出時程，結合繁中化及豪華聲優陣容，帶領玩家與動漫迷精準掌握入手與追番先機。",
+      "summary": "整理2027年備受矚目的動漫新番與劇場版發售情報！包含新海誠導演最新動畫電影《窗》確認上映，人氣作品《治癒魔法の間違った使い方》第二季與《お前、タヌキにならねーか？》敲定7月開播，以及《排球少年！！》劇場版最新視覺圖公開，為動漫迷帶來最即時的檔期與入手觀看建議。",
       "sections": [
         {
-          "heading": "《神隱少女》真人舞台劇磅礡登台 台北首站售票與檔期全解析",
-          "body": "由東寶株式會社製作、改編自宮﨑駿經典動畫電影的《神隱少女》真人舞台劇，在席捲日本、倫敦、上海及首爾等地後，正式宣布展開全新世界巡演。本次巡演特別選定台北作為首站，將於2026年12月17日至2027年1月31日在國家戲劇院盛大登場。亮點陣容包含安達祐實首度飾演湯婆婆，豪華卡司與頂級製作水準絕對是戲迷不可錯過的年度盛會，建議喜愛吉卜力作品的粉絲密切關注售票資訊與入場時程，搶先鎖定黃金席位。"
+          "heading": "新海誠監督睽違五年回歸！全新動畫電影《窗》2027年震撼上映",
+          "body": "備受全球動漫迷期待的新海誠導演，終於在近期正式宣布推出原作、劇本與導演的全新動畫電影新作《窗》（暫譯，原名：窓），並預定於 2027 年正式上映。官方目前已公開首波宣傳海報，引發社群高度討論與關注。在備受矚目的聲優陣容方面，女主角 INAHO（イナホ）確定由實力派童星出身的稻垣來泉擔綱聲演。對於喜愛新海誠細膩唯美風格與深刻情感劇情的粉絲來說，這絕對是 2027 年不容錯過的頂級大作，建議提前鎖定後續的預告片與上映日期。"
         },
         {
-          "heading": "新海誠監督最新動畫電影《窓》2027年公開 豪華聲優陣容曝光",
-          "body": "日本動畫大師新海誠親自擔任原作、監督與腳本的全新動畫電影《窓》，官方正式宣布將於2027年正式上映。備受矚目的女主角イナホ（伊ナホ）確定由新生代演員稻垣来泉擔綱配音演出。隨著首波宣傳視覺與核心製作團隊的公開，這部備受期待的大銀幕新作預料將再度掀起現象級觀影熱潮。喜愛新海誠細膩情感美學與視覺風格的動漫迷，務必將2027年的上映檔期納入追番清單之中。"
+          "heading": "人氣續作《治癒魔法》第二季與《想變成狸貓嗎？》敲定2027年7月開播",
+          "body": "對於喜愛追番的輕小說與漫畫改編動畫迷而言，2027 年 7 月將迎來多部強檔續作與新番。《治癒魔法の間違った使い方 Season2》正式宣佈將於 2027 年 7 月開播，並同步釋出最新前導視覺圖與 PV 預告；其中備受關注的ローズ（羅絲）一角，將由知名聲優井上喜久子接棒聲演。此外，話題作《お前、タヌキにならねーか？》也同樣鎖定 2027 年 7 月開播，並公開首波主視覺圖，確定由矢野奨吾與鈴代紗弓分別聲演こがね丸與野々原雪，陣容堅強值得期待。"
         },
         {
-          "heading": "2027年夏季新番《お前、タヌキにならねーか？》放送情報與聲優解禁",
-          "body": "備受動漫迷關注的人氣作品《お前、タヌキにならねーか？》正式敲定將於2027年7月開播，官方同步釋出第一彈主視覺與強大聲優陣容。主角こがね丸將由實力派聲優矢野奨吾擔綱，野々原雪則由人氣聲優鈴代紗弓配音。本作獨特的題材與聲優的精湛演繹，勢必為夏番市場注入強勁活力。官方預告將帶來讓人也想變成狸貓的療癒體驗，建議喜愛輕小說與角色系動漫的粉絲提前做好追番準備。"
+          "heading": "《劇場版排球少年！！VS小さな巨人》烏野高校激戰時刻公開",
+          "body": "在劇場版動畫方面，熱血運動作品迎來重大情報。《劇場版ハイキュー!! VS小さな巨人》正式確認將於 2027 年在全國劇場公開，並於近期公開了首張前導視覺圖。本次劇場版將聚焦於春高排球賽的準々決勝，完美描繪烏野高校與鴎台高校正面激突的白熱化瞬間。對於喜愛原作漫畫與前作劇場版的粉絲而言，這場頂尖對決絕對能在大銀幕上帶來無與倫比的視覺震撼，建議密切關注後續的預售票與觀影情報。"
         }
       ],
       "tags": [
@@ -1419,32 +1414,32 @@
       ],
       "sourceIds": [
         "4gamers",
-        "ann",
         "natalie-comic",
-        "animeanime"
+        "animeanime",
+        "ann"
       ],
       "relatedNewsIds": [
-        "news-anime-955ecacfb7",
-        "news-anime-fbff1a1b79",
-        "news-anime-80705b91c4",
+        "news-anime-1961749f46",
+        "news-anime-9bf8621665",
+        "news-anime-54042f0c07",
         "news-anime-c11008a986",
         "news-anime-ca81c13f0f"
       ],
       "relatedLinks": [
         {
-          "title": "《神隱少女》真人舞台劇主角演員抵台 安達祐實首度飾演湯婆婆",
-          "url": "https://www.4gamers.com.tw/news/detail/84032/spirited-away-live-action-stage-play-comes-to-taipei-on-december-17",
+          "title": "睽違5年 新海誠動畫電影新作《窗》2027年上映",
+          "url": "https://www.4gamers.com.tw/news/detail/84047/akoto-shinkai-new-animation-flim-window",
           "sourceName": "4Gamers"
         },
         {
-          "title": "Heavily Armed High School Girls TV Anime's New Video Unveils Cast, More Staff, Opening Song, April 2027 Debut",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-15/heavily-armed-high-school-girls-tv-anime-new-video-unveils-cast-more-staff-opening-song-april-2027-/.244806",
-          "sourceName": "Anime News Network"
+          "title": "「治癒魔法の間違った使い方」第2期は来年7月、ローズ役は田中敦子から井上喜久子へ",
+          "url": "https://news.yahoo.co.jp/articles/395ca5a9f76cc69dbc518f1b2bcccc490c38238b?source=rss",
+          "sourceName": "Comic Natalie"
         },
         {
-          "title": "新海誠の新作アニメ映画「窓」2027年に公開 稲垣来泉がヒロインのイナホ役",
-          "url": "https://news.yahoo.co.jp/articles/37e5271f3c6d7a9129631839d783900c4911d595?source=rss",
-          "sourceName": "Comic Natalie"
+          "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
+          "url": "https://animeanime.jp/article/2026/12/16/105687.html",
+          "sourceName": "Anime!Anime!"
         },
         {
           "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
@@ -1458,29 +1453,101 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T12:50:43+08:00",
-      "aiQualityScore": 4.13,
+      "publishedAt": "2026-12-17T22:33:32+08:00",
+      "aiQualityScore": 4.17,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-deep-1",
       "board": "manga",
-      "title": "CYBER ACG RADAR 深度解析：從輕小說完結到全新漫畫媒體陣容的 ACG 產業趨勢",
+      "title": "輕小說界迎來重大完結與大型展覽！跨媒體創作與漫畫新作熱潮全面引爆",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "本期專題深入探討近期 ACG 業界的重要動態，涵蓋人氣輕小說完結公告、角川大型特展企画，以及知名漫畫編輯林士平領軍的全新媒體「6B」震撼啟動，並解析《日本三國》漫畫復載與二創政策調整對創作者生態的深遠意義。",
+      "summary": "近期動漫輕小說界動態頻繁，不僅人氣作品迎來最終章與全新漫畫企劃，大型官方展覽也將在東京渋谷盛大登場。同時，集英社更重磅推出由多位頂尖漫畫家擔任評審的超級戰鬥漫畫大獎，為整體ACG產業注入強大的創作動能與全新話題。",
       "sections": [
         {
-          "heading": "人氣輕小說作品迎向終章與大型特展企画的跨域整合",
-          "body": "在輕小說與文字冒險敘事領域中，FUNA 筆下備受矚目的作品《靠著魔法藥水在異世界活下去！》透過插畫家 Sukima 的官方公告確認將以第 14 集迎來故事的完結。這類結合策略生存與文字冒險元素的輕小說作品，長期以來透過獨特的世界觀與角色成長系統吸引大量 RPG 愛好者。同時，角川正式宣布將於 2027 年 2 月在東京 SHIBUYA TSUTAYA 舉辦大型輕小說展覽，匯集多部經典 IP 展現強大的跨媒體IP聯動策略。"
+          "heading": "《靠著魔法藥水在異世界活下去！》第14卷宣告完結",
+          "body": "由FUNA所創作、插畫家sukima負責繪製的知名輕小說作品《靠著魔法藥水在異世界活下去！》，其官方X帳號正式宣佈該作品將以第14卷劃下完美句點。這部融合了獨特生存策略與異世界冒險元素的作品，透過主角運用藥水創造優勢的系統化思考，深受廣大讀者喜愛。隨著最終卷的推出，這段充滿文字冒險魅力與生存智慧的旅程也迎來了令人不捨的完結時刻。"
         },
         {
-          "heading": "林士平領軍全新漫畫媒體「6B」集結豪華作家陣容",
-          "body": "由知名資深編輯林士平擔任總編輯的全新漫畫媒體「6B（ロクビー）」正式啟動，並預計於 2026 年 12 月 21 日全面上線。在正式ローンチ之前，官方已公開包含《地獄楽》作者賀来ゆうじ與《BLACK TORCH》作者タカキツヨシ等注目作家在內的共 11 部原創連載陣容。此舉不僅為漫畫界注入強心針，更透過系統化的編輯方針與新媒體策略，為喜愛深度劇情的讀者帶來兼具 RPG 冒險感與衝擊力的全新閱讀體驗。"
+          "heading": "KADOKAWA「ライトノベル展2027」渋谷集結",
+          "body": "KADOKAWA宣佈將於2027年2月20日至2月28日，在東京澀谷SHIBUYA TSUTAYA舉辦為期九天的「ライトノベル展2027」大型展覽。活動涵蓋《刀劍神域》、《Re:從零開始的異世界生活》、《為美好的世界獻上祝福！》及《魔法禁書目錄》等多部超人氣作品。展覽不僅公開了16點人氣角色的全新繪製插畫，更將舉辦豪華創作者的簽名會，為喜愛輕小說與跨媒體世界的粉絲帶來沉浸式的深度體驗。"
         },
         {
-          "heading": "《日本三國》重磅復載與官方二創規範的創作者生態革命",
-          "body": "備受矚目的漫畫作品《日本三國》在作者松木いっか經歷健康因素暫停連載後，終於在小學館期刊 MANGA ONE 宣布恢復連載，讓眾多追隨世界觀劇情的讀者振奮不已。伴隨復載同步公開的還有漫畫與動畫版的有限範圍二次創作指南，這項政策不僅明確定義了粉絲創作的邊界，也平衡了版權方與同人社群之間的互動關係，對於建構健全且具活力的 ACG 粉絲經濟具有關鍵性的示範意義。"
+          "heading": "漫畫界重磅新星與大賽齊發：盾之勇者作者推新連載",
+          "body": "在漫畫創作領域方面同樣話題不斷。《盾之勇者成名錄》的作者Aneko Yusagi攜手繪師Ena Shirakaba與Butakara，正式推出全新漫畫作品《Gacha kara Hajimeru Gendai Dungeon》。此外，集英社也重磅啟動「Jump Super Battle Manga Award」，邀請鈴木祐斗、久保帶人、堀越耕平、田畠裕基及芥見下下等重量級漫畫家擔任評審，提供出版與高額獎金，全面挖掘並培育次世代的王道漫畫創作人才。"
+        }
+      ],
+      "tags": [
+        "官方公告",
+        "文字冒險",
+        "連載動態",
+        "單行本"
+      ],
+      "sourceIds": [
+        "mal",
+        "animeanime",
+        "noisypixel",
+        "ann"
+      ],
+      "relatedNewsIds": [
+        "news-manga-cce92a9fa4",
+        "news-manga-f98027d1a5",
+        "news-manga-6688f30700",
+        "news-manga-55e9c1d870",
+        "news-manga-a78583dbcf"
+      ],
+      "relatedLinks": [
+        {
+          "title": "Light Novel 'Potion-danomi de Ikinobimasu!' Concludes With 14th Volume",
+          "url": "https://myanimelist.net/news/75060551?_location=rss",
+          "sourceName": "MyAnimeList News"
+        },
+        {
+          "title": "「SAO」「リゼロ」「このすば」…KADOKAWAの人気ラノベが渋谷に集結！「ライトノベル展2027」2月20日より開催",
+          "url": "https://animeanime.jp/article/2026/12/17/105710.html",
+          "sourceName": "Anime!Anime!"
+        },
+        {
+          "title": "Kadokawa Announces Light Novel Exhibition 2027 Featuring A Certain Magical Index, Konosuba, Sword Art Online, Re:Zero, and More in Tokyo",
+          "url": "https://noisypixel.net/kadokawa-light-novel-exhibition-2027-shibuya-merchandise-collaboration-cafe/",
+          "sourceName": "Noisy Pixel"
+        },
+        {
+          "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
+          "sourceName": "Anime News Network"
+        },
+        {
+          "title": "Shield Hero Creator Yusagi Aneko Launches New Manga",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+          "sourceName": "Anime News Network"
+        }
+      ],
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-17T22:57:32+08:00",
+      "aiQualityScore": 3.8,
+      "writerUsed": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "article-manga-digest-1",
+      "board": "manga",
+      "title": "ACG速報解密：Jump大師級評審重磅漫畫獎開跑與 JoJo 誕生 40 週年狂歡",
+      "style": "digest",
+      "styleLabel": "重點懶人包",
+      "summary": "本期 CYBER ACG RADAR 帶來跨語系漫畫與輕小說重磅情報總覽！集結《死神》、《咒術迴戰》等神級漫畫家坐鎮全新大賽，更有《JoJo的奇妙な冒険》迎接 40 週年紀念特企與 2027 年新畫集發售，以及角川輕小說大型展覽與人氣作品完結資訊，為讀者快速掌握動漫界必追核心看點。",
+      "sections": [
+        {
+          "heading": "業界大師雲集：Jump 漫畫大獎重磅登場與盾之勇者新作情報",
+          "body": "漫畫界近期迎來令人振奮的創作者動態！集英社全新設立的 Jump Super Battle Manga Award 漫畫大獎正式開跑，更邀請到鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等重量級漫畫家擔任評審，提供豐厚獎金與出道連載機會。另一方面，《盾之勇者成名錄》原作者Aneko Yusagi也攜手藝術家推出全新漫畫作品，結合現代地下城與轉蛋機制的獨特設定，勢必將在漫畫與 RPG 愛好者之間掀起新一波追番狂潮。"
+        },
+        {
+          "heading": "傳奇不朽：JoJo的奇妙冒險迎接誕生 40 週年系列慶典與優惠",
+          "body": "荒木飛呂彥老師的傳奇名作《JoJo的奇妙な冒険》在 2026 年 12 月正式邁入誕生 40 週年！官方為此展開了一系列盛大的紀念企劃，不僅推出了史上首次的電子書籍銅板價 100 日圓特賣活動，讓新舊粉絲能輕鬆重溫經典章節，更預告將在 2027 年夏季同步發售兩本全新畫集。搭配雜誌特製 T 恤等豐富周邊，絕對是所有 JoJo 粉絲在接下來的週年慶典中不可錯過的收藏重點。"
+        },
+        {
+          "heading": "文字冒險與輕小說盛事：角川大型展覽與人氣作品迎向最終章",
+          "body": "喜愛輕小說與文字冒險風格故事的讀者們也有福了！角川官方正式宣布將於 2027 年 2 月 20 日至 2 月 28 日在東京 SHIBUYA TSUTAYA 舉辦大型輕小說展覽，集結《魔法禁書目錄》、《為美好的世界獻上祝福！》、《刀劍神域》以及《Re:從零開始的異世界生活》等多部神作。此外，由 FUNA 創作、插畫家 Sukima 負責的人氣輕小說《靠著法術活下去！》也確定將以第 14 卷迎來完結，為這段充滿奇幻冒險的旅程劃下完美句點。"
         }
       ],
       "tags": [
@@ -1490,20 +1557,24 @@
         "單行本"
       ],
       "sourceIds": [
+        "ann",
         "mal",
         "noisypixel",
-        "animeanime",
-        "ann",
-        "4gamers"
+        "animeanime"
       ],
       "relatedNewsIds": [
+        "news-manga-55e9c1d870",
         "news-manga-cce92a9fa4",
         "news-manga-6688f30700",
-        "news-manga-2f61cd1dbf",
-        "news-manga-55e9c1d870",
-        "news-manga-71470cd95a"
+        "news-manga-0252a39132",
+        "news-manga-a78583dbcf"
       ],
       "relatedLinks": [
+        {
+          "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
+          "sourceName": "Anime News Network"
+        },
         {
           "title": "Light Novel 'Potion-danomi de Ikinobimasu!' Concludes With 14th Volume",
           "url": "https://myanimelist.net/news/75060551?_location=rss",
@@ -1515,124 +1586,47 @@
           "sourceName": "Noisy Pixel"
         },
         {
-          "title": "林士平が編集長を務める新漫画メディア「6B」始動！「地獄楽」賀来ゆうじ「BLACK TORCH」タカキツヨシら注目作家の新連載が集結",
-          "url": "https://animeanime.jp/article/2026/12/16/105676.html",
-          "sourceName": "Anime!Anime!"
-        },
-        {
-          "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
-          "sourceName": "Anime News Network"
-        },
-        {
-          "title": "《日本三國》作者曾因二創表態掀論戰 官方開放「有限範圍內的二次創作」",
-          "url": "https://www.4gamers.com.tw/news/detail/84017/nihon-sangoku-a-official-guidelines-now-allow-fan-creations-within-certain-limits",
-          "sourceName": "4Gamers"
-        }
-      ],
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-17T13:14:43+08:00",
-      "aiQualityScore": 3.86,
-      "writerUsed": "gemini-3.5-flash-lite"
-    },
-    {
-      "id": "article-manga-digest-1",
-      "board": "manga",
-      "title": "動漫漫畫懶人包：林士平新媒體6B震撼啟動與JoJo誕生40週年紀念企劃開跑",
-      "style": "digest",
-      "styleLabel": "重點懶人包",
-      "summary": "本期CYBER ACG RADAR為讀者帶來漫畫板塊的重點情報懶人包。包含金牌編輯林士平領軍的全新漫畫媒體6B公開豪華連載陣容、人氣輕小說《憑藉體力活下去！》系列迎來第14卷完結，以及荒木飛呂彥經典大作《JoJo的奇妙冒險》盛大展開40週年紀念企劃，涵蓋電子書優惠與全新畫集發售等必追亮點。",
-      "sections": [
-        {
-          "heading": "金牌編輯林士平領軍全新漫畫媒體6B公開豪華陣容",
-          "body": "由知名編輯林士平擔任編輯長的全新漫畫媒體「6B」正式啟動，並在2026年12月21日正式推出前，搶先公開了包含11部原創連載的豪華陣容。其中集結了《地獄樂》作者賀来ゆうじ以及《BLACK TORCH》作者タカキツヨシ等備受矚目的重量級創作者，這項由業界頂尖人才打造的全新平台無疑是近期漫畫迷與RPG、文字冒險等深度故事愛好者不容錯過的焦點企劃。"
-        },
-        {
-          "heading": "《JoJo的奇妙冒險》迎來誕生40週年紀念與豪華企劃",
-          "body": "為慶祝荒木飛呂彥老師的經典不朽之作《JoJo的奇妙冒險》在2026年12月正式迎接誕生40週年，官方宣布了一系列盛大的紀念企劃。除了將舉辦系列史上首次的電子書籍100圓特價活動外，還規劃了特製Tシャツ的應募服務。更令人興奮的是，官方已敲定將於2027年夏季同時發售兩本全新畫集，讓粉絲們能再次沉浸在獨特的美學與冒險世界中。"
-        },
-        {
-          "heading": "人氣輕小說《憑藉體力活下去！》宣告以第14卷完結",
-          "body": "根據官方X帳號的最新公告，由FUNA撰寫、Sukima負責插畫的人氣輕小說作品《憑藉體力活下去！（Potion-danomi de Ikinobimasu!）》確定將以即將發售的第14卷劃下完美句點。這部作品一直以來備受喜愛異世界冒險與策略要素的讀者關注，隨著故事迎來最終章，對於喜愛這類充滿文字冒險氛圍與生存挑戰題材的粉絲來說，絕對是值得收藏全集的完結時刻。"
-        }
-      ],
-      "tags": [
-        "官方公告",
-        "連載動態",
-        "發售日",
-        "單行本"
-      ],
-      "sourceIds": [
-        "animeanime",
-        "ann",
-        "4gamers",
-        "mal"
-      ],
-      "relatedNewsIds": [
-        "news-manga-2f61cd1dbf",
-        "news-manga-55e9c1d870",
-        "news-manga-71470cd95a",
-        "news-manga-cce92a9fa4",
-        "news-manga-0252a39132"
-      ],
-      "relatedLinks": [
-        {
-          "title": "林士平が編集長を務める新漫画メディア「6B」始動！「地獄楽」賀来ゆうじ「BLACK TORCH」タカキツヨシら注目作家の新連載が集結",
-          "url": "https://animeanime.jp/article/2026/12/16/105676.html",
-          "sourceName": "Anime!Anime!"
-        },
-        {
-          "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
-          "sourceName": "Anime News Network"
-        },
-        {
-          "title": "《日本三國》作者曾因二創表態掀論戰 官方開放「有限範圍內的二次創作」",
-          "url": "https://www.4gamers.com.tw/news/detail/84017/nihon-sangoku-a-official-guidelines-now-allow-fan-creations-within-certain-limits",
-          "sourceName": "4Gamers"
-        },
-        {
-          "title": "Light Novel 'Potion-danomi de Ikinobimasu!' Concludes With 14th Volume",
-          "url": "https://myanimelist.net/news/75060551?_location=rss",
-          "sourceName": "MyAnimeList News"
-        },
-        {
           "title": "荒木飛呂彦「ジョジョ」誕生40周年企画が始動！ 初の電子書籍100円セール実施＆2027年夏に新画集2冊の同時発売も",
           "url": "https://animeanime.jp/article/2026/12/17/105695.html",
           "sourceName": "Anime!Anime!"
+        },
+        {
+          "title": "Shield Hero Creator Yusagi Aneko Launches New Manga",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+          "sourceName": "Anime News Network"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T13:02:43+08:00",
-      "aiQualityScore": 3.94,
+      "publishedAt": "2026-12-17T22:45:32+08:00",
+      "aiQualityScore": 3.84,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-release-1",
       "board": "manga",
-      "title": "CYBER ACG RADAR：漫畫發售與特價情報！喬ジョ40週年特惠與納尼亞新漫登場",
+      "title": "漫畫發售與特價速報：JoJo誕生40週年紀念特惠、平安宮廷謎解き新刊與多部話題作情報",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "本期CYBER ACG RADAR為讀者帶來漫畫板塊的最新發售與特價情報！涵蓋荒木飛呂彥《ジョジョの奇妙な冒険》誕生40週年慶祝企劃、電子書籍特價、經典大作單行本發售時程，以及多部備受矚目的全新連載與短篇作品集動態，滿足漫畫迷的收藏需求。",
+      "summary": "本期CYBER ACG RADAR為讀者帶來漫畫板塊的最新情報。包含荒木飛呂彥經典大作《JoJo的奇妙冒險》迎接誕生40週年所展開的史無前例首波電子書籍百元特價與新畫集發售計畫，以及平安時代美食推理漫畫《平安後宮の鬼食い姫平》單行本首卷上市，還有多部人氣漫畫連載與完結單行本的最新動態，滿足漫畫迷的收藏與入手需求。",
       "sections": [
         {
-          "heading": "荒木飛呂彦《ジョジョの奇妙な冒険》誕生40週年紀念與電子書特價情報",
-          "body": "為慶祝荒木飛呂彥的經典代表作《ジョジョの奇妙な冒険》迎接誕生40週年，官方正式公開了一系列盛大的紀念企劃。本次最受矚目的入手情報包含首次舉辦的電子書籍100圓特價セール，讓粉絲能以超高性價比重溫經典章節。此外，《ウルトラジャンプ》1月特大號也推出了「40周年特製Tシャツ」的応募者全員サービス企劃，而備受期待的全新畫集兩冊也已確定將於2027年夏季同時發售，絕對是粉絲不可錯過的收藏時機。"
+          "heading": "JoJo誕生40週年紀念！電子書特價與新畫集情報",
+          "body": "為慶祝荒木飛呂彥老師的不朽名作《JoJo的奇妙冒險》在2026年12月正式迎來誕生40週年，官方特別展開了一系列盛大的紀念企劃。本次最受讀者矚目的入手情報，絕對是官方首次推出的電子書籍百元銅板價特惠活動，讓喜愛冒險與鬥智劇情的讀者能以超高性價比補齊經典收藏。此外，官方也正式宣布將於2027年夏季同步推出兩本全新畫集，喜愛細緻畫風與獨特美學的粉絲千萬不能錯過。"
         },
         {
-          "heading": "HarperCollins旗下KAZÉ Manga預告2027年推出納尼亞傳奇漫畫單行本",
-          "body": "在歐美漫畫發售動態方面，HarperCollins旗下的KAZÉ Manga imprint正式宣布，將於2027年上半年推出由Iori Tamaki所創作的《納尼亞傳奇》（Narnia）系列漫畫。本次發售計畫包含精裝合集（hardcover omnibus）以及平裝版本（paperback volumes），打頭陣的作品為《魔法師的外甥》（The Magician's Nephew）。對於喜愛奇幻文學與精美單行本收藏的讀者來說，這項官方公告為2027年的入手清單增添了一部重量級的收藏選擇。"
+          "heading": "平安後宮美食推理！《平安後宮の鬼食い姫》單行本首發",
+          "body": "喜愛輕小說改編與懸疑推理題材的讀者有福了！由みつき和美擔任作畫、改編自真帆路祝原作小說的漫畫作品《平安後宮の鬼食い姫平 黒弾正と内裏の鬼》第一冊單行本已於12月17日正式發售。故事描述身為貧乏貴族之女的女主角明乃，憑藉著敏銳的味覺與豐富的食膳知識，在宮廷之中巧妙解決各種離奇的怪事件。本作完美融合了傳統歷史與解謎要素，推薦給喜愛細膩劇情與獨特設定的漫畫迷入手。"
         },
         {
-          "heading": "注目單行本與全新連載：こだまはつみ作品集及大師新作同步開跑",
-          "body": "近期漫畫單行本與連載市場同樣熱鬧非凡。描繪不登校女兒與母親關係的表題作等五篇作品集《レイト・ショー こだまはつみ作品集》已於12月17日正式發售。另一方面，曾創作《昨日之歌》的Kei Toume宣布推出全新連載漫畫《Aranagi-sama》，此作改編自2016年發表的早期短篇；同時，松本大洋的新作《Mukashi no Hanashi Series: Ai no Eigatachi》也已於12月11日正式展開連載，為喜愛深度漫畫劇情的讀者帶來豐富的閱讀與入手選擇。"
+          "heading": "話題完結作與全新連載連發！漫畫界最新動態",
+          "body": "除了多部重量級作品的單行本發售情報外，近期漫畫界亦迎來多部新作與完結作的動態。例如人氣漫畫《Make a Girl》已於9月25日正式完結，其最終第3卷單行本已確定於12月24日以全數位電子版形式發行。此外，曾創作《昨日之歌》的Kei Toume老師與知名漫畫家松本大洋，也分別於近期推出了全新的連載系列作品，為喜愛深度漫畫閱讀的讀者帶來豐富的追番與收藏選擇。"
         }
       ],
       "tags": [
         "發售日",
+        "連載動態",
         "單行本",
-        "官方公告",
-        "連載動態"
+        "官方公告"
       ],
       "sourceIds": [
         "ann",
@@ -1640,21 +1634,21 @@
         "animeanime"
       ],
       "relatedNewsIds": [
-        "news-manga-fc8d6cc3ec",
-        "news-manga-9ffd9bc936",
+        "news-manga-1d9533196f",
+        "news-manga-b3e491a974",
         "news-manga-0252a39132",
         "news-manga-65a0f72839",
         "news-manga-12d0894433"
       ],
       "relatedLinks": [
         {
-          "title": "HarperCollins' KAZÉ Manga Imprint to Release Iori Tamaki's Narnia Manga",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-15/harpercollins-kaze-manga-imprint-to-release-iori-tamaki-narnia-manga/.244792",
+          "title": "Make a Girl Manga Ends, With Final Volume Offered Digital-Only",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-15/make-a-girl-manga-ends-with-final-volume-offered-digital-only/.244844",
           "sourceName": "Anime News Network"
         },
         {
-          "title": "「この世は戦う価値がある」こだまはつみの作品集、不登校の娘と母を描く表題作など5編",
-          "url": "https://news.yahoo.co.jp/articles/322f424771801b5e1e7df23471c448051bfce8ad?source=rss",
+          "title": "食いしん坊な毒見役が、味覚と食の知識で内裏の怪事件を解決 平安謎解き物語1巻",
+          "url": "https://news.yahoo.co.jp/articles/a70e946dd8b22073403d9c46caf0163880206c8b?source=rss",
           "sourceName": "Comic Natalie"
         },
         {
@@ -1674,101 +1668,101 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T12:50:43+08:00",
+      "publishedAt": "2026-12-17T22:33:32+08:00",
       "aiQualityScore": 3.8,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-deep-1",
       "board": "game",
-      "title": "次世代RPG震撼連發：女神異聞錄4重製與軌跡系列完結篇強勢登場",
+      "title": "深度剖析近期 RPG 與文字冒險遊戲大作：從經典繁中化到地城迷宮探索的全面進化",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "近期RPG界迎來多款重量級作品的最新情報，包括ATLUS備受矚目的《女神異聞錄 4 Revival》公開首部服裝展示影片與中文版截圖，日本Falcom正式發表將於2027年推出《英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-》為カルバード共和国編劃下句點，以及開放世界動作冒險遊戲《DokeV》鎖定2028年發售，為玩家勾勒出精彩的次世代遊戲藍圖。",
+      "summary": "本文深入探討近期備受玩家矚目的文字冒險與 RPG 遊戲動態。從 Makura 枕社經典視覺小說《櫻之詩 於櫻之森上飛舞》正式推出繁體中文版，到日本一軟體的地城探索 RPG《Curse Warrior》與 TAITO 的《エストポリス伝記 I&II》豪華重製，帶領玩家一窺跨世代作品的系統亮點與在地化策略的深刻意義。",
       "sections": [
         {
-          "heading": "經典重現與在地化：《女神異聞錄 4 Revival》展現稻羽市全新魅力",
-          "body": "由ATLUS傾力打造的角色扮演遊戲《女神異聞錄 4 Revival》在近期公開了首部服裝展示影片。透過影片可以看見主角一行人換上各式各樣的特色服裝投入戰鬥，展現出不同於原版的視覺饗宴。官方同時釋出一系列主角在稻羽市中將會邂逅的重要角色之中文版遊戲截圖，對於期待繁體中文版的玩家而言，這不僅是經典回憶的重現，更透過現代技術與在地化支援，讓玩家能以更沉浸的姿態深入這個充滿神祕色彩的小鎮與冒險世界中。"
+          "heading": "視覺小說的文字藝術：經典名作《櫻之詩 於櫻之森上飛舞》繁中化登陸 Steam",
+          "body": "由知名美少女遊戲開發商 Makura（枕社）傾力打造、集結 SCA - 自、狗神煌、籠目與基 4 等黃金創作陣容的視覺小說《櫻之詩 於櫻之森上飛舞》，已由 Shiravune（白舟）正式於 Steam 推出繁體中文版。本作在文字冒險遊戲領域中享有崇高地位，其細膩深邃的世界觀與文學性極高的劇本，透過官方繁中化精準傳遞給華語圈玩家。這不僅滿足了文字冒險愛好者多年來的期待，更展現了優質ADV作品在跨越語言藩籬後，依然能保有強大情感共鳴與藝術價值的獨特魅力。"
         },
         {
-          "heading": "共和國篇最終章：《英雄伝説 界の軌跡Ⅱ》預告ヴァン的最後旅程",
-          "body": "日本Falcom正式發表了故事RPG系列最新作《英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-》，預定於2027年正式發售。本作作為《英雄伝説 界の軌跡 -Farewell, O Zemuria-》的直接續篇，同時也是自2021年《黎の軌跡》以來持續發展的「カルバード共和国編」的完結作品。官方透露，本作將會描繪出主角裏解決屋ヴァン・アークライド的最後物語與旅程，這對於一路追隨軌跡系列龐大世界觀與角色成長的粉絲來說，無疑是極具分量且備受矚目的收官之作。"
+          "heading": "地城迷宮的戰略革新：《Curse Warrior》與日系 RPG 的嶄新挑戰",
+          "body": "在 RPG 領域方面，日本一軟體與開發商 guruguru 攜手合作，正式宣布地城探索 RPG《Curse Warrior》預計於 2027 年 2 月 4 日在 PC 的 Steam 與 Nippon Ichi PC Games 平台推出。官方同步預告首發將帶來包含「Echoes in Abyss」更新內容，不僅追加無盡地城（Endless Dungeon）挑戰，更融入全新劇情章節。這種強調硬派迷宮探索與持續性戰鬥回饋的系統設計，完美切中核心 RPG 玩家對於耐玩度與戰略深度的高標準期待。"
         },
         {
-          "heading": "跨世代大型冒險與IP延伸：《DokeV》與《Fate/EXTRA Record》動態解析",
-          "body": "除了日系經典RPG的重磅發表外，開放世界動作冒險遊戲《DokeV》也正式確認將於2028年登陸PlayStation 5、Xbox Series X|S以及PC平臺，並透過實機遊玩預告展現了高度自由的探索魅力。另一方面，Aniplex與Meteorise及TYPE-MOON也持續釋出《Fate/EXTRA Record》的「Combat Guide: Caster」等最新宣傳影片。這些作品在玩法系統與跨媒體策略上各有亮點，共同為廣大玩家構築出充滿期待的未來遊戲版圖。"
+          "heading": "跨世代經典重現：TAITO《エストポリス伝記 I&II》與現代化便利機能",
+          "body": "承載無數老玩家懷舊情懷的 TAITO 經典名作《エストポリス伝記 I&II》，正式宣布將於 2027 年 4 月 22 日發售，並啟動包裝版預約。本作將 1993 年與 1995 年推出的兩款原版 RPG 進行全面整合，更針對現代玩家的遊玩習慣，貼心地追加了能增加經驗值的專屬模式以及實用的「巻き戻し（畫面回溯）」功能。這種在保留原汁原味世界觀的同時，透過系統優化降低肝度、提升流暢度的重製策略，為經典 IP 的復活樹立了兼具情懷與親和力的優秀範本。"
         }
       ],
       "tags": [
         "RPG",
+        "發售日",
         "官方公告",
-        "PV預告",
-        "發售日"
+        "Steam"
       ],
       "sourceIds": [
         "gnn",
-        "automaton-ja",
-        "gematsu",
-        "4gamer"
+        "noisypixel",
+        "4gamer",
+        "gematsu"
       ],
       "relatedNewsIds": [
-        "news-game-a1e261044a",
-        "news-game-98722e2283",
-        "news-game-5d8b0c5379",
-        "news-game-25fe28258f",
-        "news-game-24238b240e"
+        "news-game-42371a15f7",
+        "news-game-30da4234f4",
+        "news-game-715226dd8c",
+        "news-game-b8217570a4",
+        "news-game-cdad6681a0"
       ],
       "relatedLinks": [
         {
-          "title": "《女神異聞錄 4 Revival》公開首部服裝展示影片 同步釋出中文版遊戲截圖",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=316958",
+          "title": "經典視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版正式發售",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317033",
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "『英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-』発表、来年発売へ。『黎の軌跡』から続く「カルバード共和国編」がついに完結",
-          "url": "https://automaton-media.com/articles/newsjp/20261217-485529/",
-          "sourceName": "AUTOMATON JP"
+          "title": "Curse Warrior Launches on PC February 4, 2027, Alongside Echoes in Abyss Update Featuring an Endless Dungeon and New Story Content",
+          "url": "https://noisypixel.net/curse-warrior-pc-steam-release-date-echoes-in-abyss-update/",
+          "sourceName": "Noisy Pixel"
         },
         {
-          "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer",
-          "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
-          "sourceName": "Gematsu"
-        },
-        {
-          "title": "「英雄伝説 界の軌跡II -Welcome to NO WORLD-」，2027年に発売決定。カルバード共和国編の完結作で，ヴァン・アークライドの最後の旅を描く",
-          "url": "https://www.4gamer.net/games/067/G106739/20261215042/",
+          "title": "「エストポリス伝記 I&II」，2027年4月22日の発売に向けて予約受付を開始。1990年代のRPG2作に，経験値を増やせるモードや巻き戻し機能を追加",
+          "url": "https://www.4gamer.net/games/044/G104457/20261217022/",
           "sourceName": "4Gamer.net"
         },
         {
-          "title": "Fate/EXTRA Record ‘Combat Guide: Caster’ trailer",
-          "url": "https://www.gematsu.com/2026/12/fate-extra-record-combat-guide-caster-trailer",
+          "title": "Muramasa: Revenant Blades ‘The Tale of Bakaneko / the White Snake’ gameplay",
+          "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-bakaneko-the-white-snake-gameplay",
+          "sourceName": "Gematsu"
+        },
+        {
+          "title": "Bloodstained: The Scarlet Engagement ‘ArtPlay Presents Episode 1: Story and Characters’ video",
+          "url": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
           "sourceName": "Gematsu"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T13:14:43+08:00",
-      "aiQualityScore": 4.21,
+      "publishedAt": "2026-12-17T22:57:32+08:00",
+      "aiQualityScore": 4.15,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-digest-1",
       "board": "game",
-      "title": "跨世代RPG強作連發！《多可比》睽違五年公開實機與《追逐卡蕾多》心跳測試情報懶人包",
+      "title": "CYBER ACG RADAR：經典RPG熱血回歸與人氣大作最新情報懶人包",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "近期RPG與冒險遊戲界迎來重大情報更新！備受期待的開放世界動作冒險大作《多可比》相隔五年終於再度曝光實機影片，預定於2028年登陸各大平台；同時，美少女機車主題的3D心跳RPG《追逐卡蕾多》也正式展開全球跨平台測試，為玩家帶來豐富的繁中化試玩體驗與全新主線劇情。",
+      "summary": "為各位玩家快速掌握近期ACG界與RPG／文字冒險遊戲的核心看點！從《新楓之谷：經典版》的重大改版與殘暴炎魔挑戰，到經典名作《魯弗蘭的迷宮》與《復活邪神》等重製發售消息，以及多款備受矚目的角色預告與最新實機遊玩影片，帶領玩家一眼看懂近期不可錯過的RPG必追項目與跨語系情報。",
       "sections": [
         {
-          "heading": "《多可比》睽違五年重磅回歸！2028年見證開放世界動作冒險新高度",
-          "body": "由知名開發商珍艾碧絲操刀的開放世界動作冒險遊戲《多可比》在睽違五年後，終於公開了令人驚豔的最新實機遊玩影片。本作以收集從人們夢想中獲得力量成長的神奇生物為核心玩法，結合了充滿活力的韓國風情都市。在最新的宣示中，官方確認遊戲將目標鎖定於2028年於PlayStation 5、Xbox Series X|S以及PC平台全球同步推出。新畫面中不僅展示了電話亭秘境、街機小遊戲，更可以看到角色利用滑板與雨傘在大都市中自由探索的多樣化移動方式，讓RPG玩家們再度燃起高度期待。"
+          "heading": "《新楓之谷：經典版》年度改版「薪火」震撼登場",
+          "body": "遊戲橘子代理、韓國Nexon打造的《新楓之谷：經典版》於17日正式推出年度重量級改版「薪火」。本次更新不僅將角色等級上限大幅提升至Lv. 150，更解鎖了令老玩家熱血沸騰的傳奇首領「殘暴炎魔」與30人大型遠征隊系統。同時，官方也祭出了全新原創的組隊任務「昏暗坑道」，讓喜愛經典RPG挑戰的冒險者們重溫當年的感動，點燃全新的冒險篇章。"
         },
         {
-          "heading": "《追逐卡蕾多》全球心跳測試開跑！行動與PC雙平台同步體驗羈絆玩法",
-          "body": "除了備受矚目的重量級大作之外，主打獨特美少女與機車元素的3D心跳RPG《追逐卡蕾多》也傳來好消息。由Fizzglee Studio開發的本作，於今日正式在全球展開限時的「心跳測試」，同步開放行動版與PC版供玩家下載體驗，測試期將一路持續至2027年1月20日。本次測試不僅釋出最新的主線劇情，更深入導入了引人入勝的卡蕾多騎士羈絆玩法，讓喜愛沉浸式劇情與美少女養成要素的玩家們，能夠搶先一步體驗到高品質的繁體中文冒險內容。"
+          "heading": "經典RPG移植與發售日情報大公開",
+          "body": "在經典RPG重製與發售情報方面，備受期待的《エストポリス伝記 I&II》正式宣布將於2027年4月22日發售，並同步開啟預約受付。這款作品將1990年代的兩部經典RPG完美整合，並貼心地加入了經驗值加倍模式與便利的畫面巻き戻し（倒帶）功能，讓新舊玩家都能無負擔地享受這場充滿懷舊情懷的冒險旅程，是近期備受注目的繁中與跨平台焦點項目。"
         },
         {
-          "heading": "跨語系情報核心趨勢：結合自由探索與深度情感羈絆的冒險浪潮",
-          "body": "從本次的跨語系遊戲情報中可以發現，不管是歷時多年打磨的《多可比》，還是正在進行全球測試的《追逐卡蕾多》，當前RPG與冒險遊戲市場的核心趨勢正朝著「高自由度探索」與「沉浸式角色羈絆」全面邁進。無論是漫步在充滿奇幻色彩的大都會街頭，或是與獨具魅力的角色們一同踏上心跳加速的旅程，開發團隊們都致力於為玩家帶來兼具視覺震撼與情感連結的遊戲體驗。對於喜愛這類題材的玩家而言，這絕對是近期最不容錯過的兩大重點追蹤項目。"
+          "heading": "重磅RPG新作預告與實機影片連發",
+          "body": "多款人氣RPG作品也在近期釋出最新的宣傳與實機影片。其中包括505 Games與ArtPlay攜手合作的《Bloodstained: The Scarlet Engagement》公開了首部故事與角色介紹影片；Owlcat Games為《Warhammer 40,000: Dark Heresy》釋出全新夥伴預告片，深入介紹前審訊官Touma Ortos；Marvelous與Vanillaware也公開了橫向動作RPG新作的實機遊玩畫面，滿足所有喜愛深度劇情的玩家期待。"
         }
       ],
       "tags": [
@@ -1780,121 +1774,118 @@
       "sourceIds": [
         "gnn",
         "gematsu",
-        "4gamer",
-        "automaton-ja"
+        "rpgsite",
+        "4gamer"
       ],
       "relatedNewsIds": [
-        "news-game-888754bfa3",
-        "news-game-5d8b0c5379",
-        "news-game-da644aeee2",
-        "news-game-38fc60275c",
-        "news-game-c106fb09e2"
+        "news-game-1a55cd46ca",
+        "news-game-cdad6681a0",
+        "news-game-845e1b5289",
+        "news-game-715226dd8c",
+        "news-game-b8217570a4"
       ],
       "relatedLinks": [
         {
-          "title": "相隔五年公開新畫面！《多可比》曝光最新實機影片 展現電話亭秘境與《赤血沙漠》街機小遊戲等內容",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=316965",
+          "title": "《新楓之谷：經典版》新改版「薪火」上線 殘暴炎魔、原創任務「昏暗坑道」齊開",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317034",
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer",
-          "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
+          "title": "Bloodstained: The Scarlet Engagement ‘ArtPlay Presents Episode 1: Story and Characters’ video",
+          "url": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
           "sourceName": "Gematsu"
         },
         {
-          "title": "オープンワールドアクションADV「ドケビ」，2028年の発売を目指す。韓国をモチーフにした街をスケートボードで駆け巡る新映像が公開",
-          "url": "https://www.4gamer.net/games/591/G059119/20261217007/",
+          "title": "Warhammer 40,000: Dark Heresy introduces Touma Ortos in a new companion trailer",
+          "url": "https://www.rpgsite.net/news/21974-warhammer-40k-dark-heresy-touma-ortos-new-companion-trailer",
+          "sourceName": "RPG Site"
+        },
+        {
+          "title": "「エストポリス伝記 I&II」，2027年4月22日の発売に向けて予約受付を開始。1990年代のRPG2作に，経験値を増やせるモードや巻き戻し機能を追加",
+          "url": "https://www.4gamer.net/games/044/G104457/20261217022/",
           "sourceName": "4Gamer.net"
         },
         {
-          "title": "『紅の砂漠』開発元の新作オープンワールド『DokeV（ドケビ）』5年ぶりの新映像、いよいよ全貌明らかに。車にスケボーに“傘”で飛行まで、何でもありの大都市フシギ冒険",
-          "url": "https://automaton-media.com/articles/newsjp/20261217-485463/",
-          "sourceName": "AUTOMATON JP"
-        },
-        {
-          "title": "《追逐卡蕾多》全球「心跳測試」行動版、PC 版同步開放 新增主線劇情與卡蕾多騎士羈絆玩法",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=316967",
-          "sourceName": "巴哈姆特 GNN"
+          "title": "Muramasa: Revenant Blades ‘The Tale of Bakaneko / the White Snake’ gameplay",
+          "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-bakaneko-the-white-snake-gameplay",
+          "sourceName": "Gematsu"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T13:02:43+08:00",
-      "aiQualityScore": 4.05,
+      "publishedAt": "2026-12-17T22:45:32+08:00",
+      "aiQualityScore": 4.0,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-release-1",
       "board": "game",
-      "title": "最新RPG與文字冒險發售情報特輯：軌跡系列完結篇與各款大作動態追蹤",
+      "title": "【CYBER RADAR】經典文字冒險大作繁中化登場！最新RPG與特價情報總整理",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "為各位玩家整理近期備受矚目的RPG與文字冒險遊戲情報，包含《英雄伝説 界の軌跡II》確定於2027年推出、美少女機車RPG《追逐卡蕾多》全球心跳測試開跑，以及《彈丸論破 2x2》Steam Deck驗證通過等最新動態與入手建議。",
+      "summary": "本期CYBER ACG RADAR為玩家帶來豐富的RPG與文字冒險遊戲情報。包括經典視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版正式在Steam發售，多款備受期待的2027年新作發售日公開，以及人氣作品突破百萬銷量的超殺特價優惠，滿足所有喜愛深度劇情的玩家需求。",
       "sections": [
         {
-          "heading": "《英雄伝説 界の軌跡II -Welcome to NO WORLD-》宣布2027年發售",
-          "body": "日本Falcom正式宣布，故事RPG《英雄伝説 界の軌跡II -Welcome to NO WORLD-》預定於2027年推出，並將同步登陸PS5、Switch 2與Steam平台。本作作為長篇人氣作品カルバード共和国編的完結作，將完整描繪主角ヴァン・アークライド的最後一段冒險旅程。對於一路追隨軌跡系列的RPG核心玩家而言，這絕對是備受矚目且不容錯過的年度壓軸大作，建議玩家可以提前將Steam頁面加入願望清單，隨時關注後續的發售時程與繁中化動態。"
+          "heading": "經典神作繁中登陸！《櫻之詩 於櫻之森上飛舞》Steam正式開賣",
+          "body": "由知名美少女遊戲開發商Makura（枕社）打造、備受玩家期待的經典視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版，已於今日正式在Steam平台發售。本作集結了SCA-自、狗神煌、籠目與基4等豪華創作陣容，透過細膩的筆觸與深刻的文學底蘊，探討藝術與生命的交織。對於喜愛深度劇情的文字冒險遊戲愛好者來說，這次的官方繁中化可說是收藏與體驗的絕佳時機，強烈建議玩家們把握機會入手這部名作。"
         },
         {
-          "heading": "美少女機車3D心跳RPG《追逐卡蕾多》全球限時測試開跑",
-          "body": "由Fizzglee Studio開發的全新力作《追逐卡蕾多》已於今日正式展開全球限時心跳測試，測試期間將持續至2027年1月20日止。本次測試同步開放行動版與PC版供玩家體驗，不僅帶來全新的主線劇情，更深入結合了獨特的卡蕾多騎士羈絆玩法。喜愛美少女與RPG要素的玩家千萬不要錯過這次搶先試玩的機會，透過跨平臺的流暢體驗，搶先感受這款話題作的獨特魅力與試玩樂趣。"
+          "heading": "2027年重磅RPG與文字冒險新作！發售時程與平台一次看",
+          "body": "展望未來的遊戲陣容，多款話題新作陸續敲定發售日。以日本各地旅行與俳句創作爲主題的文字冒險遊戲《OKU》，確定將於2027年在Steam與Google Play同步推出，且Google Play版支援PC與Android跨平台進度引繼。此外，溫馨神祕的偵探RPG《The Detectorist Guild》預定於2027年2月25日發售，而日本一軟體旗下的迷宮探索RPG《Curse Warrior》也將於2027年2月4日登陸PC平台，並同步推出包含全新劇情與無盡地牢的「Echoes in Abyss」更新，喜愛RPG的玩家務必加入願望清單。"
         },
         {
-          "heading": "人氣文字冒險《彈丸論破 2x2》取得Steam Deck認證並公布發售日",
-          "body": "備受期待的文字冒險遊戲《彈丸論破 2x2》確定將於1月14日正式發售，且官方確認本作已順利通過Steam Deck與Steam Machine的官方驗證。不過玩家需要特別注意的是，遊戲在Deck上預設可能不會自動切換外部藍牙或USB控制器，遊玩時若遇到操作問題，只需透過快捷存取選單手動切換主控制器即可順暢遊玩。喜愛推理與文字冒險的玩家，不妨趁著發售日前做好設備準備，迎接這場緊張刺激的全新挑戰。"
-        },
-        {
-          "heading": "開放世界動作冒險大作《ドケビ》放眼2028年全球同步上市",
-          "body": "Pearl Abyss針對旗下開發中的全新開放世界動作冒險遊戲《ドケビ》釋出最新遊戲畫面，並宣布目標於2028年實現全球同步發售。本作結合了充滿韓國風情的街景設計，玩家可以操作角色使用滑板在城市中自由穿梭，並在冒險旅途中尋找並收集名為「ドケビ」的奇特生物。雖然距離正式發售仍有一段時間，但隨著最新宣傳影片的公開，其流暢的動作冒險要素已成功引發社群的高度關注與期待。"
+          "heading": "百萬銷量紀念特價！《Gothic 1 Remake》Steam 40%OFF熱賣中",
+          "body": "除了令人興奮的新作發售動態外，熱愛動作RPG的玩家也有福了！THQ Nordic宣布經典重製動作RPG《Gothic 1 Remake》全球銷售量正式突破100萬本大關。為了感謝玩家的熱烈支持與慶祝里程碑，官方目前正在Steam平台舉辦限時優惠活動，祭出高達40%折扣的超殺特價。這是一場重溫2001年經典作品重製風貌的最佳入手時機，還沒體驗過這款硬派RPG的玩家切勿錯過。"
         }
       ],
       "tags": [
-        "RPG",
-        "官方公告",
+        "Steam",
         "發售日",
-        "Steam"
+        "RPG",
+        "文字冒險"
       ],
       "sourceIds": [
         "gnn",
-        "rpgsite",
-        "4gamer"
+        "4gamer",
+        "gematsu",
+        "noisypixel"
       ],
       "relatedNewsIds": [
-        "news-game-c106fb09e2",
-        "news-game-5f4895886d",
-        "news-game-25fe28258f",
-        "news-game-da644aeee2",
-        "news-game-39c2ca99bb"
+        "news-game-42371a15f7",
+        "news-game-69bab38d49",
+        "news-game-8a547e7ef4",
+        "news-game-505e2db41f",
+        "news-game-30da4234f4"
       ],
       "relatedLinks": [
         {
-          "title": "《追逐卡蕾多》全球「心跳測試」行動版、PC 版同步開放 新增主線劇情與卡蕾多騎士羈絆玩法",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=316967",
+          "title": "經典視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版正式發售",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317033",
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "Danganronpa 2x2 is Steam Deck Verified and Steam Machine Verified ahead of its launch on January 14",
-          "url": "https://www.rpgsite.net/news/21952-danganronpa-2x2-steam-deck-verified-steam-machine-steamos-performance",
-          "sourceName": "RPG Site"
-        },
-        {
-          "title": "「英雄伝説 界の軌跡II -Welcome to NO WORLD-」，2027年に発売決定。カルバード共和国編の完結作で，ヴァン・アークライドの最後の旅を描く",
-          "url": "https://www.4gamer.net/games/067/G106739/20261215042/",
+          "title": "俳句を詠みながら日本各地を旅するADV「OKU」，2027年にSteamとGoogle Playで同時発売。Google Play版はPCとAndroidで進行状況を引き継ぎ可能",
+          "url": "https://www.4gamer.net/games/939/G093968/20261217031/",
           "sourceName": "4Gamer.net"
         },
         {
-          "title": "オープンワールドアクションADV「ドケビ」，2028年の発売を目指す。韓国をモチーフにした街をスケートボードで駆け巡る新映像が公開",
-          "url": "https://www.4gamer.net/games/591/G059119/20261217007/",
+          "title": "The Detectorist Guild launches February 25, 2027",
+          "url": "https://www.gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027",
+          "sourceName": "Gematsu"
+        },
+        {
+          "title": "「Gothic 1 Remake」の販売本数が100万本を突破。Steamにて40％オフになるセールを実施中",
+          "url": "https://www.4gamer.net/games/492/G049207/20261217046/",
           "sourceName": "4Gamer.net"
         },
         {
-          "title": "The Legend of Heroes: Beyond the Horizon II announced for PS5, Switch 2, & Steam release in Japan",
-          "url": "https://www.rpgsite.net/news/21972-trails-beyond-the-horizon-2-welcome-to-no-world-kai-no-kiseki-sequel-ps5-switch-2-steam-pc",
-          "sourceName": "RPG Site"
+          "title": "Curse Warrior Launches on PC February 4, 2027, Alongside Echoes in Abyss Update Featuring an Endless Dungeon and New Story Content",
+          "url": "https://noisypixel.net/curse-warrior-pc-steam-release-date-echoes-in-abyss-update/",
+          "sourceName": "Noisy Pixel"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-17T12:50:43+08:00",
-      "aiQualityScore": 3.91,
+      "publishedAt": "2026-12-17T22:33:32+08:00",
+      "aiQualityScore": 3.88,
       "writerUsed": "gemini-3.5-flash-lite"
     }
   ]
