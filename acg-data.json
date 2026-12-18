@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 04:24:11",
+  "updatedAt": "2026-12-18 12:41:50",
   "aiEngine": {
     "classifier": "gemini-decision-1",
     "writer": "gemini-3.5-flash-lite",
@@ -229,6 +229,43 @@
   ],
   "news": [
     {
+      "id": "news-anime-e65db7ee64",
+      "board": "anime",
+      "title": "milet亞巡台灣站2027年4月台北小巨蛋連唱兩天 票券採實名制登記抽選",
+      "summary": "日本全才女神 milet 將首度攻蛋！全新亞洲巡演「milet ASIA TOUR 2027」將從明年 1 月香港起跑，最終站就在 2027 年 4 月 10、11 日台北小巨蛋。",
+      "link": "https://www.4gamers.com.tw/news/detail/84071/milet-confirms-taiwan-of-asia-tour-at-taipei-arena-in-april-2027",
+      "sourceId": "4gamers",
+      "sourceName": "4Gamers",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-18T12:14:21+08:00",
+      "tags": [
+        "繁中化",
+        "發售日"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 3.95,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-9d7ba0f2a5",
+      "board": "anime",
+      "title": "「君の名は。」新海誠監督の5年ぶり最新作「窓」27年公開！“とても大きな運命の物語”描く",
+      "summary": "『君の名は。』などで知られる新海誠監督の最新作となるアニメ映画『窓（まど）』が、2027年の公開を予定していることがわかった。2022年公開の『すずめの戸締まり』以来5年ぶりの新作は、新海監督のX（旧Twitter）によると「イナホという名の少女の、とても大きな運命の物語」を描く作品になる。俳優の稲垣来泉がヒロイン・イナホの声を務めることも明かされた。",
+      "link": "https://animeanime.jp/article/2026/12/18/105715.html",
+      "sourceId": "animeanime",
+      "sourceName": "Anime!Anime!",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T08:45:03+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 4.12,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-anime-4774d251a4",
       "board": "anime",
       "title": "動畫新作《BanG Dream! MyGO!!!!! // Ave Mujica》2027年1月登場",
@@ -308,6 +345,25 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
+      "id": "news-anime-1cdbaf5e13",
+      "board": "anime",
+      "title": "「KING OF PRISM」WITH＆Callingsの新作CGライブ入り、新ルートの予告映像公開",
+      "summary": "劇場アニメ「KING OF PRISM-Your Endless Call-み～んなきらめけ！プリズム☆ツアーズ」より、本編内に新作CGライブ映像を盛り込んだ新たなルート「route1.5：われらが青",
+      "link": "https://news.yahoo.co.jp/articles/a187d9e67e54c39d69a8fb665cdb53beba46a5ba?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T19:12:10+08:00",
+      "tags": [
+        "PV預告",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.36,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-anime-9bf8621665",
       "board": "anime",
       "title": "「治癒魔法の間違った使い方」第2期は来年7月、ローズ役は田中敦子から井上喜久子へ",
@@ -325,25 +381,6 @@
       ],
       "aiConfidence": 0.98,
       "aiQualityScore": 3.99,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-31cc6986fb",
-      "board": "anime",
-      "title": "「BanG Dream! MyGO!!!!! // Ave Mujica」メインPV、キービジュアル公開",
-      "summary": "TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」のメインPVとキービジュアルが公開された。【動画】TVアニメ「BanG Dream! MyGO!!!!! // Av",
-      "link": "https://news.yahoo.co.jp/articles/9044b9e96b9c5d5f1262648c8d85b5d1760830ad?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T18:18:13+08:00",
-      "tags": [
-        "PV預告",
-        "新番情報",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.59,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -380,26 +417,6 @@
       ],
       "aiConfidence": 0.95,
       "aiQualityScore": 3.92,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-4ec3c8b100",
-      "board": "anime",
-      "title": "星際間的侘寂之旅《星旅少年》宣布改編動畫 預定 2027 年推出",
-      "summary": "由坂月魚（坂月さかな）所著作品《星旅少年》，官方於今日宣布將改編電視動畫的消息，目前動畫預定將於 2027 年開播。與此同時，官方也公開了前導視覺圖、宣傳影片以及主角將由潘惠美飾演的消息。 本作故事描述，任職於宇宙大型企業「星辰魂遊旅行社」（Planeta....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317012",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-17T17:33:18+08:00",
-      "tags": [
-        "動畫化",
-        "新番情報",
-        "PV預告",
-        "官方公告"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.07,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -519,42 +536,23 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-anime-54042f0c07",
+      "id": "news-anime-be3fbd0794",
       "board": "anime",
-      "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
-      "summary": "『劇場版ハイキュー!! VS小さな巨人』が、2027年に全国劇場にて公開される。このたび本作より、春高の準々決勝における烏野高校VS鴎台高校の激突の瞬間を描いたティザービジュアルがお披露目された。",
-      "link": "https://animeanime.jp/article/2026/12/16/105687.html",
-      "sourceId": "animeanime",
-      "sourceName": "Anime!Anime!",
-      "lang": "ja",
-      "publishedAt": "2026-12-16T17:15:02+08:00",
+      "title": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027",
+      "summary": "A new anime series for Tsunomaru's Midori no Makibao (Green Meadow King) was announced on Wednesday, revealing a 30th Anniversary visual. The new anime series is scheduled to premiere in Spring 2027.…",
+      "link": "https://myanimelist.net/news/75061644?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:05:26+08:00",
       "tags": [
+        "動畫化",
         "新番情報",
         "官方公告",
-        "發售日",
-        "動畫化"
+        "發售日"
       ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.8,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-474955e1a3",
-      "board": "anime",
-      "title": "「ツイステ エピソード オブ サバナクロー」配信記念で前章が期間限定無料！ 追いつくチャンス♪ アニメイト池袋本店ではサンドアートも",
-      "summary": "アニメ『ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～』が、2026年12月23日よりディズニー公式動画配信サービス「Disney+ (ディズニープラス)」にて独占配信される。これを記念し、ディズニープラス公式YouTubeでは期間限定で前章『エピソード オブ ハーツラビュル』から第1話・第2話の無料配信がスタートした。さらに12月18日より、東京のアニメイト池袋本店で…",
-      "link": "https://animeanime.jp/article/2026/12/16/105686.html",
-      "sourceId": "animeanime",
-      "sourceName": "Anime!Anime!",
-      "lang": "ja",
-      "publishedAt": "2026-12-16T17:00:04+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 3.62,
+      "aiConfidence": 0.87,
+      "aiQualityScore": 3.44,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -578,6 +576,94 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
+      "id": "news-manga-15a4e21790",
+      "board": "manga",
+      "title": "業を背負った剣士と解呪師の少女を描く、弔いのダークファンタジー「糸と鎧」1巻",
+      "summary": "阿尾手屋「糸と鎧」1巻が、本日12月18日に発売された。呪いに侵食された島で旅をする、解呪師の少女エメリーは、迷い込んだダンジョンで呪いにまみれた剣士と出会う。このダンジョンに長年留まっているという彼",
+      "link": "https://news.yahoo.co.jp/articles/5d0dd50d838241fddf317cef44d6ac8a4dd618a0?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T12:40:11+08:00",
+      "tags": [
+        "單行本",
+        "發售日"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 2.93,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-03da9b4657",
+      "board": "manga",
+      "title": "なぜ「ちいかわ」を語りたくなるのか 森川ジョージ、呂布カルマらによる非公式の評論書",
+      "summary": "森川ジョージが、12月22日に扶桑社より発売される「ちいかわ私論 語れば社会が見えてくる」に寄稿した。【画像】「ちいかわ私論 語れば社会が見えてくる」目次「ちいかわ私論 語れば社会が見えてくる」は、日",
+      "link": "https://news.yahoo.co.jp/articles/3831528292caa09e36840a01c0ba129c529cf689?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T11:48:10+08:00",
+      "tags": [
+        "發售日"
+      ],
+      "aiConfidence": 0.85,
+      "aiQualityScore": 2.9,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-ed28c98af9",
+      "board": "manga",
+      "title": "「都市伝説解体センター」本編の正史から分岐したもう一つの事件を描くスピンオフ1巻",
+      "summary": "名束くだん「都市伝説解体センター Another Record」1巻が発売された。【試し読み】第1話の冒頭パート同作は怪異、呪物、異界などの調査・解体を行う都市伝説解体センターが、都市伝説絡みの依頼を",
+      "link": "https://news.yahoo.co.jp/articles/10b7b1576be2bfa65b22233399695dc3a197d890?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T10:41:11+08:00",
+      "tags": [
+        "單行本",
+        "發售日"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 2.91,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-a7007c11a4",
+      "board": "manga",
+      "title": "「聖闘士星矢」新作短編がチャンピオンREDに 「名探偵マーニー」次号から2年生編始動",
+      "summary": "車田正美による描き下ろし短編「聖闘士星矢 THEN Ⅳ 守護星座の暗示」が、本日12月18日発売の月刊チャンピオンRED2027年2月号に掲載された。また、木々津克久「名探偵マーニー」2年生編の連載が",
+      "link": "https://news.yahoo.co.jp/articles/99196b64786cda7c90684949e4a0338e06896083?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T10:11:14+08:00",
+      "tags": [
+        "連載動態",
+        "發售日"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.09,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-manga-e883095493",
+      "board": "manga",
+      "title": "映画「カイジ 人生逆転ゲーム」金ローで放送、最新作「人生リベンジゲーム」公開記念",
+      "summary": "福本伸行原作による実写映画「カイジ 人生リベンジゲーム」の公開を記念し、映画「カイジ」シリーズの第1作「カイジ 人生逆転ゲーム」が、2027年1月22日に日本テレビ系「金曜ロードショー」で放送される。",
+      "link": "https://news.yahoo.co.jp/articles/894540a462436c2e9191cf8ee752cb20b2f5d17e?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "Comic Natalie",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T05:00:27+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.51,
+      "aiQualityScore": 3.05,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-manga-794f7e4ef6",
       "board": "manga",
       "title": "事故って霊になったら推しに認知されました 「奏くんの守護霊やります！」1巻",
@@ -593,96 +679,6 @@
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 2.92,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-b3e491a974",
-      "board": "manga",
-      "title": "食いしん坊な毒見役が、味覚と食の知識で内裏の怪事件を解決 平安謎解き物語1巻",
-      "summary": "みつき和美「平安後宮の鬼食い姫平 黒弾正と内裏の鬼」の1巻が本日12月17日に発売された。真帆路祝の小説を原作とするコミカライズ作品だ。同作は貧乏貴族の娘・明乃が味覚と食の知識を活かして事件を解決する",
-      "link": "https://news.yahoo.co.jp/articles/a70e946dd8b22073403d9c46caf0163880206c8b?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T19:49:10+08:00",
-      "tags": [
-        "單行本",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.05,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-a69e65b877",
-      "board": "manga",
-      "title": "“薄い聖典”を執筆するオタク聖女が推しの王太子に求婚されるラブコメ1巻",
-      "summary": "路玖乃きみ「かりそめ聖女は今日も王太子（推し）に求婚される 私との結婚は【解釈違い】なのでお断りします！」1巻が本日12月17日に発売された。夕鷺かのうの小説を原作とするコミカライズ作品だ。聖術に長け",
-      "link": "https://news.yahoo.co.jp/articles/335246fc9fe6ac72238233f53e8ab55e3c479478?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T19:34:11+08:00",
-      "tags": [
-        "單行本",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 2.9,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-ae806aacc6",
-      "board": "manga",
-      "title": "親友が死んだ理由を、死が見える少女と探る「女の子を天国に連れていくには」上巻",
-      "summary": "高見奈緒「女の子を天国に連れていくには」の上巻が、本日12月17日に発売された。親友の雄一が鉄橋から飛び降りて死んでしまい、ショックを受けている高校生の光文。死ぬ直前まで普段通りに見えた雄一がなぜ死ん",
-      "link": "https://news.yahoo.co.jp/articles/1513383f26c5ae9116e95f6777b3646e10e78850?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T19:20:11+08:00",
-      "tags": [
-        "發售日",
-        "單行本"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.0,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-3b4cb56ae0",
-      "board": "manga",
-      "title": "優しい騎士と純情な魔女によるハプニングラブ「魔女の媚薬はいかがでしょう？」1巻",
-      "summary": "氷雨そら原作による椎名明「魔女の媚薬はいかがでしょう？」の1巻が、本日12月17日に発売された。主人公・レイラは、香りで魔力を読み取る魔女。彼女が営む魔法薬店では、恋に悩む貴婦人たちに効き目抜群の媚薬",
-      "link": "https://news.yahoo.co.jp/articles/7c31d776c303798ade43d7ebcb03cfa010ae7d83?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T19:02:10+08:00",
-      "tags": [
-        "單行本",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.0,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-ab6e763883",
-      "board": "manga",
-      "title": "「この世は戦う価値がある」のこだまはつみによる中学教師の奮闘記1巻",
-      "summary": "「この世は戦う価値がある」を手がけたこだまはつみの新作「ザ・ウェイ・ユー・アー」の1巻が、本日12月17日に発売された。【画像】こだまはつみの作品集「レイト・ショー こだまはつみ作品集」も発売中学校の",
-      "link": "https://news.yahoo.co.jp/articles/9e0a381b25c36da7151a421641cd62d61f5aaa10?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T18:50:10+08:00",
-      "tags": [
-        "發售日",
-        "單行本"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 2.95,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -739,6 +735,23 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
+      "id": "news-manga-c08595db73",
+      "board": "manga",
+      "title": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
+      "summary": "Manga set after events of original story",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-17T08:00:00+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 2.9,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-manga-12d0894433",
       "board": "manga",
       "title": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
@@ -789,24 +802,6 @@
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 3.27,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-manga-0252a39132",
-      "board": "manga",
-      "title": "荒木飛呂彦「ジョジョ」誕生40周年企画が始動！ 初の電子書籍100円セール実施＆2027年夏に新画集2冊の同時発売も",
-      "summary": "荒木飛呂彦によるマンガ『ジョジョの奇妙な冒険』が、2026年12月で誕生から40周年を迎える。これを記念して、40周年イヤーを彩る様々な企画が展開されることが明らかになった。初の電子書籍100円セールが実施されるほか、「ウルトラジャンプ」1月特大号では「40周年特製Tシャツ」の応募者全員サービス企画も行われる。さらに2027年夏には、新たな画集2冊の同時発売が決定した。",
-      "link": "https://animeanime.jp/article/2026/12/17/105695.html",
-      "sourceId": "animeanime",
-      "sourceName": "Anime!Anime!",
-      "lang": "ja",
-      "publishedAt": "2026-12-16T23:00:03+08:00",
-      "tags": [
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.79,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -901,69 +896,144 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-58717956f7",
+      "id": "news-game-2d5fd067d1",
       "board": "game",
-      "title": "Steam 冬季特賣開跑！《漫威午夜之子》《全軍破敵：戰鎚3》一折特價中 《柏德之門 3》《33號遠征隊》刷新折扣價",
-      "summary": "Steam 2026 冬季特賣已於台灣時間 12 月 18 日凌晨 2 點開跑，預計持續至 2027 年 1 月 5 日凌晨 2 點。這波優惠除了《消逝的光芒 2》《遺跡 2》等作品直接降至一折，《柏德之門 3》《光與影：33 號遠征隊》也出現比過往更低的價格，讓今年冬特多了不少值得留意的入手機會。",
-      "link": "https://www.4gamers.com.tw/news/detail/84064/steam-winter-sale-2026-historical-low-popular-games",
+      "title": "Dragon Quest Monsters: The Withered World Announces Free January 2027 Update With New Dungeon, Arena Features, and Monsters",
+      "summary": "Square Enix has announced a free update for Dragon Quest Monsters: The Withered World, set to release in January 2027. Precise details haven’t been announced yet, but players can expect new battle arena…",
+      "link": "https://noisypixel.net/dragon-quest-monsters-the-withered-world-january-2027-free-update/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-18T12:19:18+08:00",
+      "tags": [
+        "RPG",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.16,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-000d21c98d",
+      "board": "game",
+      "title": "KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan",
+      "summary": "Free-to-play “trouble-life RPG” KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved …",
+      "link": "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "lang": "en",
+      "publishedAt": "2026-12-18T11:48:53+08:00",
+      "tags": [
+        "發售日",
+        "RPG",
+        "PV預告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.48,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-b125874f62",
+      "board": "game",
+      "title": "超能力推理ADV「Staffer」シリーズ，最終章に向けた新プロジェクト「STAFFER ENDROLL」を発表。第1作「改竄」は2027年に無料でリリース",
+      "summary": "TeamTetrapodは本日，「Staffer」シリーズの最終章に向けた新プロジェクト「STAFFERENDROLL」の開発を発表した。第1作「StafferEndroll:改竄」は，2027年に無料でリリースされる。「Staffer」シリーズは，超能力を手がかりに事件の真相を解き明かす推理アドベンチャーゲームだ。",
+      "link": "https://www.4gamer.net/games/068/G106827/20261218003/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T11:30:00+08:00",
+      "tags": [
+        "文字冒險",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.33,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-85e96af79f",
+      "board": "game",
+      "title": "超能力ミステリー「Staffer」シリーズ最終章第1作『Staffer Endroll: 改竄』 発表、無料で来年配信へ。2人の主人公が集い災厄を阻止する、最終章プロジェクト始動",
+      "summary": "Team Tetrapodは12月18日、「Staffer」シリーズの最終章に向けた新プロジェクト『STAFFER ENDROLL』を発表した。最終章の幕開けとされる『Staffer Endroll: 改竄』が2027年に無料配信されるという。",
+      "link": "https://automaton-media.com/articles/newsjp/20261218-485875/",
+      "sourceId": "automaton-ja",
+      "sourceName": "AUTOMATON JP",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T11:29:59+08:00",
+      "tags": [
+        "發售日",
+        "文字冒險",
+        "官方公告",
+        "特價試玩"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.61,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-939e6670ce",
+      "board": "game",
+      "title": "《怪物彈珠》×《五等分的新娘》聖誕節造型合作活動今日開跑 同時舉辦保證 1 體單抽轉蛋",
+      "summary": "株式會社 MIXI 所推出的一拉一放戰鬥 RPG 手機遊戲《怪物彈珠》今日宣布，與《五等分的新娘》聖誕節造型合作活動將於今日 12:00 起開跑。官方表示，獸神化前的冬日日常，獸神化後的聖誕服飾，每一款造型都相當美麗，而可以免費獲得五胞胎其中任意 1 體的轉蛋「保證 1 體！怪物彈珠聖誕節 × 五等....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317044",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-18T11:02:10+08:00",
+      "tags": [
+        "官方公告"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 3.42,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-ef03a54dc7",
+      "board": "game",
+      "title": "SNSの投稿を読み解き，超能力者が関わる怪事件の真相に迫る「ミカクテイ事件の観測者-Demons'Timeline-」，Switch版を12月24日配信",
+      "summary": "ジー・モードは本日，SNSパズル推理ADV「ミカクテイ事件の観測者-Demons'Timeline-」のSwitch版を2026年12月24日に配信すると発表した。SNSの投稿から超能力者が関わる怪事件の真相に迫る作品だ。予約受付が始まっており，20％オフで購入できる。",
+      "link": "https://www.4gamer.net/games/030/G103034/20261216051/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T11:00:00+08:00",
+      "tags": [
+        "發售日",
+        "文字冒險",
+        "特價試玩",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.55,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-79e1ed3719",
+      "board": "game",
+      "title": "白舟Steam冬季特賣開始！傳奇名作《櫻之詩》首發8折、《純白交響曲》《ONE.》史低特價下殺2折",
+      "summary": "年末連假將至，正是待在屋中細細品味視覺小說的大好時節。知名美少女遊戲發行商白舟 Shiravune 於 Steam 平台推出「Shiravune Steam 冬季特賣」，活動期間自 12 月 18 日（五）起一路持續至 1 月 5 日（二），旗下近 150 款作品齊聚參戰，全場最低下殺 2 折起。",
+      "link": "https://www.4gamers.com.tw/news/detail/83796/shiravune-steam-winter-sale-2026-sakura-no-uta-mashiroiro-symphony-one",
       "sourceId": "4gamers",
       "sourceName": "4Gamers",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:02:52+08:00",
+      "publishedAt": "2026-12-18T09:00:00+08:00",
       "tags": [
         "Steam",
         "特價試玩",
-        "RPG"
+        "文字冒險",
+        "繁中化"
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 3.42,
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-04a10cc17e",
-      "board": "game",
-      "title": "Historical Deduction Roguelike ‘SOKO 1977’ Launches for Free This January and Asks How Far You’ll Go to Protect Democracy; New Trailer Streaming Now",
-      "summary": "Developer Paintbucket Games and Germany’s Federal Agency for Civic Education (bpb) announced that their historical deduction roguelike, SOKO 1977: Anti-Terror Task Force, will launch for free on January 19…",
-      "link": "https://noisypixel.net/soko-1977-anti-terror-task-force-release-date/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-18T01:18:18+08:00",
-      "tags": [
-        "發售日",
-        "PV預告",
-        "特價試玩",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.45,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-53fffab3d5",
-      "board": "game",
-      "title": "Culdcept Begins cross-play between Switch 1&2 and PC Steam is coming next Spring",
-      "summary": "PC players will eventually be able to play online together with those on the Switch family of consoles.",
-      "link": "https://www.rpgsite.net/news/21983-culdcept-begins-cross-play-between-switch-12-pc-steam-coming-next-spring",
-      "sourceId": "rpgsite",
-      "sourceName": "RPG Site",
-      "lang": "en",
-      "publishedAt": "2026-12-18T00:38:00+08:00",
-      "tags": [
-        "Steam",
-        "RPG",
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.05,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-game-185a24d451",
       "board": "game",
       "title": "ダンジョン探索型RPG「Fate/EXTRA Record」，体験版を本日リリース。冒頭から1回戦の終わりまでを収録し，セーブデータは製品版に引き継げる",
-      "summary": "アニプレックスは本日，「Fate/EXTRARecord」（PC/Switch2/PS5/Switch/PS4）の体験版を，コンシューマ機向けにリリースした。PC向けの体験版は，本日17：00にSteamでリリースされる。本作は，2010年7月にPSP向けに発売された「フェイト/エクストラ」をリメイクしたダンジョン探索型RPGだ。",
+      "summary": "アニプレックスは本日，「Fate/EXTRARecord」（PC/Switch2/PS5/Switch/PS4）の体験版をコンシューマ機向けにリリースした。PC向けの体験版は，本日17：00にSteamでリリースされる。本作は，2010年7月にPSPで発売された「Fate/EXTRA」をリメイクしたダンジョン探索型RPGだ。",
       "link": "https://www.4gamer.net/games/520/G052062/20261217044/",
       "sourceId": "4gamer",
       "sourceName": "4Gamer.net",
@@ -976,7 +1046,7 @@
         "官方公告"
       ],
       "aiConfidence": 0.99,
-      "aiQualityScore": 3.99,
+      "aiQualityScore": 3.94,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -1055,24 +1125,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-0fd2510e89",
-      "board": "game",
-      "title": "あらゆるテクノロジーが停止した極寒の世界を生き延びるサバイバルACT「Blackfrost: The Long Dark II」，約20分間のゲームプレイ映像を公開",
-      "summary": "HinterlandStudioは本日（2026年12月17日），開発中の新作タイトル「Blackfrost:TheLongDarkII」のゲームプレイトレイラーを公開した。本作は，極寒の雪山で厳しい自然に耐えながら生き残るサバイバルアドベンチャー「TheLongDark」の続編だ。",
-      "link": "https://www.4gamer.net/games/865/G086586/20261217050/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T19:31:06+08:00",
-      "tags": [
-        "PV預告",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.47,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-game-1a55cd46ca",
       "board": "game",
       "title": "《新楓之谷：經典版》新改版「薪火」上線 殘暴炎魔、原創任務「昏暗坑道」齊開",
@@ -1110,25 +1162,6 @@
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 4.17,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-505e2db41f",
-      "board": "game",
-      "title": "「Gothic 1 Remake」の販売本数が100万本を突破。Steamにて40％オフになるセールを実施中",
-      "summary": "THQNordicは本日（2026年12月17日），アクションRPG「Gothic1Remake」の販売本数が100万本を突破したことを明かした。本作は，2001年に発売された「Gothic」をリメイクした作品だ。",
-      "link": "https://www.4gamer.net/games/492/G049207/20261217046/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T18:21:05+08:00",
-      "tags": [
-        "RPG",
-        "Steam",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.06,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -1188,45 +1221,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-69bab38d49",
-      "board": "game",
-      "title": "俳句を詠みながら日本各地を旅するADV「OKU」，2027年にSteamとGoogle Playで同時発売。Google Play版はPCとAndroidで進行状況を引き継ぎ可能",
-      "summary": "松竹ゲームズは本日，俳句アドベンチャーゲーム「OKU」を2027年にSteamとGooglePlayで同時発売すると発表した。GooglePlay版は一度の購入でAndroid端末と対応するWindowsPCの両方で遊べるうえ，ゲームの進行状況も引き継げる。",
-      "link": "https://www.4gamer.net/games/939/G093968/20261217031/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "lang": "ja",
-      "publishedAt": "2026-12-17T17:00:00+08:00",
-      "tags": [
-        "發售日",
-        "Steam",
-        "官方公告",
-        "文字冒險"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.48,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-f3721585b8",
-      "board": "game",
-      "title": "DRAPLINE coming to Switch in 2027, version 1.1.0 update announced",
-      "summary": "Publisher and developer Vaka Game Magazine, and developer Kanawo will release “dragon daughter raising roguelite” …",
-      "link": "https://www.gematsu.com/2026/12/drapline-coming-to-switch-in-2027-version-1-1-0-update-announced",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "lang": "en",
-      "publishedAt": "2026-12-17T16:00:46+08:00",
-      "tags": [
-        "發售日",
-        "官方公告",
-        "RPG"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.45,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-game-845e1b5289",
       "board": "game",
       "title": "Warhammer 40,000: Dark Heresy introduces Touma Ortos in a new companion trailer",
@@ -1250,49 +1244,43 @@
     {
       "id": "article-anime-deep-1",
       "board": "anime",
-      "title": "2027動漫新番深度解析：從《星旅少年》科幻世界觀到水上悟志神作動畫化浪潮",
+      "title": "2027動漫新番情報解析：星旅少年、魂環與狸貓企劃引爆科幻與奇幻敘事熱潮",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "深入剖析2027年備受矚目的動漫新番情報，聚焦坂月魚筆下《星旅少年》的宇宙侘寂美學與聲優陣容，並同步解析水上悟志經典作品《Spirit circle-魂環-》打破常規的跨集播映策略，為動漫迷與RPG劇情愛好者帶來全方位的宏觀製作解構與觀賞指南。",
+      "summary": "CYBER ACG RADAR 深度剖析 2027 年重點動畫新番情報，涵蓋科幻奇幻作《星旅少年》、水上悟志經典轉世宿命大作《Spirit circle-魂環-》，以及療癒系作品《要不要來當狸貓？》。從製作陣容與播映策略，帶領玩家與動漫迷一窺當前跨媒體改編的全新世界觀佈局與敘事亮點。",
       "sections": [
         {
-          "heading": "《星旅少年》宇宙美學：探討大型企業背景下的侘寂之旅",
-          "body": "由坂月魚所著的療癒科幻漫畫《星旅少年》，官方於近期正式宣布將改編為電視動畫，並預定於2027年開播。本作的世界觀建構於宇宙大型企業「星辰魂遊旅行社」的背景之上，營造出獨樹一幟的星際侘寂美學。從官方已公開的前導視覺圖與宣傳影片中，可以窺見製作團隊在捕捉原作孤獨而溫柔的氛圍上展現了極高的細膩度。對於喜愛深度沉浸式劇情的觀眾與RPG遊戲迷而言，這種結合孤寂宇宙與人文探索的敘事風格，無疑將帶來一場心靈上的深刻洗禮。"
+          "heading": "星旅少年：2027年科幻新番的世界觀與核心製作陣容解析",
+          "body": "備受矚目的科幻奇幻漫畫《星旅少年》正式宣布將於 2027 年改編為 TV 動畫播出，官方並同步公開首支宣傳 PV 與前導視覺圖。本作在世界觀建構上展現出深刻的孤獨感與探索氛圍，動畫化消息一出便在社群引發高度關注。在製作團隊方面，確定由村野佑太擔任監督與系列構成，並交由知名動畫公司亞細亜堂負責製作，展現出高水準的質感保證。此外，核心主人公 303 確認將由實力派聲優潘めぐみ擔綱聲演，其細膩的聲線表現預期將完美詮釋主角在浩瀚星海中的心境轉折，為觀眾帶來極具沉浸感的視聽饗宴。"
         },
         {
-          "heading": "豪華製作陣容與潘惠美聲演：重塑孤獨旅人的靈魂",
-          "body": "在製作團隊與聲優陣容方面，《星旅少年》動畫版集結了堅強實力。官方已正式揭曉主角「303」將由知名聲優潘惠美擔綱配音，憑藉其深厚的聲音情感演繹，勢必能精準傳達出主角在廣袤宇宙中穿梭的內心獨白與堅韌特質。同時，動畫製作交由亞細亜堂負責，並由村野佑太擔任導演與系列構成。這樣的核心製作組合在掌握細膩情感與流暢節奏上備受業界肯定，為這部科幻傑作的影視化轉譯提供了品質保證，也讓觀眾對2027年的正式播映充滿高度期待。"
+          "heading": "魂環跨世代宿命交織：水上悟志名作動畫化與破格播映策略",
+          "body": "由漫畫家水上悟志所創作的經典人氣作品《Spirit circle-魂環-》，其電視動畫改編計畫迎來了令粉絲驚喜的重大發表。官方正式宣佈本作將於今年 12 月 27 日採取破格的播映策略，一次性公開第 1 至第 7 話供觀眾大飽眼福，而第 8 話起則預計於 2027 年 1 月起接續播出，全系列總計為 18 話。這種前所未有的密集釋出手法，不僅考驗製作方的品質管控，更充分展現出作品本身錯綜複雜的轉世宿命、歷史交錯與深刻角色成長等強大敘事魅力，讓喜愛深度劇情的 RPG 及文字冒險風格愛好者能在短時間內完整體驗跨越時空的壯闊史詩。"
         },
         {
-          "heading": "突破常規的播映策略：《Spirit circle-魂環-》一次釋出七話震撼業界",
-          "body": "除了備受期待的2027年新番外，近期動漫界亦迎來令人振奮的播映革新。水上悟志的經典漫畫作品《Spirit circle-魂環-》改編電視動畫，採取了極具話題性的宣傳與發行策略，宣布將於12月底一次性公開第1至7話，並於2027年1月起接續播出第8話至全系列完結的第18話。這種打破傳統每週單集播出的創新模式，不僅考驗製作團隊的整體品質控管，更讓觀眾能夠一口氣沉浸在作品錯綜複雜的輪迴宿命與核心敘事之中，為當前的動畫市場注入全新活力。"
+          "heading": "要不要來當狸貓？夏季新番情報公開與角色聲優陣容揭曉",
+          "body": "除了硬派科幻與宿命奇幻之外，改編自ナガワトモ同名漫畫的療癒系話題之作《お前、タヌキにならねーか？》（要不要來當狸貓？）也正式敲定將於 2027 年 7 月開播，並同步釋出第一彈主視覺海報。在備受期待的角色與聲優情報方面，官方揭曉核心角色こがね丸將由矢野奨吾飾演，而野々原雪則由鈴代紗弓擔綱演出。兩位實力派聲優的組合預期將為原作中獨特且帶有奇幻色彩的互動帶來絕佳的化學反應。隨著宣傳視覺與聲優陣容的逐步明朗，這部作品獨特的設定與輕鬆氛圍，勢必將在 2027 年夏季新番檔期中掀起一陣溫馨的狸貓風潮。"
         }
       ],
       "tags": [
         "動畫化",
         "新番情報",
         "官方公告",
-        "PV預告"
+        "發售日"
       ],
       "sourceIds": [
-        "gnn",
         "animeanime",
         "4gamers",
         "mal"
       ],
       "relatedNewsIds": [
-        "news-anime-4ec3c8b100",
         "news-anime-c07d279807",
         "news-anime-7f3ac516c0",
         "news-anime-54a8822675",
-        "news-anime-54042f0c07"
+        "news-anime-c11008a986",
+        "news-anime-fc821a4901"
       ],
       "relatedLinks": [
-        {
-          "title": "星際間的侘寂之旅《星旅少年》宣布改編動畫 預定 2027 年推出",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317012",
-          "sourceName": "巴哈姆特 GNN"
-        },
         {
           "title": "SFファンタジー「星旅少年」TVアニメ化&27年放送！主人公303役は潘めぐみ PV公開",
           "url": "https://animeanime.jp/article/2026/12/17/105706.html",
@@ -1309,35 +1297,40 @@
           "sourceName": "MyAnimeList News"
         },
         {
-          "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
-          "url": "https://animeanime.jp/article/2026/12/16/105687.html",
+          "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
+          "url": "https://animeanime.jp/article/2026/12/17/105701.html",
           "sourceName": "Anime!Anime!"
+        },
+        {
+          "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
+          "url": "https://myanimelist.net/news/75063379?_location=rss",
+          "sourceName": "MyAnimeList News"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:24:11+08:00",
-      "aiQualityScore": 4.22,
+      "publishedAt": "2026-12-18T12:41:50+08:00",
+      "aiQualityScore": 4.15,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-digest-1",
       "board": "anime",
-      "title": "2027動漫新番情報懶人包：《MyGO!!!!!》接續登場與人氣續作齊發",
+      "title": "2027動漫新番情報懶人包：BanG Dream與治癒魔法等強檔新作追番指南",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "為各位動漫迷整理最新一波跨語系情報亮點！包括《BanG Dream! MyGO!!!!! // Ave Mujica》敲定2027年1月開播，《Code Geass》系列新作、《治癒魔法の間違った使い方》第二季與《ザ・ファブル》第二期也接連公開最新PV、聲優陣容與播出檔期，帶你快速掌握不容錯過的必追強檔。",
+      "summary": "為動漫迷與ACG愛好者整理2027年最新動畫情報！涵蓋《BanG Dream! MyGO!!!!! // Ave Mujica》強勢回歸、話題續作《治癒魔法の間違った使い方》第二季敲定7月開播，以及經典IP衍生與改編作品的最新PV預告與聲優陣容變動，幫助玩家與觀眾快速掌握本季必追亮點與核心趨勢。",
       "sections": [
         {
-          "heading": "《BanG Dream! MyGO!!!!! // Ave Mujica》2027年1月震撼登場",
-          "body": "武士道多媒體企劃迎來眾所期待的原創電視動畫新作《BanG Dream! MyGO!!!!! // Ave Mujica》，官方已正式宣佈將於2027年1月8日晚間在日本當地公開。隨著播出日期逼近，官方一口氣釋出全新主視覺、精彩宣傳影片以及兩部極具張力的片頭動畫，讓喜愛音樂題材與深刻角色劇情的粉絲們高度關注，準備迎接新一波的狂熱浪潮。"
+          "heading": "音樂企劃強檔回歸：《BanG Dream! MyGO!!!!! // Ave Mujica》敲定2027年1月登場",
+          "body": "備受矚目的武士道多媒體原創電視動畫新作《BanG Dream! MyGO!!!!! // Ave Mujica》已正式確認將於2027年1月8日晚間在日本展開播映。官方近期動作頻頻，不僅釋出了全新的主視覺圖與精彩的宣傳影片，更一口氣公開了兩部風格獨特的片頭動畫。對於熱愛沉浸式角色成長與音樂劇情的ACG粉絲來說，這絕對是新年度不能錯過的重量級追番焦點。"
         },
         {
-          "heading": "人氣續作強勢回歸：《治癒魔法》第二季與《ザ・ファブル》新PV齊發",
-          "body": "異世界人氣作品《治癒魔法の間違った使い方 Season2》正式宣佈將於2027年7月開播，並同步公開最新ティザー視覺與宣傳PV。官方亦公告重要聲優異動，角色玫瑰（ローズ）將改由井上喜久子接棒演出。此外，改編自南勝久原作的犯罪喜劇動畫《ザ・ファブル》第2期也公開本PV第2彈，並確定由OKAMOTO’S獻唱片尾曲「DIAMOND」，熟悉的角色與全新畫面吸引大量關注。"
+          "heading": "人氣異界冒險續作蓄勢待發：《治癒魔法の間違った使い方》第二季預定7月開播",
+          "body": "改編自熱門輕小說的動畫《治癒魔法の間違った使い方》第二季正式發表最新情報，確認將於2027年7月開播，並同步公開了首波ティザー視覺圖與宣傳影片。本次除了揭曉豪華的新增聲優與製作團隊陣容外，備受粉絲關注的角色「羅絲」一角，也確認將由知名聲優井上喜久子接棒演出，為這場充滿奇幻色彩的異世界冒險注入全新活力。"
         },
         {
-          "heading": "《Code Geass Star Chaser Aspal》四部曲劇場式放送情報公開",
-          "body": "在跨語系動漫情報中，備受矚目的《Code Geass》全新系列動畫《Code Geass Star Chaser Aspal》亦釋出前導預告、追加聲優名單與具體的上映日程。本作將採取獨特的四部曲形式在日本上映，檔期分別落在3月5日、4月2日、4月30日以及5月28日，緊湊的上映節奏與豐富情報預期將再創話題高峰。"
+          "heading": "跨語系強檔情報齊發：Code Geass新作與《ザ・ファブル》第二季蓄勢待發",
+          "body": "除了音樂與異世界題材外，本季的多部話題動畫也有了全新進展。經典IP衍生作《Code Geass Star Chaser Aspal》確認將於日本分四個篇章陸續上映；而寫實派黑道題材改編動畫《ザ・ファブル》第二季也公開了收錄熟悉角色的本PV第二彈，並確定片尾曲將由OKAMOTO’S獻唱「DIAMOND」。多元的題材與緊湊的檔期，為廣大動漫迷帶來極具看頭的觀影盛宴。"
         }
       ],
       "tags": [
@@ -1387,55 +1380,64 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:12:11+08:00",
+      "publishedAt": "2026-12-18T12:29:50+08:00",
       "aiQualityScore": 4.22,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-release-1",
       "board": "anime",
-      "title": "2027動漫強檔情報全解析：新海誠新作《窗》與多部人氣續作上映時程公開",
+      "title": "2027動漫與演唱會情報速遞：milet攻蛋、新海誠最新作《窓》及強檔新番發售直擊",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "為各位動漫迷帶來2027年最受矚目的新番與劇場版情報！包含新海誠睽違5年的全新動畫電影《窗》確定上映、人氣作品《治癒魔法の間違った使い方 Season2》與《お前、タヌキにならねーか？》敲定7月開播，還有《劇場版ハイキュー!! VS小さな巨人》的最新視覺圖。本篇為您完整整理各作檔期、聲優異動與入手觀看建議，千萬別錯過這波動畫盛宴！",
+      "summary": "為各位動漫迷整理2027年最受矚目的發售與播映情報！日本全才女神milet宣佈於4月首度登上台北小巨蛋連唱兩天，門票採實名制登記抽選；新海誠監督睽違五年的最新動畫電影《窓》鎖定2027年上映；此外，《治癒魔法の間違った使い方 Season2》與《お前、タヌキにならねーか？》也確定於2027年7月正式開播，完整檔期與入手建議一次掌握。",
       "sections": [
         {
-          "heading": "新海誠睽違五年大作《窗》2027年震撼登場",
-          "body": "備受全球動漫迷期待的動畫大導新海誠，近日正式宣佈其原作、劇本與導演的全新動畫電影作品《窗》（暫譯，原名：窓）確定將於2027年正式上映。官方目前已經公開了首波宣傳海報，引發社群高度討論。在聲優陣容方面，備受矚目的女主角INAHO（イナホ）確定將由童星出身的實力派新星稻垣來泉擔綱聲演。這部睽違五年的新作將帶來怎樣的感動與視覺震撼，絕對是2027年不容錯過的重磅劇場版，建議各位粉絲密切關注後續的預告與上映資訊。"
+          "heading": "日本全才女神milet亞巡台北小巨蛋站 2027年4月連唱兩天實名抽選開跑",
+          "body": "備受期待的日本全才歌手milet全新亞洲巡演「milet ASIA TOUR 2027」正式公開豪華行程！本次巡演將從2027年1月由香港起跑，最終站重磅降臨台灣，預計於2027年4月10日與4月11日在台北小巨蛋連續開唱兩天。為了杜絕黃牛並維護粉絲權益，本次台北站票券將全面採取實名制登記抽選方式進行。喜愛milet的歌迷朋友務必密切鎖定官方後續釋出的登記時程與票價資訊，把握這場難得一見的音樂盛宴。"
         },
         {
-          "heading": "《治癒魔法の間違った使い方》第二季7月開播與聲優交接",
-          "body": "人氣奇幻作品《治癒魔法の間違った使い方 Season2》官方網站近日釋出最新情報，確認將於2027年7月正式開播。本次官方不僅公開了全新的ティザービジュアル（前導視覺圖）以及精采的ティザーPV宣傳預告，更同步揭曉了新加入的製作團隊與角色聲優名單。值得關注的是，在第一期動畫中由田中敦子所飾演的關鍵角色「ローズ（羅絲）」，在第二季中將由知名聲優井上喜久子接棒演出。製作陣容的傳承與全新篇章的展開，勢必會為喜愛異世界冒險題材的觀眾帶來耳目一新的感動體驗。"
+          "heading": "新海誠監督五年最新力作 動畫電影《窓》鎖定2027年重磅登場",
+          "body": "以《你的名字。》與《鈴芽之旅》聞名全球的動畫大師新海誠，其睽違五年的最新監督作品動畫電影《窓（まど）》正式確定將於2027年公開上映。根據新海誠於社群平台透露，這部新作將描繪一位名為「イナホ」的少女，展開一段「非常巨大的命運故事」。同時官方也首度揭曉核心陣容，確認將由知名演員稻垣來泉擔任女主角イナホ的配音。這部備受期待的新番電影絕對是2027年影迷不可錯過的年度焦點。"
         },
         {
-          "heading": "熱血排球劇場版與趣味新作《お前、タヌキにならねーか？》迎夏日放送",
-          "body": "除了重磅劇場版，多部強檔新番也陸續敲定播出時程。《劇場版ハイキュー!! VS小さな巨人》正式公開了最新的前導視覺圖，描繪出春高準々決勝中烏野高校對決鴎台高校的激戰瞬間，預定於2027年全國劇場公開，熱血氛圍直接拉滿。此外，話題新作《お前、タヌキにならねーか？》也確認將於2027年7月開播，並同步公開首波主視覺圖與豪華聲優陣容，其中こがね丸將由矢野奨吾飾演，野々原雪則交由鈴代紗弓獻聲，帶領觀眾體驗充滿趣味的療癒世界觀。"
+          "heading": "人氣輕小說改編《治癒魔法の間違った使い方》第二季 2027年7月開播",
+          "body": "官方網站正式宣布人氣電視動畫《治癒魔法の間違った使い方 Season2》將於2027年7月正式開播，並同步釋出最新的前導視覺圖與宣傳PV預告。在製作與聲優陣容方面，備受關注的角色「ローズ」一角，確認將由井上喜久子接替演出。隨著開播日期逐漸逼近，官方預計將陸續釋出更多角色情報與主題曲資訊，喜愛異世界冒險與原作輕小說的粉絲們可以開始準備規劃追番時程。"
+        },
+        {
+          "heading": "療癒系新作《お前、タヌキにならねーか？》敲定2027年7月放送與豪華聲優名單",
+          "body": "話題新作動畫《お前、タヌキにならねーか？》正式敲定將於2027年7月展開放送，並同步公開第一彈主視覺宣傳圖。官方同時揭曉核心聲優陣容，確認劇中角色「こがね丸」將由矢野奨吾擔綱配音，而「野々原雪」則由鈴代紗弓演出。這部作品預期將帶給觀眾充滿療癒與獨特世界觀的觀影體驗，官方更自信預告「你也會變得想變成狸貓」，喜愛溫馨輕小說與新番動向的粉絲千萬不要錯過這檔暑期強檔。"
         }
       ],
       "tags": [
-        "新番情報",
         "發售日",
+        "新番情報",
         "官方公告",
         "PV預告"
       ],
       "sourceIds": [
         "4gamers",
+        "animeanime",
         "mal",
-        "natalie-comic",
-        "animeanime"
+        "natalie-comic"
       ],
       "relatedNewsIds": [
-        "news-anime-1961749f46",
+        "news-anime-e65db7ee64",
+        "news-anime-9d7ba0f2a5",
         "news-anime-b882638a0b",
         "news-anime-9bf8621665",
-        "news-anime-54042f0c07",
         "news-anime-c11008a986"
       ],
       "relatedLinks": [
         {
-          "title": "睽違5年 新海誠動畫電影新作《窗》2027年上映",
-          "url": "https://www.4gamers.com.tw/news/detail/84047/akoto-shinkai-new-animation-flim-window",
+          "title": "milet亞巡台灣站2027年4月台北小巨蛋連唱兩天 票券採實名制登記抽選",
+          "url": "https://www.4gamers.com.tw/news/detail/84071/milet-confirms-taiwan-of-asia-tour-at-taipei-arena-in-april-2027",
           "sourceName": "4Gamers"
+        },
+        {
+          "title": "「君の名は。」新海誠監督の5年ぶり最新作「窓」27年公開！“とても大きな運命の物語”描く",
+          "url": "https://animeanime.jp/article/2026/12/18/105715.html",
+          "sourceName": "Anime!Anime!"
         },
         {
           "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
@@ -1448,40 +1450,35 @@
           "sourceName": "Comic Natalie"
         },
         {
-          "title": "「劇場版ハイキュー!! VS小さな巨人」烏野と鴎台、激突の瞬間描く！ティザービジュアルお披露目",
-          "url": "https://animeanime.jp/article/2026/12/16/105687.html",
-          "sourceName": "Anime!Anime!"
-        },
-        {
           "title": "「お前、タヌキにならねーか？」2027年7月放送！ こがね丸役は矢野奨吾、野々原雪役は鈴代紗弓♪ 「あなたもタヌキになりたくなるはず」",
           "url": "https://animeanime.jp/article/2026/12/17/105701.html",
           "sourceName": "Anime!Anime!"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:00:11+08:00",
-      "aiQualityScore": 4.22,
+      "publishedAt": "2026-12-18T12:17:50+08:00",
+      "aiQualityScore": 4.25,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-deep-1",
       "board": "manga",
-      "title": "ACG產業連載重磅震盪：從人氣輕小說完結、重量級漫畫新作到大型展覽的全面解析",
+      "title": "ACG產業連載重磅震撼！輕小說完結、巨星級漫畫獎與全新RPG式地下城漫畫齊發",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "近期動漫與輕小說界迎來重大連載動態，包括FUNA筆下知名作品宣佈以第14卷完結，以及多位王牌漫畫家聯手打造全新大獎。同時，KADOKAWA也將於2027年2月在澀谷舉辦大型輕小說展，結合多媒體企劃與創作者陣容，為喜愛RPG與文字冒險風格的讀者帶來豐富的沉浸式體驗。",
+      "summary": "近期ACGN業界迎來一波令人矚目的深度情報，不僅人氣輕小說作品宣告即將以第14卷完結，集結《死神》與《我的英雄學院》等巨匠的漫畫大賞也正式引爆。同時，融合轉蛋與現代迷宮RPG機制的全新漫畫作品熱血開跑，搭配大型官方展覽的籌備，為喜愛文字冒險與奇幻世界的玩家帶來全方位的震撼體驗。",
       "sections": [
         {
-          "heading": "人氣輕小說完結與全新漫畫企劃連發",
-          "body": "在輕小說與漫畫連載領域，近期傳出多項關鍵情報。插畫家すきま的官方X帳號宣佈，由FUNA創作的人氣輕小說《靠著魔法藥水在異世界活下去！》確定將以第14卷迎來最終完結，為這部充滿RPG冒險色彩的作品畫下句點。另一方面，《盾之勇者成名錄》的作者Aneko Yusagi也攜手多位創作者推出全新漫畫作品《Gacha kara Hajimeru Gendai Dungeon》，結合轉蛋機制與現代地下城探索要素，預料將在喜歡RPG與文字冒險風格的讀者社群中引發高度討論與關注。"
+          "heading": "人氣輕小說《憑愛藥水活下去！》宣告迎向第14卷完結篇章",
+          "body": "根據官方X帳號的最新公告，由作家FUNA執筆、插畫家sukima負責的人氣輕小說作品《憑愛藥水活下去！》（Potion-danomi de Ikinobimasu!）確定將以第14卷作為全作的最終完結。這部作品長期以來憑藉著主角運用藥水在異世界展開的生存策略，以及帶有濃厚文字冒險風格的抉擇情境，吸引了大量喜愛RPG系統與輕小說的讀者關注。隨著最終卷的到來，這段充滿生存智慧與冒險的旅程也將劃下完美的句點。"
         },
         {
-          "heading": "重量級漫畫大獎啟動與新作連載動態",
-          "body": "漫畫創作界近期也迎來重磅賽事。集英社正式宣佈啟動「Jump Super Battle Manga Award」，並邀請到鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等頂尖漫畫家擔任評審，提供極具吸引力的獎金與出道機會，吸引全球潛力創作者的目光。此外，曾創作《昨日之歌》的冬目景也宣佈正式連載新作《Aranagi-sama》，此作改編自2016年發表的單篇漫畫，為粉絲們帶來懷舊又嶄新的閱讀體驗。"
+          "heading": "《盾之勇者成名錄》作者搭檔推出轉蛋機制全新現代地下城漫畫",
+          "body": "在漫畫連載動態方面，曾創作《盾之勇者成名錄》的作者Aneko Yusagi再度推出全新話題漫畫作品，書名為《Gacha kara Hajimeru Gendai Dungeon》。本作結合了當今手遊與RPG中玩家最熟悉的「轉蛋」系統，並將其搬到現代地下城背景中，由Ena Shirakaba與Butakara共同參與創作。這種將現代迷宮探索與機率抽卡機制深度整合的漫畫企劃，無疑精準觸動了喜愛角色養成與戰鬥系統的RPG核心受眾。"
         },
         {
-          "heading": "KADOKAWA大型輕小說展空降澀谷",
-          "body": "為了回饋廣大粉絲對輕小說與跨媒體作品的支持，KADOKAWA宣佈將於2027年2月20日至2月28日，一連9天在東京澀谷的SHIBUYA TSUTAYA舉辦大型展覽「ライトノベル展2027」。活動中將集結《刀劍神域》、《Re:從零開始的異世界生活》、《為美好的世界獻上祝福！》等多部人氣作品，並首度公開16點人氣角色的全新繪製插圖。現場更規劃了豪華創作者陣容的簽名會新企劃，完美串聯動漫、RPG世界觀與實體展覽的沉浸式體驗。"
+          "heading": "集結王道巨匠！Jump超級對戰漫畫大賞與大型輕小說展盛大齊發",
+          "body": "業界另一焦點為全新啟動的「Jump Super Battle Manga Award」，邀請了鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等頂尖漫畫家擔任評審，提供出版機會與高額獎金，旨在挖掘下一個王道戰記新星。此外，KADOKAWA也宣布將於2027年2月20日至2月28日在東京澀谷SHIBUYA TSUTAYA舉辦盛大的「輕小說展2027」，集結《刀劍神域》、《Re:從零開始的異世界生活》與《為美好的世界獻上祝福！》等超人氣作品，並公開16點豪華描き下ろし插畫與創作者簽名會，為ACG粉絲打造年度朝聖盛會。"
         }
       ],
       "tags": [
@@ -1530,48 +1527,48 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:24:11+08:00",
+      "publishedAt": "2026-12-18T12:41:50+08:00",
       "aiQualityScore": 3.8,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-digest-1",
       "board": "manga",
-      "title": "【CYBER ACG RADAR】動漫業界重磅速報：JoJo 40週年紀念與殿堂級漫畫大賞齊發！",
+      "title": "跨世代動漫焦點速報：jump漫畫大獎集結大師、經典作品完結與人氣連載再啟",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "本期為各位動漫迷與ACG玩家整理最新業界速報，包含《JoJo的奇妙冒險》迎接誕生40週年推出電子書特惠與全新畫集、集英社重量級漫畫大賞正式啟動，以及多部知名輕小說完結與全新漫畫連載情報，帶你快速掌握跨語系情報的核心看點與必追項目。",
+      "summary": "本期CYBER ACG RADAR為讀者帶來漫畫與RPG文字冒險領域的重點懶人包，涵蓋集英社重量級漫畫大賽開跑、輕小說經典迎向結局、人氣作品重返連載，以及跨界影視宣傳等最新情報，助玩家與動漫迷一次掌握核心亮點。",
       "sections": [
         {
-          "heading": "荒木飛呂彦《JoJo的奇妙冒險》迎接40週年！盛大企劃與畫集情報曝光",
-          "body": "為慶祝經典漫畫《JoJo的奇妙冒險》迎來誕生40週年，官方正式公開了一系列盛大的紀念企劃。除了舉辦史上首次的電子書籍100圓特價セール外，雜誌《Ultra Jump》更推出特製Tシャツ的応募者全員服務。此外，官方也重磅宣布將於2027年夏天同步推出兩本全新畫集，讓喜愛這部作品的粉絲與讀者們能透過豐富的企劃，再次感受JoJo系列的獨特美學與熱血魅力。"
+          "heading": "集英社王牌集結：Jump Super Battle Manga Award重磅登場",
+          "body": "漫畫界迎來令人振奮的創作盛事！官方正式宣布推出「Jump Super Battle Manga Award」漫畫大獎，更邀請到多位頂尖漫畫家擔任評審，包含鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等大師級創作者。本次大賽不僅提供豐厚的獎金，更伴隨極具吸引力的作品出版機會，預期將吸引全球無數潛力創作者投身挑戰，勢必在業界掀起新一波熱血創作風潮，絕對是喜愛王道漫畫的讀者與創作者們不可錯過的年度焦點。"
         },
         {
-          "heading": "集英社王牌集結！「Jump Super Battle Manga Award」豪華開跑",
-          "body": "動漫界迎來令人振奮的創作者盛事，全新「Jump Super Battle Manga Award」漫畫大賞正式啟動。本次比賽邀請到多位頂尖漫畫家擔任評審，陣容包含鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等大師級創作者。本次大賽提供發表機會與豐厚獎金作為獎品，不僅為新銳漫畫家提供絕佳的閃耀舞台，更吸引了無數關注少年漫畫與熱血RPG風格發展的社群目光。"
+          "heading": "完結與重啟並行：《憑藉道具活下去吧！》完結與《日本三國》回歸",
+          "body": "在人氣作品動態方面，陪伴粉絲多年的輕小說作品迎來了重要里程碑。根據插畫家すきま官方社群帳號的公告，由FUNA執筆創作的人氣作品《憑藉道具活下去吧！》（I Shall Survive Using Potions!）確定將在第14卷畫下完美句點，讓喜愛這類異世界生存與文字冒險風格的讀者們感到不捨。另一方面，漫畫迷們也迎來好消息，歷經六個月休刊、因作者松木伊加休養類固醇戒斷症候群而暫停連載的熱血作品《日本三國》也正式宣布重返連載，讓追蹤劇情的粉絲們重新燃起期待。"
         },
         {
-          "heading": "人氣輕小說完結與全新企劃連載！掌握本季ACG必追清單",
-          "body": "在輕小說與漫畫連載方面，亦有多部備受矚目的作品迎來新動態。FUNA著作、插畫家 Sukima 負責的人氣輕小說《靠著魔法藥水在異界活下去！》官方宣布將以第14卷完結，為這段冒險旅程劃下句點。同時，盾之勇者創作者 Aneko Yusagi 也推出了全新漫畫企劃，並由白樺衣奈與豚唐擔綱繪製。結合豐富世界觀與類似RPG與文字冒險的元素，絕對是本季不容錯過的追番與閱讀焦點。"
+          "heading": "經典經典連載與影視連動：聖鬥士星矢短篇登場與賭博默示錄播映",
+          "body": "本週雜誌與跨界影視情報同樣精彩萬分。在12月18日發售的月刊《Champion RED》2027年2號中，車田正美推出了全新繪製的短篇作品《聖鬥士星矢 THEN Ⅳ 守護星座之暗示》，木々津克久的作品《名偵探麻理子》也同步預告將展開全新二年級篇章。此外，為了紀念最新真人電影《賭博默示錄 人生復仇遊戲》的上映，日本電視台「金曜ロードショー」也預定於2027年1月22日播出經典首作《賭博默示錄 人生逆轉遊戲》，為喜愛福本伸行筆下智謀對決與黑暗RPG氛圍的粉絲帶來豐富的視聽饗宴。"
         }
       ],
       "tags": [
         "連載動態",
         "官方公告",
-        "發售日",
-        "單行本"
+        "單行本",
+        "文字冒險"
       ],
       "sourceIds": [
         "ann",
         "mal",
-        "animeanime"
+        "natalie-comic"
       ],
       "relatedNewsIds": [
         "news-manga-55e9c1d870",
         "news-manga-cce92a9fa4",
-        "news-manga-0252a39132",
-        "news-manga-a78583dbcf",
-        "news-manga-65a0f72839"
+        "news-manga-a7007c11a4",
+        "news-manga-c8023694fa",
+        "news-manga-e883095493"
       ],
       "relatedLinks": [
         {
@@ -1585,64 +1582,64 @@
           "sourceName": "MyAnimeList News"
         },
         {
-          "title": "荒木飛呂彦「ジョジョ」誕生40周年企画が始動！ 初の電子書籍100円セール実施＆2027年夏に新画集2冊の同時発売も",
-          "url": "https://animeanime.jp/article/2026/12/17/105695.html",
-          "sourceName": "Anime!Anime!"
+          "title": "「聖闘士星矢」新作短編がチャンピオンREDに 「名探偵マーニー」次号から2年生編始動",
+          "url": "https://news.yahoo.co.jp/articles/99196b64786cda7c90684949e4a0338e06896083?source=rss",
+          "sourceName": "Comic Natalie"
         },
         {
-          "title": "Shield Hero Creator Yusagi Aneko Launches New Manga",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+          "title": "Nippon Sangoku Manga Resumes After 6-Month Hiatus",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-15/nippon-sangoku-manga-resumes-after-6-month-hiatus/.244843",
           "sourceName": "Anime News Network"
         },
         {
-          "title": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
-          "sourceName": "Anime News Network"
+          "title": "映画「カイジ 人生逆転ゲーム」金ローで放送、最新作「人生リベンジゲーム」公開記念",
+          "url": "https://news.yahoo.co.jp/articles/894540a462436c2e9191cf8ee752cb20b2f5d17e?source=rss",
+          "sourceName": "Comic Natalie"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:12:11+08:00",
-      "aiQualityScore": 3.83,
+      "publishedAt": "2026-12-18T12:29:50+08:00",
+      "aiQualityScore": 3.8,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-release-1",
       "board": "manga",
-      "title": "漫畫發售與特價情報速遞：ジョジョ40週年紀念與多部話題新作單行本熱鬧登場",
+      "title": "【情報特搜】近期人氣漫畫與輕小說完結速報：單行本發售日與黑暗奇幻新作總整理",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "本期CYBER ACG RADAR帶來最新漫畫發售與特價情報！包含荒木飛呂彦經典名作《JoJo的奇妙冒險》迎接誕生40週年推出的震撼電子書特價與新畫集企劃，以及多部精選漫畫完結單行本與改編新作的上市動態，為熱愛漫畫的讀者提供最實用的入手指南。",
+      "summary": "為各位動漫迷與讀者帶來最新漫畫與輕小說的發售及完結情報！包含暗黑奇幻系新單行本上市、多部熱門作品迎來最終卷，以及備受矚目的全新連載開跑，幫助大家精準掌握收藏時程與入手建議。",
       "sections": [
         {
-          "heading": "《JoJo的奇妙冒險》迎接40週年！盛大電子書百圓特價與新畫集企劃同步公開",
-          "body": "為慶祝荒木飛呂彦老師的不朽名作《JoJo的奇妙冒險》在2026年12月正式迎來誕生40週年，官方宣布展開一系列豪華的週年紀念企劃。本次最受讀者矚目的亮點之一，便是推出了史上首次的電子書籍100圓特價優惠活動，讓新舊粉絲能以極為親民的價格重溫經典冒險旅程。此外，官方亦預告將於2027年夏季同時發售兩本全新的豪華畫集，並在最新號的《Ultra Jump》中舉辦特製Tシャツ的應募服務，喜愛這部作品的讀者絕對不能錯過這波收藏良機。"
+          "heading": "暗黑奇幻系新刊登場：\\\"糸と鎧\\\" 單行本首卷正式發售",
+          "body": "由阿尾手屋創作的全新弔い黑暗奇幻漫畫《糸と鎧》第1卷已於12月18日正式發售。故事以遭到詛咒侵食的島嶼為舞台，描繪了解呪師少女エメリー在迷宮中與遭詛咒包圍的劍士相遇並展開旅程的冒險故事。本作充滿濃厚RPG色彩的地下城探索與宿命感，對於喜愛黑暗奇幻與冒險劇情的讀者來說，絕對是本季不容錯過的首選單行本收藏。"
         },
         {
-          "heading": "平安時代宮廷怪奇譚《平安後宮の鬼食い姫平》第一卷單行本正式發售",
-          "body": "由真帆路祝原作、みつき和美負責漫畫化的全新改編作品《平安後宮の鬼食い姫平 黒弾正と内裏の鬼》第一卷單行本已於12月17日正式發售。本作結合了濃厚的人文色彩與本格推理元素，講述身為貧乏貴族之女的主角明乃，憑藉著敏銳的味覺與豐富的食膳知識，在宮廷之中巧妙解決各種離奇懸疑事件的平安謎解き物語。對於喜愛宮廷懸疑與美食元素結合的讀者來說，這部新書絕對具備極高的入手價值與閱讀樂趣。"
+          "heading": "人氣完結熱潮：\\\"Make a Girl\\\" 與 \\\"異世界美少女\\\" 迎向最終章",
+          "body": "在連載動態方面，漫畫《Make a Girl》已於9月25日完結，其備受期待的第3集最終單行本確認將於12月24日以數位版形式獨家推出。此外，由Yuu Tsurusaki與Chibimaru合作的超人氣網路漫畫《Fantasy Bishoujo Juniku Ojisan to》也在週一迎來第277話最終回，正式畫下完結句點。喜歡完整收藏系列的粉絲們可以開始安排入手計畫了。"
         },
         {
-          "heading": "人氣漫畫完結與全新連載連發：從數位單行本到大師新作完整掌握",
-          "body": "近期漫畫界迎來多部作品的重要動態。其中，話題作品《Make a Girl》已於9月25日完結，其最終的第三卷單行本確定於12月24日以數位限定形式推出，提供喜愛完美收藏結局的讀者數位入手管道。此外，漫畫界也迎來重量級新連載與單行本發售潮，包含冬目景老師全新展開的《Aranagi-sama》連載，以及松本大洋老師於12月11日推出的「昔の話」系列新作《昔の話 Series: Ai no Eigatachi》，為喜愛深度劇情與大師風格的漫畫迷帶來豐富的閱讀選擇。"
+          "heading": "輕小說與全新漫畫開跑：\\\"靠著魔法藥水活下去！\\\" 迎向第14卷完結",
+          "body": "輕小說情報方面，根據插畫家Sukima官方X帳號於12月10日發布的公告，由FUNA執筆的人氣作品《靠著魔法藥水活下去！》（Potion-danomi de Ikinobimasu!）確認將以第14卷迎來全劇終。同時，《盾之勇者成名錄》作者Aneko Yusagi也聯手漫畫家Ena Shirakaba與Butakara推出了全新漫畫《Gacha kara Hajimeru Gendai Dungeon》，為喜愛冒險與地下城題材的讀者帶來全新閱讀樂趣。"
         }
       ],
       "tags": [
-        "發售日",
         "連載動態",
         "單行本",
-        "官方公告"
+        "發售日",
+        "文字冒險"
       ],
       "sourceIds": [
         "ann",
         "natalie-comic",
-        "animeanime"
+        "mal"
       ],
       "relatedNewsIds": [
         "news-manga-1d9533196f",
-        "news-manga-b3e491a974",
-        "news-manga-0252a39132",
-        "news-manga-65a0f72839",
-        "news-manga-12d0894433"
+        "news-manga-15a4e21790",
+        "news-manga-cce92a9fa4",
+        "news-manga-a78583dbcf",
+        "news-manga-ea7379dbd1"
       ],
       "relatedLinks": [
         {
@@ -1651,68 +1648,68 @@
           "sourceName": "Anime News Network"
         },
         {
-          "title": "食いしん坊な毒見役が、味覚と食の知識で内裏の怪事件を解決 平安謎解き物語1巻",
-          "url": "https://news.yahoo.co.jp/articles/a70e946dd8b22073403d9c46caf0163880206c8b?source=rss",
+          "title": "業を背負った剣士と解呪師の少女を描く、弔いのダークファンタジー「糸と鎧」1巻",
+          "url": "https://news.yahoo.co.jp/articles/5d0dd50d838241fddf317cef44d6ac8a4dd618a0?source=rss",
           "sourceName": "Comic Natalie"
         },
         {
-          "title": "荒木飛呂彦「ジョジョ」誕生40周年企画が始動！ 初の電子書籍100円セール実施＆2027年夏に新画集2冊の同時発売も",
-          "url": "https://animeanime.jp/article/2026/12/17/105695.html",
-          "sourceName": "Anime!Anime!"
+          "title": "Light Novel 'Potion-danomi de Ikinobimasu!' Concludes With 14th Volume",
+          "url": "https://myanimelist.net/news/75060551?_location=rss",
+          "sourceName": "MyAnimeList News"
         },
         {
-          "title": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
+          "title": "Shield Hero Creator Yusagi Aneko Launches New Manga",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
           "sourceName": "Anime News Network"
         },
         {
-          "title": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
-          "sourceName": "Anime News Network"
+          "title": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization",
+          "url": "https://myanimelist.net/news/75055936?_location=rss",
+          "sourceName": "MyAnimeList News"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:00:11+08:00",
+      "publishedAt": "2026-12-18T12:17:50+08:00",
       "aiQualityScore": 3.8,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-deep-1",
       "board": "game",
-      "title": "深度剖析ACG強檔：經典視覺小說繁中化與人氣RPG體驗版齊發",
+      "title": "文字冒險與RPG雙重饗宴：經典視覺小說《櫻之詩》繁中版發售與《Fate/EXTRA Record》體驗版震撼登場",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "本期CYBER ACG RADAR聚焦多款備受矚目的RPG與文字冒險遊戲動態。從Makura枕社名作《櫻之詩 於櫻之森上飛舞》正式推出Steam繁體中文版，到《Fate/EXTRA Record》釋出誠意滿滿的試玩版，搭配Steam冬季特賣強勢開跑，為喜愛深厚世界觀與戰鬥系統的玩家帶來豐富的遊戲饗宴。",
+      "summary": "年末遊戲界迎來重大盛事，文字冒險玩家期盼已久的經典視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版正式在Steam平台發售，並同步展開白舟Shiravune冬季特賣。同時，備受矚目的迷宮探索型RPG《Fate/EXTRA Record》也釋出能繼承存檔的體驗版，為喜愛深厚世界觀與精緻系統的玩家帶來豐富的遊戲體驗。",
       "sections": [
         {
-          "heading": "經典文字小說繁中化：細膩文學底蘊的視覺饗宴",
-          "body": "由知名美少女遊戲開發商Makura枕社傾力打造、集結SCA-自與狗神煌等豪華創作陣容的視覺小說《櫻之詩 於櫻之森上飛舞》，正式在Steam平台推出繁體中文版。本作長久以來在文字冒險遊戲愛好者之間享有崇高地位，其獨特的美學風格與深刻的劇情鋪陳，透過本次官方繁中化的完整落地，讓華語圈玩家能夠毫無語言隔閡地深入體驗這部兼具藝術性與情感張力的文字冒險傑作。"
+          "heading": "經典文字冒險名作《櫻之詩》繁體中文版登陸Steam與冬季特賣展開",
+          "body": "由知名美少女遊戲開發商Makura枕社打造、集結SCA-自與狗神煌等豪華陣容的視覺小說《櫻之詩 於櫻之森上飛舞》，其繁體中文版已於12月17日正式在Steam平台發售。發行商白舟Shiravune更緊接著於12月18日至隔年1月5日舉辦Steam冬季特賣，旗下近150款作品齊聚參戰，包含《櫻之詩》首發8折以及多款人氣名作史低下殺2折起，為喜愛文字冒險遊戲的玩家提供絕佳的入坑與收藏時機。"
         },
         {
-          "heading": "月之聖杯戰爭重啟：《Fate/EXTRA Record》體驗版深度解析",
-          "body": "承襲2010年PSP經典作品並全面重製的迷宮探索型RPG《Fate/EXTRA Record》，正式於各大家用主機與Steam平台釋出體驗版。本次釋出的試玩範圍誠意十足，完整收錄自序章起到第一回戰結束的精采內容，且玩家的寶貴存檔皆可直接繼承至正式製品版中。這對於熱愛TYPE-MOON世界觀與RPG戰鬥系統的粉絲而言，是一次絕佳的搶先體驗機會，能深入感受全新技術包裝下的月之聖杯戰爭魅力。"
+          "heading": "重塑月之聖杯戰爭：《Fate/EXTRA Record》迷宮探索RPG體驗版推出",
+          "body": "在RPG板塊方面，Aniplex旗下改編自2010年PSP經典作品的全新迷宮探索型RPG《Fate/EXTRA Record》，已於多個家用主機平台及PC Steam推出官方體驗版。本次釋出的試玩內容完整收錄從序章到第一回戦結束的精采劇情，讓玩家搶先體驗月之聖杯戰爭的獨特魅力。更棒的是，體驗版的遊戲存檔能夠直接繼承至正式發售的產品版中，大幅提升玩家第一時間投入探索的意願與流暢度。"
         },
         {
-          "heading": "Steam冬季特賣全面開跑：RPG玩家的年度絕佳入手機會",
-          "body": "隨著Steam 2026冬季特賣於台灣時間12月18日正式點燃戰火，眾多玩家矚目的RPG大作與熱門遊戲紛紛祭出驚喜折扣。除了多款知名作品迎來歷史新低價外，包含《柏德之門 3》與《光與影：33 號遠征隊》等話題作品也刷新了過往的優惠價格。這場持續至明年初的數位遊戲盛會，無疑為廣大喜愛深度角色扮演與策略玩法的玩家們，提供了一個擴充遊戲庫的最佳時機。"
+          "heading": "跨界動漫與RPG熱潮：細膩世界觀與繁中化策略的深度交會",
+          "body": "從Makura枕社深厚底蘊的文學性文字冒險大作，到TYPE-MOON宏大世界觀加持的RPG重製版，本檔期完美展現了動漫衍生作品在遊戲領域的強大生命力。透過官方積極推動繁體中文版發售以及跨平台的試玩體驗策略，不僅大幅降低華語圈玩家的語言門檻，也讓這類著重劇本深度與系統玩法的作品能觸及更廣泛的受眾，為年底的遊戲市場掀起一波兼具質感與份量的高水準熱潮。"
         }
       ],
       "tags": [
-        "RPG",
         "Steam",
         "特價試玩",
+        "RPG",
         "繁中化"
       ],
       "sourceIds": [
         "gnn",
-        "4gamer",
         "4gamers",
+        "4gamer",
         "gematsu"
       ],
       "relatedNewsIds": [
         "news-game-42371a15f7",
+        "news-game-79e1ed3719",
         "news-game-185a24d451",
-        "news-game-58717956f7",
         "news-game-cf409fd389",
         "news-game-b8217570a4"
       ],
@@ -1723,14 +1720,14 @@
           "sourceName": "巴哈姆特 GNN"
         },
         {
+          "title": "白舟Steam冬季特賣開始！傳奇名作《櫻之詩》首發8折、《純白交響曲》《ONE.》史低特價下殺2折",
+          "url": "https://www.4gamers.com.tw/news/detail/83796/shiravune-steam-winter-sale-2026-sakura-no-uta-mashiroiro-symphony-one",
+          "sourceName": "4Gamers"
+        },
+        {
           "title": "ダンジョン探索型RPG「Fate/EXTRA Record」，体験版を本日リリース。冒頭から1回戦の終わりまでを収録し，セーブデータは製品版に引き継げる",
           "url": "https://www.4gamer.net/games/520/G052062/20261217044/",
           "sourceName": "4Gamer.net"
-        },
-        {
-          "title": "Steam 冬季特賣開跑！《漫威午夜之子》《全軍破敵：戰鎚3》一折特價中 《柏德之門 3》《33號遠征隊》刷新折扣價",
-          "url": "https://www.4gamers.com.tw/news/detail/84064/steam-winter-sale-2026-historical-low-popular-games",
-          "sourceName": "4Gamers"
         },
         {
           "title": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
@@ -1744,29 +1741,29 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:24:11+08:00",
-      "aiQualityScore": 4.12,
+      "publishedAt": "2026-12-18T12:41:50+08:00",
+      "aiQualityScore": 4.11,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-digest-1",
       "board": "game",
-      "title": "CYBER ACG RADAR：近期 RPG 與經典大作改版懶人包",
+      "title": "精選 RPG 與文字冒險遊戲大作連發！從經典版改版到人氣大作體驗版全解析",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "掌握近期 RPG 與文字冒險遊戲的熱門動態！本篇為您整理《新楓之谷：經典版》年度改版、血污系列最新作、戰錘新作夥伴情報及各款人氣 RPG 的最新預告與發售計畫，帶領玩家快速鎖定本季不容錯過的焦點遊戲。",
+      "summary": "本期 CYBER ACG RADAR 帶來最受玩家關注的 RPG 與 ACG 焦點情報，包含《新楓之谷：經典版》震撼推出年度改版「薪火」，《Fate/EXTRA Record》釋出玩家期待已久的實機體驗版，以及多款備受矚目的動作 RPG 與奇幻戰術新作的最新預告，滿足喜愛深度劇情的冒險者們。",
       "sections": [
         {
-          "heading": "《新楓之谷：經典版》年度改版「薪火」震撼登場",
-          "body": "遊戲橘子代理的《新楓之谷：經典版》於12月17日正式推出年度重大改版「薪火」。本次改版將角色等級上限大幅提升至 Lv. 150，並解鎖了玩家們期待已久的傳奇首領「殘暴炎魔」與全新 30 人大型遠征隊系統。此外，官方更同步祭出了充滿挑戰的原創組隊任務「昏暗坑道」，讓喜愛經典冒險的 RPG 玩家們重溫熱血時光，點燃全新篇章。"
+          "heading": "《新楓之谷：經典版》年度改版「薪火」上線！解鎖 Lv.150 與殘暴炎魔",
+          "body": "遊戲橘子代理的《新楓之谷：經典版》於今（17）日正式迎來年度最大改版「薪火」，象徵傳承經典與點燃全新篇章。本次改版不僅將角色等級上限大幅提升至 Lv. 150，更隆重解鎖傳奇首領「殘暴炎魔」與刺激的 30 人大型遠征隊系統。此外，官方亦同步祭出全新原創組隊任務「昏暗坑道」，邀請老玩家們重溫昔日熱血與組隊冒險的感動，展開全新的挑戰與冒險旅程。"
         },
         {
-          "heading": "多款話題 RPG 與動作新作釋出最新宣傳影片",
-          "body": "在海外 RPG 陣容方面，505 Games 與開發商 ArtPlay 釋出了《Bloodstained: The Scarlet Engagement》的「ArtPlay Presents Episode 1: Story and Characters」首支專題影片。同時，Owlcat Games 也針對《Warhammer 40,000: Dark Heresy》公開了全新夥伴宣傳片，正式介紹身陷醜聞的前審判官 Touma Ortos，為玩家帶來更多深度的角色與劇情情報。"
+          "heading": "人氣地城探索 RPG《Fate/EXTRA Record》體驗版全面釋出",
+          "body": "備受玩家矚目的《Fate/EXTRA Record》（PC、Switch2、PS5、Switch、PS4）今日正式在各大主機平台與 Steam 推出體驗版。本作是改編自 2010 年 PSP 經典作品的地城探索型 RPG 重製版，體驗版內容自遊戲冒頭一路收錄至第一戰結束，且最棒的是，所有的遊戲通關存檔皆可直接繼承至未來推出的正式版製品中，讓喜愛 Fate 系列的玩家搶先體驗高畫質的月海原學園冒險。"
         },
         {
-          "heading": "日系動作 RPG 與獨立養成 Roguelite 消息頻傳",
-          "body": "喜愛日系風格的玩家也有新收穫！Marvelous 與開發商 Vanillaware 釋出了橫向卷軸動作 RPG《Muramasa: Revenant Blades》中「The Tale of Bakaneko / the White Snake」的全新遊玩影片。此外，Vaka Game Magazine 與開發商 Kanawo 也宣布「龍之女養成 Roguelite」遊戲《DRAPLINE》預定於 2027 年登上 Switch 平台，並同步公開了 1.1.0 版本的更新資訊。"
+          "heading": "人氣 RPG 與動作冒險大作預告連發，點燃玩家期待值",
+          "body": "在跨語系 RPG 與動作冒險情報方面，各家廠商也紛紛釋出最新宣傳影像。505 Games 與 ArtPlay 聯手公開了《Bloodstained: The Scarlet Engagement》的首部開發者解析影片，深入介紹故事與角色設定；而 Owlcat 旗下新作《Warhammer 40,000: Dark Heresy》則曝光了全新夥伴預告，介紹身敗名裂的前審判官 Touma Ortos。結合 Marvelous 與 Vanillaware 的《Muramasa: Revenant Blades》最新實機展示，本週的 RPG 資訊絕對讓玩家目不暇給。"
         }
       ],
       "tags": [
@@ -1778,14 +1775,15 @@
       "sourceIds": [
         "gnn",
         "gematsu",
-        "rpgsite"
+        "rpgsite",
+        "4gamer"
       ],
       "relatedNewsIds": [
         "news-game-1a55cd46ca",
         "news-game-cdad6681a0",
         "news-game-845e1b5289",
-        "news-game-b8217570a4",
-        "news-game-f3721585b8"
+        "news-game-185a24d451",
+        "news-game-b8217570a4"
       ],
       "relatedLinks": [
         {
@@ -1804,60 +1802,60 @@
           "sourceName": "RPG Site"
         },
         {
-          "title": "Muramasa: Revenant Blades ‘The Tale of Bakaneko / the White Snake’ gameplay",
-          "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-bakaneko-the-white-snake-gameplay",
-          "sourceName": "Gematsu"
+          "title": "ダンジョン探索型RPG「Fate/EXTRA Record」，体験版を本日リリース。冒頭から1回戦の終わりまでを収録し，セーブデータは製品版に引き継げる",
+          "url": "https://www.4gamer.net/games/520/G052062/20261217044/",
+          "sourceName": "4Gamer.net"
         },
         {
-          "title": "DRAPLINE coming to Switch in 2027, version 1.1.0 update announced",
-          "url": "https://www.gematsu.com/2026/12/drapline-coming-to-switch-in-2027-version-1-1-0-update-announced",
+          "title": "Muramasa: Revenant Blades ‘The Tale of Bakaneko / the White Snake’ gameplay",
+          "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-bakaneko-the-white-snake-gameplay",
           "sourceName": "Gematsu"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:12:11+08:00",
-      "aiQualityScore": 3.9,
+      "publishedAt": "2026-12-18T12:29:50+08:00",
+      "aiQualityScore": 4.0,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-release-1",
       "board": "game",
-      "title": "文字冒險與RPG特報：《櫻之詩》繁中版發售、Steam冬特神作全面大降價",
+      "title": "年末壓軸文字冒險與RPG盛宴！《櫻之詩》繁中版發售與Steam冬季特賣情報總整理",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "本期CYBER ACG RADAR帶來最新遊戲發售與特價情報！經典文字冒險大作《櫻之詩 於櫻之森上飛舞》繁體中文版正式登陸Steam，同時Steam冬季特賣熱鬧開跑，多款知名RPG迎來歷史低價，更有俳句ADV《OKU》與低壓偵探RPG《The Detectorist Guild》的最新發售時程公開，滿足玩家的入手慾望。",
+      "summary": "年末連假將至，正是細細品味經典RPG與視覺小說的最佳時機！本文為玩家們全面整理《櫻之詩 於櫻之森上飛舞》繁中版正式發售、白舟Steam冬季特價最低2折起、話題迷宮探索RPG《Fate/EXTRA Record》體驗版釋出，以及《新楓之谷：經典版》年度改版等第一手情報與入手建議。",
       "sections": [
         {
-          "heading": "經典文字冒險大作《櫻之詩 於櫻之森上飛舞》繁中版Steam正式發售",
-          "body": "由知名美少女遊戲開發商Makura（枕社）打造的經典視覺小說《櫻之詩 於櫻之森上飛舞》繁體中文版，已於12月17日正式在Steam平台推出。本作集結了SCA-自、狗神煌、籠目與基4等豪華創作陣容，透過細膩的文字與深刻的情感描寫，為文字冒險遊戲愛好者帶來極具文學藝術價值的體驗。對於喜愛深度劇情的玩家而言，繁體中文版的推出無疑是今年冬季最值得細細品味的視覺小說饗宴。"
+          "heading": "傳奇視覺小說《櫻之詩》繁中版正式登場，搭配白舟Steam冬季特賣史低2折起",
+          "body": "由知名美少女遊戲開發商Makura枕社打造、眾多繪師與劇本家共同淬鍊的傳奇視覺小說《櫻之詩 於櫻之森上飛舞》，已於Steam平台正式推出官方繁體中文版，滿足廣大文字冒險愛好者的期待。搭配發售熱潮，發行商白舟Shiravune亦同步展開「Shiravune Steam 冬季特賣」，活動自即日起持續至明年1月5日。旗下近150款作品齊聚參戰，不僅新發售的《櫻之詩》享有首發8折優惠，經典名作如《純白交響曲》與《ONE.》更祭出下殺2折的史低價格，絕對是入手珍藏與長假細細品味的絕佳時機。"
         },
         {
-          "heading": "Steam冬季特賣全面開跑！《柏德之門 3》與人氣RPG刷新最低折扣",
-          "body": "Steam 2026冬季特賣已於台灣時間12月18日正式開跑，活動將持續至2027年1月5日凌晨2點。本波特賣誠意十足，不僅有多款強檔作品下殺，備受RPG玩家喜愛的《柏德之門 3》與《光與影：33 號遠征隊》更迎來比過往更為優惠的價格。此外，達成百萬銷量的動作RPG《Gothic 1 Remake》也同步在Steam展開40%折的特惠活動，正是喜愛RPG的玩家清空願望清單的最佳入手時機。"
+          "heading": "人氣迷宮探索RPG《Fate/EXTRA Record》釋出體驗版，存檔可完整繼承至製品版",
+          "body": "喜愛RPG與 Fate 系列的玩家迎來重大喜訊！改編自2010年經典PSP作品的迷宮探索型RPG《Fate/EXTRA Record》已正式在各大家用主機與PC平台推出體驗版。本次釋出的試玩內容誠意十足，不僅收錄自遊戲冒頭直到第一回戰結束的精彩劇情，玩家最關心的試玩進度與遊戲存檔更是可以直接繼承至未來的製品版中。對於觀望許久、想先親自體驗重製版流暢戰鬥與迷宮探索樂趣的玩家來說，現在即可前往各平台下載試玩，無痛銜接未來的正式冒險旅程。"
         },
         {
-          "heading": "全新文藝與偵探主題ADV登場，《OKU》與《The Detectorist Guild》鎖定2027檔期",
-          "body": "在全新發售動態方面，松竹遊戲宣佈以俳句為主題的冒險遊戲《OKU》將於2027年在Steam與Google Play同步推出，手遊版更支援PC與Android跨平台進度引繼。而以英國寧靜村莊為舞台的「低壓」偵探RPG《The Detectorist Guild》也正式敲定於2027年2月25日發售。這些風格獨特的文字冒險與RPG作品，為喜愛慢節奏探索與解謎的玩家帶來了相當令人期待的全新選擇。"
+          "heading": "《新楓之谷：經典版》年度改版「薪火」震撼上線，解鎖傳奇首領與殘暴炎魔挑戰",
+          "body": "熱血經典持續燃燒！遊戲橘子代理、韓國Nexon打造的《新楓之谷：經典版》於17日正式推出年度重量級改版「薪火」，象徵傳承經典與點燃新篇章。本次改版誠意滿滿，不僅將角色等級上限大幅提升至Lv. 150，更萬眾矚目地解鎖了傳奇首領「殘暴炎魔」以及支援30人的大型遠征隊系統。此外，官方也同步祭出全新的原創組隊任務「昏暗坑道」，無論是回鍋老玩家還是追求挑戰的硬核RPG粉絲，都能在這次改版中重溫最初的感動並迎向全新戰鬥高潮。"
         }
       ],
       "tags": [
         "Steam",
-        "發售日",
-        "RPG",
-        "文字冒險"
+        "繁中化",
+        "文字冒險",
+        "發售日"
       ],
       "sourceIds": [
         "gnn",
         "4gamers",
         "4gamer",
-        "gematsu"
+        "automaton-ja"
       ],
       "relatedNewsIds": [
         "news-game-42371a15f7",
-        "news-game-58717956f7",
-        "news-game-69bab38d49",
-        "news-game-8a547e7ef4",
-        "news-game-505e2db41f"
+        "news-game-79e1ed3719",
+        "news-game-185a24d451",
+        "news-game-1a55cd46ca",
+        "news-game-85e96af79f"
       ],
       "relatedLinks": [
         {
@@ -1866,29 +1864,29 @@
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "Steam 冬季特賣開跑！《漫威午夜之子》《全軍破敵：戰鎚3》一折特價中 《柏德之門 3》《33號遠征隊》刷新折扣價",
-          "url": "https://www.4gamers.com.tw/news/detail/84064/steam-winter-sale-2026-historical-low-popular-games",
+          "title": "白舟Steam冬季特賣開始！傳奇名作《櫻之詩》首發8折、《純白交響曲》《ONE.》史低特價下殺2折",
+          "url": "https://www.4gamers.com.tw/news/detail/83796/shiravune-steam-winter-sale-2026-sakura-no-uta-mashiroiro-symphony-one",
           "sourceName": "4Gamers"
         },
         {
-          "title": "俳句を詠みながら日本各地を旅するADV「OKU」，2027年にSteamとGoogle Playで同時発売。Google Play版はPCとAndroidで進行状況を引き継ぎ可能",
-          "url": "https://www.4gamer.net/games/939/G093968/20261217031/",
+          "title": "ダンジョン探索型RPG「Fate/EXTRA Record」，体験版を本日リリース。冒頭から1回戦の終わりまでを収録し，セーブデータは製品版に引き継げる",
+          "url": "https://www.4gamer.net/games/520/G052062/20261217044/",
           "sourceName": "4Gamer.net"
         },
         {
-          "title": "The Detectorist Guild launches February 25, 2027",
-          "url": "https://www.gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027",
-          "sourceName": "Gematsu"
+          "title": "《新楓之谷：經典版》新改版「薪火」上線 殘暴炎魔、原創任務「昏暗坑道」齊開",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317034",
+          "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "「Gothic 1 Remake」の販売本数が100万本を突破。Steamにて40％オフになるセールを実施中",
-          "url": "https://www.4gamer.net/games/492/G049207/20261217046/",
-          "sourceName": "4Gamer.net"
+          "title": "超能力ミステリー「Staffer」シリーズ最終章第1作『Staffer Endroll: 改竄』 発表、無料で来年配信へ。2人の主人公が集い災厄を阻止する、最終章プロジェクト始動",
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485875/",
+          "sourceName": "AUTOMATON JP"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-18T04:00:11+08:00",
-      "aiQualityScore": 3.8,
+      "publishedAt": "2026-12-18T12:17:50+08:00",
+      "aiQualityScore": 4.08,
       "writerUsed": "gemini-3.5-flash-lite"
     }
   ]
