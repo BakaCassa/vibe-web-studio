@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 21:56:36",
+  "updatedAt": "2026-12-20 03:37:44",
   "aiEngine": {
     "classifier": "gemini-decision-1",
     "writer": "gemini-3.5-flash-lite",
@@ -287,6 +287,23 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
+      "id": "news-anime-3b957bd2b5",
+      "board": "anime",
+      "title": "冬アニメ「SAKAMOTO DAYS」第2期、ABEMAで最新話まで全話無料配信決定！ 第1期も12月21日より全話無料に",
+      "summary": "冬アニメ『SAKAMOTO DAYS』第2期が、2027年1月18日より毎週月曜日24時30分からABEMAにて無料放送される。また、クール期間中は第2期を最新話まで全話無料配信するほか、第2期の放送開始に先駆け、第1期の全話無料配信も実施される。",
+      "link": "https://animeanime.jp/article/2026/12/19/105778.html",
+      "sourceId": "animeanime",
+      "sourceName": "Anime!Anime!",
+      "lang": "ja",
+      "publishedAt": "2026-12-19T17:00:03+08:00",
+      "tags": [
+        "新番情報"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 3.51,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-anime-30d5c19ae9",
       "board": "anime",
       "title": "アニメ「鵺の陰陽師」藤乃代葉役は内田秀、狂骨役は阿座上洋平 ボイス聴けるティザーPV",
@@ -303,6 +320,25 @@
       ],
       "aiConfidence": 0.98,
       "aiQualityScore": 3.79,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-faae33718d",
+      "board": "anime",
+      "title": "《我的英雄學院》宣布推出新作劇場版 原作堀越耕平親自擔任製作總指揮",
+      "summary": "由堀越耕平所著漫畫作品改編，動畫《我的英雄學院》今日於「Jump Festa 2027」舞台活動上，公開了劇場版的製作消息。 來自原作者的賀圖 《我的英雄學院》描述，在英雄存在於現實世界的社會中。一名名位綠谷出久的少年夢想成為英雄，並決心進入眾多英雄輩出的雄英高....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317147",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-19T15:56:34+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "動畫化"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 3.42,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -425,23 +461,23 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-anime-9a5545f86e",
+      "id": "news-anime-bfafd36cf6",
       "board": "anime",
-      "title": "「ワールドトリガー」REBOOTプロジェクト、「黒トリガー争奪編」来年10月放送 特報映像も",
-      "summary": "葦原大介原作によるアニメ「ワールドトリガー」のREBOOTプロジェクトが本格始動。TVアニメ「ワールドトリガー 1stシーズン」の「黒トリガー争奪編」が、2027年10月よりテレビ朝日系全国ネットにて",
-      "link": "https://news.yahoo.co.jp/articles/8859aa2bd775b84d00e018756b330beea332be82?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "Comic Natalie",
-      "lang": "ja",
-      "publishedAt": "2026-12-19T13:30:12+08:00",
+      "title": "World Trigger Anime Reboot Premieres October 2027",
+      "summary": "The World Trigger anime reboot has been confirmed to premiere in October 2027. The reboot will begin with the Black Trigger Retrieval Arc, following the initial meeting between Osamu Mikumo and Yuma Kuga…",
+      "link": "https://noisypixel.net/world-trigger-anime-reboot-october-2027-premiere-toei-animation/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-19T13:25:08+08:00",
       "tags": [
         "新番情報",
-        "官方公告",
         "發售日",
-        "PV預告"
+        "動畫化",
+        "官方公告"
       ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 3.93,
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.52,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -504,26 +540,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-anime-e1ac8b1b48",
-      "board": "anime",
-      "title": "《神樂鉢》公開首波宣傳影片與主視覺圖 諏訪部順一將參與配音演出",
-      "summary": "由外薗健所著作品改編，電視動畫《神樂鉢》今（19）日於「Jump Festa 2027」舞台活動上公開了首波主視覺圖、最新宣傳影片以及追加聲優情報。 《神樂鉢》故事描述，想成為刀匠的少年千鑛，每天都在父親的身邊修行。搞笑的父親與沈默寡言的兒子。原本以為充滿歡笑....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317139",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-19T11:17:16+08:00",
-      "tags": [
-        "新番情報",
-        "PV預告",
-        "動畫化",
-        "官方公告"
-      ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 4.04,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-anime-ca34f7182f",
       "board": "anime",
       "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
@@ -561,26 +577,6 @@
       ],
       "aiConfidence": 0.97,
       "aiQualityScore": 3.85,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-b882638a0b",
-      "board": "anime",
-      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-      "summary": "The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a teaser…",
-      "link": "https://myanimelist.net/news/75063997?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:45:17+08:00",
-      "tags": [
-        "新番情報",
-        "PV預告",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 4.02,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -763,20 +759,22 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-manga-536216c935",
+      "id": "news-manga-94415a81f3",
       "board": "manga",
-      "title": "藤崎竜「封神演義」連載開始30周年記念！初の大型原画展が27年4月開催 描きおろしキービジュアル公開",
-      "summary": "藤崎竜によるマンガ『封神演義』の連載開始30周年を記念する初の大型原画展「封神演義展」が、2027年4月21日から5月10日にかけて東京の松屋銀座8階イベントスクエアにて開催されることがわかった。発表に伴い、本展のために描かれた藤崎描きおろしのキービジュアルが公開され、チケットやオリジナルグッズの情報も到着した。",
-      "link": "https://animeanime.jp/article/2026/12/18/105748.html",
-      "sourceId": "animeanime",
-      "sourceName": "Anime!Anime!",
-      "lang": "ja",
-      "publishedAt": "2026-12-18T19:30:03+08:00",
+      "title": "Yen Press Licenses Yuri Manga Buying a Classmate Once a Week and Nine More Titles for June 2027",
+      "summary": "Yen Press has announced ten new acquisitions scheduled for release in June 2027, including six manga series, two light novels, and two audiobooks. Among the announcements are the manga adaptation of the yuri…",
+      "link": "https://noisypixel.net/yen-press-june-2027-buying-a-classmate-once-a-week-manga/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-19T04:43:08+08:00",
       "tags": [
+        "發售日",
+        "單行本",
         "官方公告"
       ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 3.67,
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.6,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -906,6 +904,61 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
+      "id": "news-game-f71f185764",
+      "board": "game",
+      "title": "Atlus Launches Metaphor: ReFantazio Localization Survey Seeking Feedback on Writing, Dialogue, and Character Portrayals",
+      "summary": "Atlus has launched a new 15-minute localization survey for Metaphor: ReFantazio, available until January 3, 2027. No gifts or prizes will be provided for completing this survey, but the company is seeking…",
+      "link": "https://noisypixel.net/metaphor-refantazio-localization-survey-writing-dialogue-feedback/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-20T03:10:55+08:00",
+      "tags": [
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.41,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-1a394f4e26",
+      "board": "game",
+      "title": "Roguelite Action Game ‘HOSHiN ENGi Re:surrection’ Unveils Second Trailer Teasing Story Elements",
+      "summary": "Shueisha Games and developer LASTWONDER have unveiled the second trailer for their upcoming roguelite action game HOSHiN ENGi Re:surrection, emphasizing more of the narrative at play. The game features an…",
+      "link": "https://noisypixel.net/hoshin-engi-resurrection-second-trailer-story-returning-characters/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-19T22:37:53+08:00",
+      "tags": [
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.51,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-b864d6a555",
+      "board": "game",
+      "title": "《封神演義 逆命承天》揭曉新主角與四不象、楊戩等豪華聲優陣容 藤崎龍全新繪製 BOSS「龍王」亮相",
+      "summary": "集英社遊戲今（19）日在「《封神演義 逆命承天》JUMP FESTA 2027 特別舞台」上，公開遊戲最新情報；為太公望配音的小野賢章與作為本次驚喜嘉賓亮相、為本作新主角「桃辰」配音的戶谷菊之介共同現身，現場也同步公開了由漫畫作者藤崎龍老師全新繪製的 BOSS 角色「龍王」。現場更公開遊戲最新宣傳影片介紹遊戲劇....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317151",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-19T22:15:36+08:00",
+      "tags": [
+        "PV預告",
+        "官方公告",
+        "RPG"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.1,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-game-4ab6b9bc94",
       "board": "game",
       "title": "Dissidia Duellum Final Fantasy Tifa character preview video released",
@@ -923,6 +976,25 @@
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 3.43,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-7f584084dd",
+      "board": "game",
+      "title": "Fantasy RPG Deckbuilder ‘MyriaSands’ Announced for PC and Mobile in 2027; Closed Beta Registration Now Open",
+      "summary": "Developer and publisher Nyota Games has announced its fantasy RPG deckbuilder, MyriaSands, scheduled to launch on PC and mobile devices in 2027. The team has also opened recruitment for the game’s first…",
+      "link": "https://noisypixel.net/myriasands-fantasy-rpg-deckbuilder-announced-2027-closed-beta/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-19T13:29:54+08:00",
+      "tags": [
+        "RPG",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.29,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -1059,64 +1131,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-cefea611b6",
-      "board": "game",
-      "title": "武俠 MMORPG《中華英雄 跨界征鋒》港澳服即將推出",
-      "summary": "由比泰悅心與中華網龍攜手合作營運、改編自經典港漫 IP 的武俠 MMORPG 線上遊戲《中華英雄跨界征鋒》即將迎來港澳服。 【以下內容為廠商提供資料原文】 《中華英雄》改編自暢銷港漫同名作品，遊戲中集結眾多知名的原著角色，如大名鼎鼎的華英雄....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317122",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-18T19:12:25+08:00",
-      "tags": [
-        "RPG",
-        "繁中化",
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.08,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-4c709fbe02",
-      "board": "game",
-      "title": "《輪迴保險公司 R.I.P.》新角色加入戰場 同步新增 38 種科技與 15 件神話裝備",
-      "summary": "俯視角 Roguelite 射擊動作遊戲《輪迴保險公司 R.I.P.》新角色 DLC 今（18）日上線，遊戲同時迎來新的科技進化系統，並新增 38 種科技與 15 件神話裝備。 【以下內容為廠商提供資料原文】 出勤名單上只有一個名字，到場的....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317121",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-18T19:07:37+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "Steam"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.12,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-game-1cc1c7144c",
-      "board": "game",
-      "title": "《白銀之城》×西門白噪特區實體活動12/19起登場 「生與死」雕塑裝置降臨西門",
-      "summary": "由 Elementa 發行、主打維多利亞上流社會與暗黑童話題材的跨平台大世界動作 RPG《白銀之城》（Silver Palace）已於 12 月 14 日全球開放公測。官方特別於台北捷運西門站 6 號出口「真善美廣場」設置「生與死」雕塑裝置物供玩家拍照，參加社群打卡貼文更有機會獲得 iPhone Duo。",
-      "link": "https://www.4gamers.com.tw/news/detail/84080/silver-palace-pop-up-event-to-launch-in-taipei-ximending-on-december-19",
-      "sourceId": "4gamers",
-      "sourceName": "4Gamers",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-18T18:47:36+08:00",
-      "tags": [
-        "RPG",
-        "官方公告",
-        "繁中化"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.11,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-game-97d9fe6514",
       "board": "game",
       "title": "Muramasa: Revenant Blades ‘The Tale of the Rebellion / the Devil’s Daughter’ gameplay",
@@ -1210,24 +1224,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-220c810acd",
-      "board": "game",
-      "title": "Disgaea 7 gets 4 new DLC packs on PS5, PS4, Switch 1, and Steam with discounted DLC bundles and more",
-      "summary": "This brings the Disgaea 7 Complete DLC to other platforms in the West after a delay with it being Switch 2-exclusive initially.",
-      "link": "https://www.rpgsite.net/news/21977-disgaea-7-complete-pc-ps5-release-dlc-even-more-bonus-stories-discount-bundle-price",
-      "sourceId": "rpgsite",
-      "sourceName": "RPG Site",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:41:00+08:00",
-      "tags": [
-        "RPG",
-        "Steam"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.28,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-game-845e1b5289",
       "board": "game",
       "title": "Warhammer 40,000: Dark Heresy introduces Touma Ortos in a new companion trailer",
@@ -1251,28 +1247,28 @@
     {
       "id": "article-anime-deep-1",
       "board": "anime",
-      "title": "2027動漫新番情報解析：從《神樂鉢》到人氣漫畫改編動畫的世界觀與聲優陣容全透視",
+      "title": "2027動漫新番情報解析：境界觸發者重啟與多部強檔作品蓄勢待發",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "本文為CYBER ACG RADAR的深度動漫專題，聚焦2027年備受矚目的多部漫畫改編電視動畫新番情報。透過官方在Jump Festa 2027與各大平台釋出的首波主視覺圖、宣傳PV預告以及華麗的聲優陣容情報，我們將為喜愛RPG與文字冒險敘事風格的玩家與觀眾，深入剖析這些作品在世界觀建構與跨媒體改編上的獨特魅力與觀賞亮點。",
+      "summary": "本文為CYBER ACG RADAR資深編輯的深度專題分析，聚焦2027年備受矚目的多部動畫新番情報。從葦原大介經典作品《境界觸發者 REBOOT》的重啟震撼彈，到《ごきげんよう、一局いかが？》與《鵺之陰陽師》等話題作的最新陣容與PV預告釋出，全面剖析背後的世界觀架構與跨媒體改編策略，帶領玩家與動漫迷一窺未來新番的龐大潛力與觀看亮點。",
       "sections": [
         {
-          "heading": "《神樂鉢》首波PV震撼公開 諏訪部順加入陣演繹刀匠復仇世界觀",
-          "body": "由外薗健所著並在動漫界引發高度關注的人氣作品《神樂鉢》，於「Jump Festa 2027」舞台活動中正式公開了首波主視覺圖、最新宣傳影片以及眾所期待的追加聲優情報。本作故事深刻描繪主角千鑛立志成為刀匠，原本與父親過著充滿歡笑與沈默交織的修行日常，卻在命運的巨變下踏上充滿宿命感的復仇與鍛刀之路。官方重磅宣布實力派聲優諏訪部順一將參與配音演出，這項消息無疑為作品的硬派世界觀與角色張力注入了強心針，完美契合喜愛深度劇情與濃厚敘事風格的動漫迷期待。"
+          "heading": "《境界觸發者 REBOOT》重啟企劃：跨越時空的戰術系統再進化",
+          "body": "在「Jump Festa 2027」舞台活動中，由葦原大介所著的經典之作正式宣布推出重啟動畫《境界觸發者 REBOOT》，並確定將於2027年10月開播同時公開特報影片。原作獨特的戰術體系與近界民防衛組織的系統化設定，向來深受重視策略與陣營博弈的硬核粉絲喜愛。本次重啟不僅象徵IP生命力的延續，更在製作技術與視覺表現上全面升級，預期將以更流暢的作畫重新演繹三門市的異界防衛戰，滿足廣大RPG與戰術愛好者的期待。"
         },
         {
-          "heading": "《ごきげんよう、一局いかが？》釋出前導預告 雙主角聲優陣容引領對弈新風潮",
-          "body": "改編自卯花つかさ原作的電視動畫《ごきげんよう、一局いかが？》（Good Day to You, How About a Game?），其官方網站於近期公開了首波前導宣傳影片、主視覺圖以及核心製作團隊與主演聲優名單。在備受矚目的角色設定方面，主角北王子冴確定由花岩香奈擔綱演出，而神南千星則交由船戸ゆり絵負責配音，兩位聲優更同步發表了充滿熱情的參與感言。這部作品透過細膩的日常互動與棋局對弈題材，展現出類似文字冒險遊戲般的沉浸式對話氛圍，勢必能在2027年的新番市場中吸引大批喜愛策略與角色情感交織的觀眾目光。"
+          "heading": "多樣化題材齊發：從日常博弈到異界陰陽師的聲優陣容解禁",
+          "body": "本季新番情報中，卯花つかさ原作的《ごきげんよう、一局いかが？》亦釋出首波主視覺與特報PV，確認由花岩香奈聲演主角北王子冴，船戸ゆり絵則擔綱神南千星一職，展現出獨特的對局氛圍。同時，改編自川江康太作品的《鵺之陰陽師》也在Jump Festa 2027的Jump Studio舞台上公開了額外的聲優組合與前導宣傳影片。這些作品透過精準的選角與氛圍營造，成功在開播前夕吸引了大量社群目光，展現出多元題材在動畫化過程中的強大轉譯能力。"
         },
         {
-          "heading": "多部話題新作全面引爆 跨媒體改編與新番情報總整理",
-          "body": "除了備受矚目的少年漫畫改編作之外，近期動漫界也迎來了多部人氣作品的重大情報解禁。包含改編自Lee Fiok原作的電視動畫《7-nin no Nemurihime》（Seven Sleeping Beauties），以及在Jump Studio舞台上大放異彩、改編自川江康太原作的《Nue no Onmyouji》（鵺之陰陽師），雙雙在官方活動中釋出了最新的前導宣傳影片與追加聲優陣容。這些作品透過精緻的PV預告與跨媒體策略，不僅完美還原了原作漫畫的核心魅力，更為廣大動漫愛好者建構出兼具奇幻冒險與RPG般探索樂趣的豐富世界觀。"
+          "heading": "視覺與陣容雙軌並進：《7-nin no Nemurihime》深化整體世界觀",
+          "body": "除了上述兩部作品外，Lee Fiok原作的《7-nin no Nemurihime》（七位睡美人）也於近期公開了額外的主要製作團隊、聲優名單以及前導宣傳影片。官方透過逐步釋出的情報與PV預告，持續堆疊作品的懸疑感與宏大世界觀。對於長期關注動漫市場的觀眾而言，這些作品在製作團隊與視覺呈現上的細膩打磨，不僅確保了動畫化的品質底線，更為日後延伸的周邊效應與跨媒體戰略奠定了扎實的基礎。"
         }
       ],
       "tags": [
         "新番情報",
-        "PV預告",
         "動畫化",
+        "PV預告",
         "官方公告"
       ],
       "sourceIds": [
@@ -1281,7 +1277,7 @@
         "natalie-comic"
       ],
       "relatedNewsIds": [
-        "news-anime-e1ac8b1b48",
+        "news-anime-8b0f16b539",
         "news-anime-564ba216c2",
         "news-anime-6f93f98646",
         "news-anime-ca34f7182f",
@@ -1289,8 +1285,8 @@
       ],
       "relatedLinks": [
         {
-          "title": "《神樂鉢》公開首波宣傳影片與主視覺圖 諏訪部順一將參與配音演出",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317139",
+          "title": "《境界觸發者 REBOOT》公開特報影片 第一季宣布 2027 年 10 月開播",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317143",
           "sourceName": "巴哈姆特 GNN"
         },
         {
@@ -1315,36 +1311,36 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:56:36+08:00",
-      "aiQualityScore": 4.04,
+      "publishedAt": "2026-12-20T03:37:44+08:00",
+      "aiQualityScore": 4.03,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-digest-1",
       "board": "anime",
-      "title": "2027年秋番強檔懶人包：咒術迴戰、境界觸發者REBOOT與治癒魔法重磅回歸",
+      "title": "CYBER ACG RADAR：人氣新番情報速報！咒術迴戰死滅迴游後篇與鵺の陰陽師最新PV解禁",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "掌握最新動漫新番情報！人氣大作《咒術迴戰》死滅迴游後篇與《境界觸發者》REBOOT黑トリガー争奪編雙雙震撼宣佈於2027年10月開播。同時，《治癒魔法的錯誤使用方式》第二季也釋出最新情報。本篇為讀者快速整理跨語系焦點情報、豪華聲優陣容與必追看點！",
+      "summary": "本期動漫焦點懶人包為玩家與動漫迷整理最新新番情报。人氣大作《咒術迴戰 死滅迴游 後編》正式宣佈將於2027年10月開播，並公開豪華聲優陣容與首波宣傳影片；同時，《鵺の陰陽師》也釋出包含角色語音的最新前導PV，帶來豐富的視覺與聽覺饗宴，滿足喜愛日系動漫與角色劇情的粉絲期待。",
       "sections": [
         {
-          "heading": "《咒術迴戰》死滅迴游後篇2027年10月開播 豪華聲優陣容公開",
-          "body": "備受矚目的超人氣動畫《咒術迴戰》第四期「死滅迴游 後編」在Jump Festa 2027舞台活動中震撼宣布將於2027年10月正式開播，並同步公開首波宣傳影片。隨著由羂索布局、讓咒術持有者互相廝殺的殘酷死滅迴游正式展開，官方也重磅揭曉關鍵新角色的豪華聲優陣容，其中「來栖華」將由小清水亜美擔綱演出，「天使」則交由實力派聲優沢城みゆき聲演，為緊湊刺激的劇情增添更多期待感與話題度。"
+          "heading": "《咒術迴戰 死滅迴游 後編》敲定2027年10月開播",
+          "body": "備受矚目的超人氣動畫《咒術迴戰》第4期《死滅迴游 後編》，在最新活動舞台上震撼宣布將於2027年10月正式開播。隨著羂索精心布局、引爆咒術持有者互相廝殺的殘酷死滅迴游正式展開，官方也同步公開了充滿張力的首波動畫宣傳影片，帶領粉絲搶先感受未來緊湊且致命的戰鬥氛圍，成為動漫社群高度關注的絕對焦點。"
         },
         {
-          "heading": "《境界觸發者》REBOOT計畫啟動 經典黑トリガー爭奪編重現",
-          "body": "由葦原大介原作改編的人氣作品《境界觸發者》迎來重大企劃，正式啟動「REBOOT專案」。官方確認電視動畫1st賽季中的「黑トリガー争奪編」將於2027年10月起在朝日電視台系列全國網正式播出，並同步釋出特報映像。對於喜愛這部充滿戰術策略與團隊合作風格的粉絲而言，這次的重啟企劃絕對是重溫經典戰役與感受高張力戰鬥魅力的絕佳機會，千萬不能錯過後續的更多情報釋出。"
+          "heading": "豪華聲優陣容加盟！關鍵新角色情報公開",
+          "body": "伴隨開播日程的確定，《咒術迴戰 死滅迴游 後編》同步釋出牽動劇情走向的重量級聲優情報。官方確認劇中扮演關鍵核心的來栖華將由實力派聲優小清水亜美擔綱配音，而神祕的「天使」一角則交由人氣聲優沢城みゆき詮釋。兩位頂級聲優的強勢加盟，勢必將為這場高張力的生存戰局帶來更具層次感的角色演繹與精采對決。"
         },
         {
-          "heading": "《治癒魔法的錯誤使用方式》第二季最新情報 視覺圖與製作陣容曝光",
-          "body": "除了多部重量級作品鎖定2027年10月黃金檔期外，官方網站亦針對人氣動畫續作《治癒魔法的錯誤使用方式》第二季（Chiyu Mahou no Machigatta Tsukaikata 2nd Season）釋出了全新進展。本次不僅公開了精美的前導視覺圖，更一併解禁了全新的製作團隊與聲優陣容，預計將延續獨特的異世界冒險與非典型治療魔法的熱血喜劇風格，持續為喜愛奇幻RPG與冒險題材的動漫迷帶來精彩的追番體驗。"
+          "heading": "《鵺の陰陽師》前導PV曝光與聲優陣容揭曉",
+          "body": "除了咒術迴戰的重磅消息外，改編自川江康太原作的TV動畫《鵺の陰陽師》也釋出了話題性十足的全新前導宣傳影片。在本次公開的影像中，不僅能搶先聆聽七咲、藤乃代葉與狂骨的角色語音，官方也正式宣布藤乃代葉將由內田秀飾演、狂骨則由阿座上洋平擔綱，透過豐富的聲影表現為作品蓄積極高的期待值與討論熱度。"
         }
       ],
       "tags": [
         "PV預告",
         "新番情報",
-        "發售日",
-        "官方公告"
+        "官方公告",
+        "發售日"
       ],
       "sourceIds": [
         "gnn",
@@ -1356,8 +1352,8 @@
         "news-anime-f14ef6f4bf",
         "news-anime-e9cae0f8fb",
         "news-anime-03f53da7e6",
-        "news-anime-b882638a0b",
-        "news-anime-9a5545f86e"
+        "news-anime-9834f2dbf2",
+        "news-anime-30d5c19ae9"
       ],
       "relatedLinks": [
         {
@@ -1376,112 +1372,112 @@
           "sourceName": "Anime!Anime!"
         },
         {
-          "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-          "url": "https://myanimelist.net/news/75063997?_location=rss",
+          "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
+          "url": "https://myanimelist.net/news/75066938?_location=rss",
           "sourceName": "MyAnimeList News"
         },
         {
-          "title": "「ワールドトリガー」REBOOTプロジェクト、「黒トリガー争奪編」来年10月放送 特報映像も",
-          "url": "https://news.yahoo.co.jp/articles/8859aa2bd775b84d00e018756b330beea332be82?source=rss",
+          "title": "アニメ「鵺の陰陽師」藤乃代葉役は内田秀、狂骨役は阿座上洋平 ボイス聴けるティザーPV",
+          "url": "https://news.yahoo.co.jp/articles/6c7baf6ec3735762dc0c35c5739fa2cbdae25ed3?source=rss",
           "sourceName": "Comic Natalie"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:44:36+08:00",
-      "aiQualityScore": 4.35,
+      "publishedAt": "2026-12-20T03:25:44+08:00",
+      "aiQualityScore": 4.28,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-release-1",
       "board": "anime",
-      "title": "2027動漫新番情報速遞：境界觸發者重啟與咒術迴戰死滅回游後編震撼定檔",
+      "title": "2027動漫強檔情報大公開：咒術迴戰死滅迴游後篇與境界觸發者重啟版十月開播",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "CYBER ACG RADAR 為您鎖定最新動漫新番發售與播出情報！超人氣作品《境界觸發者 REBOOT》黑特加爭奪編與《咒術迴戰》第4期「死滅回游 後編」雙雙震撼宣布於 2027 年 10 月開播，並同步釋出首波 PV 預告與豪華聲優陣容，為廣大動漫迷帶來不容錯過的追番強檔。",
+      "summary": "為各位動漫迷整理最新新番放送情報！備受矚目的《咒術迴戰》動畫第四期《死滅迴游 後篇》確定於 2027 年 10 月正式開播，並公開首波宣傳影片與新角色聲優陣容。同期間，《境界觸發者》動畫重啟版也預告將於 2027 年 10 月回歸，帶來黑觸發爭奪篇的精彩熱血劇情，滿足廣大粉絲的期待。",
       "sections": [
         {
-          "heading": "《境界觸發者 REBOOT》黑特加爭奪編 2027年10月重磅回歸",
-          "body": "由葦原大介所著的熱門漫畫作品改編，官方在「Jump Festa 2027」舞台活動中正式宣布，《境界觸發者》重啟動畫《境界觸發者 REBOOT》將於 2027 年 10 月開播，並同步公開震撼的特報影片。本次重啟計畫將聚焦於第一季的「黑特加爭奪編」，預計於電視朝日系全國網路播出。對於喜愛經典戰術對決與細膩世界觀的粉絲來說，絕對是 2027 年秋季最受矚目的新番情報，請務必將播出時程納入追番清單中。"
+          "heading": "《咒術迴戰 死滅迴游 後篇》敲定 2027 年 10 月開播 新角色聲優陣容同步曝光",
+          "body": "由芥見下下所著的人氣漫畫改編，動畫《咒術迴戰》第四期《死滅迴游 後篇》在最新舞台活動中正式宣布將於 2027 年 10 月開播。官方同步公開了首波宣傳影片，展示由羂索精心布局、引發咒術持有者互相廝殺的殘酷死滅迴游篇章。此外，備受關注的關鍵新角色來栖華／天使確定分別由實力派聲優小清水亜美與澤城みゆき擔綱演出，豪華的聲優陣容與精彩的PV預告絕對值得粉絲們持續關注並將開播時程筆記下來。"
         },
         {
-          "heading": "《咒術迴戰》第4期「死滅回游 後編」公開 PV 與豪華聲優陣容",
-          "body": "備受矚目的超人氣動畫《咒術迴戰》迎來重大新番情報，官方正式宣布第4期「死滅回游 後編」確定於 2027 年 10 月起開始放送。隨著播出日期的公開，官方也同步釋出了收錄最新畫面的第4期 PV 第 1 彈。此外，劇情中扮演關鍵角色的新角色「來栖華／天使」將分別由知名聲優小清水亞美與澤城美雪擔綱配音，強大的聲優陣容與高潮迭起的劇情發展，勢必將再次掀起全球動漫迷的熱烈討論與高度期待。"
+          "heading": "《境界觸發者》動畫重啟版確認十月開篇 從黑觸發爭奪篇再次點燃熱血",
+          "body": "喜愛經典戰鬥與團隊戰術題材的動漫迷們有福了！官方正式確認《境界觸發者》動畫重啟版將於 2027 年 10 月隆重開播。本次的重啟企劃將以原汁原味的黑觸發爭奪篇（Black Trigger Retrieval Arc）作為故事起點，重新演繹三雲修與空閑遊真兩人最初相遇的經典時刻。對於喜愛原作宏大世界觀與精密戰鬥系統的觀眾來說，這絕對是 2027 年秋季不可錯過的強檔追番首選，強烈建議提前將檔期排入清單之中。"
         },
         {
-          "heading": "多部強檔新番接力登場 掌握 2027 追番入手建議",
-          "body": "除了上述兩部重量級作品外，多部人氣動畫也陸續公開了最新動態。包括《治癒魔法的錯誤使用方式》第二季釋出了全新視覺圖與聲優名單，預計於 2027 年夏季開播；而短篇動畫《Everyday Host Season 2》也公布了追加聲優、主題曲與主宣傳影片，確定於 2027 年冬季登場。建議各位動漫愛好者可以依照季節時程提前規劃追番排程，鎖定各大官方平台釋出的最新 PV 與試玩動態，第一時間掌握最完整的作品情報。"
+          "heading": "人氣新作《神樂鉢》春季放送情報公開 ABEMA 平台確定進行世界最速免費放送",
+          "body": "除了秋季的大作連發，2027 年春季檔期也迎來令人振奮的放送情報。話題作《神樂鉢》確定將於 2027 年 4 月 3 日起，每週六晚間 22 時 30 分在 ABEMA 平台進行地上波同時及世界最速免費放送。本作由 Cypic 動畫工作室精心打造，提供日本全國甚至海外觀眾能透過網路零時差同步收看的高品質體驗。喜愛緊湊劇情與獨特美學風格的讀者們，務必把握春季放送的最新動態，享受流暢的觀影樂趣。"
         }
       ],
       "tags": [
         "新番情報",
-        "PV預告",
         "發售日",
-        "官方公告"
+        "官方公告",
+        "PV預告"
       ],
       "sourceIds": [
-        "gnn",
         "animeanime",
         "mal",
-        "natalie-comic"
+        "gnn",
+        "noisypixel"
       ],
       "relatedNewsIds": [
-        "news-anime-8b0f16b539",
         "news-anime-03f53da7e6",
-        "news-anime-b882638a0b",
-        "news-anime-9a5545f86e",
-        "news-anime-9834f2dbf2"
+        "news-anime-9834f2dbf2",
+        "news-anime-f14ef6f4bf",
+        "news-anime-91e7c4f1ff",
+        "news-anime-bfafd36cf6"
       ],
       "relatedLinks": [
-        {
-          "title": "《境界觸發者 REBOOT》公開特報影片 第一季宣布 2027 年 10 月開播",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317143",
-          "sourceName": "巴哈姆特 GNN"
-        },
         {
           "title": "「呪術廻戦」第4期「死滅回游 後編」27年10月より放送！PV第1弾公開 来栖華／天使役は小清水亜美&沢城みゆき",
           "url": "https://animeanime.jp/article/2026/12/19/105772.html",
           "sourceName": "Anime!Anime!"
         },
         {
-          "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-          "url": "https://myanimelist.net/news/75063997?_location=rss",
-          "sourceName": "MyAnimeList News"
-        },
-        {
-          "title": "「ワールドトリガー」REBOOTプロジェクト、「黒トリガー争奪編」来年10月放送 特報映像も",
-          "url": "https://news.yahoo.co.jp/articles/8859aa2bd775b84d00e018756b330beea332be82?source=rss",
-          "sourceName": "Comic Natalie"
-        },
-        {
           "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
           "url": "https://myanimelist.net/news/75066938?_location=rss",
           "sourceName": "MyAnimeList News"
+        },
+        {
+          "title": "《咒術迴戰 死滅迴游 後篇》宣布 2027 年 10 月開播 首波宣傳影片同步公開",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317146",
+          "sourceName": "巴哈姆特 GNN"
+        },
+        {
+          "title": "27年春アニメ「カグラバチ」ABEMAにて無料で地上波同時・世界最速放送が決定！4月3日より",
+          "url": "https://animeanime.jp/article/2026/12/19/105767.html",
+          "sourceName": "Anime!Anime!"
+        },
+        {
+          "title": "World Trigger Anime Reboot Premieres October 2027",
+          "url": "https://noisypixel.net/world-trigger-anime-reboot-october-2027-premiere-toei-animation/",
+          "sourceName": "Noisy Pixel"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:32:36+08:00",
-      "aiQualityScore": 4.25,
+      "publishedAt": "2026-12-20T03:13:44+08:00",
+      "aiQualityScore": 4.11,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-deep-1",
       "board": "manga",
-      "title": "跨世代動漫巨作齊發！火影忍者新作與網球王子大型合同祭典震撼登場",
+      "title": "跨媒體霸權再臨：火影忍者新作與網王盛典引爆2027年動漫浪潮",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "深入解析近期動漫與文字冒險娛樂圈的重量級動態。從岸本齊史親自操刀的《火影忍者》全新短篇連載，到《網球王子》結合原作、動畫與音樂劇的三位一體大型合同祭典，以及人氣輕小說的完結走向，本文為玩家與動漫迷帶來最全面且具深度的產業與世界觀系統分析。",
+      "summary": "本文深度解析近期震撼動漫界的重磅情報，聚焦岸本齊史經典回歸的《火影忍者 SHADOW RISING》短期連載世界觀布局、許斐剛《網球王子》三位一體大型合同祭典的跨領域策略，以及輕小說完結動態，為玩家與讀者剖析最新動漫產業趨勢與作品深層價值。",
       "sections": [
         {
-          "heading": "火影忍者傳奇延續：岸本齊史親自操刀《SHADOW RISING》空白期解密",
-          "body": "由知名漫畫家岸本齊史所創作的《火影忍者》系列，官方在近期盛大的「Jump Festa 2027」活動舞台上，正式公開了令全球粉絲振奮的全新漫畫作品《NARUTO -ナルト- SHADOW RISING》。本作預計將於 2027 年內在《週刊少年 Jump》展開短期連載。故事核心將聚焦於鳴人成為火影之前的關鍵空白時期，對於喜愛深度角色成長與世界觀補完的 RPG 敘事愛好者而言，這部作品無疑提供了極具考究價值的豐富劇情敘事架構與情感張力。"
+          "heading": "木葉傳奇續寫：岸本齊史《火影忍者 SHADOW RISING》空白期秘辛揭密",
+          "body": "備受全球動漫迷矚目的《火影忍者》系列迎來重大突破，作者岸本齊史確定於2027年內在《週刊少年Jump》推出全新短篇連載漫畫《火影忍者 SHADOW RISING》。本作自2026年10月紐約ComicCon首度曝光後便引發熱烈討論，並在Jump Festa 2027活動中正式公開最新預告。故事核心聚焦於主角鳴人成為火影之前的關鍵空白時期，透過深入的角色心境描繪與戰鬥系統背景補完，滿足龐大RPG粉絲對於世界觀細節的極致渴望。"
         },
         {
-          "heading": "跨媒體娛樂的極致展現：《網球王子》三位一體合同祭典盛大開跑",
-          "body": "跨媒體製作策略在當代動漫產業中扮演著關鍵角色，而許斐剛的經典作品《網球王子》系列便為此立下了完美典範。官方正式宣布將舉辦名為「TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-」的大型合同活動，活動預定於 2027 年 7 月 17 日盛大展開。這場盛會史無前例地將原作漫畫、動畫系列以及音樂劇三者完美融合，展現出強大且高度整合的IP生態系，為長期支持的粉絲帶來全方位的沉浸式娛樂體驗與情感共鳴。"
+          "heading": "原作、動畫與音樂劇交織：網球王子2027三位一體大型合同慶典",
+          "body": "由許斐剛所創作的長青神作《網球王子》系列，近日震撼宣布將舉辦集結原作、動畫與音樂劇的大規模合同祭典活動「TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-」，預定於2027年7月17日盛大展開。這種將多重媒體載體徹底融合的戰略，不僅展現出IP強大的跨界整合能力，更透過舞台演出與原作內容的深度聯動，為長期支持的粉絲帶來極具沉浸感的視聽饗宴，堪稱動漫界跨媒體行銷的教科書級示範。"
         },
         {
-          "heading": "輕小說與衍生作品動態：從文字冒險架構看熱門IP的完美轉生與完結",
-          "body": "在輕小說與文字冒險遊戲領域中，知名作品的動態同樣牽動著核心玩家與讀者的心。根據插畫家 Sukima 官方社群帳號的最新公告，由 FUNA 創作的人氣輕小說作品《利用能力安度晚年！依靠波旬的輕鬆領地防衛》即將迎來第 14 集的完結篇。這類作品往往具備濃厚的 RPG 養成與策略文字冒險要素，透過獨特的世界觀設定與系統化戰鬥成長，為喜愛文字互動與輕小說敘事的讀者帶來一段段精采且完整的冒險旅程，也為當代 ACG 市場的長青生態寫下完美註解。"
+          "heading": "輕小說與IP生態系演進：從劇情完結到全方位娛樂佈局",
+          "body": "除了重量級少年漫畫的復歸與大型企劃，知名輕小說作品《我決定靠道具存活！》也迎來了重要的歷史節點，官方繪師Sukima於12月10日透過社群正式宣布，由FUNA所撰寫的系列將以第14集迎來最終完結。這類作品往往具備濃厚的RPG奇幻冒險色彩與豐富的文字冒險敘事魅力，其故事的圓滿落幕象徵著一個世代輕小說IP的階段性任務完成。綜合上述各項情報，2027年的動漫與遊戲市場正朝向更深度的跨界共生與世界觀擴展全面邁進。"
         }
       ],
       "tags": [
@@ -1531,29 +1527,29 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:56:36+08:00",
+      "publishedAt": "2026-12-20T03:37:44+08:00",
       "aiQualityScore": 4.19,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-digest-1",
       "board": "manga",
-      "title": "2027動漫界震撼彈：火影忍者全新短篇連載與大型企劃懶人包",
+      "title": "2027動漫界震撼彈：火影忍者全新短篇連載與經典IP大勢回歸",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "CYBER ACG RADAR 為您統整最新動漫界焦點情報！岸本齊史老師經典名作《火影忍者》確定於 2027 年推出全新短期連載漫畫《NARUTO -ナルト- SHADOW RISING》，補完鳴人成為火影前的空白故事。同時，Jump 官方也重磅啟動集結多位大師級漫畫家的超級新星大獎賽，加上《網球王子》大型合同活動，陪伴粉絲迎向 2027 年的熱血新篇章。",
+      "summary": "CYBER ACG RADAR 為您整理最新動漫焦點！岸本齊史老師執筆的《火影忍者》全新漫畫作品《NARUTO -ナルト- SHADOW RISING》確定於 2027 年在週刊少年 Jump 展開短期連載，引爆全球粉絲熱議。同時，Jump 官方也重磅推出集結多位重量級漫畫家的全新大賽，為 ACG 迷帶來滿滿的精彩看點。",
       "sections": [
         {
-          "heading": "岸本老師重磅回歸！《火影忍者 SHADOW RISING》2027年短暫連載啟動",
-          "body": "各位忍迷準備好迎接全新冒險了嗎？由岸本齊史老師親自操刀的《火影忍者》系列全新漫畫作品《NARUTO -ナルト- SHADOW RISING》，在日前於日本舉辦的「Jump Festa 2027」活動舞台上正式宣布，預計將於 2027 年內於《週刊少年 Jump》展開短期連載。其實這項重磅製作情報最早於 2026 年 10 月的紐約 ComicCon 首次曝光，而在今日的活動中更進一步釋出了最新的預告影片，讓全球粉絲再次燃起熱血的忍者魂。"
+          "heading": "火影忍者重磅回歸！2027年空白故事短期連載確定",
+          "body": "由岸本齊史老師所創作的經典奇幻冒險漫畫《火影忍者》，在今日的「Jump Festa 2027」活動舞台上迎來了令全球粉絲振奮的重大發表。官方正式宣布全新漫畫作品《NARUTO -ナルト- SHADOW RISING》將於 2027 年內在《週刊少年 Jump》展開短期連載。這項製作情報最早於 2026 年 10 月的紐約 ComicCon 首次曝光，而在今日的活動中更進一步釋出了新一波的預告影片，讓喜愛忍界冒險的讀者們期待值直接拉到最高點。"
         },
         {
-          "heading": "聚焦鳴人成為火影前的空白故事，補完龐大世界觀",
-          "body": "對於喜愛 RPG 與冒險劇情的動漫迷而言，這絕對是不可錯過的年度大作。本次推出的《火影忍者 SHADOW RISING》將聚焦於一段特別的時間軸，故事內容主要描述主角漩渦鳴人「成為火影之前」的空白故事。透過岸本齊史老師細膩的筆觸與精采的奇幻冒險設定，讀者將能深入探索角色在成長路上的心境轉折與未曾公開的關鍵事件，完美補完原作龐大的世界觀，絕對是粉絲今年必追的焦點項目。"
+          "heading": "鳴人成為火影前的祕密！探索未知的空白冒險篇章",
+          "body": "根據官方目前公開的情報指出，這次的全新企劃《NARUTO -ナルト- SHADOW RISING》將聚焦於一段特別的故事時空。劇情主要描述鳴人成為火影之前的空白故事，填補原作中尚未詳細交代的重要歷程。對於熱愛 RPG 式角色成長歷程與深刻角色劇情的文字冒險與動漫迷來說，這部作品不僅能再次感受忍道的熱血精神，更能深入探索角色在成長路上的心境轉折與全新試煉，絕對是 2027 年不可錯過的必追焦點。"
         },
         {
-          "heading": "Jump 聯手大師舉辦超級賞，網球王子跨界合同祭典同步引爆",
-          "body": "除了《火影忍者》的重磅回歸，近期漫畫界還有許多備受矚目的官方公告與活動。集英社為了發掘明日之星，近期正式啟動了 Jump 超級戰鬥漫畫大獎，並重金邀請到《SAKAMOTO DAYS 坂本日常》、《BLEACH 死神》、《我的英雄學院》、《黑色五葉草》以及《咒術迴戰》等神級作品的原作者擔任評審，提供極具吸引力的出版機會與獎金。此外，許斐剛經典作品《網球王子》也宣布將舉辦原作、動畫與音樂劇三位一體的超大型合同活動「TENIPURI TRINITY FESTA 2027」，為 2027 年的 ACG 業界掀起一波波高潮。"
+          "heading": "JUMP超級漫畫大賞啟動！大師陣容齊聚評選新星",
+          "body": "除了人氣作品的連載重磅回歸外，漫畫界近期也迎來了振奮人心的創作者盛事。官方正式宣布舉辦「Jump Super Battle Manga Award」全新漫畫大賽，並邀請了多位業界頂尖的漫畫家擔任評審陣容，其中包括鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等重量級大師。本次大賽提供極具吸引力的出版機會與高額獎金，旨在挖掘並培育下一代充滿潛力的漫畫新星，為整體動漫產業注入源源不絕的全新創意與活力。"
         }
       ],
       "tags": [
@@ -1603,54 +1599,56 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:44:36+08:00",
+      "publishedAt": "2026-12-20T03:25:44+08:00",
       "aiQualityScore": 4.3,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-release-1",
       "board": "manga",
-      "title": "岸本齊史重磅回歸！2027動漫盛事與人氣漫畫連載情報總整理",
+      "title": "CYBER ACG RADAR：2027動漫與漫畫發售情報總覽，火影忍者新作與百合單行本企劃大公開",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "CYBER ACG RADAR 為您鎖定最新漫畫情報！岸本齊史老師人氣新作《NARUTO -ナルト- SHADOW RISING》確定於 2027 年週刊少年 Jump 展開連載。同時，《網球王子》大型合同祭典與冬merge漫畫新作連發消息全面公開，帶領讀者掌握第一手發售與連載動態。",
+      "summary": "為各位動漫迷整理最新發售與連載情報！本期聚焦2027年重磅作品，包含《火影忍者》全新漫畫新作預告、Yen Press公布的六部百合與輕小說單行本發售排程，以及多部知名漫畫家的全新連載動態，帶您掌握第一手入手與追番時程。",
       "sections": [
         {
-          "heading": "火影忍者全新篇章！岸本齊史力作 2027 登陸週刊少年 Jump",
-          "body": "備受全球動漫迷高度關注的重磅消息！《火影忍者》系列全新漫畫作品《NARUTO -ナルト- SHADOW RISING》正式確定將於 2027 年內在《週刊少年 Jump》開始連載。這項新作製作情報最早於 2026 年 10 月紐約 ComicCon 首次曝光，並在隨後的 Jump Festa 2027 活動中釋出最新預告影片，引發社群熱烈討論。對於喜愛熱血冒險與忍者題材的讀者來說，這絕對是 2027 年最不可錯過的王道漫畫盛事。"
+          "heading": "火影忍者原作新作強勢回歸 2027週刊少年Jump連載確定",
+          "body": "備受全球動漫迷關注的《火影忍者》系列迎來重大喜訊！官方正式宣布全新漫畫作品《NARUTO -ナルト- SHADOW RISING》預計於2027年內在《週刊少年Jump》正式開始連載。這項新作製作情報最早於2026年10月的紐約ComicCon首次曝光，而在今日的Jump Festa 2027活動上，官方更進一步公開了新一波的預告影片，讓粉絲們的期待值直接拉到最高。對於喜愛熱血冒險與忍者題材的讀者來說，這絕對是2027年最不可錯過的重磅連載計畫，請務必持續鎖定後續的官方發售與連載日期公告。"
         },
         {
-          "heading": "《網球王子》跨界盛會！原作、動畫與音樂劇三位一體大集結",
-          "body": "由許斐剛創作的不朽經典《網球王子》系列，官方正式宣布將舉辦結合原作漫畫、動畫與音樂劇的大規模合同大型活動「TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-」，預定於 2027 年 7 月 17 日盛大登場。這場跨界聯動活動集結了作品的三大核心魅力，不僅是粉絲朝聖的年度焦點，更將為所有支持網王多年的讀者與觀眾帶來前所未有的沉浸式體驗。"
+          "heading": "Yen Press 2027年6月單行本新刊陣容 百合與輕小說強檔齊發",
+          "body": "歐美知名出版商 Yen Press 近期正式公布了預定於 2027 年 6 月發售的十部全新授權作品清單，其中包含六部漫畫系列、兩部輕小說以及兩部有聲書。在本次的單行本發售陣容中，最受矚目的焦點之一便是百合漫畫改編作品的強勢登場。對於喜愛收藏實體單行本、關注細膩情感與人際互動題材的讀者而言，這波 2027 年夏季的出版清單提供了相當豐富的入手選擇。建議粉絲們可以提前關注各大通路與官方發售時程，以便在上市第一時間將心儀的單行本作品納入收藏。"
         },
         {
-          "heading": "冬梅漫畫新連載連發！冬目景與松本大洋強檔齊發",
-          "body": "除了重量級續作與大型活動外，近期漫畫界也迎來多部話題新連載。曾創作《昨日之歌》的知名漫畫家冬目景正式推出全新漫畫作品《Aranagi-sama》，此作改編自其 2016 年發表的早期單篇短篇漫畫，正式展開長期連載。同時，松本大洋也推出了全新系列《Mukashi no Hanashi Series: Ai no Eigatachi》，已於 12 月 11 日正式發售，為漫畫迷提供豐富的入手選擇。"
-        },
-        {
-          "heading": "人氣輕小說改編強檔！最強賢者漫畫化作品全面登場",
-          "body": "在輕小說漫畫化方面同樣話題不斷，由 Chama 負責作畫、改編自十車すズ（Shinkoshoto）人氣輕小說的全新漫畫版《Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai》已正式於週二火熱推出。本作結合了讀者喜愛的奇幻冒險與強大主角設定，帶來精彩刺激的轉生與冒險體驗，是喜愛 RPG 風格與異世界漫畫迷不可錯過的優質新作。"
+          "heading": "網球王子大型合同活動與漫畫大師新連載情報齊發",
+          "body": "除了火影忍者與百合單行本外，近期動漫界還有多項不容錯過的精彩情報。由許斐剛創作的《網球王子》系列迎來原作、動畫與音樂劇三位一體的大規模合同活動「TENIPURI TRINITY FESTA 2027 -OUR PRINCE OF TENNIS-」，預定於2027年7月17日盛大舉辦，為粉絲帶來全方位的視聽饗宴。另一方面，漫畫界也迎來大師級創作者的新連載動態，包含以《昨日之歌》聞名的冬目景推出全新《Aranagi-sama》漫畫，以及松本大洋推出全新《Mukashi no Hanashi》系列作品，為2027年的漫畫板塊注入滿滿活力。"
         }
       ],
       "tags": [
         "發售日",
-        "連載動態",
         "官方公告",
-        "新番情報"
+        "連載動態",
+        "單行本"
       ],
       "sourceIds": [
+        "noisypixel",
         "natalie-comic",
         "ann",
         "4gamers"
       ],
       "relatedNewsIds": [
+        "news-manga-94415a81f3",
         "news-manga-9fd385b14e",
         "news-manga-65a0f72839",
         "news-manga-ed29128d11",
-        "news-manga-12d0894433",
-        "news-manga-e9a6b3255a"
+        "news-manga-12d0894433"
       ],
       "relatedLinks": [
+        {
+          "title": "Yen Press Licenses Yuri Manga Buying a Classmate Once a Week and Nine More Titles for June 2027",
+          "url": "https://noisypixel.net/yen-press-june-2027-buying-a-classmate-once-a-week-manga/",
+          "sourceName": "Noisy Pixel"
+        },
         {
           "title": "「テニスの王子様」原作・アニメ・ミュージカルが一体となる大規模合同イベント開催",
           "url": "https://news.yahoo.co.jp/articles/2553efc12a551d7a1c67a35bdf8a9b7cb23f7b78?source=rss",
@@ -1670,44 +1668,39 @@
           "title": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
           "url": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
           "sourceName": "Anime News Network"
-        },
-        {
-          "title": "Chama Launches New Manga Based on Shinkoshoto's Light Novels",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
-          "sourceName": "Anime News Network"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:32:36+08:00",
-      "aiQualityScore": 3.98,
+      "publishedAt": "2026-12-20T03:13:44+08:00",
+      "aiQualityScore": 4.05,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-deep-1",
       "board": "game",
-      "title": "CYBER ACG RADAR：近期 RPG 與文字冒險新作連發，繁中化與深度系統全面解析",
+      "title": "深度剖析 RPG 與文字冒險新作：繁中化浪潮、暗黑轉職與最終章推理風暴",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "本期 CYBER ACG RADAR 聚焦多款備受矚目的 RPG 與文字冒險遊戲大作。從動作 RPG《龍之劍：覺醒》的大型版本更新與繁中語音實裝，到暗黑童話風格的《白銀之城》線下實體活動，以及文字冒險《Staffer Endroll: 改竄》與牌組構築新作《ミリアサンズ》的最新情報，為玩家帶來全方位的深度系統與跨界動態解析。",
+      "summary": "本專題深入探討近期 RPG 與文字冒險遊戲的重大改版與新作發表。從《龍之劍：覺醒》的繁中配音實裝、《瑪奇 Mobile》的暗黑術士轉職，到文字冒險《Staffer Endroll: 改竄》與牌組構築 RPG《ミリアサンズ》的最新情報，全面解析其世界觀與玩法系統的進化亮點。",
       "sections": [
         {
-          "heading": "《龍之劍：覺醒》1.2版本上線：中英配音實裝與全新英雄登場",
-          "body": "由韓國研發團隊 Hound13 打造的開放世界動作角色扮演遊戲《龍之劍：覺醒》，於 12 月 18 日正式推出 1.2 版本重大更新。本次更新最受玩家矚目的焦點，莫過於全面實裝了中文與英文配音，大幅提升華語圈玩家在探索開放世界時的沉浸感與代入體驗。官方同時同步公開了精采的配音預告影片，並釋出 3 名全新英雄以及專屬的萊莎英雄任務，讓喜愛動作 RPG 的玩家能夠在豐富的劇情與流暢打擊感中，體驗研發團隊承襲《龍之谷》精神所淬煉出的全新冒險篇章。"
+          "heading": "《龍之劍：覺醒》1.2 版本：繁中配音上線與開放世界動作系統進化",
+          "body": "由韓國研發團隊 Hound13 開發、承襲《龍之谷》製作精髓的開放世界動作角色扮演遊戲《龍之劍：覺醒》，於 1.2 版本更新中迎來了重磅的繁體中文與英文配音實裝。這項在地化策略不僅大幅強化了中文圈玩家的沉浸感，同步推出的 3 名新英雄與萊莎英雄任務，更進一步拓展了動作 RPG 的戰術深度與角色養成維度。透過精緻的配音預告影片釋出，研發團隊展現出對華語市場的高度重視，讓玩家能在更無障礙的語言環境中體驗高品質的動作打擊快感與廣闊的冒險世界觀。"
         },
         {
-          "heading": "暗黑童話交織現實：《白銀之城》跨平台公測與西門町實體活動開跑",
-          "body": "主打維多利亞上流社會與暗黑童話題材的跨平台大世界動作 RPG《白銀之城》，自 12 月 14 日全球開放公測以來話題不斷。為了拉近與玩家之間的距離，官方特別選定台北捷運西門站 6 號出口的「真善美廣場」，自 12 月 19 日起設置震撼力十足的「生與死」大型雕塑裝置藝術。玩家不僅能親臨現場拍照打卡，參與社群活動更有機會將最新 iPhone Duo 帶回家。這場結合虛擬大世界與實體地標的跨界行銷策略，成功在社群引爆高度關注，展現出極強的泛娛樂宣傳力道。"
+          "heading": "《瑪奇 Mobile》深淵排名與全新暗黑術士：戰鬥風格的極致轉變",
+          "body": "由 NEXON 發行、devCAT 開發的跨平台 MMORPG《瑪奇 Mobile》於 12 月 16 日推出重大改版，正式實裝治癒師系全新轉職職業「暗黑術士」。此職業帶來操縱暗影、以生命換取強大戰力的獨特戰鬥機制，徹底顛覆了傳統治療者的定位，為喜愛策略操作的冒險家提供全新挑戰。搭配本次同步登場的「深淵排名」系統以及豐富的冬季慶典與迎新年系列活動，不僅活化了遊戲整體的經濟與社群生態，也展現出開發團隊持續透過職業多樣化來深化遊戲玩法的長遠營運企圖心。"
         },
         {
-          "heading": "文字冒險與RoguelikeRPG新訊：最終章啟動與牌組構築新作募集",
-          "body": "在文字冒險與策略 RPG 領域，近期同樣迎來多項振奮人心的發表。超能力推理文字冒險《Staffer》系列正式公開最終章計畫的第一作《Staffer Endroll: 改竄》，預定於 2027 年免費配信，讓玩家透過雙主角視角阻止災厄、解開謎團。另一方面，NYOTAGAMES 也發表了結合デッキ構築與ローグライク探索的全新 RPG《ミリアサンズ》，預計於 2027 年登陸 PC 與智慧型手機平台，並於即日起正式展開第 1 回封閉β測試「起筆測試」的玩家招募，滿足喜愛深度策略玩法的核心群體。"
+          "heading": "文字冒險與戰略 RPG 新星：《Staffer Endroll》與《ミリアサンズ》的創新佈局",
+          "body": "在文字冒險與策略 RPG 領域，近期同樣迎來令人振奮的最終章與新作情報。Team Tetrapod 發表了超能力推理文字冒險《Staffer》系列最終章首作《Staffer Endroll: 改竄》，預計於 2027 年免費配信，透過雙主角設定與災厄阻止的懸疑主線，延續系列的高人氣解謎魅力。另一方面，NYOTAGAMES 發表了結合牌組構築與ローグライク（Roguelike）探索的全新 RPG《ミリアサンズ》，預計 2027 年登陸 PC 與手機雙平台，並於今日啟動「起筆測試」CBT 招募。這兩款作品分別在文本敘事與隨機戰術探索上展現強大企圖心，極大地豐富了玩家在文字冒險與深度 RPG 領域的遊戲選擇。"
         }
       ],
       "tags": [
         "RPG",
         "官方公告",
-        "繁中化",
-        "PV預告"
+        "PV預告",
+        "發售日"
       ],
       "sourceIds": [
         "gnn",
@@ -1718,7 +1711,7 @@
       ],
       "relatedNewsIds": [
         "news-game-c2dea0a0f8",
-        "news-game-1cc1c7144c",
+        "news-game-e39a6dce84",
         "news-game-97d9fe6514",
         "news-game-85e96af79f",
         "news-game-fe3782be07"
@@ -1730,8 +1723,8 @@
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "《白銀之城》×西門白噪特區實體活動12/19起登場 「生與死」雕塑裝置降臨西門",
-          "url": "https://www.4gamers.com.tw/news/detail/84080/silver-palace-pop-up-event-to-launch-in-taipei-ximending-on-december-19",
+          "title": "《瑪奇Mobile》全新轉職職業「暗黑術士」登場 共享冬季慶典與迎新年等系列活動",
+          "url": "https://www.4gamers.com.tw/news/detail/84077/mabinogi-mobile-darkshaman-debut",
           "sourceName": "4Gamers"
         },
         {
@@ -1751,66 +1744,60 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:56:36+08:00",
-      "aiQualityScore": 3.85,
+      "publishedAt": "2026-12-20T03:37:44+08:00",
+      "aiQualityScore": 3.91,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-digest-1",
       "board": "game",
-      "title": "本週RPG與ADV速報：中文配音實裝、暗黑術士登場與新作情報懶人包",
+      "title": "ACG速報懶人包：《封神演義》豪華聲優陣容曝光、新作RPG連發與經典重製情報大公開",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "掌握本週動漫與RPG遊戲圈的最新核心動態！多款熱門作品迎來重磅更新，包括《龍之劍：覺醒》正式實裝中文配音與新英雄、《瑪奇 Mobile》推出全新轉職職業「暗黑術士」，以及結合デッキ構築的 Roguelike 新作《ミリアサンズ》展開 CBT 招募，為玩家帶來豐富的冒險體驗與必追看點。",
+      "summary": "本期CYBER ACG RADAR為玩家帶來最新RPG與動漫遊戲情報懶人包。涵蓋集英社《封神演義 逆命承天》公開全新主角與豪華聲優陣容、Owlcat戰錘新作釋出夥伴預告，以及香草社動作RPG與Deckbuildingローグライク新作《ミリアサンズ》等跨語系注目焦點，帶領玩家快速掌握核心看點。",
       "sections": [
         {
-          "heading": "《龍之劍：覺醒》1.2版本上線，中英文配音與新英雄同步登場",
-          "body": "由韓國 Hound13 開發的開放世界動作角色扮演遊戲《龍之劍：覺醒》迎來 1.2 版本重大更新。本次改版最大的亮點在於正式實裝了玩家期待已久的中文與英文配音，大幅提升沉浸感。官方同步公開了精采的配音預告影片，並推出 3 名全新英雄以及專屬的萊莎英雄任務，邀請喜愛動作 RPG 的玩家再次登入遊戲，體驗更具代入感的冒險旅程。"
+          "heading": "《封神演義 逆命承天》公開豪華聲優與新主角",
+          "body": "在JUMP FESTA 2027特別舞台上，集英社遊戲重磅公開RPG新作《封神演義 逆命承天》的最新情報。官方邀請為太公望配音的小野賢章，以及驚喜嘉賓、為新主角「桃辰」獻聲的戶谷菊之介同台亮相。現場同步曝光四不象、楊戩等豪華聲優名單，並展示由漫畫作者藤崎龍老師親自全新繪製的強敵BOSS「龍王」，配合最新宣傳影片，瞬間點燃動漫迷與原作粉絲的無限期待。"
         },
         {
-          "heading": "《瑪奇 Mobile》迎來冬季改版，全新治癒師系「暗黑術士」登場",
-          "body": "由 NEXON 發行、devCAT 開發的跨平台 MMORPG《瑪奇 Mobile》於日前推出全新改版，正式解鎖治癒師系的全新轉職職業「暗黑術士」。此職業主打操縱暗影並以生命換取強大戰力的獨特戰鬥風格，為戰鬥戰術帶來更多變化。此外，官方也同步推出全新「深淵排名」系統，並舉辦豐富的冬季慶典與迎新年系列活動，讓冒險家在寒冬中享受滿滿的福利與挑戰。"
+          "heading": "人氣動漫與經典IP改編RPG新作接連釋出實機情報",
+          "body": "除了經典動漫改編作品備受矚目，多款備受期待的RPG與動作遊戲也釋出最新動態。Marvelous與Vanillaware公開了《Muramasa: Revenant Blades》的最新實機遊玩影片，展示精彩的橫向卷軸動作RPG魅力。同時，人氣作品《為美好的世界獻上祝福！》也正式宣布其「trouble-life RPG」衍生新作將於2027年2月28日在日本正式推出，為粉絲帶來充滿歡樂與麻煩的冒險生活。"
         },
         {
-          "heading": "結合牌組構築與探索，全新Roguelike RPG《ミリアサンズ》發表",
-          "body": "在跨語系的新作消息方面，NYOTAGAMES 正式發表結合デッキ構築與ローグライク探索的全新 RPG《ミリアサンズ》。本作預計於 2027 年在 PC 與智慧型手機平台上推出，玩家將扮演世界上僅存的 13 位魔法師之一，以奪回王座為目標展開冒險。官方於今日起正式展開第 1 回「起筆測試」的 CBT 參與者招募，吸引了許多喜愛策略戰鬥與地城探索玩家的高度關注。"
+          "heading": "硬核戰錘與全新構築類ローグライクRPG齊發",
+          "body": "在歐美與原創RPG戰線方面，Owlcat工作室為《Warhammer 40,000: Dark Heresy》釋出了全新夥伴宣傳片，正式介紹身陷醜聞的前審訊官Touma Ortos，深化其黑暗奇幻的敘事魅力。另一方面，NYOTAGAMES也正式發表結合牌組構築與ローグライク探索的PC與手機新作RPG《ミリアサンズ》，並同步宣布自即日起展開首波CBT封閉測試玩家招募，搶攻策略RPG市場。"
         }
       ],
       "tags": [
         "RPG",
-        "官方公告",
         "PV預告",
-        "繁中化"
+        "官方公告",
+        "發售日"
       ],
       "sourceIds": [
         "gnn",
         "rpgsite",
-        "4gamers",
         "gematsu",
         "4gamer"
       ],
       "relatedNewsIds": [
-        "news-game-c2dea0a0f8",
+        "news-game-b864d6a555",
         "news-game-845e1b5289",
-        "news-game-e39a6dce84",
         "news-game-97d9fe6514",
-        "news-game-fe3782be07"
+        "news-game-fe3782be07",
+        "news-game-000d21c98d"
       ],
       "relatedLinks": [
         {
-          "title": "中文配音正式上線！《龍之劍：覺醒》推出 1.2 版本更新 同步新增 3 名新英雄與萊莎英雄任務",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317127",
+          "title": "《封神演義 逆命承天》揭曉新主角與四不象、楊戩等豪華聲優陣容 藤崎龍全新繪製 BOSS「龍王」亮相",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317151",
           "sourceName": "巴哈姆特 GNN"
         },
         {
           "title": "Warhammer 40,000: Dark Heresy introduces Touma Ortos in a new companion trailer",
           "url": "https://www.rpgsite.net/news/21974-warhammer-40k-dark-heresy-touma-ortos-new-companion-trailer",
           "sourceName": "RPG Site"
-        },
-        {
-          "title": "《瑪奇Mobile》全新轉職職業「暗黑術士」登場 共享冬季慶典與迎新年等系列活動",
-          "url": "https://www.4gamers.com.tw/news/detail/84077/mabinogi-mobile-darkshaman-debut",
-          "sourceName": "4Gamers"
         },
         {
           "title": "Muramasa: Revenant Blades ‘The Tale of the Rebellion / the Devil’s Daughter’ gameplay",
@@ -1821,38 +1808,47 @@
           "title": "世界に残された13人の魔法使いの1人となり，王座奪還を目指せ！ デッキ構築とローグライク探索を組み合わせたRPG「ミリアサンズ」発表。CBT参加者を本日から募集",
           "url": "https://www.4gamer.net/games/067/G106788/20261216054/",
           "sourceName": "4Gamer.net"
+        },
+        {
+          "title": "KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan",
+          "url": "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
+          "sourceName": "Gematsu"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:44:36+08:00",
-      "aiQualityScore": 3.89,
+      "publishedAt": "2026-12-20T03:25:44+08:00",
+      "aiQualityScore": 3.97,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-release-1",
       "board": "game",
-      "title": "年末壓軸RPG與文字冒險特報：Steam限免派對新作與天草大亂重磅登場",
+      "title": "本週精選RPG與文字冒險特報：Steam派對限免與仁王3大型DLC震撼登場",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "年末遊戲陣容強勢引爆！本期CYBER ACG RADAR為玩家精選多款重磅發售與限免特價情報。包含吸血鬼倖存者團隊最新3D派對遊戲Steam限時免費、暗黑戰國RPG《仁王3》DLC第二彈「天草大亂」震撼登陸PS5與Steam，以及備受期待的超能力推理文字冒險完結篇免費配信預告，絕對是玩家入手與探索的最佳時機。",
+      "summary": "為各位玩家整理本週最受矚目的RPG與文字冒險遊戲情報！包含知名開發商poncle推出的Steam派對新作限時免費、動作RPG《仁王3》第二彈DLC開打，以及超能力推理系列最終章與《龍之劍：覺醒》中文配音更新，立即掌握最新發售與入手好康。",
       "sections": [
         {
-          "heading": "大蒜神話再臨！《Vampire Party》Steam限時48小時免費入手",
-          "body": "由知名獨立遊戲開發商poncle傾力打造的全新3D多人派對遊戲《Vampire Party》，日前已正式在Steam平台盛大推出。為了回饋廣大玩家的支持，官方同步展開了限時48小時的免費領取活動。玩家只要在台灣時間12月21日截止前登入Steam平台並將其加入收藏庫，即可永久免費獲得這款歡樂又混亂的派對新作。遊戲中玩家將能再次體驗拿大蒜與石頭砸向朋友的惡趣味互動，非常適合在年末假期與三五好友一同連線同樂，感受別開生面的歡樂競技氛圍。"
+          "heading": "《吸血鬼倖存者》團隊新作！3D多人派對遊戲Steam限時免費中",
+          "body": "由知名獨立開發商poncle所打造的3D多人派對遊戲新作《Vampire Party》，已於Steam平台正式推出，並同步展開48小時的限時免費領取活動。玩家只要在台灣時間12月21日止的期限內完成領取，即可將這款歡樂又刺激的派對遊戲永久加入個人收藏庫中。遊戲中玩家可以體驗拿大蒜與石頭砸朋友的惡趣味互動，非常適合週末與好友一同上線開局，享受輕鬆有趣的快節奏派對時光。"
         },
         {
-          "heading": "黑暗戰國全面擴張！《仁王3》DLC第二彈「天草大亂」磅礡發布",
-          "body": "臺灣光榮特庫摩正式宣布，旗下深受玩家喜愛的黑暗戰國動作角色扮演遊戲《仁王3》，其DLC第二彈「天草大亂」已於PS5與Steam雙平台正式發布，並同步釋出精彩的上市宣傳影片。本次大型更新為玩家帶來了全新的冒險場景「島原」，並加入極具挑戰性的終局挑戰內容。對於喜愛硬派RPG、追求極致戰鬥爽感與豐富劇情的玩家而言，這絕對是不可錯過的年度壓軸盛宴，現在就登入遊戲挑戰全新強敵與極限吧。"
+          "heading": "黑暗戰國戰火再燃！《仁王3》DLC第二彈「天草大亂」正式發布",
+          "body": "臺灣光榮特庫摩正式宣布，黑暗戰國動作角色扮演遊戲大作《仁王3》的DLC第二彈「天草大亂」已於PS5與Steam平台正式發布，並同步公開精彩的上市宣傳影片。本次DLC帶來了全新冒險場景「島原」，以及挑戰性十足的終局挑戰內容，等待各路高手前來挑戰極限。對於喜愛硬派RPG與戰國題材的玩家而言，這絕對是本週不可錯過的重量級更新內容，趕緊拿起武器重返戰場吧。"
         },
         {
-          "heading": "文字冒險最終章啟動！《STAFFER ENDROLL: 改竄》預告明年免費配信",
-          "body": "備受文字冒險遊戲迷關注的超能力推理名作《Staffer》系列，開發團隊Team Tetrapod正式發表了系列最終章的全新企劃。作為最終章幕開け的第一作《STAFFER ENDROLL: 改竄》，官方已確定將於2027年採取免費配信的形式推出。本作將描繪兩位主角齊聚一堂共同阻止巨大災厄的懸疑精彩故事，對於喜愛深度劇本與文字解謎愛好者來說，這項消息無疑為未來的遊戲清單注入了一劑強心針，值得玩家持續關注後續的最新動態。"
+          "heading": "超能力推理系列最終章啟動！《STAFFER ENDROLL: 改竄》預告免費配信",
+          "body": "備受文字冒險遊戲迷喜愛的「Staffer」系列迎來重大消息，開發團隊Team Tetrapod正式發表了最終章項目的首部作品《STAFFER ENDROLL: 改竄》。官方預告該作將於2027年採免費形式推出，劇情講述兩位主角將齊聚一堂共同阻止可怕災厄的推理故事。喜愛懸疑劇情與文字冒險解謎的玩家們，務必將這款極具潛力的系列最終章作品加入追蹤清單，準備迎接精彩絕倫的超能力推理盛宴。"
+        },
+        {
+          "heading": "沉浸感大幅提升！《龍之劍：覺醒》1.2版本重磅推出中文配音",
+          "body": "由韓國知名研發團隊Hound13打造的開放世界動作角色扮演遊戲《龍之劍：覺醒》，正式推出了1.2版本大型更新。本次更新的最大亮點在於正式實裝了玩家期待已久的中文與英文配音，讓玩家在體驗精彩劇情時能有更強烈的沉浸感。同步登場的還有3名全新英雄以及專屬的萊莎英雄任務，官方也釋出了最新的配音預告影片，喜愛動作RPG與中文在地化內容的玩家千萬不要錯過這次的豪華改版。"
         }
       ],
       "tags": [
         "Steam",
-        "發售日",
         "特價試玩",
+        "發售日",
         "官方公告"
       ],
       "sourceIds": [
@@ -1865,7 +1861,7 @@
         "news-game-a05e252e41",
         "news-game-85e96af79f",
         "news-game-5ddbd9c2d0",
-        "news-game-4c709fbe02"
+        "news-game-c2dea0a0f8"
       ],
       "relatedLinks": [
         {
@@ -1889,14 +1885,14 @@
           "sourceName": "AUTOMATON JP"
         },
         {
-          "title": "《輪迴保險公司 R.I.P.》新角色加入戰場 同步新增 38 種科技與 15 件神話裝備",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317121",
+          "title": "中文配音正式上線！《龍之劍：覺醒》推出 1.2 版本更新 同步新增 3 名新英雄與萊莎英雄任務",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317127",
           "sourceName": "巴哈姆特 GNN"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-19T21:32:36+08:00",
-      "aiQualityScore": 3.8,
+      "publishedAt": "2026-12-20T03:13:44+08:00",
+      "aiQualityScore": 3.89,
       "writerUsed": "gemini-3.5-flash-lite"
     }
   ]
