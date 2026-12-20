@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 22:11:01",
+  "updatedAt": "2026-12-21 03:51:57",
   "aiEngine": {
     "classifier": "gemini-decision-1",
     "writer": "gemini-3.5-flash-lite",
@@ -229,6 +229,46 @@
   ],
   "news": [
     {
+      "id": "news-anime-7ae9cd72f5",
+      "board": "anime",
+      "title": "'Tank Chair' Gets Second Season in 2027",
+      "summary": "The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production. The official site also revealed an announcement visual (pictured) and promo. The second…",
+      "link": "https://myanimelist.net/news/75073450?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2026-12-20T22:51:46+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "PV預告",
+        "發售日"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 3.61,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-anime-de48af4c6a",
+      "board": "anime",
+      "title": "アニメ「戦車椅子」衝撃と熱狂の物語は次なるステージへ―！Season 2が制作決定＆2027年放送予定",
+      "summary": "TVアニメ『TANK CHAIR-戦車椅子-』の続編となるSeason 2の制作が決定した。2027年の放送が予定されている。これに伴い、原作者のやしろ学が描き下ろした「Season 2 制作決定ビジュアル」と、続編への期待を高める「Season 2 制作決定PV」が一挙に公開された。",
+      "link": "https://animeanime.jp/article/2026/12/20/105814.html",
+      "sourceId": "animeanime",
+      "sourceName": "Anime!Anime!",
+      "lang": "ja",
+      "publishedAt": "2026-12-20T22:30:03+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "PV預告",
+        "發售日"
+      ],
+      "aiConfidence": 0.97,
+      "aiQualityScore": 3.9,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-anime-efbb0a211b",
       "board": "anime",
       "title": "航海王新劇場版《ONE PIECE FILM GOD VALLEY》2027年8月日本上映",
@@ -326,26 +366,6 @@
       ],
       "aiConfidence": 0.97,
       "aiQualityScore": 4.01,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
-      "id": "news-anime-59c7a8ab71",
-      "board": "anime",
-      "title": "《SPY×FAMILY間諜家家酒》第四季2027年10月開播 劇場版第二彈同年冬季日本上映",
-      "summary": "遠藤達哉漫畫作品《SPY×FAMILY 間諜家家酒》改編電視動畫第四季確定於 2027 年 10 月播映。劇場版動畫第二彈則在同年冬季日本地區上映，官方已於今（20）日 Jump Festa 2027 活動上公開全新主視覺。",
-      "link": "https://www.4gamers.com.tw/news/detail/84110/spy-x-family-new-movie-set-for-winter-2027-season-4-to-premiere-in-october",
-      "sourceId": "4gamers",
-      "sourceName": "4Gamers",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-20T15:24:57+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告",
-        "動畫化"
-      ],
-      "aiConfidence": 0.97,
-      "aiQualityScore": 3.93,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -563,23 +583,21 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-anime-75477fd8e6",
-      "board": "anime",
-      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
-      "summary": "The Nue no Onmyouji (Nue's Exorcist) presentation at Jump Festa 2027's Jump Studio stage revealed an additional cast pair and a teaser promotional video on Saturday. The anime series adapting Kouta Kawae's…",
-      "link": "https://myanimelist.net/news/75069499?_location=rss",
+      "id": "news-manga-d0a6a56711",
+      "board": "manga",
+      "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+      "summary": "Tsuyoshi Takaki, the creator of Black Torch, began serializing a new manga, titled VATZ, on a new platform, 6B, on Monday. Takaki serialized the action supernatural manga in Jump SQ. from December 2016 to…",
+      "link": "https://myanimelist.net/news/75073547?_location=rss",
       "sourceId": "mal",
       "sourceName": "MyAnimeList News",
       "lang": "en",
-      "publishedAt": "2026-12-19T15:07:18+08:00",
+      "publishedAt": "2026-12-20T23:28:13+08:00",
       "tags": [
-        "新番情報",
-        "PV預告",
-        "動畫化",
-        "官方公告"
+        "連載動態",
+        "發售日"
       ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 3.62,
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.33,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -744,23 +762,6 @@
       "aiConfidence": 0.87,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-01bb53d4f6",
-      "board": "manga",
-      "title": "「ドラえもん」を飾る・ 集める・ 持ち歩く！ マンガの“コマ割り”に見立てた新感覚トイ「プラコミック」で名シーンを楽しもう♪",
-      "summary": "ドラえもんとのび太の名シーンをタカラトミーの「プラコミック ドラえもん 」を持ち歩いたり、飾ったり……さまざまなスタイルで楽しめる！",
-      "link": "https://animeanime.jp/article/2026/12/20/105788.html",
-      "sourceId": "animeanime",
-      "sourceName": "Anime!Anime!",
-      "lang": "ja",
-      "publishedAt": "2026-12-20T09:30:03+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.8,
-      "aiQualityScore": 2.48,
-      "classifierUsed": "gemini-decision-1"
     },
     {
       "id": "news-manga-ed29128d11",
@@ -984,23 +985,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-701edbd4b0",
-      "board": "game",
-      "title": "不死の少女の記憶を追体験し，1000年にわたって隠されてきた真実に迫る。終末後の世界を描くSFアドベンチャー「1000xRESIST」，Epic Games Storeで無料配布中",
-      "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「1000xRESIST」の無料配布を実施している。期間は2026年12月21日1：00まで。",
-      "link": "https://www.4gamer.net/games/848/G084842/20261220001/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "lang": "ja",
-      "publishedAt": "2026-12-20T09:47:35+08:00",
-      "tags": [
-        "特價試玩"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.04,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-game-88ef92b12e",
       "board": "game",
       "title": "EGS一日限免《1000xRESIST》好評科幻敘事冒險24小時限時免費 以複製人之身揭開千年謊言",
@@ -1092,25 +1076,6 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
-      "id": "news-game-7f584084dd",
-      "board": "game",
-      "title": "Fantasy RPG Deckbuilder ‘MyriaSands’ Announced for PC and Mobile in 2027; Closed Beta Registration Now Open",
-      "summary": "Developer and publisher Nyota Games has announced its fantasy RPG deckbuilder, MyriaSands, scheduled to launch on PC and mobile devices in 2027. The team has also opened recruitment for the game’s first…",
-      "link": "https://noisypixel.net/myriasands-fantasy-rpg-deckbuilder-announced-2027-closed-beta/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-19T13:29:54+08:00",
-      "tags": [
-        "RPG",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.29,
-      "classifierUsed": "gemini-decision-1"
-    },
-    {
       "id": "news-game-471e2792df",
       "board": "game",
       "title": "正体を隠し，血への飢えにあらがう。TRPG「ヴァンパイア：ザ・マスカレード第5版 日本語版」の“物理書籍”が予約受付スタート",
@@ -1164,6 +1129,24 @@
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 3.48,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
+      "id": "news-game-2960943a74",
+      "board": "game",
+      "title": "スマホ向け新作「幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-」の事前登録受付がスタート。TVアニメをベースとした5対5のバトルRPG",
+      "summary": "AKLASLABOは2026年12月18日，新作スマートフォンゲーム「幽☆遊☆白書頂上武術会-BURNINGSPIRIT-」の事前登録受付を開始した。本作は，1992年から1995年にかけて放送されたTVアニメ「幽☆遊☆白書」をベースとしたバトルRPGで，おなじみのキャラクターたちによる5対5のバトルを楽しめる。",
+      "link": "https://www.4gamer.net/games/068/G106859/20261218063/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "lang": "ja",
+      "publishedAt": "2026-12-18T23:14:46+08:00",
+      "tags": [
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.18,
       "classifierUsed": "gemini-decision-1"
     },
     {
@@ -1222,6 +1205,24 @@
       "classifierUsed": "gemini-decision-1"
     },
     {
+      "id": "news-game-220c810acd",
+      "board": "game",
+      "title": "Disgaea 7 gets 4 new DLC packs on PS5, PS4, Switch 1, and Steam with discounted DLC bundles and more",
+      "summary": "This brings the Disgaea 7 Complete DLC to other platforms in the West after a delay with it being Switch 2-exclusive initially.",
+      "link": "https://www.rpgsite.net/news/21977-disgaea-7-complete-pc-ps5-release-dlc-even-more-bonus-stories-discount-bundle-price",
+      "sourceId": "rpgsite",
+      "sourceName": "RPG Site",
+      "lang": "en",
+      "publishedAt": "2026-12-17T21:41:00+08:00",
+      "tags": [
+        "RPG",
+        "Steam"
+      ],
+      "aiConfidence": 0.99,
+      "aiQualityScore": 3.28,
+      "classifierUsed": "gemini-decision-1"
+    },
+    {
       "id": "news-game-845e1b5289",
       "board": "game",
       "title": "Warhammer 40,000: Dark Heresy introduces Touma Ortos in a new companion trailer",
@@ -1245,22 +1246,22 @@
     {
       "id": "article-anime-deep-1",
       "board": "anime",
-      "title": "2027動漫新番情報解析：人氣大作第四季與劇場版連發的宏觀展望",
+      "title": "航海王與膽大黨領銜！2027年動漫強檔跨媒體戰略與宏觀解析",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "結合 Jump Festa 2027 的最新震撼情報，本文深度剖析多部現象級動漫作品的跨媒體戰略與檔期規劃。從《SPY×FAMILY 間諜家家酒》與《膽大黨》的強勢續作與劇場版接力，到《黑暗集會 第二季》與原創新作的系統性鋪陳，為喜愛深度世界觀的動漫迷與玩家帶來全面且具前瞻性的宏觀解析。",
+      "summary": "迎向2027年動漫界盛事，Jump Festa 2027活動公開多部超人氣作品的重磅情報。從航海王30週年紀念劇場版、膽大黨與間諜家家酒的續作與劇場版雙軌並行，到黑暗集會與話題新番的登場，本文將從系統化視角深度解析各大IP的跨媒體布局與對動漫迷的時代意義。",
       "sections": [
         {
-          "heading": "現象級 IP 的宏觀跨媒體佈局：間諜家家酒第四季與劇場版雙管齊下",
-          "body": "遠藤達哉人氣漫畫改編作品《SPY×FAMILY 間諜家家酒》在 Jump Festa 2027 舞台上拋出震撼彈，官方正式宣布電視動畫第四季將於 2027 年 10 月開播，並同步公開由角色設計門脇聰繪製的精美祝賀視覺圖。除了電視螢幕的續作外，官方更進一步公開劇場版動畫第二彈預定於同年冬季在日本上映的重磅消息。這種將電視動畫與劇場版交織的跨媒體戰略，不僅維持了 IP 在市場上的高熱度，也透過劇院級的視覺呈現滿足觀眾對世界觀深度延展的期待，展現出成熟商業動畫的系統化運作。"
+          "heading": "航海王三十週年里程碑：劇場版神之谷震撼登場",
+          "body": "尾田榮一郎的長青神作《航海王》即將於2027年7月22日正式迎來連載30週年。官方在Jump Festa 2027活動上重磅宣佈，30週年紀念企劃的劇場版動畫《ONE PIECE FILM GOD VALLEY》將定於2027年8月6日在日本地區正式上映。這項跨媒體企劃不僅是对原作漫長歷史的極致致敬，更透過劇場版規格的宏大敘事，深入挖掘作品世界觀的核心歷史，滿足全球龐大粉絲多年來對核心劇情的深度期待。"
         },
         {
-          "heading": "王道與懸疑的雙重奏：《膽大黨》第三季與劇場版時程解禁",
-          "body": "龍幸伸所著的熱門作品《膽大黨》同樣在 Jump Festa 2027 活動中公開大量關鍵情報。電視動畫《膽大黨 第三季》確定將於 2027 年 7 月正式開播，官方除了釋出最新主視覺圖外，亦同步解禁追加聲優等核心資訊。更令人振奮的是，官方在活動尾聲直接預告《膽大黨》將於 2028 年推出劇場版。這種緊湊且長遠的製作排程，對於喜愛快節奏、獨特超自然與動作元素交織的觀眾而言，無疑提供了極具穩定性的觀賞體驗與持續擴張的故事沉浸感。"
+          "heading": "Jump系霸權雙雄交鋒：膽大黨與間諜家家酒續作連發",
+          "body": "人氣作品《膽大黨》在活動中正式宣佈電視動畫第三季將於2027年7月開播，並同步公開主視覺圖與追加聲優情報，更預告2028年將推出劇場版，展現強大的IP延續性。同場競技的《SPY×FAMILY 間諜家家酒 Season 4》也預定於2027年10月開播，並搭配第二部劇場版於2027年冬季登場。這種電視動畫與劇場版交織的雙軌發行策略，精準鞏固了兩部作品在當代動漫市場的頂級聲量與觀眾黏著度。"
         },
         {
-          "heading": "靈異驚悚與原創新番的深度交會：《黑暗集會》第二季與多元魅力",
-          "body": "除了長青大作的續篇外，兼具靈異與驚悚要素的近藤憲一原作《黑暗集會 第二季》也在本次活動中公開了前導宣傳影片，預定於 2027 年 7 月開播。故事聚焦於擁有靈媒體質的幻燈河螢多朗如何面對過去靈障陰影並試圖回歸社會，這種帶有強烈心理壓迫感與策略對抗的世界觀，為追求深度劇情的觀眾提供了獨特的懸疑體驗。同時，如鵜花司原作《Gokigen You Ikkyoku Ikaga?》等作品也公開了主要聲優組合、工作人員及前導視覺圖，預計於 2027 年正式登場，展現出多元題材在動畫化過程中的精緻製作系統與強大吸引力。"
+          "heading": "多元題材百花齊放：黑暗集會與話題新番的沉浸魅力",
+          "body": "除了王道霸權作品的強勢連發，由近藤憲一所著的靈異題材作品《黑暗集會 第二季》也在活動中公開前導宣傳影片，確認將於2027年7月開播。結合具備靈媒體質的主角與獨特的怪談設定，為喜愛懸疑與另類劇情的觀眾帶來深刻的沉浸體驗。同時，如宇野花司原作的電視動畫《Gokigen You, Ikkyoku Ikaga?》也曝光了主演聲優陣容與前導視覺圖，預計於2027年開播，進一步豐富了整體動畫市場的多元風貌。"
         }
       ],
       "tags": [
@@ -1275,7 +1276,7 @@
         "gnn"
       ],
       "relatedNewsIds": [
-        "news-anime-59c7a8ab71",
+        "news-anime-efbb0a211b",
         "news-anime-564ba216c2",
         "news-anime-a8b8e8786b",
         "news-anime-21fea3f7a5",
@@ -1283,8 +1284,8 @@
       ],
       "relatedLinks": [
         {
-          "title": "《SPY×FAMILY間諜家家酒》第四季2027年10月開播 劇場版第二彈同年冬季日本上映",
-          "url": "https://www.4gamers.com.tw/news/detail/84110/spy-x-family-new-movie-set-for-winter-2027-season-4-to-premiere-in-october",
+          "title": "航海王新劇場版《ONE PIECE FILM GOD VALLEY》2027年8月日本上映",
+          "url": "https://www.4gamers.com.tw/news/detail/84114/one-piece-film-god-valley-will-release-in-2027-august",
           "sourceName": "4Gamers"
         },
         {
@@ -1309,29 +1310,29 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T22:11:01+08:00",
-      "aiQualityScore": 4.3,
+      "publishedAt": "2026-12-21T03:51:57+08:00",
+      "aiQualityScore": 4.29,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-digest-1",
       "board": "anime",
-      "title": "2027年夏季動漫新番情報懶人包：黑暗集會與鏈鋸人刺客篇強勢來襲",
+      "title": "2027年夏季動漫新番情報懶人包：黑暗集會第二季與鏈鋸人刺客篇震撼公開",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "為各位動漫迷整理最新發布的熱血與驚悚強檔情報！備受矚目的《黑暗集會 第二季 京都・弑逆桔梗編》與《鏈鋸人 刺客篇》雙雙鎖定 2027 年夏季開播，並釋出吸睛的全新 PV 預告與強大聲優陣容，絕對是接下來不容錯過的追番焦點。",
+      "summary": "為各位ACG愛好者整理最新動漫情報，2027年夏季迎來多部強檔大作！包括人氣動畫《黑暗集會 第二季》宣布於7月開播，並加入豪華聲優陣容；《鏈鋸人 刺客篇》也確定在2027年夏天開播並公開最新PV；此外，《ONE PIECE FILM GOD VALLEY》劇場版也鎖定8月6日上映，絕對是粉絲們不能錯過的新番盛宴。",
       "sections": [
         {
-          "heading": "重磅恐怖驚悚強檔《黑暗集會 第二季》公開前導宣傳",
-          "body": "由近藤憲一原作改編的電視動畫《黑暗集會 第二季》今日於「Jump Festa 2027」舞台活動上大放異彩，正式公開名為「京都・弑逆桔梗編」的最新前導宣傳影片。官方確定本作預定於 2027 年 7 月正式開播，並同步揭曉全新角色與豪華聲優陣容，其中神社のおじさん將由知名聲優石田彰擔綱演出，充滿懸疑與濃厚恐怖元素的詭譎氛圍，勢必將再度掀起一波驚悚動漫的追番熱潮，喜愛靈異題材的觀眾絕對不能錯過這部續作。"
+          "heading": "《黑暗集會 第二季》京都弑逆桔梗編敲定2027年7月開播",
+          "body": "由近藤憲一所著的熱門作品改編，電視動畫《黑暗集會 第二季》在「Jump Festa 2027」舞台活動中大放異彩，正式公開前導宣傳影片。官方宣布本作將於2027年7月開播，副標題定為「京都・弑逆桔梗編」，並追加了包含石田彰飾演神社のおじさん等全新聲優陣容，將再次以強烈的恐怖演出與緊湊的劇情吸引喜愛懸疑與另類題材的粉絲關注。"
         },
         {
-          "heading": "《鏈鋸人 刺客篇》敲定 2027 年夏季開播並公開豪華聲優",
-          "body": "人氣大作《鏈鋸人》的最新續作《鏈鋸人 刺客篇》正式宣佈將作為電視動畫於 2027 年夏季開播。隨著第三彈前導宣傳影片的曝光，官方也一次公開了令人振奮的全新聲優陣容，包括內田雄馬、置鮎龍太郎、能登麻美子、小林ゆう以及浦山迅等實力派聲優將全力參演。隨著劇情推進至高潮迭起的刺客篇章，各方勢力交織的殘酷戰鬥與錯綜複雜的劇情，將透過高規格的動畫製作再次震撼全球動漫迷的感官神經。"
+          "heading": "《鏈鋸人 刺客篇》公佈豪華新卡司與第三彈預告片",
+          "body": "備受期待的動畫續作《鏈鋸人 刺客篇》同樣在Jump Festa 2027活動中成為全場焦點，確定將於2027年夏季正式開播。官方不僅釋出最新的第三彈預告宣傳影片，更一次公開五位實力派新加入的豪華聲優名單，包含內田雄馬、置鮎龍太郎、能登麻美子、小林ゆう與浦山迅等人參與演出，為這場驚心動魄的刺客篇章注入更強大的聲勢與期待感。"
         },
         {
-          "heading": "跨界強檔劇場版與共通追番趨勢總結",
-          "body": "除了上述兩部備受期待的 2027 年夏季強檔電視動畫外，尾田榮一郎擔任原作與綜合製作人的全新劇場版動畫《ONE PIECE FILM GOD VALLEY》也正式敲定將於 2027 年 8 月 6 日公開，並同步釋出特報影片與前導視覺圖。從這波「Jump Festa 2027」釋出的最新情報來看，2027 年的 ACG 陣容可謂神仙打架，無論是充滿懸疑色彩的文字冒險與恐怖元素，或是熱血沸騰的冒險大作，都已提前預約了未來最值得關注的必追項目清單。"
+          "heading": "《ONE PIECE FILM GOD VALLEY》劇場版鎖定8月6日上映",
+          "body": "除了備受矚目的電視動畫之外，由原作尾田榮一郎擔任綜合製作人的全新劇場版動畫《ONE PIECE FILM GOD VALLEY》也公開了重大情報。官方正式宣布電影將於2027年8月6日上映，並同步曝光了極具張力的前導視覺圖與特報影片，讓海賊王粉絲們提前鎖定暑期檔期，準備迎接一場規模空前的冒險盛會。"
         }
       ],
       "tags": [
@@ -1381,60 +1382,55 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T21:59:01+08:00",
+      "publishedAt": "2026-12-21T03:39:57+08:00",
       "aiQualityScore": 4.34,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-release-1",
       "board": "anime",
-      "title": "Jump Festa 2027動漫強檔連發！《膽大黨》第三季與《鏈鋸人 刺客篇》2027暑期霸權預定",
+      "title": "膽大黨第三季敲定2027年七月開播！劇場版與熱血新番情報總整理",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "年度動漫盛事 Jump Festa 2027 釋出震撼情報，備受矚目的《膽大黨》第三季確認將於 2027 年 7 月開播，並同步公開追加聲優與 2028 年劇場版計畫。同時，《鏈鋸人 刺客篇》也公開第三彈預告與豪華配音陣容，加上《航海王》30週年劇場版情報，為動漫迷帶來豐富的追番與入手指南。",
+      "summary": "喜愛熱血王道與怪奇冒險的粉絲們注意！備受矚目的超人氣動畫《膽大黨》第三季正式宣布將於 2027 年 7 月開播，並同步公開震撼的主視覺圖與追加聲優陣容。官方更驚喜宣布劇場版將於 2028 年隆重登場，為喜愛這部作品的動漫迷們帶來連續不斷的精彩追番饗宴與入手建議。",
       "sections": [
         {
-          "heading": "《膽大黨》第三季 2027 年 7 月霸氣開播，追加聲優與 2028 劇場版情報一次看",
-          "body": "備受粉絲喜愛的超人氣作品《膽大黨》在今日的 Jump Festa 2027 舞台活動中，正式宣佈電視動畫第三季將於 2027 年 7 月開播的重磅消息。官方除了同步公開最新主視覺圖外，也揭曉了全新追加的豪華聲優陣容，其中備受關注的巴モラ將由小原好美飾演，卡シマレイコ則由小林ゆう擔綱演出。製作團隊方面延續高水準製作，由若野哲也擔任監督、石山正修負責角色設計。更令人振奮的是，官方在活動尾聲無預警加碼，宣佈《膽大黨》全新劇場版預定於 2028 年正式登場，讓喜愛這部作品的粉絲們未來幾年的追番行程被幸福填滿。"
+          "heading": "《膽大黨》第三季 2027 年 7 月強勢開播與聲優陣容解禁",
+          "body": "改編自龍幸伸老師筆下超人氣漫畫的電視動畫《膽大黨》，在「Jump Festa 2027」舞台活動中迎來重磅情報！官方正式宣布《膽大黨 第三季》確定將於 2027 年 7 月開播。隨著開播檔期確認，官方同步釋出全新主視覺圖與核心製作團隊名單，並揭曉兩位備受期待的追加聲優情報：角色「巴モラ」確定由小原好美飾演，而「カシマレイコ」則交由實力派聲優小林ゆう擔綱演出。結合奇幻、幽默與戰鬥要素的本作，絕對是 2027 年夏季不容錯過的頂級新番情報焦點。"
         },
         {
-          "heading": "《鏈鋸人 刺客篇》公開第三彈預告，豪華支援聲優陣容迎接 2027 夏季放送",
-          "body": "除了《膽大黨》的強勢回歸，同樣備受動漫迷高度關注的《鏈鋸人 刺客篇》（Chainsaw Man: Shikaku-hen）也在本次 Jump Festa 2027 上釋出最新進展。官方於週日活動中正式公開第三彈宣傳預告片（PV），並一口氣揭曉五位關鍵的支援角色聲優陣容。隨著放送時程鎖定於 2027 年夏季，這部集結黑暗奇幻與刺激戰鬥的熱門作品，勢必將在 2027 年 7 月掀起另一波現象級的追番熱潮。建議喜愛原作漫畫與熱血劇情的讀者們，可以提前關注後續的預告釋出與平台播映情報，以便第一時間鎖定這場視覺饗宴。"
+          "heading": "2028 年劇場版計畫啟動！打造全方位的怪奇動漫盛宴",
+          "body": "除了電視動畫第三季的播出日程讓人振奮外，在「Jump Festa 2027」舞台活動的尾聲，官方更進一步投下震撼彈，宣布《膽大黨》系列確定將於 2028 年推出全新劇場版作品！從電視動畫到大銀幕劇場版，官方展現出強大的作品企圖心。對於一路追隨漫畫單行本與動畫的粉絲而言，這意味著未來的幾年內將有源源不絕的精彩內容可以期待，無論是視聽震撼還是劇情張力都令人無比興奮，絕對值得粉絲們提前做好追番規劃。"
         },
         {
-          "heading": "迎接連載 30 週年里程碑，《航海王》全新劇場版 2027 年 8 月震撼上映",
-          "body": "尾田榮一郎的傳奇漫畫作品《航海王》即將迎來輝煌的連載 30 週年紀念，官方特別規劃了一系列盛大的紀念企劃。在今日的 Jump Festa 2027 活動中，官方正式宣佈 30 週年紀念企劃的重頭戲——全新劇場版動畫《ONE PIECE FILM GOD VALLEY》將於 2027 年 8 月 6 日在日本地區盛大上映。這部作品不僅是迎接 2027 年 7 月 22 日滿 30 週年的壓軸鉅獻，更預期將為全球航海王粉絲帶來深入原作核心祕密的劇情。對於喜愛劇場版規格與宏大世界觀的動漫迷來說，這絕對是 2027 年夏季不可錯過的觀影首選。"
+          "heading": "同期 Jump 系強檔齊發：鎖定 2027 暑期黃金追番檔期",
+          "body": "除了《膽大黨》的重磅消息之外，近期在各大動漫盛會中也釋出了多部 Jump 系作品的最新動態，包含《鏈鋸人 刺客篇》第三彈宣傳影片與豪華配音陣容，以及尾田榮一郎擔任綜合製作人的劇場版動畫《ONE PIECE FILM GOD VALLEY》敲定於 2027 年 8 月 6 日正式上映。對於熱愛精采戰鬥與深度劇情的動漫迷與玩家來說，2027 年的暑假檔期可說是眾星雲集。建議各位同好提前關注各平台與官方公告，掌握最新的繁中化與上映動態，第一時間入手最完整的觀影體驗。"
         }
       ],
       "tags": [
         "新番情報",
         "發售日",
         "官方公告",
-        "動畫化"
+        "PV預告"
       ],
       "sourceIds": [
         "gnn",
-        "4gamers",
         "animeanime",
-        "mal"
+        "mal",
+        "natalie-comic"
       ],
       "relatedNewsIds": [
         "news-anime-a8b8e8786b",
-        "news-anime-efbb0a211b",
         "news-anime-ac30850559",
         "news-anime-bcd0898faf",
-        "news-anime-a46b28b6a1"
+        "news-anime-a46b28b6a1",
+        "news-anime-5e69cca6e6"
       ],
       "relatedLinks": [
         {
           "title": "《膽大黨》動畫第三季 2027 年 7 月開播 主視覺圖等作品資訊解禁 劇場版預定 2028 年登場",
           "url": "https://gnn.gamer.com.tw/detail.php?sn=317160",
           "sourceName": "巴哈姆特 GNN"
-        },
-        {
-          "title": "航海王新劇場版《ONE PIECE FILM GOD VALLEY》2027年8月日本上映",
-          "url": "https://www.4gamers.com.tw/news/detail/84114/one-piece-film-god-valley-will-release-in-2027-august",
-          "sourceName": "4Gamers"
         },
         {
           "title": "「ダンダダン」小原好美がバモラ役、小林ゆうがカシマレイコ役に！ 第3期は2027年7月より放送",
@@ -1450,32 +1446,37 @@
           "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
           "url": "https://myanimelist.net/news/75072092?_location=rss",
           "sourceName": "MyAnimeList News"
+        },
+        {
+          "title": "「ONE PIECE FILM GOD VALLEY」公開は来年8月6日！ティザービジュアル＆特報も公開",
+          "url": "https://news.yahoo.co.jp/articles/9ea28889f94366b0a74d2999f0a38611bb7dc2ce?source=rss",
+          "sourceName": "Comic Natalie"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T21:47:01+08:00",
-      "aiQualityScore": 4.36,
+      "publishedAt": "2026-12-21T03:27:57+08:00",
+      "aiQualityScore": 4.39,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-deep-1",
       "board": "manga",
-      "title": "航向2027動漫盛事：死神外傳與火影新作引爆JUMP系漫畫熱潮",
+      "title": "經典IP大步跨界：從死神學園外傳漫畫化到火影忍者空白故事的深度解析",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "結合Jump Festa 2027的震撼情報，死神BLEACH學園外傳漫畫與火影忍者鳴人空白期新作接連宣布2027年春季重磅登場，集結豪華陣容與大師評審團的新秀賞同步開跑，為廣大ACG迷揭開深度世界觀拓展的全新篇章。",
+      "summary": "結合 Jump Festa 2027 的最新震撼情報，本文深入剖析死神官方學園衍生外傳《DON'T BLEACH MY FIST》漫畫化、火影忍者新作短期連載，以及《膽大黨》豪華聲優陣容的最新動態，為玩家與動漫迷帶來全方位的跨媒體與世界觀解析。",
       "sections": [
         {
-          "heading": "《死神》學園外傳漫畫化：成田良悟與松浦健人聯手打造全新世界觀",
-          "body": "集英社在最新活動中宣布，死神BLEACH官方學園衍生小說《DON'T BLEACH MY FIST》將於2027年春季正式在網路漫畫平台《少年 Jump+》展開連載。本作由久保帶人擔任原作與監修，知名作家成田良悟負責劇本，並由《春風投手丘》的松浦健人擔綱作畫。透過經典角色的學園化轉身，這部作品將為讀者帶來耳目一新的青春敘事，完美拓展死神IP的宇宙深度與角色互動魅力。"
+          "heading": "《死神 BLEACH》學園外傳漫畫化：成田良悟與松浦健人攜手打造",
+          "body": "集英社於最新活動中正式宣佈，由久保帶人擔任原作與監修、成田良悟執筆、松浦健人負責作畫的死神官方學園衍生外傳小說《DON'T BLEACH MY FIST》將於 2027 年春季在網路漫畫平台《少年 Jump+》展開連載。這項跨界改編不僅延續了死神宏大的世界觀架構，更透過學園題材為角色注入全新生命力，讓讀者在熟悉的設定中體驗耳目一新的青春物語與獨特文本魅力，備受各界期待。"
         },
         {
-          "heading": "《火影忍者 SHADOW RISING》參戰：解密鳴人成為火影前的空白故事",
-          "body": "在備受矚目的Jump Festa 2027活動舞台上，官方震撼宣布由岸本齊史所著的奇幻冒險漫畫《火影忍者》，將自2027年起展開全新短期連載《火影忍者 SHADOW RISING》。這部作品將聚焦於補完鳴人成為火影之前的空白故事，對於喜愛深度角色成長與忍界世界觀補完的RPG及文字冒險愛好者而言，這段神祕過往的揭曉無疑是今年最令人振奮的重大情報。"
+          "heading": "《火影忍者 SHADOW RISING》：填補鳴人成為火影前的空白歷史",
+          "body": "除了死神的學園外傳外，經典大作《火影忍者》也在 Jump Festa 2027 活動舞台上投下震撼彈，宣佈全新作品《火影忍者 SHADOW RISING》將自 2027 年起展開短期連載。故事聚焦於鳴人成為火影之前的空白故事，透過補完關鍵時期的心境轉折與冒險歷程，深化作品的傳奇色彩，對於喜愛深度劇情的 RPG 玩家與死忠粉絲而言，這無疑是一場不可錯過的劇情盛宴。"
         },
         {
-          "heading": "漫畫界頂級傳承：Jump Super Battle新人賞集結大師級評審陣容",
-          "body": "除了多部重磅作品的連載發表，集英社也正式啟動了Jump Super Battle Manga Award。邀請了鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等業界頂尖漫畫家擔任評審。透過豐厚的獎金與官方刊登機會，這項賽事不僅為新銳創作者提供絕佳舞台，更象徵著JUMP系王道漫畫精神的深度傳承，持續為全球動漫產業注入源源不絕的創新活力與RPG式的冒險魂。"
+          "heading": "《膽大黨》聲優陣容與跨媒體舞台魅力的大放異彩",
+          "body": "在漫畫改編與衍生作品熱鬧滾滾的同時，人氣作品《膽大黨》也在幕張メッセ舉辦的活動中成為焦點。由若山詩音飾演的綾瀬桃、花江夏樹飾演的高倉健，以及水樹奈奈飾演的星子等豪華聲優陣容齊聚一堂，透過精彩的舞臺活動與粉絲互動，展現出強大的作品凝聚力。這些跨媒體策略不僅活化了 IP 的生命週期，也為動漫迷帶來更具沉浸感的視聽饗宴與情感連結。"
         }
       ],
       "tags": [
@@ -1525,29 +1526,29 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T22:11:01+08:00",
+      "publishedAt": "2026-12-21T03:51:57+08:00",
       "aiQualityScore": 4.29,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-digest-1",
       "board": "manga",
-      "title": "岸本齊史回歸！火影忍者與死神學園外傳重磅漫畫情報一次看",
+      "title": "岸本齊史與死神外傳重磅齊發！2027動漫界重大連載懶人包",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "本期CYBER ACG RADAR為讀者帶來漫畫板塊的重點情報懶人包。岸本齊史老師執筆的《火影忍者》新作將於2027年展開短期連載，聚焦鳴人成為火影前的空白故事；同時，《死神 BLEACH》也宣布推出校園主題官方外傳《DON'T BLEACH MY FIST》，並舉辦25週年紀念原畫展。各大人氣作品連載與豪華大獎企劃同步引爆，動漫迷絕對不能錯過。",
+      "summary": "本次為各位讀者整理近期最受矚目的動漫連載情報。包括岸本齊史回歸的《火影忍者》新作漫畫、成田良悟擔綱劇本的《BLEACH》學園外傳，以及集結多位漫畫大師的Jump全新大賽，帶領大家一次掌握2027年最值得追蹤的王道熱血作品核心看點。",
       "sections": [
         {
-          "heading": "火影忍者王者回歸 2027年短篇連載揭曉",
-          "body": "由知名漫畫家岸本齊史所著的超人氣奇幻冒險作品《火影忍者》，官方在Jump Festa 2027活動舞台上正式宣布，全新漫畫作品《NARUTO -ナルト- SHADOW RISING》確定將於2027年內於週刊少年Jump展開短期連載。本作最早於2026年10月的紐約ComicCon首次曝光，並在本次活動中公開了全新的預告影片。故事將聚焦於鳴人成為火影之前的空白期冒險，滿足廣大RPG與奇幻粉絲對於角色背景的探索渴望。"
+          "heading": "岸本齊史大師回歸！《火影忍者》全新短篇連載預定2027登場",
+          "body": "備受全球粉絲關注的《火影忍者》系列迎來重大喜訊！原作岸本齊史老師全新打造的漫畫新作《NARUTO -ナルト- SHADOW RISING》，已在日前舉辦的「Jump Festa 2027」活動舞台上正式公開最新預告影片。這部作品最早於2026年10月的紐約ComicCon曝光，並確定將在2027年內於《週刊少年Jump》展開短期連載。故事將聚焦於鳴人成為火影之前的空白期冒險，滿足廣大粉絲對於角色成長軌跡的深厚期待。"
         },
         {
-          "heading": "死神25週年紀念與全新校園外傳雙喜臨門",
-          "body": "為慶迎《BLEACH 死神》邁向25週年，官方宣布將於明年夏天在澀谷ヒカリエ舉辦「BLEACH EX.Ⅱ」25週年紀念原畫展，並在Jump Festa 2027活動中初次公開了主視覺圖。除了原畫展的重磅消息之外，官方更驚喜宣布推出由成田良悟與松浦健人聯手打造的官方校園主題外傳漫畫《DON'T BLEACH MY FIST》，預定於2027年春天在「少年ジャンプ＋」平台正式開始連載，為粉絲帶來截然不同的全新觀看體驗。"
+          "heading": "死神25週年雙喜臨門！學園風外傳漫畫《DON'T BLEACH MY FIST》春季開跑",
+          "body": "除了火影的重磅回歸，《BLEACH死神》也在25週年紀念活動中拋出震撼彈。官方宣布將推出由成田良悟擔任原作、松浦健人負責作畫的官方學園主題外傳漫畫《DON'T BLEACH MY FIST》，預定於2027年春天在「少年ジャンプ＋」平台上正式開始連載。結合校園日常與奇幻戰鬥要素的嶄新風格，加上豪華的創作陣容，勢必將為喜愛這部經典IP的讀者帶來耳目一新的閱讀體驗與話題討論度。"
         },
         {
-          "heading": "頂尖漫畫大賞企劃登場 眾多大師攜手評審",
-          "body": "集英社近期也推出了備受矚目的Jump Super Battle Manga Award漫畫大賞企劃，廣邀業界多位頂尖漫畫家擔任評審陣容。參與此次評審的創作者陣容極為豪華，包含了鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等知名作者。該競賽不僅提供優渥的獎金，更附帶作品出版的珍貴機會，吸引了無數漫畫創作者與ACG愛好者的目光，成為近期漫畫界最具話題性的重點動態之一。"
+          "heading": "集結頂尖巨匠！Jump Super Battle Manga Award重磅開跑",
+          "body": "為了持續發掘並培育漫畫新秀，集英社官方近日也正式啟動了「Jump Super Battle Manga Award」全新大賽。本次評審陣容可說是星光熠熠，邀請到鈴木祐斗、久保帶人、堀越耕平、田畠裕基以及芥見下下等多位現今人氣漫畫大師親自擔任評審。大賽提供豐富的獎金與出道連載機會作為獎品，不僅是業界年度盛事，也預示著未來將有更多優秀的王道戰鬥與冒險作品誕生，非常值得所有動漫迷持續關注後續發展。"
         }
       ],
       "tags": [
@@ -1598,29 +1599,29 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T21:59:01+08:00",
+      "publishedAt": "2026-12-21T03:39:57+08:00",
       "aiQualityScore": 4.08,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-release-1",
       "board": "manga",
-      "title": "死神BLEACH學園外傳漫畫《DON'T BLEACH MY FIST》2027春季正式開連載！",
+      "title": "死神校園外傳漫畫2027春季登場！黑Torch作者新作VATZ震撼連載情報",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "喜愛BLEACH死神與RPG冒險風格粉絲的重大情報！集英社於ジャンプフェスタ2027正式宣佈，由久保帶人原作監修、成田良悟執筆及松浦健人作畫的官方學園衍生漫畫《DON'T BLEACH MY FIST》，確定將於2027年春季在「少年Jump+」平台正式展開連載，引發動漫社群的高度期待與熱烈討論。",
+      "summary": "為各位動漫迷帶來最新漫畫發售與連載情報！經典作品《BLEACH 死神》將推出由成田良悟與松浦健人攜手打造的官方校園外傳漫畫《DON'T BLEACH MY FIST》，預定於2027年春季在「少年Jump+」正式開跑。同時，《Black Torch》作者也推出了全新超自然動作漫畫《VATZ》，各大人氣新作與週年紀念展覽動態全面解析。",
       "sections": [
         {
-          "heading": "豪華陣容攜手打造！死神學園衍生外傳漫畫化情報公開",
-          "body": "對於熱愛《BLEACH》世界觀與角色魅力的動漫迷來說，這絕對是本年度最振奮人心的重磅消息。集英社官方在「ジャンプフェスタ2027」活動中正式公開，將推出全新官方學園主題外傳漫畫《DON'T BLEACH MY FIST》。本作不僅由原作久保帶人親自擔任原作與監修，更邀請到知名作家成田良悟操刀，並由漫畫家松浦健人負責作畫，集結黃金陣容的全新學園企劃，預定將於2027年春季在集英社旗下熱門網路漫畫平台「少年Jump+」正式展開連載，為粉絲帶來耳目一新的校園冒險物語。"
+          "heading": "《BLEACH 死神》25週年紀念重磅出擊：全新官方校園外傳漫畫明年春天強勢登陸少年Jump+",
+          "body": "集英社在「ジャンプフェスタ 2027」活動中正式宣佈，經典熱血大作《BLEACH 死神》將迎來全新官方校園主題外傳漫畫《DON'T BLEACH MY FIST》，並預定於2027年春季在人氣漫畫平台「少年Jump+」開始連載。本作集結了知名作家成田良悟與漫畫家松浦健人聯手打造，將原作角色融入校園日常與非日常的碰撞之中，帶給粉絲耳目一新的閱讀體驗。此外，官方亦同步公開《BLEACH EX.Ⅱ》25週年紀念原畫展將於明年夏天在澀谷ヒカリエ盛大舉辦的視覺圖，喜愛死神的讀者絕對不能錯過這檔重磅企劃。"
         },
         {
-          "heading": "鎖定2027年春季檔期！少年Jump+平台獨家連載與入手建議",
-          "body": "隨著官方公告釋出，這部備受矚目的學園外傳漫畫也確定了明確的發售時程。計畫於2027年春季在「少年Jump+」上線的《DON'T BLEACH MY FIST》，將以輕鬆有趣的學園風格重新詮釋死神眾人的另一面。對於習慣透過數位平台追番、閱讀漫畫的讀者而言，建議提前下載「少年Jump+」應用程式並持續關注官方動態，以便在連載開跑的第一時間就能零時差追看最新章節，絕對是死神粉絲們不可錯過的必看收藏標的。"
+          "heading": "《Black Torch》作者塔山剛志攜手全新超自然動作大作《VATZ》於新平台震撼開跑",
+          "body": "曾創作人氣作品《Black Torch》的漫畫家タカキツヨシ（Tsuyoshi Takaki）正式推出全新漫畫作品《VATZ》。本作改編自2016年曾發表過的短篇漫畫，並已於星期一正式在全新漫畫平台「6B」展開長期連載。擅長打造超自然戰鬥與精彩動作場面的塔山老師，這次將透過《VATZ》帶領讀者進入充滿神祕色彩與刺激張力的全新世界觀。對於喜愛動作冒險題材與關注漫畫家最新動態的讀者來說，這部作品絕對是本季不可錯過的追番新選擇，建議喜愛王道戰鬥的粉絲立即前往新平台關注連載最新進度。"
         },
         {
-          "heading": "慶祝BLEACH系列25週年！渋谷原畫展與紀念企劃連動開跑",
-          "body": "除了令人興奮的學園外傳漫畫連載情報外，今年剛好迎來《BLEACH》作品誕生25週年的重要里程碑。官方同步宣佈將於明年夏季在東京澀谷ヒカリエ盛大舉辦「BLEACH EX.Ⅱ」大型25週年紀念原畫展，並在活動中公開了最新的主視覺圖。結合即將於2027年春季開跑的《DON'T BLEACH MY FIST》漫畫連載，這一系列豐富的紀念企劃與周邊動態，將再次掀起一股強大的死神熱潮，強烈建議粉絲們密切鎖定後續的單行本發售與特展情報。"
+          "heading": "《昨日之歌》作者冬目景全新力作《Aranagi-sama》正式展開連載情報追蹤",
+          "body": "曾以細膩情感描繪聞名的漫畫家冬目景（Kei Toume），近日正式推出全新連載漫畫《Aranagi-sama》。本作是基於其在2016年所發表的單篇短篇漫畫進行擴寫與正式連載化，消息一出便吸引了大量喜愛作者風格的粉絲關注。冬目景老師以獨特的畫風與深刻的人物心理描寫見長，本次新連載的推出無疑為喜愛文學感與日常敘事風格的漫畫迷帶來一大福音。隨著各大人氣漫畫陸續公布連載時程與全新企劃，建議讀者們持續鎖定各大平台的第一手發售動態，掌握最新單行本與連載情報。"
         }
       ],
       "tags": [
@@ -1633,14 +1634,14 @@
         "animeanime",
         "natalie-comic",
         "ann",
-        "4gamers"
+        "mal"
       ],
       "relatedNewsIds": [
         "news-manga-6d65a3c566",
         "news-manga-9ad5bbfd8d",
         "news-manga-519956bcdb",
         "news-manga-65a0f72839",
-        "news-manga-3b855dbbb4"
+        "news-manga-d0a6a56711"
       ],
       "relatedLinks": [
         {
@@ -1664,35 +1665,35 @@
           "sourceName": "Anime News Network"
         },
         {
-          "title": "死神學園外傳小說漫畫化《DON'T BLEACH MY FIST》2027年春季連載開始",
-          "url": "https://www.4gamers.com.tw/news/detail/84112/bleach-spin-off-dont-bleach-my-fist-comic-series-",
-          "sourceName": "4Gamers"
+          "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+          "url": "https://myanimelist.net/news/75073547?_location=rss",
+          "sourceName": "MyAnimeList News"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T21:47:01+08:00",
-      "aiQualityScore": 4.19,
+      "publishedAt": "2026-12-21T03:27:57+08:00",
+      "aiQualityScore": 4.07,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-deep-1",
       "board": "game",
-      "title": "大正浪漫戀愛冒險與デッキ構築RPG新作齊發，近期ACG遊戲市場深度解析",
+      "title": "大正浪漫戀愛冒險與デッキ構築新星崛起：近期RPG與文字冒險遊戲情報深度解析",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "本次 CYBER ACG RADAR 聚焦近期備受矚目的RPG與文字冒險遊戲動態。從大正浪漫戀愛冒險《殊途落幕 ─蝶華的鳥籠─》宣佈全球同步推出繁中版，到結合牌組構築與ローグライク探索的《ミリアサンズ》發表與CBT招募，以及EGS限免推波助瀾的科幻敘事作《1000xRESIST》，為玩家帶來豐富的深度遊玩體驗與跨界情報。",
+      "summary": "結合CYBER ACG RADAR的深度視野，本文全面解析近期備受矚目的RPG與文字冒險遊戲動態。從株式會社 Edia 宣布全球同步推出的《殊途落幕 ─蝶華的鳥籠─》大正浪漫風情，到NYOTAGAMES發表的全新デッキ構築RPG《ミリアサンズ》，以及EGS限時免費的科幻敘事名作《1000xRESIST》，為玩家帶來全方位的系統亮點與跨平台趨勢剖析。",
       "sections": [
         {
-          "heading": "大正浪漫情懷延燒：《殊途落幕 ─蝶華的鳥籠─》全語音版全球同步發售",
-          "body": "日本發行商株式會社 Edia 宣布取得創作團體「神海處（Kanmidoko）」人氣作品《殊途落幕 ─蝶華的鳥籠─》之移植授權，預計於 2027 年 1 月 21 日在 Nintendo Switch 與 Steam 平台推出數位下載版。本作以大正浪漫為背景，結合細膩的女性向戀愛冒險元素與全語音演出，對於熱愛文字冒險遊戲與繁中化作品的玩家而言，無疑是一場不可錯過的情感饗宴，透過沉浸式的劇情鋪陳，引領玩家深入充滿時代美學的悲喜交織世界。"
+          "heading": "大正浪漫情懷的文字冒險巔峰：《殊途落幕 ─蝶華的鳥籠─》全球發售決定",
+          "body": "由株式會社 Edia 正式取得移植授權的人氣作品《殊途落幕 ─蝶華的鳥籠─》，原名為《デキツァの幕切れ - 蝶華の鳥籠 -》，確定將於 2027 年 1 月 21 日在 Nintendo Switch 與 Steam 平台推出數位下載版。本作以充滿神祕色彩與歷史韻味的大正浪漫為背景，結合細膩的女性向戀愛冒險敘事與全語音演出，讓玩家在精緻的視覺饗宴中，深入體驗動人心魄的情感糾葛與命運抉擇，是近期文字冒險迷絕對不能錯過的重量級繁中化新作。"
         },
         {
-          "heading": "策略與探索的交織：デッキ構築型RPG《ミリアサンズ》新情報與CBT招募",
-          "body": "NYOTAGAMES 正式發表全新作品《ミリアサンズ》，這是一款結合牌組構築與ローグライク探索的RPG，預計於 2027 年在 PC 與智慧型手機平台推出，並同步展開首回CBT「起筆テスト」的參加者募集。官方近期公開了約三半的實機遊玩影片，展示了三人角色連攜的回合制卡牌對戰、箱庭型フィールド的探索及魄力的必殺技演出。卡牌數量的隨機變化與深度的策略搭配，將為喜愛挑戰戰術極限的RPG玩家帶來耳目一新的冒險體驗。"
+          "heading": "結合戰術深度與箱庭探索：デッキ構築型RPG《ミリアサンズ》魅力解構",
+          "body": "由 NYOTAGAMES 發表並同步公開實機遊玩影片的全新作品《ミリアサンズ》，是一款融合了デッキ構築與ローグライク探索的創新RPG。玩家將扮演世界僅存的 13 位魔法師之一，踏上王座奪還的艱辛旅程。在公開的 3 分半實機映像中，展示了 3 名角色協力合作的獨特回合制卡牌戰鬥，其中「抽到的卡片數量將直接決定攻擊次數」的機制帶來極高的戰略變數，搭配精緻的箱庭型地圖探索與華麗必殺技演出，預計於 2027 年在 PC 與手機雙平台登場。"
         },
         {
-          "heading": "敘事與限免交鋒：《1000xRESIST》以科幻複製品視角揭開千年謊言",
-          "body": "在平台優惠與獨立遊戲方面，Epic Games Store 於聖誕假期每日神秘限免活動中，推出由獨立團隊 sunset visitor 斜陽過客開發的科幻敘事冒險遊戲《1000xRESIST》，限時 24 小時免費領取。本作以獨特的複製人視角切入，透過沈浸式的劇情與文字冒險機制，帶領玩家在廢墟與未來交織的世界中揭開千年謊言。高水準的敘事張力與精鍊的冒險解謎設計，獲得了玩家與評論界的一致好評，值得所有熱愛深度劇情的玩家收藏。"
+          "heading": "科幻敘事的極致體驗：Epic Games Store 限時免費揭開《1000xRESIST》千年謊言",
+          "body": "在獨立遊戲界獲得極高評價的科幻敘事冒險遊戲《1000xRESIST》，由獨立團隊 sunset visitor 斜陽過客精心打造。本作以獨特的複製人視角與宏大的科幻世界觀，帶領玩家一步步揭開隱藏千年的残酷真相。趁著 Epic Games Store 聖誕假期每日神秘限免的機會，玩家得以在 24 小時的限時優惠內將這部敘事傑作永久保存至收藏庫中，對於喜愛深度文字冒險與沈浸式劇情的玩家而言，是一次絕佳的入門與品味契機。"
         }
       ],
       "tags": [
@@ -1742,29 +1743,29 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T22:11:01+08:00",
+      "publishedAt": "2026-12-21T03:51:57+08:00",
       "aiQualityScore": 3.92,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-digest-1",
       "board": "game",
-      "title": "【ACG速報】年末RPG重磅懶人包！朧村正新作、魅影奇航與全新卡牌大作情報一次看",
+      "title": "最新RPG焦點懶人包：戰鎚、朧村正與為美好世界新作齊發",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "本期CYBER ACG RADAR為玩家精選多款近期備受矚目的RPG與實機情報。從Owlcat新作夥伴公開、經典IP朧村正系列最新作的實機遊玩影片，到結合牌組構築與箱庭探索的全新話題作，帶領讀者迅速掌握跨語系遊戲核心看點與最新發售動態。",
+      "summary": "為您盤點近期最受矚目的RPG遊戲情報，包含Owlcat旗下戰鎚新作公開全新夥伴預告、Marvelous精美和風動作RPG《朧村正怪奇譚》釋出實機遊玩影片、創新牌組構築RPG《ミリアサンズ》展開測試募集，以及《為美好的世界獻上祝福！》系列新作的最新發售日資訊，帶領玩家快速掌握跨語系情報核心看點。",
       "sections": [
         {
-          "heading": "經典和風動人回歸 《朧村正怪奇譚》公開最新遊玩影像",
-          "body": "Marvelous預定於2027年2月4日在多平台推出的絢爛繪卷和風動作RPG《朧村正怪奇譚》，近期釋出了「妖貓・白蛇」以及「起義‧鬼娘」的實機遊玩影片。其中「妖貓・白蛇」更首次公開了全新要素「奧義書」，讓期待已久的粉絲們能搶先一窺遊戲流暢華麗的戰鬥打擊感與精緻和風畫面，為即將到來的發售日做好萬全準備。"
+          "heading": "《戰鎚40K：黑暗異端》公開全新夥伴預告",
+          "body": "由Owlcat Games開發的RPG新作《Warhammer 40,000: Dark Heresy》，近日正式釋出了全新的夥伴宣傳預告。本次官方首度揭露了身世坎坷、名譽掃地的失意前審判官「Touma Ortos」這名新同伴。透過這支預告片，玩家不僅能一窺其獨特角色背景與故事設定，更能深刻感受到本作延續暗黑神話風格的深度敘事魅力，為喜愛硬派戰術與角色扮演的玩家帶來令人期待的冒險陣容。"
         },
         {
-          "heading": "戰錘系列RPG新夥伴登場 Owlcat公開托馬奧爾托斯預告",
-          "body": "備受核心RPG玩家關注的《Warhammer 40,000: Dark Heresy》，官方近期再度釋出全新夥伴預告片，正式介紹了身世坎坷的名譽掃地前審判官托馬奧爾托斯。透過這支宣傳影片，玩家可以深入了解這位新角色的獨特背景與性格設定，不僅再次點燃社群對本作的期待熱度，也為遊戲的劇情深度與隊伍編排增添更多想像空間。"
+          "heading": "《朧村正怪奇譚》與《為美好世界》鎖定發售日",
+          "body": "在動作角色扮演遊戲方面，Marvelous預定於2027年2月4日在多個平台上推出的絢爛繪卷風格大作《朧村正怪奇譚》，近日陸續公開了「妖貓・白蛇」與「起義‧鬼娘」的實機遊玩影片，展示首次曝光的新要素「奧義書」系統。此外，人氣IP改編的「麻煩生活RPG」《KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town!》也確認將於2027年2月28日在日本正式推出。"
         },
         {
-          "heading": "融合卡牌與箱庭探索 全新RPG《ミリアサンズ》展開CBT募集",
-          "body": "由NYOTAGAMES發表、結合牌組構築與ローグライク探索的全新RPG《ミリアサンズ》，預計於2027年在PC與智慧型手機平台推出。官方不僅公開了長達約3分半的首次實機遊玩映像，展示三人協同的戰術卡牌戰鬥與箱庭探索，更同步宣布展開名為「起筆測試」的第一回クローズドβテスト參加者募集，吸引喜愛策略卡牌與冒險玩法的玩家熱烈關注。"
+          "heading": "牌組構築新作《ミリアサンズ》展開測試募集",
+          "body": "NYOTAGAMES正式發表了結合牌組構築與ローグライク探索的全新RPG作品《ミリアサンズ》，預計於2027年在PC與智慧型手機平台推出，並同步展開首波名為「起筆測試」的CBT參加者募集。官方同時公開了一支約莫三分半鐘的實機遊玩影片，完整呈現三位角色協力合作的動態回合制卡牌戰鬥，以及精緻細膩的箱庭型地圖探索與充滿張力的必殺技演出，吸引大量RPG愛好者高度關注。"
         }
       ],
       "tags": [
@@ -1814,33 +1815,33 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T21:59:01+08:00",
+      "publishedAt": "2026-12-21T03:39:57+08:00",
       "aiQualityScore": 3.9,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-release-1",
       "board": "game",
-      "title": "【CYBER ACG】大正浪漫戀愛冒險與人氣新作齊發！最新RPG與文字遊戲情報",
+      "title": "CYBER ACG RADAR：近期 RPG 與文字冒險新作速遞，大正浪漫戀愛作全球同步登陸",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "為各位玩家帶來近期最受矚目的遊戲發售與特價情報！包含大正浪漫女性向文字冒險遊戲《殊途落幕 ─蝶華的鳥籠─》全球同步發售資訊、知名開發商派對新作限免活動，以及多款備受期待的 RPG 與 TRPG 最新動態，滿足所有熱愛文字冒險與角色扮演玩家的期待。",
+      "summary": "為玩家掌握最新 RPG 與文字冒險遊戲情報！大正浪漫戀愛冒險《殊途落幕 ─蝶華的鳥籠─》確認於 2027 年 1 月全球同步推出；人氣新作《Vampire Party》與多款話題 RPG 動態齊發，帶領玩家直擊最新發售時程與入手建議。",
       "sections": [
         {
-          "heading": "大正浪漫女性向文字冒險《殊途落幕 ─蝶華的鳥籠─》宣佈 2027 年 1 月全球同步發售",
-          "body": "日本遊戲發行商株式會社 Edia 宣布，已取得遊戲創作團體「神海處」旗下人氣作品《殊途落幕 ─蝶華的鳥籠─》之移植授權。本作是一款充滿濃厚大正浪漫風情的女性向戀愛冒險遊戲，官方預計於 2027 年 1 月 21 日正式在 Nintendo Switch 與 Steam 平台推出數位下載版，並且為全語音版本。對於喜愛深度文字冒險與唯美畫風的玩家來說，這絕對是明年初不可錯過的浪漫盛宴。"
+          "heading": "大正浪漫女性向戀愛冒險《殊途落幕 ─蝶華的鳥籠─》確認 2027 年 1 月全球同步發售",
+          "body": "喜愛文字冒險遊戲的玩家迎來重磅好消息！日本遊戲發行商株式會社 Edia 正式宣布，已取得遊戲創作團體「神海處」旗下人氣作品《殊途落幕 ─蝶華的鳥籠─》之移植授權。本作預計於 2027 年 1 月 21 日正式推出全語音版，並採 Nintendo Switch 與 Steam 平台的數位下載版全球同步發售形式登場。這部充滿神祕色彩與大正浪漫風格的戀愛冒險佳作，對於追求細膩劇情與聲優演出的文字冒險愛好者來說，絕對是 2027 年初不可錯過的首選收藏。"
         },
         {
-          "heading": "《吸血鬼倖存者》開發商派對新作《Vampire Party》推出 Steam 48 小時限時免費",
-          "body": "由知名獨立開發商 poncle 所打造的全新 3D 多人派對遊戲《Vampire Party》已於 Steam 平台正式推出。為了回饋廣大玩家的支持，官方同步展開了 48 小時的限時免費活動。玩家在活動期間內前往 Steam 領取，即可將遊戲永久加入收藏庫中，和好友一起享受拿大蒜與石頭互相砸擊的歡樂亂鬥時光，趕緊把握機會入手這款話題新作。"
+          "heading": "Steam 話題派對新作限時免費開跑，結合獨立大廠魅力的休閒派對體驗",
+          "body": "除了深度的文字冒險，近期在 Steam 平台上也有令人振奮的特價與發售情報。由打造知名作品《吸血鬼倖存者》的開發商 poncle 所製作的全新 3D 多人派對遊戲《Vampire Party》，已於 12 月 18 日在 Steam 平台正式推出，並同步展開限時 48 小時的免費領取活動。玩家只要在活動期間內將其加入收藏庫，即可永久保留遊玩。這種充滿趣味與互動性的獨立新作，非常適合三五好友在週末一同上線同樂，體驗拿道具互相吐槽的歡樂氣氛。"
         },
         {
-          "heading": "結合牌組構築與ローグライク探索！全新 RPG《ミリアサンズ》發表並招募 CBT 測試者",
-          "body": "NYOTAGAMES 近期正式發表了全新 RPG 作品《ミリアサンズ》，遊戲核心結合了牌組構築與ローグライク探索要素。玩家將扮演世界僅存的 13 位魔法師之一，為了王座奪還而踏上冒險旅程。本作預計於 2027 年在 PC 與智慧型手機平台推出，官方並於發表當日同步展開第 1 回クローズドβテスト「起筆テスト」的參加者募集，喜愛策略 RPG 的玩家務必持續關注後續動態。"
+          "heading": "結合牌組構築與ローグライク探索的全新 RPG《ミリアサンズ》正式發表",
+          "body": "在 RPG 領域方面，NYOTAGAMES 近期發表了將牌組構築與ローグライク探索完美結合的全新 RPG《ミリアサンズ》。本作背景描述玩家將成為世界僅存的 13 位魔法使之一，踏上王座奪還的冒險旅程。官方預定於 2027 年在 PC 與智慧型手機平台推出，並自即日起正式展開第 1 回クローズドβテスト「起筆テスト」的玩家招募活動。對於熱愛策略戰術、隨機探索與角色養成等核心機制的 RPG 玩家而言，這款新作絕對值得持續關注其後續的測試與發售動態。"
         },
         {
-          "heading": "經典 TRPG《吸血鬼：ザ・マスカレード第5版 日本語版》實體書籍預約熱烈開跑",
-          "body": "喜愛桌上角色扮演遊戲（TRPG）的玩家迎來好消息！FrogGames 已正式啟動《吸血鬼：ザ・マスカレード第5版 日本語版》基本ルールブック的實體書籍預約受付。這款作品讓玩家在現代社會的暗處扮演潛藏的吸血鬼，體驗血與飢餓的掙扎。預約期限至 2027 年 1 月 20 日止，含稅價格為 9900 日圓，預計於同年 2 月下旬開始陸續發送，喜愛暗黑美學的玩家千萬不要錯過收藏機會。"
+          "heading": "經典 TRPG《吸血鬼：ザ・マスカレード第5版》日本語版實體書籍開放預購",
+          "body": "喜愛桌上角色扮演遊戲（TRPG）的玩家也有全新收藏選擇。FrogGames 於 2026 年 12 月 18 日正式展開《吸血鬼：ザ・マスカレード第5版日本語版》基本ルールブック的實體書籍預約受付。本作讓玩家在現代社會中扮演隱藏真實身分的吸血鬼，對抗對血的飢渴與人性掙扎。預購活動將持續至 2027 年 1 月 20 日，定價為 9900 日圓含稅，預計於同年 2 月下旬陸續發貨。喜愛暗黑現代奇幻風格與深度角色扮演的實體書收藏家千萬不要錯過。"
         }
       ],
       "tags": [
@@ -1890,7 +1891,7 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-20T21:47:01+08:00",
+      "publishedAt": "2026-12-21T03:27:57+08:00",
       "aiQualityScore": 3.89,
       "writerUsed": "gemini-3.5-flash-lite"
     }
