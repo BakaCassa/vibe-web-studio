@@ -1,95 +1,95 @@
 {
-  "updatedAt": "2026-12-21 12:27:42",
+  "updatedAt": "2026-12-22 13:51:02",
   "items": [
     {
-      "title": "「人マニア」「イガク」で音楽シーンを揺るがす鬼才・原口沙輔（はらぐち さすけ） 初エッセイ ...",
-      "link": "https://group.kadokawa.co.jp/information/promotional_topics/article-16455.html",
+      "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a ...",
+      "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/",
+      "date": "2026-12-22",
+      "summary": "In a series of tests by independent research firm Artificial Analysis, Google's Gemini Helium tied Claude Opus 5.5 from Anthropic (ANT -4.24%) at ..."
+    },
+    {
+      "title": "I switched from Google AI Pro to AI Plus for a week; I didn't miss anything",
+      "link": "https://www.androidpolice.com/switched-google-ai-pro-to-ai-plus-for-a-week/",
+      "date": "2026-12-22",
+      "summary": "I swapped Google AI Pro for the $5 AI Plus plan for a week. Here's how the Gemini models, Gmail, video, coding, storage, and usage limits compare."
+    },
+    {
+      "title": "Google Home makes smart automations easier with conversational Gemini upgrade",
+      "link": "https://www.androidcentral.com/accessories/smart-home/google-home-makes-smart-automations-easier-with-conversational-gemini-upgrade",
+      "date": "2026-12-22",
+      "summary": "Google Home's automation editor is getting Gemini-powered conversations to help simplify creating and editing smart home routines. According to ..."
+    },
+    {
+      "title": "Using decision models with A2UI - Google for Developers Blog",
+      "link": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "date": "2026-12-22",
+      "summary": "The Typeahead sample, recorded with gemini-decision-2. A small extraction model pulls the values out of the sentence, and decision calls choose the ..."
+    },
+    {
+      "title": "鼓童×初音ミク！ “ボカロ音楽”を和楽器で表現するスペシャルライブ「響演」が5千人超を動員！",
+      "link": "https://www.crypton.co.jp/cfm/news/2026/12/21_kodo_kyouen",
       "date": "2026-12-21",
-      "summary": "... ボーカロイドとのデュエットや、映像を制作することもある。 ビルボード・ジャパン「ニコニコ VOCALOID SONGS TOP20」では楽曲「人マニア」が歴代最多首位 ..."
+      "summary": "本公演では、3DCGによるバーチャルシンガーのステージ出演を行わず、太鼓芸能集団「鼓童」による和太鼓を中心とした和楽器の編成で、初音ミクたちバーチャル ..."
     },
     {
-      "title": "Google Antigravity Remote Agents Now Open to Free Tier - Emergent",
-      "link": "https://emergent.sh/news/google-antigravity-remote-agents-open-free-tier",
+      "title": "Can we go a full workday without leaving Gemini? - YouTube",
+      "link": "https://www.youtube.com/watch?v=_1PG1s-ZGVM",
       "date": "2026-12-21",
-      "summary": "Google opened Antigravity Remote Agents and /swarm workflows on Gemini Helium to Free, AI Plus and Pro-trial users in version 2.42.0."
+      "summary": "... Gemini for business, Gemini Agent, Google Workspace, Gmail, Google Calendar, Google Chat, Google Drive, Google Docs, Google Sheets, Google Meet."
     },
     {
-      "title": "Google's Gemini Helium cuts output token use by more than 40% - Wowtale",
-      "link": "https://en.wowtale.net/2026/12/21/236625/",
+      "title": "Google DeepMind Selects Chef Robotics to Test Gemini Robotics Models for Dexterous ...",
+      "link": "https://www.morningstar.com/news/business-wire/20261221914041/google-deepmind-selects-chef-robotics-to-test-gemini-robotics-models-for-dexterous-food-manipulation",
       "date": "2026-12-21",
-      "summary": "Google's Gemini Helium targets high-volume AI workloads. It matches Hydrogen's top intelligence score while using more than 40% fewer output ..."
+      "summary": "Google DeepMind Selects Chef Robotics to Test Gemini Robotics Models for Dexterous Food Manipulation. Provided by Business Wire Dec 21, 2026, 9:00:00 ..."
     },
     {
-      "title": "Ousting Jeff Dean: Sergey Brin's High-Stakes RSI Bet Unveils Google's Internal AI ... - 36氪",
-      "link": "https://eu.36kr.com/en/p/4117828924575749",
+      "title": "Google co-founder Sergey Brin pushes developers to use Gemini to build its successor",
+      "link": "https://www.cnbc.com/video/2026/12/21/google-co-founder-sergey-brin-pushes-developers-to-use-gemini-to-build-its-successor.html",
       "date": "2026-12-21",
-      "summary": "The recently released Gemini 4 Neon has brought this cycle back to the \"shock the whole industry\" stage. Behind this round of strong performance of ..."
+      "summary": "Google co-founder Sergey Brin pushes developers to use Gemini to build its successor. CNBC's MacKenzie Sigalos joins 'Squawk on the Street' with ..."
     },
     {
-      "title": "Google unveils Gemini Helium for coding and high-volume AI tasks - CHOSUNBIZ",
-      "link": "https://biz.chosun.com/en/en-it/2026/12/21/C4GXCM73WJHF7FZN22ZXRWJ32M/",
+      "title": "Google Engineers Are Taking On AI at Work - Mother Jones",
+      "link": "https://www.motherjones.com/politics/2026/12/google-gemini-ai-code-alphabet-union-schools-organizing/",
       "date": "2026-12-21",
-      "summary": "Google said on the 21st that it was unveiling Gemini Helium, a highly efficient artificial intelligence (AI) model specialized for coding and ..."
+      "summary": "Buoyed by a win that lets schools pass on Gemini, some Google workers are fighting corporate pressure to rush AI-written code out the door."
     },
     {
-      "title": "Google brings back Duplex, once an AI ethics flashpoint, as a calling feature in Gemini",
-      "link": "https://www.digitimes.com/news/a20261221PD204/google-gemini-2018.html",
+      "title": "Gemini's floating overlay on Android could soon feel more like a proper chat",
+      "link": "https://www.androidauthority.com/gemini-floating-overlay-conversational-chat-window-apk-teardown-3748541/",
       "date": "2026-12-21",
-      "summary": "Google Duplex, the AI phone-calling technology that sparked an ethics row in 2018 for sounding too human, is back at the front of Google's AI ..."
+      "summary": "Google is working on a redesigned Gemini overlay that shows your conversation as a chat thread so you can easily see older messages."
     },
     {
-      "title": "I stopped treating Gemini like ChatGPT; it became infinitely more useful - Android Police",
-      "link": "https://www.androidpolice.com/stopped-treating-gemini-like-chatgpt-it-became-infinitely-more-useful/",
+      "title": "Google To Launch Gemini Helium, Replacing Gemini 4 Hydrogen - Nasdaq",
+      "link": "https://www.nasdaq.com/articles/google-launch-gemini-helium-replacing-gemini-4-hydrogen",
       "date": "2026-12-21",
-      "summary": "I opened a chat, entered a detailed prompt, uploaded relevant files, and expected Google's AI assistant to deliver a better response."
+      "summary": "(RTTNews) - Google (GOOG) is reportedly planning to launch another AI model before the end of 2026. Its new lightweight model, Gemini Helium, ..."
     },
     {
-      "title": "2026年ボカロ名曲まとめ 人気曲「ループザルーム」「ブレインロット」ほか15選 - KAI-YOU",
-      "link": "https://kai-you.net/article/97493",
-      "date": "2026-12-20",
-      "summary": "評論同人誌『ボーカロイド文化の現在地』の主宰・highlandさんが選ぶ、2026年を彩ったボカロ曲──。初音ミクの誕生から19年。来年2027年には、いよいよ20 ..."
+      "title": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats",
+      "link": "https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/",
+      "date": "2026-12-21",
+      "summary": "Google made it very easy to move from other AI assistant to Gemini AI without losing any conversation and continue where you left off."
     },
     {
-      "title": "2026年ボカロ名曲まとめ／画像はYouTubeより（合成はKAI-YOU編集部）",
-      "link": "https://kai-you.net/article/97493/images/1",
-      "date": "2026-12-20",
-      "summary": "2026年ボカロ名曲まとめ／画像はYouTubeより（合成はKAI-YOU編集部） - KAI-YOU."
+      "title": "Researcher Says Google Gemini Exposed Other Users' Chat Titles Without a Login, Until ...",
+      "link": "https://www.techtimes.co.uk/gemini-flaw-exposed-chat-titles-signed-out-browsers-1811335",
+      "date": "2026-12-21",
+      "summary": "Security researcher Paul Koeck says a Gemini web app flaw sent other users' conversation titles, timestamps and pseudonymous identifiers to a ..."
     },
     {
-      "title": "Gemini bug let signed-out users stream other people's chat titles, researcher says | MLQ.ai",
-      "link": "https://mlq.ai/news/gemini-bug-let-signed-out-users-stream-other-peoples-chat-titles-researcher-says/",
-      "date": "2026-12-20",
-      "summary": "A bug in Google's Gemini web app let anyone, including someone with no Google account signed in, receive a live stream of the titles Gemini ..."
+      "title": "Alphabet Stock Jumps as Google Unleashes New Gemini AI Model - TradingView",
+      "link": "https://www.tradingview.com/news/gurufocus:d7d643c3a094b:0-alphabet-stock-jumps-as-google-unleashes-new-gemini-ai-model/",
+      "date": "2026-12-21",
+      "summary": "Alphabet NASDAQ:GOOGL shares gained about 3.7% early Monday trading after Google released Gemini Helium, a new artificial intelligence model aimed ..."
     },
     {
-      "title": "Do This Instead #Gemini #PromptEngineering #AITool #Productivity #AI - YouTube",
-      "link": "https://www.youtube.com/watch?v=TYy2x7IcB0U",
-      "date": "2026-12-20",
-      "summary": "... Gemini #PromptEngineering #AITools #Productivity #AIAutomation. ... Stop Using Gemini Like Google — Do This Instead #Gemini #PromptEngineering #AITool # ..."
-    },
-    {
-      "title": "Google Co-Founder Sergey Brin Fought to Lift an Internal Ban on Gemini for Coding",
-      "link": "https://www.analyticsinsight.net/news/google-co-founder-sergey-brin-fought-to-lift-an-internal-ban-on-gemini-for-coding",
-      "date": "2026-12-20",
-      "summary": "Sergey Brin reveals how Google Gemini faced an internal coding ban and how Sundar Pichai helped lift the restriction, highlighting Google's AI ..."
-    },
-    {
-      "title": "2026 was the year Google caught up - 9to5Google",
-      "link": "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up/",
-      "date": "2026-12-20",
-      "summary": "Google I/O brought Gemini 3.5 and Gemini Omni, a redesigned Search, and ... Google announces 'Gemini Helium' to replace one-month-old Hydrogen."
-    },
-    {
-      "title": "Gemini 4 Live Video Is a Game Changer! - YouTube",
-      "link": "https://www.youtube.com/watch?v=IIla8nJGbp0",
-      "date": "2026-12-20",
-      "summary": "... Gemini 4 Live features 2. AI proactive video monitoring 3. Google Gemini API capabilities 4. AI automation screen watcher 5. Gemini Live proactive ..."
-    },
-    {
-      "title": "Google boosts free AI video quota on Google Vids to 25 clips a month - Bangkok Post",
-      "link": "https://www.bangkokpost.com/life/tech/3375641/google-boosts-free-ai-video-quota-on-google-vids-to-25-clips-a-month",
-      "date": "2026-12-20",
-      "summary": "The service uses Google's Gemini Omni 2.1 Flash and Lyria 3.5 models to support video and music generation. Gemini Omni handles video creation, while ..."
+      "title": "Google Unveils Gemini Titanium Cybersecurity AI Model That Helped Researchers Discover ...",
+      "link": "https://www.linkedin.com/pulse/google-unveils-gemini-titanium-cybersecurity-ai-m074e",
+      "date": "2026-12-21",
+      "summary": "Google has unveiled Gemini Titanium, its most advanced artificial intelligence model dedicated to cybersecurity, following early testing that ..."
     }
   ]
 }
