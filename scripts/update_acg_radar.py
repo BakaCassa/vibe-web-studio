@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
 """CYBER ACG RADAR — Multilingual RSS Aggregator & Dual-Model Gemini AI Pipeline.
 
-Stage 1: Gemini Decision 1 (`gemini-decision-1` via Decisions API v1beta)
+Stage 1: Gemini Decision 2 (`gemini-decision-2` via Decisions API v1beta)
   - Zero-output-token closed-set classification for board routing (`anime` /
     `manga` / `game`), multi-label tagging across 12 canonical tags, relevance
-    filtering, and 5-level rubric quality scoring in a single forward pass.
-  - Seamlessly falls back to a multilingual (zh-TW / ja / en) source-aware and
-    keyword-weighted heuristic classifier when `GEMINI_API_KEY` is absent or
-    when API limits/errors occur.
+    filtering (`noul` calibrated on `[0, 1]`), and 5-level rubric quality
+    scoring in a single forward pass.
+  - Seamlessly falls back to `gemini-decision-1` or a multilingual
+    (zh-TW / ja / en) source-aware and keyword-weighted heuristic classifier
+    when `GEMINI_API_KEY` is absent or when API limits/errors occur.
 
-Stage 2: Gemini Flash (`gemini-2.5-flash` / `gemini-flash-latest`)
+Stage 2: Gemini Flash (`gemini-3.5-flash-lite` / `gemini-2.5-flash`)
   - Synthesizes clusters of related live News per board into original
     Traditional Chinese Articles spanning all 3 editorial styles:
       * `deep`    (深度系統分析)
       * `digest`  (重點懶人包)
       * `release` (發售與特價情報)
-  - Incorporates live Firebase community tag ratings (`communityBoostTags`) to
-    steer topic prioritization.
+  - Incorporates live Firebase community tag ratings (`communityBoostTags`),
+    admin deleted/custom RSS source overrides, and configurable push frequency
+    (`pushIntervalHours` / `sourceIntervals`) from Firebase `/acg_radar/`.
   - Seamlessly falls back to a structured Traditional Chinese multi-news
     synthesizer when offline or without an API key so `acg-data.json` always
     contains rich, verified live content.
@@ -24,10 +26,12 @@ Stage 2: Gemini Flash (`gemini-2.5-flash` / `gemini-flash-latest`)
 
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import email.utils
 import hashlib
 import html
+import ipaddress
 import json
 import math
 import os
@@ -73,7 +77,16 @@ FLASH_REST_URL_TMPL = (
     "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 )
 
-DECISION_MODEL = "gemini-decision-1"
+DECISION_MODEL = os.environ.get("GEMINI_DECISION_MODEL", "gemini-decision-2")
+DECISION_MODEL_CANDIDATES = list(
+    dict.fromkeys(
+        [
+            DECISION_MODEL,
+            "gemini-decision-2",
+            "gemini-decision-1",
+        ]
+    )
+)
 WRITER_MODEL = os.environ.get("GEMINI_WRITER_MODEL", "gemini-3.5-flash-lite")
 WRITER_FALLBACK_MODEL = "gemini-2.5-flash"
 WRITER_MODEL_CANDIDATES = list(
@@ -90,13 +103,16 @@ WRITER_MODEL_CANDIDATES = list(
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-    "CyberACGRadarBot/1.0 (+https://bakacassa.github.io/vibe-web-studio/radar.html)"
+    "CyberACGRadarBot/1.1 (+https://bakacassa.github.io/vibe-web-studio/radar.html)"
 )
 HTTP_TIMEOUT = 14
-TARGET_PER_BOARD = 18
-MAX_DECISION_CALLS = int(os.environ.get("MAX_DECISION_CALLS", "75"))
+TARGET_PER_BOARD = 21
+MAX_DECISION_CALLS = int(os.environ.get("MAX_DECISION_CALLS", "90"))
+DEFAULT_PUSH_INTERVAL_HOURS = 8
+ALLOWED_PUSH_INTERVALS = (0, 1, 2, 4, 6, 8, 12, 24)
+CRON_JITTER_GRACE_SECONDS = 600
 
-# Verified live multilingual ACG RSS / RDF / Atom sources
+# Verified live multilingual ACG RSS / RDF / Atom sources (including 11 pure Japanese feeds)
 SOURCES: list[dict[str, Any]] = [
     {
         "id": "gnn",
@@ -121,28 +137,77 @@ SOURCES: list[dict[str, Any]] = [
     },
     {
         "id": "natalie-comic",
-        "name": "Comic Natalie",
+        "name": "コミックナタリー (Comic Natalie)",
         "lang": "ja",
         "boards": ["manga", "anime"],
         "url": "https://news.yahoo.co.jp/rss/media/nataliec/all.xml",
     },
     {
         "id": "animeanime",
-        "name": "Anime!Anime!",
+        "name": "アニメ！アニメ！ (Anime!Anime!)",
         "lang": "ja",
         "boards": ["anime", "manga"],
         "url": "https://animeanime.jp/rss20/index.rdf",
     },
     {
+        "id": "pashplus",
+        "name": "PASH! PLUS (パッシュプラス)",
+        "lang": "ja",
+        "boards": ["anime", "manga"],
+        "url": "https://www.pashplus.jp/feed/",
+    },
+    {
+        "id": "lisani",
+        "name": "リスアニ！ (アニメ・音楽)",
+        "lang": "ja",
+        "boards": ["anime"],
+        "url": "https://www.lisani.jp/feed/",
+    },
+    {
+        "id": "ln-news",
+        "name": "ラノベニュースオンライン",
+        "lang": "ja",
+        "boards": ["manga", "anime"],
+        "url": "https://ln-news.com/feed",
+    },
+    {
+        "id": "denfami",
+        "name": "電ファミニコゲーマー (電ファミ)",
+        "lang": "ja",
+        "boards": ["game", "anime", "manga"],
+        "url": "https://news.denfaminicogamer.jp/feed",
+    },
+    {
         "id": "4gamer",
-        "name": "4Gamer.net",
+        "name": "4Gamer.net (日本)",
         "lang": "ja",
         "boards": ["game"],
         "url": "https://www.4gamer.net/rss/index.xml",
     },
     {
+        "id": "game-watch",
+        "name": "GAME Watch (インプレス)",
+        "lang": "ja",
+        "boards": ["game"],
+        "url": "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf",
+    },
+    {
+        "id": "gamer-ne-jp",
+        "name": "Gamer (ゲーマー)",
+        "lang": "ja",
+        "boards": ["game"],
+        "url": "https://www.gamer.ne.jp/feed/news.rdf",
+    },
+    {
+        "id": "gamespark",
+        "name": "Game*Spark (ゲームスパーク)",
+        "lang": "ja",
+        "boards": ["game"],
+        "url": "https://www.gamespark.jp/rss/index.rdf",
+    },
+    {
         "id": "automaton-ja",
-        "name": "AUTOMATON JP",
+        "name": "AUTOMATON (日本版)",
         "lang": "ja",
         "boards": ["game"],
         "url": "https://automaton-media.com/feed/",
@@ -290,6 +355,8 @@ EXCLUDED_TERMS: tuple[str, ...] = (
     "記憶體模組",
     "顯示卡開箱",
     "機殼評測",
+    "グラビア",
+    "水着",
 )
 
 # Multilingual heuristic classification keywords
@@ -758,10 +825,65 @@ def sanitize_firebase_key(key: str) -> str:
     return cleaned[:120] or "unknown"
 
 
-def fetch_firebase_admin_state(ctx: ssl.SSLContext) -> tuple[set[str], bool]:
-    """Read admin deleted_items & hideFallbackArticles flag from Firebase gracefully."""
-    deleted_keys: set[str] = set()
-    hide_fallback = False
+def is_safe_public_rss_url(url: str) -> bool:
+    """Ensure admin custom RSS URLs only target public HTTP(S) hosts."""
+    try:
+        parsed = urllib.parse.urlsplit(str(url or "").strip())
+        if parsed.scheme.lower() not in ("http", "https"):
+            return False
+        host = (parsed.hostname or "").strip().lower()
+        if not host or host == "localhost" or host.endswith((".local", ".internal", ".localhost")):
+            return False
+        try:
+            ip = ipaddress.ip_address(host)
+            if (
+                ip.is_private
+                or ip.is_loopback
+                or ip.is_link_local
+                or ip.is_multicast
+                or ip.is_reserved
+                or ip.is_unspecified
+            ):
+                return False
+        except ValueError:
+            if "." not in host:
+                return False
+        return True
+    except Exception:
+        return False
+
+
+def parse_updated_at(raw: str | None) -> dt.datetime | None:
+    if not raw:
+        return None
+    text = str(raw).strip()
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S"):
+        try:
+            parsed = dt.datetime.strptime(text, fmt)
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=TAIPEI_TZ)
+            return parsed.astimezone(TAIPEI_TZ)
+        except Exception:
+            continue
+    try:
+        parsed = dt.datetime.fromisoformat(text.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=TAIPEI_TZ)
+        return parsed.astimezone(TAIPEI_TZ)
+    except Exception:
+        return None
+
+
+def fetch_firebase_admin_state(ctx: ssl.SSLContext) -> dict[str, Any]:
+    """Read admin moderation, RSS source overrides, and push schedule config from Firebase gracefully."""
+    state: dict[str, Any] = {
+        "deleted_keys": set(),
+        "hide_fallback": False,
+        "deleted_source_ids": set(),
+        "custom_sources": [],
+        "push_interval_hours": DEFAULT_PUSH_INTERVAL_HOURS,
+        "source_intervals": {},
+    }
 
     try:
         req_del = urllib.request.Request(
@@ -773,6 +895,7 @@ def fetch_firebase_admin_state(ctx: ssl.SSLContext) -> tuple[set[str], bool]:
                 payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
                 if isinstance(payload, dict):
                     deleted_keys = {str(k) for k, v in payload.items() if v}
+                    state["deleted_keys"] = deleted_keys
                     if deleted_keys:
                         print(f"[INFO] Loaded {len(deleted_keys)} admin deleted item(s) from Firebase.")
     except Exception as exc:
@@ -787,33 +910,117 @@ def fetch_firebase_admin_state(ctx: ssl.SSLContext) -> tuple[set[str], bool]:
             if resp.status == 200:
                 cfg = json.loads(resp.read().decode("utf-8", errors="ignore"))
                 if isinstance(cfg, dict):
-                    hide_fallback = bool(cfg.get("hideFallbackArticles", False))
-                    if hide_fallback:
+                    state["hide_fallback"] = bool(cfg.get("hideFallbackArticles", False))
+                    if state["hide_fallback"]:
                         print("[INFO] Admin config hideFallbackArticles=True -> will skip structured-fallback articles.")
+
+                    raw_del_sources = cfg.get("deletedSourceIds")
+                    if isinstance(raw_del_sources, list):
+                        state["deleted_source_ids"] = {
+                            str(s).strip() for s in raw_del_sources if str(s).strip()
+                        }
+                        if state["deleted_source_ids"]:
+                            print(f"[INFO] Admin deleted default RSS sources: {sorted(state['deleted_source_ids'])}")
+
+                    raw_interval = cfg.get("pushIntervalHours")
+                    if raw_interval is not None:
+                        try:
+                            val = int(raw_interval)
+                            if val in ALLOWED_PUSH_INTERVALS:
+                                state["push_interval_hours"] = val
+                        except (TypeError, ValueError):
+                            pass
+
+                    raw_src_intervals = cfg.get("sourceIntervals")
+                    if isinstance(raw_src_intervals, dict):
+                        cleaned_intervals: dict[str, int] = {}
+                        for sid, hrs in raw_src_intervals.items():
+                            try:
+                                h_val = int(hrs)
+                                if h_val in ALLOWED_PUSH_INTERVALS and h_val > 0:
+                                    cleaned_intervals[str(sid).strip()] = h_val
+                            except (TypeError, ValueError):
+                                continue
+                        state["source_intervals"] = cleaned_intervals
+
+                    raw_custom = cfg.get("customSources")
+                    if isinstance(raw_custom, list):
+                        valid_custom: list[dict[str, Any]] = []
+                        seen_custom_ids: set[str] = set()
+                        for entry in raw_custom[:15]:
+                            if not isinstance(entry, dict):
+                                continue
+                            url = str(entry.get("url") or "").strip()
+                            name = str(entry.get("name") or "").strip()
+                            if not name or not is_safe_public_rss_url(url):
+                                continue
+                            sid = str(entry.get("id") or "").strip() or (
+                                "custom-" + hashlib.sha1(url.encode("utf-8")).hexdigest()[:8]
+                            )
+                            if sid in seen_custom_ids or sid in SOURCE_MAP:
+                                continue
+                            lang = str(entry.get("lang") or "ja").strip()
+                            if lang not in ("zh-TW", "ja", "en"):
+                                lang = "ja"
+                            boards_raw = entry.get("boards")
+                            boards = [
+                                b for b in (boards_raw if isinstance(boards_raw, list) else ["anime", "manga", "game"])
+                                if b in ("anime", "manga", "game")
+                            ] or ["anime", "manga", "game"]
+                            seen_custom_ids.add(sid)
+                            valid_custom.append(
+                                {
+                                    "id": sid,
+                                    "name": name[:64],
+                                    "lang": lang,
+                                    "boards": boards,
+                                    "url": url,
+                                    "custom": True,
+                                }
+                            )
+                        state["custom_sources"] = valid_custom
+                        if valid_custom:
+                            print(f"[INFO] Loaded {len(valid_custom)} admin custom RSS source(s) from Firebase.")
     except Exception as exc:
-        print(f"[INFO] Firebase admin_config unavailable ({exc}); using default visibility.")
+        print(f"[INFO] Firebase admin_config unavailable ({exc}); using defaults.")
 
-    return deleted_keys, hide_fallback
+    return state
 
 
-def load_existing_real_articles(path: Path) -> dict[tuple[str, str], dict[str, Any]]:
-    """Preserve previously generated real Gemini articles if a later run hits temporary quota limits."""
-    preserved: dict[tuple[str, str], dict[str, Any]] = {}
+def load_existing_radar_snapshot(path: Path) -> dict[str, Any]:
+    """Load previous acg-data.json for schedule checks, real-article preservation, and per-source intervals."""
+    snapshot: dict[str, Any] = {
+        "updated_dt": None,
+        "real_articles": {},
+        "news_by_source": defaultdict(list),
+        "source_last_fetched_at": {},
+    }
     if not path.exists():
-        return preserved
+        return snapshot
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            return snapshot
+        snapshot["updated_dt"] = parse_updated_at(data.get("updatedAt"))
         for art in data.get("articles") or []:
             if not isinstance(art, dict):
                 continue
             writer = str(art.get("writerUsed") or "")
             if writer and "fallback" not in writer.lower():
                 key = (str(art.get("board", "")), str(art.get("style", "")))
-                if key[0] and key[1] and key not in preserved:
-                    preserved[key] = art
+                if key[0] and key[1] and key not in snapshot["real_articles"]:
+                    snapshot["real_articles"][key] = art
+        for item in data.get("news") or []:
+            if isinstance(item, dict) and item.get("sourceId"):
+                snapshot["news_by_source"][str(item["sourceId"])].append(item)
+        raw_last = data.get("sourceLastFetchedAt")
+        if isinstance(raw_last, dict):
+            snapshot["source_last_fetched_at"] = {
+                str(k): str(v) for k, v in raw_last.items() if k and v
+            }
     except Exception:
         pass
-    return preserved
+    return snapshot
 
 
 def deduplicate_raw_items(raw_items: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -891,13 +1098,15 @@ def heuristic_classify(item: dict[str, Any]) -> dict[str, Any]:
         elif kw in full_low:
             scores["game"] += w * 0.65
 
-    # Comic Natalie articles about anime adaptations still skew manga unless purely TV broadcast
-    if item["sourceId"] == "natalie-comic":
+    # Source-specific priors for multilingual Japanese/English/Chinese ACG media
+    if item["sourceId"] in ("natalie-comic", "ln-news"):
         scores["manga"] += 1.6
-    if item["sourceId"] == "animeanime":
+    if item["sourceId"] in ("animeanime", "pashplus", "lisani"):
         scores["anime"] += 1.6
-    if item["sourceId"] in ("rpgsite", "4gamer", "automaton-ja", "gematsu"):
+    if item["sourceId"] in ("rpgsite", "4gamer", "automaton-ja", "gematsu", "game-watch", "gamer-ne-jp", "gamespark"):
         scores["game"] += 2.2
+    if item["sourceId"] == "denfami":
+        scores["game"] += 1.2
 
     ranked = sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
     board, top_score = ranked[0]
@@ -952,7 +1161,10 @@ def heuristic_classify(item: dict[str, Any]) -> dict[str, Any]:
         quality += 0.45
     if any(t in ordered_tags for t in ("發售日", "PV預告", "單行本", "特價試玩", "Steam")):
         quality += 0.25
-    if item["sourceId"] in ("gnn", "rpgsite", "natalie-comic", "animeanime", "ann", "gematsu"):
+    if item["sourceId"] in (
+        "gnn", "rpgsite", "natalie-comic", "animeanime", "pashplus", "lisani",
+        "ln-news", "denfami", "game-watch", "gamer-ne-jp", "gamespark", "ann", "gematsu",
+    ):
         quality += 0.15
     if top_score < 2.2:
         quality -= 0.65
@@ -1038,6 +1250,21 @@ def extract_answer_field(ans: Any, field: str, default: Any = None) -> Any:
     return getattr(ans, field, default)
 
 
+def extract_answer_float(ans: Any, field: str, default: float) -> float:
+    """Safely parse float fields without clobbering literal 0.0 (critical for Decision 2 [0, 1] noul & 0..4 scores)."""
+    if ans is None:
+        return default
+    val = extract_answer_field(ans, field, None)
+    if val is None:
+        val = extract_answer_field(ans, "value", None)
+    if val is None:
+        return default
+    try:
+        return float(val)
+    except (TypeError, ValueError):
+        return default
+
+
 class GeminiPipelineClient:
     """Wrapper over official `google-genai` SDK (with v1beta REST fallback)."""
 
@@ -1051,6 +1278,8 @@ class GeminiPipelineClient:
         self.writer_disabled = False
         self.decision_calls = 0
         self.writer_calls = 0
+        self.decision_model_index = 0
+        self.last_decision_model_used: str | None = None
 
         if not self.api_key:
             return
@@ -1075,6 +1304,42 @@ class GeminiPipelineClient:
     def enabled(self) -> bool:
         return bool(self.api_key)
 
+    def _call_decisions_once(
+        self,
+        model_name: str,
+        text_input: str,
+        questions: dict[str, Any],
+    ) -> dict[str, Any] | None:
+        if self.sdk_decisions_client is not None and hasattr(self.sdk_decisions_client, "decisions"):
+            resp = self.sdk_decisions_client.decisions.create(
+                model=model_name,
+                input=text_input,
+                questions=questions,
+            )
+            return getattr(resp, "answers", None)
+
+        payload = json.dumps(
+            {
+                "model": model_name,
+                "input": text_input,
+                "questions": questions,
+            },
+            ensure_ascii=False,
+        ).encode("utf-8")
+        req = urllib.request.Request(
+            DECISIONS_REST_URL,
+            data=payload,
+            headers={
+                "x-goog-api-key": self.api_key,
+                "Content-Type": "application/json",
+                "User-Agent": USER_AGENT,
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=15, context=self.ctx) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+            return body.get("answers")
+
     def classify_item_with_decisions(
         self,
         item: dict[str, Any],
@@ -1091,53 +1356,40 @@ class GeminiPipelineClient:
         )
 
         answers: dict[str, Any] | None = None
-        try:
-            self.decision_calls += 1
-            if self.sdk_decisions_client is not None and hasattr(self.sdk_decisions_client, "decisions"):
-                resp = self.sdk_decisions_client.decisions.create(
-                    model=DECISION_MODEL,
-                    input=text_input,
-                    questions=questions,
-                )
-                answers = getattr(resp, "answers", None)
-            else:
-                payload = json.dumps(
-                    {
-                        "model": DECISION_MODEL,
-                        "input": text_input,
-                        "questions": questions,
-                    },
-                    ensure_ascii=False,
-                ).encode("utf-8")
-                req = urllib.request.Request(
-                    DECISIONS_REST_URL,
-                    data=payload,
-                    headers={
-                        "x-goog-api-key": self.api_key,
-                        "Content-Type": "application/json",
-                        "User-Agent": USER_AGENT,
-                    },
-                    method="POST",
-                )
-                with urllib.request.urlopen(req, timeout=15, context=self.ctx) as resp:
-                    body = json.loads(resp.read().decode("utf-8"))
-                    answers = body.get("answers")
-        except urllib.error.HTTPError as exc:
-            err_body = ""
+        used_model = DECISION_MODEL_CANDIDATES[min(self.decision_model_index, len(DECISION_MODEL_CANDIDATES) - 1)]
+
+        for idx in range(self.decision_model_index, len(DECISION_MODEL_CANDIDATES)):
+            model_name = DECISION_MODEL_CANDIDATES[idx]
             try:
-                err_body = exc.read().decode("utf-8", "ignore")[:180].replace("\n", " ")
-            except Exception:
-                pass
-            print(f"  [WARN] Decisions API HTTP {exc.code}: {exc.reason} ({err_body}); falling back to heuristic.")
-            if exc.code in (400, 401, 403, 404, 429):
-                self.decision_disabled = True
-            return None
-        except Exception as exc:
-            err_msg = str(exc)
-            print(f"  [WARN] Decisions API error ({type(exc).__name__}: {err_msg[:120]}); falling back.")
-            if any(code in err_msg for code in ("400", "429", "RESOURCE_EXHAUSTED", "401", "403", "API_KEY")):
-                self.decision_disabled = True
-            return None
+                self.decision_calls += 1
+                answers = self._call_decisions_once(model_name, text_input, questions)
+                used_model = model_name
+                self.last_decision_model_used = model_name
+                break
+            except urllib.error.HTTPError as exc:
+                err_body = ""
+                try:
+                    err_body = exc.read().decode("utf-8", "ignore")[:180].replace("\n", " ")
+                except Exception:
+                    pass
+                print(f"  [WARN] Decisions API ({model_name}) HTTP {exc.code}: {exc.reason} ({err_body})")
+                if exc.code == 404 and idx + 1 < len(DECISION_MODEL_CANDIDATES):
+                    self.decision_model_index = idx + 1
+                    print(f"  [INFO] Switching Decisions model fallback -> {DECISION_MODEL_CANDIDATES[idx + 1]}")
+                    continue
+                if exc.code in (400, 401, 403, 404, 429):
+                    self.decision_disabled = True
+                return None
+            except Exception as exc:
+                err_msg = str(exc)
+                print(f"  [WARN] Decisions API ({model_name}) error ({type(exc).__name__}: {err_msg[:120]})")
+                if ("404" in err_msg or "NOT_FOUND" in err_msg) and idx + 1 < len(DECISION_MODEL_CANDIDATES):
+                    self.decision_model_index = idx + 1
+                    print(f"  [INFO] Switching Decisions model fallback -> {DECISION_MODEL_CANDIDATES[idx + 1]}")
+                    continue
+                if any(code in err_msg for code in ("400", "429", "RESOURCE_EXHAUSTED", "401", "403", "API_KEY")):
+                    self.decision_disabled = True
+                return None
 
         if not isinstance(answers, dict) or "board" not in answers:
             return None
@@ -1146,17 +1398,13 @@ class GeminiPipelineClient:
         board = extract_answer_field(board_ans, "choice") or extract_answer_field(board_ans, "value")
         if board not in ("anime", "manga", "game"):
             return None
-        board_conf = float(extract_answer_field(board_ans, "confidence", 0.85) or 0.85)
+        board_conf = extract_answer_float(board_ans, "confidence", 0.85)
 
         rel_ans = answers.get("is_relevant")
-        rel_prob = float(
-            extract_answer_field(rel_ans, "noul", extract_answer_field(rel_ans, "value", 0.9)) or 0.9
-        )
+        rel_prob = extract_answer_float(rel_ans, "noul", 0.9)
 
         qual_ans = answers.get("quality")
-        raw_rubric = float(
-            extract_answer_field(qual_ans, "score", extract_answer_field(qual_ans, "value", 2.8)) or 2.8
-        )
+        raw_rubric = extract_answer_float(qual_ans, "score", 2.8)
         # Rubric has 5 levels (indices 0..4) -> map linearly to 1.0..5.0
         quality_score = round(min(5.0, max(1.0, 1.0 + raw_rubric)), 2)
 
@@ -1165,10 +1413,8 @@ class GeminiPipelineClient:
             t_ans = answers.get(q_key)
             if t_ans is None:
                 continue
-            prob = float(
-                extract_answer_field(t_ans, "noul", extract_answer_field(t_ans, "value", 0.0)) or 0.0
-            )
-            if prob >= 0.55:
+            prob = extract_answer_float(t_ans, "noul", 0.0)
+            if prob >= 0.50:
                 tag_probs.append((prob, tag_id))
         tag_probs.sort(key=lambda x: (-x[0], x[1]))
         chosen_tags = [t for _, t in tag_probs[:4]]
@@ -1180,9 +1426,9 @@ class GeminiPipelineClient:
         return {
             "board": board,
             "tags": chosen_tags,
-            "aiConfidence": round(min(0.99, max(0.05, board_conf)), 2),
+            "aiConfidence": round(min(1.0, max(0.0, board_conf)), 2),
             "aiQualityScore": quality_score,
-            "classifierUsed": DECISION_MODEL,
+            "classifierUsed": used_model,
             "relevant": rel_prob >= 0.5,
             "boardSignal": round(board_conf * 5.0, 2),
         }
@@ -1352,7 +1598,7 @@ def select_balanced_board_items(
     pool.sort(
         key=lambda x: (
             1 if x.get("relevant", True) else 0,
-            1 if x.get("classifierUsed") == DECISION_MODEL else 0,
+            1 if str(x.get("classifierUsed", "")).startswith("gemini-decision-") else 0,
             x["aiQualityScore"],
             x["publishedDt"].timestamp(),
         ),
@@ -1365,14 +1611,15 @@ def select_balanced_board_items(
     source_counts: Counter[str] = Counter()
 
     # Pass 1: guarantee multilingual balance (zh-TW, ja, en) & source diversity
-    desired_lang_floors = {"zh-TW": 5, "ja": 5, "en": 5}
+    desired_lang_floors = {"zh-TW": 5, "ja": 8, "en": 5}
     for lang, floor_n in desired_lang_floors.items():
+        per_src_cap = 3 if lang == "ja" else 4
         for it in pool:
             if lang_counts[lang] >= floor_n or len(selected) >= target:
                 break
             if it["lang"] != lang or it["normUrl"] in selected_urls:
                 continue
-            if source_counts[it["sourceId"]] >= 5:
+            if source_counts[it["sourceId"]] >= per_src_cap:
                 continue
             selected.append(it)
             selected_urls.add(it["normUrl"])
@@ -1380,7 +1627,7 @@ def select_balanced_board_items(
             source_counts[it["sourceId"]] += 1
 
     # Pass 2: fill remaining slots with top-scoring items while avoiding single-source flood
-    for max_per_source in (6, 9, 18):
+    for max_per_source in (5, 8, 18):
         for it in pool:
             if len(selected) >= target:
                 break
@@ -1710,61 +1957,180 @@ def synthesize_articles_for_board(
     return articles
 
 
-def main() -> int:
+def convert_cached_news_to_prescored(
+    cached_items: list[dict[str, Any]],
+    source: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Reuse previously classified news items for sources whose per-source interval is not due yet."""
+    reused: list[dict[str, Any]] = []
+    for item in cached_items:
+        link = str(item.get("link") or "").strip()
+        title = str(item.get("title") or "").strip()
+        if not link or not title:
+            continue
+        pub_dt = parse_timestamp(item.get("publishedAt"))
+        reused.append(
+            {
+                "title": title,
+                "summary": str(item.get("summary") or title),
+                "link": link,
+                "normUrl": normalize_url(link),
+                "sourceId": source["id"],
+                "sourceName": source["name"],
+                "lang": source["lang"],
+                "sourceBoards": source["boards"],
+                "categories": [],
+                "publishedDt": pub_dt,
+                "publishedAt": format_published_iso(pub_dt),
+                "board": item.get("board") if item.get("board") in ("anime", "manga", "game") else source["boards"][0],
+                "tags": list(item.get("tags") or ["官方公告"]),
+                "aiConfidence": float(item.get("aiConfidence") or 0.85),
+                "aiQualityScore": float(item.get("aiQualityScore") or 3.8),
+                "classifierUsed": str(item.get("classifierUsed") or "cached-interval"),
+                "relevant": True,
+                "boardSignal": 4.0,
+                "reusedFromCache": True,
+            }
+        )
+    return reused
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="CYBER ACG RADAR multilingual RSS & Gemini AI pipeline")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Ignore Firebase pushIntervalHours schedule gate and force a full live update.",
+    )
+    args = parser.parse_args(argv)
+
     start_ts = time.time()
     now_dt = now_taipei()
     ctx = make_ssl_context()
 
+    event_name = os.environ.get("GITHUB_EVENT_NAME", "").strip().lower()
+    env_force = os.environ.get("FORCE_RUN", "").strip().lower() in ("1", "true", "yes")
+    is_scheduled_run = event_name == "schedule" and not args.force and not env_force
+
     print("=== CYBER ACG RADAR // Pipeline Run ===")
-    print(f"Timestamp (Taipei): {format_updated_at(now_dt)}")
+    print(f"Timestamp (Taipei): {format_updated_at(now_dt)} | Event: {event_name or 'local'} | Force: {args.force or env_force}")
 
-    # 1. Read optional Firebase community boost tags & admin moderation state
+    # 1. Read Firebase community boost tags, admin config & previous local snapshot
     community_boost_tags, firebase_live = fetch_firebase_boost_tags(ctx)
-    deleted_keys, hide_fallback = fetch_firebase_admin_state(ctx)
-    existing_real_articles = load_existing_real_articles(OUTPUT_PATH)
+    admin_state = fetch_firebase_admin_state(ctx)
+    deleted_keys: set[str] = admin_state["deleted_keys"]
+    hide_fallback: bool = admin_state["hide_fallback"]
+    deleted_source_ids: set[str] = admin_state["deleted_source_ids"]
+    admin_custom_sources: list[dict[str, Any]] = admin_state["custom_sources"]
+    push_interval_hours: int = admin_state["push_interval_hours"]
+    source_intervals: dict[str, int] = admin_state["source_intervals"]
 
-    # 2. Fetch live RSS/RDF/Atom feeds across zh-TW, ja, en
-    print("\n[Stage 0] Fetching live multilingual ACG RSS feeds...")
-    raw_items: list[dict[str, Any]] = []
-    active_source_ids: set[str] = set()
+    snapshot = load_existing_radar_snapshot(OUTPUT_PATH)
+    existing_real_articles: dict[tuple[str, str], dict[str, Any]] = snapshot["real_articles"]
+    existing_news_by_source: dict[str, list[dict[str, Any]]] = snapshot["news_by_source"]
+    prev_source_last_fetched: dict[str, str] = snapshot["source_last_fetched_at"]
+
+    # Dynamic schedule gate: allows hourly GitHub Actions cron to obey admin pushIntervalHours
+    if is_scheduled_run:
+        if push_interval_hours == 0:
+            print("[SKIP] Admin paused scheduled RSS pushes (pushIntervalHours=0). Exiting cleanly.")
+            return 0
+        prev_updated_dt = snapshot["updated_dt"]
+        if prev_updated_dt is not None:
+            elapsed_sec = (now_dt - prev_updated_dt).total_seconds()
+            required_sec = push_interval_hours * 3600 - CRON_JITTER_GRACE_SECONDS
+            if 0 <= elapsed_sec < required_sec:
+                print(
+                    f"[SKIP] Last update was {elapsed_sec / 3600:.2f}h ago "
+                    f"(< {push_interval_hours}h configured push interval). Skipping this hourly tick."
+                )
+                return 0
+    print(f"[INFO] Active push schedule: every {push_interval_hours}h (0=paused) | per-source overrides: {len(source_intervals)}")
+
+    # 2. Build active source list (built-in minus admin-deleted + admin custom RSS)
+    fetch_candidates: list[dict[str, Any]] = []
     for src in SOURCES:
-        fetched = fetch_rss_source(src, ctx)
-        if fetched:
-            active_source_ids.add(src["id"])
-            raw_items.extend(fetched)
+        if src["id"] in deleted_source_ids:
+            print(f"  [SKIP] Built-in source '{src['id']}' ({src['name']}) deleted by admin config.")
+            continue
+        fetch_candidates.append(src)
+    for csrc in admin_custom_sources:
+        if csrc["id"] not in deleted_source_ids:
+            fetch_candidates.append(csrc)
 
-    print(f"Total raw fetched items: {len(raw_items)} from {len(active_source_ids)}/{len(SOURCES)} sources")
-    if not raw_items:
+    # 3. Fetch live RSS/RDF/Atom feeds across zh-TW, ja, en (with per-source interval reuse)
+    print(f"\n[Stage 0] Fetching live multilingual ACG RSS feeds ({len(fetch_candidates)} active sources)...")
+    raw_items: list[dict[str, Any]] = []
+    reused_prescored: list[dict[str, Any]] = []
+    active_source_ids: set[str] = set()
+    new_source_last_fetched: dict[str, str] = dict(prev_source_last_fetched)
+    sources_to_fetch_now: list[dict[str, Any]] = []
+
+    for src in fetch_candidates:
+        sid = src["id"]
+        per_src_hrs = source_intervals.get(sid, 0)
+        if is_scheduled_run and per_src_hrs > 0 and sid in prev_source_last_fetched and existing_news_by_source.get(sid):
+            last_dt = parse_updated_at(prev_source_last_fetched[sid])
+            if last_dt is not None:
+                src_elapsed = (now_dt - last_dt).total_seconds()
+                if 0 <= src_elapsed < (per_src_hrs * 3600 - CRON_JITTER_GRACE_SECONDS):
+                    cached_list = convert_cached_news_to_prescored(existing_news_by_source[sid], src)
+                    if cached_list:
+                        print(f"  [HOLD] {sid:14s} ({src['lang']:5s}) -> {len(cached_list):2d} cached items (next refresh every {per_src_hrs}h)")
+                        reused_prescored.extend(cached_list)
+                        active_source_ids.add(sid)
+                        continue
+        sources_to_fetch_now.append(src)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        fut_to_src = {pool.submit(fetch_rss_source, src, ctx): src for src in sources_to_fetch_now}
+        for fut in as_completed(fut_to_src):
+            src = fut_to_src[fut]
+            try:
+                fetched = fut.result()
+            except Exception as exc:
+                print(f"  [WARN] {src['id']:14s} fetch raised {exc}")
+                fetched = []
+            if fetched:
+                active_source_ids.add(src["id"])
+                raw_items.extend(fetched)
+                new_source_last_fetched[src["id"]] = format_published_iso(now_dt)
+
+    print(
+        f"Total raw fetched items: {len(raw_items)} (+{len(reused_prescored)} cached-interval) "
+        f"from {len(active_source_ids)}/{len(fetch_candidates)} active sources"
+    )
+    if not raw_items and not reused_prescored:
         print("[ERROR] Zero RSS items fetched from all sources. Aborting without overwriting valid data.")
         return 1
 
     deduped = deduplicate_raw_items(raw_items)
-    print(f"After deduplication: {len(deduped)} unique items")
+    print(f"After deduplication: {len(deduped)} unique fresh items")
 
-    # 3. Stage 1 Classification: Gemini Decision 1 (when GEMINI_API_KEY set) + heuristic fallback
+    # 4. Stage 1 Classification: Gemini Decision 2 (when GEMINI_API_KEY set) + heuristic fallback
     print("\n[Stage 1] Classifying board, multi-label Tags & rubric quality score...")
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     gemini = GeminiPipelineClient(api_key=api_key, ctx=ctx)
     decision_questions = build_decision_questions()
 
-    # Pre-score with heuristic to prioritize the best candidates for Decisions API quota
+    # Pre-score fresh items with heuristic to prioritize the best candidates for Decisions API quota
     pre_scored: list[dict[str, Any]] = []
     for item in deduped:
         heur = heuristic_classify(item)
         merged = {**item, **heur}
         pre_scored.append(merged)
 
-    # Select balanced top 22 per board as candidates for Decisions API refinement
+    # Select balanced top 25 per board as candidates for Decisions API refinement
     decision_candidates: list[dict[str, Any]] = []
     seen_cand_urls: set[str] = set()
     for b in ("anime", "manga", "game"):
-        for cand in select_balanced_board_items(pre_scored, b, target=22):
+        for cand in select_balanced_board_items(pre_scored, b, target=25):
             if cand["normUrl"] not in seen_cand_urls:
                 seen_cand_urls.add(cand["normUrl"])
                 decision_candidates.append(cand)
 
     decision_success_count = 0
-    if gemini.enabled:
+    if gemini.enabled and decision_candidates:
         print(f"  GEMINI_API_KEY detected -> invoking {DECISION_MODEL} (Decisions API v1beta) on {len(decision_candidates)} candidates...")
         with ThreadPoolExecutor(max_workers=4) as pool:
             fut_map = {
@@ -1777,11 +2143,20 @@ def main() -> int:
                 if dec is not None:
                     item.update(dec)
                     decision_success_count += 1
-        print(f"  Decisions API classified {decision_success_count}/{len(decision_candidates)} items.")
+        print(
+            f"  Decisions API ({gemini.last_decision_model_used or DECISION_MODEL}) "
+            f"classified {decision_success_count}/{len(decision_candidates)} items."
+        )
     else:
         print("  GEMINI_API_KEY not set -> using multilingual heuristic classifier fallback.")
 
-    # 4. Select balanced, rich News items per board
+    # Merge any cached-interval items without duplicating fresh URLs
+    fresh_urls = {it["normUrl"] for it in pre_scored}
+    for cached_it in reused_prescored:
+        if cached_it["normUrl"] not in fresh_urls:
+            pre_scored.append(cached_it)
+
+    # 5. Select balanced, rich News items per board
     final_news: list[dict[str, Any]] = []
     board_news_map: dict[str, list[dict[str, Any]]] = {}
 
@@ -1813,7 +2188,7 @@ def main() -> int:
         lang_dist = dict(Counter(n["lang"] for n in formatted_list))
         print(f"  Board '{board:5s}': {len(formatted_list):2d} news items | langs={lang_dist}")
 
-    # 5. Stage 2 Article Synthesis: Sequential Gemini Flash cascade (respects free-tier RPM) + fallback
+    # 6. Stage 2 Article Synthesis: Sequential Gemini Flash cascade (respects free-tier RPM) + fallback
     print("\n[Stage 2] Synthesizing original Traditional Chinese Articles (3 styles x 3 boards)...")
     final_articles: list[dict[str, Any]] = []
     board_articles: dict[str, list[dict[str, Any]]] = {}
@@ -1840,8 +2215,9 @@ def main() -> int:
         if a.get("writerUsed") and "fallback" not in a["writerUsed"].lower()
     ]
     flash_used = len(real_writers) > 0
+    actual_decision_model = gemini.last_decision_model_used or DECISION_MODEL
     classifier_engine = (
-        DECISION_MODEL
+        actual_decision_model
         if decision_success_count > 0
         else f"heuristic-multilingual (ready for {DECISION_MODEL})"
     )
@@ -1858,6 +2234,13 @@ def main() -> int:
             "writer": writer_engine,
             "communityBoostTags": community_boost_tags,
         },
+        "scheduleConfig": {
+            "pushIntervalHours": push_interval_hours,
+            "cronBaseHours": 1,
+            "sourceIntervals": source_intervals,
+        },
+        "sourceLastFetchedAt": new_source_last_fetched,
+        "adminDeletedSourceIds": sorted(deleted_source_ids),
         "sources": SOURCES,
         "defaultTags": DEFAULT_TAGS,
         "news": final_news,
@@ -1873,8 +2256,8 @@ def main() -> int:
     print(f"\n[DONE] Wrote {OUTPUT_PATH} ({OUTPUT_PATH.stat().st_size:,} bytes) in {elapsed:.1f}s")
     print(
         f"Summary: {len(final_news)} news, {len(final_articles)} articles, "
-        f"{len(SOURCES)} sources, {len(DEFAULT_TAGS)} defaultTags, "
-        f"firebaseLive={firebase_live}"
+        f"{len(SOURCES)} built-in sources (+{len(admin_custom_sources)} custom, -{len(deleted_source_ids)} deleted), "
+        f"classifier={classifier_engine}, writer={writer_engine}, firebaseLive={firebase_live}"
     )
     return 0
 

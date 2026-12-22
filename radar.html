@@ -246,6 +246,7 @@
         <div class="text-left md:text-right font-mono text-xs text-gray-300 space-y-1 shrink-0 bg-black/50 border border-purple-900 px-3 py-2 max-w-full min-w-0">
           <div id="aiEngineInfo" class="text-y2k-cyan font-bold break-words">AI 引擎：初始化中...</div>
           <div id="updatedAtInfo" class="text-gray-300 break-words">更新時間：讀取中...</div>
+          <div id="syncScheduleInfo" class="text-[11px] text-y2k-yellow break-words">推送頻率：初始化中...</div>
           <div id="userPrefSummary" class="text-[11px] text-y2k-green break-words">推流模式：智慧推薦排序</div>
         </div>
       </div>
@@ -762,34 +763,93 @@
           </div>
         </div>
 
-        <!-- TAB 3: NEWS SOURCES MANAGEMENT -->
+        <!-- TAB 3: NEWS SOURCES & PUSH SCHEDULE MANAGEMENT -->
         <div id="stab-sources" class="settings-panel hidden space-y-4">
+          <!-- Push & Auto-Sync Frequency Card -->
+          <div class="bg-[#140c2e] border-2 border-y2k-cyan/80 p-3.5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="font-pixel text-xs sm:text-sm text-y2k-cyan">⏱️ RSS 訂閱推送與自動同步頻率</h2>
+              <span id="sourcesAdminSyncBadge" class="text-[10px] font-mono px-2 py-0.5 border border-gray-600 bg-black text-gray-300">一般訪客（本機生效）</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="bg-black/70 border border-purple-800 p-3 space-y-1.5">
+                <label for="autoRefreshSelect" class="block text-xs font-bold text-y2k-green">🔄 網頁自動同步頻率（本機即時）</label>
+                <select id="autoRefreshSelect" onchange="onAutoRefreshChange(this.value)" class="w-full bg-black border-2 border-y2k-green/70 focus:border-y2k-yellow text-white text-xs sm:text-sm font-bold px-2.5 py-1.5 focus:outline-none">
+                  <option value="0">僅手動更新（點擊頂部 🔄）</option>
+                  <option value="15">每 15 分鐘自動檢查</option>
+                  <option value="30">每 30 分鐘自動檢查</option>
+                  <option value="60">每 1 小時自動檢查（預設）</option>
+                  <option value="180">每 3 小時自動檢查</option>
+                  <option value="360">每 6 小時自動檢查</option>
+                </select>
+                <p class="text-[11px] text-gray-400">網頁開啟時定時靜默檢查最新情報，偵測到新推送即自動刷新列表。</p>
+              </div>
+
+              <div class="bg-black/70 border border-purple-800 p-3 space-y-1.5">
+                <div class="flex items-center justify-between gap-1">
+                  <label for="backendPushIntervalSelect" class="block text-xs font-bold text-y2k-yellow">📡 後端 RSS 排程推送頻率（雲端）</label>
+                </div>
+                <select id="backendPushIntervalSelect" onchange="onBackendPushIntervalChange(this.value)" class="w-full bg-black border-2 border-y2k-yellow/70 focus:border-y2k-cyan text-white text-xs sm:text-sm font-bold px-2.5 py-1.5 focus:outline-none disabled:opacity-60">
+                  <option value="1">每 1 小時抓取推送（最高頻）</option>
+                  <option value="2">每 2 小時抓取推送</option>
+                  <option value="4">每 4 小時抓取推送</option>
+                  <option value="6">每 6 小時抓取推送</option>
+                  <option value="8">每 8 小時抓取推送（預設）</option>
+                  <option value="12">每 12 小時抓取推送</option>
+                  <option value="24">每 24 小時抓取推送（每日一次）</option>
+                  <option value="0">暫停自動排程（僅手動觸發）</option>
+                </select>
+                <div id="backendPushHint" class="text-[11px] text-gray-400 flex flex-wrap items-center justify-between gap-1.5">
+                  <span>GitHub Actions 每小時巡檢並依此頻率自動更新。</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="border-b border-purple-900 pb-3 flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h2 class="font-pixel text-xs sm:text-sm text-y2k-cyan">News 來源網站開關與自訂 RSS</h2>
-              <p class="text-xs text-gray-300 mt-1">關閉任一媒體後，該來源的快訊會即時從列表隱藏；也可新增個人追蹤的 RSS 來源清單。</p>
+              <h3 class="font-pixel text-xs sm:text-sm text-y2k-cyan">News 來源網站管理（開關・刪除・單源頻率）</h3>
+              <p class="text-xs text-gray-300 mt-1">可暫停（OFF）或直接<strong class="text-y2k-pink">刪除</strong>任一預設 RSS 來源（刪除後可於下方隨時還原）；解鎖管理員模式時變更將同步至雲端與後端排程。</p>
+              <div id="sourcesLangBreakdown" class="text-[11px] font-mono text-y2k-yellow mt-1"></div>
             </div>
-            <button type="button" onclick="enableAllSources()" class="touch-safe text-xs font-bold bg-black border border-y2k-cyan text-y2k-cyan px-2.5 py-1 hover:bg-y2k-cyan hover:text-black">
-              全部開啟
-            </button>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button type="button" onclick="enableAllSources()" class="touch-safe text-xs font-bold bg-black border border-y2k-cyan text-y2k-cyan px-2.5 py-1 hover:bg-y2k-cyan hover:text-black">
+                全部開啟
+              </button>
+              <button id="restoreAllSourcesBtn" type="button" onclick="restoreAllBuiltInSources()" class="hidden touch-safe text-xs font-bold bg-black border border-y2k-green text-y2k-green px-2.5 py-1 hover:bg-y2k-green hover:text-black">
+                ♻️ 還原所有預設來源
+              </button>
+            </div>
           </div>
 
           <div id="settingsBuiltInSourcesList" class="space-y-2"></div>
 
+          <!-- Deleted Built-in RSS Sources (Restorable) -->
+          <div id="settingsDeletedBuiltInSourcesWrap" class="hidden bg-black/75 border border-y2k-pink/70 p-3 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-pixel text-[11px] text-y2k-pink">♻️ 已刪除的預設 RSS 來源（點擊可還原）</h3>
+              <span id="deletedSourcesCountBadge" class="text-[11px] font-mono text-gray-400"></span>
+            </div>
+            <div id="settingsDeletedBuiltInSourcesList" class="space-y-1.5"></div>
+          </div>
+
           <!-- Add Custom RSS Source -->
           <div class="bg-[#140c2e] border-2 border-y2k-yellow/70 p-3.5 space-y-3 mt-4">
-            <h3 class="font-pixel text-[11px] text-y2k-yellow">+ 新增自訂 RSS 來源 URL</h3>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-pixel text-[11px] text-y2k-yellow">+ 新增自訂 RSS 來源 URL</h3>
+              <span id="customSourceSyncHint" class="text-[10px] font-mono text-gray-400">管理員解鎖後新增的 RSS 將同步至後端自動抓取</span>
+            </div>
             <form onsubmit="handleAddCustomSource(event)" class="space-y-3">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 <div>
                   <label for="cSrcName" class="block text-xs font-bold text-gray-200 mb-1">媒體名稱</label>
-                  <input id="cSrcName" type="text" required maxlength="32" placeholder="例如：Fami通 RPG 專區" class="w-full bg-black border border-gray-600 focus:border-y2k-yellow px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
+                  <input id="cSrcName" type="text" required maxlength="32" placeholder="例如：ファミ通 / 動畫公式 RSS" class="w-full bg-black border border-gray-600 focus:border-y2k-yellow px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
                 </div>
                 <div>
                   <label for="cSrcLang" class="block text-xs font-bold text-gray-200 mb-1">語系</label>
                   <select id="cSrcLang" class="w-full bg-black border border-gray-600 focus:border-y2k-yellow px-2.5 py-1.5 text-xs sm:text-sm text-white focus:outline-none">
-                    <option value="zh-TW">🇹🇼 繁體中文 (zh-TW)</option>
                     <option value="ja">🇯🇵 日文 (ja)</option>
+                    <option value="zh-TW">🇹🇼 繁體中文 (zh-TW)</option>
                     <option value="en">🇺🇸 英文 (en)</option>
                   </select>
                 </div>
@@ -830,7 +890,7 @@
             </button>
             <button type="button" data-langpref="ja" onclick="setLanguagePreference('ja')" class="lang-pref-card pixel-btn p-3.5 text-left space-y-1 bg-[#1c1238] text-gray-200">
               <div class="font-bold text-sm">🇯🇵 日文一手源優先</div>
-              <div class="text-xs opacity-90">優先推送 4Gamer.net、Automaton、Comic Natalie 等日文第一手快訊。</div>
+              <div class="text-xs opacity-90">優先推送 コミックナタリー、アニメ！アニメ！、PASH! PLUS、電ファミ、4Gamer、GAME Watch、ラノベニュース 等 11 個純日文媒體。</div>
             </button>
             <button type="button" data-langpref="en" onclick="setLanguagePreference('en')" class="lang-pref-card pixel-btn p-3.5 text-left space-y-1 bg-[#1c1238] text-gray-200">
               <div class="font-bold text-sm">🇺🇸 英文外媒優先</div>
@@ -969,15 +1029,31 @@
 
     const DEFAULT_WEIGHTS = { wTime: 30, wTag: 35, wCommunity: 20, wSource: 15 };
 
+    const ALLOWED_AUTO_REFRESH_MINS = [0, 15, 30, 60, 180, 360];
+    const ALLOWED_PUSH_INTERVAL_HOURS = [0, 1, 2, 4, 6, 8, 12, 24];
+
     function createDefaultSettings() {
       return {
         weights: { ...DEFAULT_WEIGHTS },
         customTags: [],         // [{ id, label, boards: [...], sourceIds: [...], keywords: [...] }]
         hiddenDefaultTags: [],  // ['標籤名']
         disabledSourceIds: [],  // ['source-id']
+        deletedSourceIds: [],   // ['source-id']
         customSources: [],      // [{ id, name, url, lang, boards }]
+        autoRefreshMinutes: 60, // 0 | 15 | 30 | 60 | 180 | 360
         langPref: 'balanced',   // 'balanced' | 'zh-TW' | 'ja' | 'en'
         stylePref: 'all'        // 'all' | 'deep' | 'digest' | 'release'
+      };
+    }
+
+    function createDefaultAdminConfig() {
+      return {
+        passHash: '',
+        hideFallbackArticles: false,
+        deletedSourceIds: [],
+        customSources: [],
+        pushIntervalHours: 8,
+        sourceIntervals: {}
       };
     }
 
@@ -991,11 +1067,16 @@
 
     // ==================== 內建離線 Demo 資料（開檔即用、符合精確 Schema） ====================
     const DEMO_DATA = {
-      updatedAt: '2026-12-01 20:00:00',
+      updatedAt: '2026-12-23 00:00:00',
       aiEngine: {
-        classifier: 'gemini-decision-1 (Demo Snapshot)',
-        writer: 'gemini-2.5-flash (Demo Snapshot)',
+        classifier: 'gemini-decision-2 (Demo Snapshot)',
+        writer: 'gemini-3.5-flash-lite (Demo Snapshot)',
         communityBoostTags: ['RPG', '文字冒險', '繁中化', '新番情報', '動畫化']
+      },
+      scheduleConfig: {
+        pushIntervalHours: 8,
+        cronBaseHours: 1,
+        sourceIntervals: {}
       },
       sources: [
         { id: 'bahamut-gnn', name: '巴哈姆特 GNN', lang: 'zh-TW', boards: ['anime', 'manga', 'game'], url: 'https://gnn.gamer.com.tw/rss.xml' },
@@ -1274,6 +1355,7 @@
     let activeArticleId = null;
     let activeSettingsTab = 'ranking';
     let toastTimer = null;
+    let autoRefreshTimer = null;
 
     // ==================== 工具函式（安全跳脫、日期、GA4、8-bit 音效） ====================
     function escapeHtml(str) {
@@ -1401,6 +1483,7 @@
         const raw = localStorage.getItem(STORAGE_KEYS.settings);
         if (!raw) return def;
         const parsed = JSON.parse(raw);
+        const autoMins = Number(parsed.autoRefreshMinutes);
         return {
           ...def,
           ...parsed,
@@ -1408,7 +1491,9 @@
           customTags: Array.isArray(parsed.customTags) ? parsed.customTags : [],
           hiddenDefaultTags: Array.isArray(parsed.hiddenDefaultTags) ? parsed.hiddenDefaultTags : [],
           disabledSourceIds: Array.isArray(parsed.disabledSourceIds) ? parsed.disabledSourceIds : [],
-          customSources: Array.isArray(parsed.customSources) ? parsed.customSources : []
+          deletedSourceIds: Array.isArray(parsed.deletedSourceIds) ? parsed.deletedSourceIds : [],
+          customSources: Array.isArray(parsed.customSources) ? parsed.customSources : [],
+          autoRefreshMinutes: ALLOWED_AUTO_REFRESH_MINS.includes(autoMins) ? autoMins : def.autoRefreshMinutes
         };
       } catch (_) {
         return def;
@@ -1477,17 +1562,36 @@
       } catch (_) {}
     }
 
+    function normalizeAdminConfigObj(raw) {
+      const def = createDefaultAdminConfig();
+      if (!raw || typeof raw !== 'object') return def;
+      const pushH = Number(raw.pushIntervalHours);
+      const srcIntervals = {};
+      if (raw.sourceIntervals && typeof raw.sourceIntervals === 'object') {
+        Object.entries(raw.sourceIntervals).forEach(([sid, hrs]) => {
+          const v = Number(hrs);
+          if (ALLOWED_PUSH_INTERVAL_HOURS.includes(v) && v > 0) {
+            srcIntervals[String(sid)] = v;
+          }
+        });
+      }
+      return {
+        passHash: typeof raw.passHash === 'string' ? raw.passHash : '',
+        hideFallbackArticles: Boolean(raw.hideFallbackArticles),
+        deletedSourceIds: Array.isArray(raw.deletedSourceIds) ? raw.deletedSourceIds.map(String) : [],
+        customSources: Array.isArray(raw.customSources) ? raw.customSources.filter(s => s && typeof s === 'object' && s.url) : [],
+        pushIntervalHours: ALLOWED_PUSH_INTERVAL_HOURS.includes(pushH) ? pushH : def.pushIntervalHours,
+        sourceIntervals: srcIntervals
+      };
+    }
+
     function loadAdminConfig() {
       try {
         const raw = localStorage.getItem(STORAGE_KEYS.adminConfig);
-        if (!raw) return { passHash: '', hideFallbackArticles: false };
-        const parsed = JSON.parse(raw);
-        return {
-          passHash: typeof parsed.passHash === 'string' ? parsed.passHash : '',
-          hideFallbackArticles: Boolean(parsed.hideFallbackArticles)
-        };
+        if (!raw) return createDefaultAdminConfig();
+        return normalizeAdminConfigObj(JSON.parse(raw));
       } catch (_) {
-        return { passHash: '', hideFallbackArticles: false };
+        return createDefaultAdminConfig();
       }
     }
 
@@ -1607,15 +1711,17 @@
           (snapshot) => {
             const val = snapshot.val();
             if (val && typeof val === 'object') {
-              adminConfig = {
-                passHash: typeof val.passHash === 'string' ? val.passHash : '',
-                hideFallbackArticles: Boolean(val.hideFallbackArticles)
-              };
+              adminConfig = normalizeAdminConfigObj(val);
               saveAdminConfigLocal();
               syncAdminSessionState();
+              updateHeaderMeta();
               renderAll();
-              if (activeSettingsTab === 'admin' && !document.getElementById('settingsModal').classList.contains('hidden')) {
-                renderAdminSettingsPanel();
+              if (!document.getElementById('settingsModal').classList.contains('hidden')) {
+                if (activeSettingsTab === 'admin') {
+                  renderAdminSettingsPanel();
+                } else if (activeSettingsTab === 'sources') {
+                  renderSettingsModalContent();
+                }
               }
             }
           },
@@ -1732,13 +1838,21 @@
         _type: 'article'
       })) : [];
 
+      const rawSchedule = raw.scheduleConfig && typeof raw.scheduleConfig === 'object' ? raw.scheduleConfig : {};
+      const pushH = Number(rawSchedule.pushIntervalHours);
       return {
         updatedAt: String(raw.updatedAt || '--'),
         aiEngine: {
-          classifier: (raw.aiEngine && raw.aiEngine.classifier) || 'gemini-decision-1',
-          writer: (raw.aiEngine && raw.aiEngine.writer) || 'gemini-2.5-flash',
+          classifier: (raw.aiEngine && raw.aiEngine.classifier) || 'gemini-decision-2',
+          writer: (raw.aiEngine && raw.aiEngine.writer) || 'gemini-3.5-flash-lite',
           communityBoostTags: (raw.aiEngine && Array.isArray(raw.aiEngine.communityBoostTags)) ? raw.aiEngine.communityBoostTags : []
         },
+        scheduleConfig: {
+          pushIntervalHours: ALLOWED_PUSH_INTERVAL_HOURS.includes(pushH) ? pushH : 8,
+          cronBaseHours: Number(rawSchedule.cronBaseHours) || 1,
+          sourceIntervals: (rawSchedule.sourceIntervals && typeof rawSchedule.sourceIntervals === 'object') ? rawSchedule.sourceIntervals : {}
+        },
+        adminDeletedSourceIds: Array.isArray(raw.adminDeletedSourceIds) ? raw.adminDeletedSourceIds.map(String) : [],
         sources,
         defaultTags,
         news,
@@ -1811,9 +1925,74 @@
       return (radarData ? radarData.news : []).filter(n => !isItemAdminHidden(n));
     }
 
+    function getEffectiveDeletedSourceSet() {
+      const s = new Set(settings.deletedSourceIds || []);
+      (adminConfig.deletedSourceIds || []).forEach(id => s.add(id));
+      return s;
+    }
+
+    function getEffectivePushIntervalHours() {
+      if (ALLOWED_PUSH_INTERVAL_HOURS.includes(Number(adminConfig.pushIntervalHours))) {
+        return Number(adminConfig.pushIntervalHours);
+      }
+      if (radarData && radarData.scheduleConfig && ALLOWED_PUSH_INTERVAL_HOURS.includes(Number(radarData.scheduleConfig.pushIntervalHours))) {
+        return Number(radarData.scheduleConfig.pushIntervalHours);
+      }
+      return 8;
+    }
+
+    function getMergedCustomSources() {
+      const merged = [];
+      const seen = new Set();
+      (adminConfig.customSources || []).forEach(cs => {
+        if (cs && cs.id && !seen.has(cs.id)) {
+          seen.add(cs.id);
+          merged.push({ ...cs, _cloudAdmin: true });
+        }
+      });
+      (settings.customSources || []).forEach(cs => {
+        if (cs && cs.id && !seen.has(cs.id)) {
+          seen.add(cs.id);
+          merged.push({ ...cs, _cloudAdmin: false });
+        }
+      });
+      return merged;
+    }
+
     function getAllSources() {
-      const base = radarData ? radarData.sources : [];
-      return [...base, ...settings.customSources];
+      const deletedSet = getEffectiveDeletedSourceSet();
+      const base = (radarData ? radarData.sources : []).filter(s => !deletedSet.has(s.id));
+      return [...base, ...getMergedCustomSources()];
+    }
+
+    function setupAutoRefreshTimer() {
+      if (autoRefreshTimer) {
+        clearInterval(autoRefreshTimer);
+        autoRefreshTimer = null;
+      }
+      const mins = Number(settings.autoRefreshMinutes) || 0;
+      if (mins > 0) {
+        autoRefreshTimer = setInterval(() => {
+          checkRadarDataAutoRefresh();
+        }, mins * 60 * 1000);
+      }
+    }
+
+    async function checkRadarDataAutoRefresh() {
+      try {
+        const res = await fetch('acg-data.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return;
+        const json = await res.json();
+        if (!json || (!Array.isArray(json.news) && !Array.isArray(json.articles))) return;
+        const prevUpdatedAt = radarData ? radarData.updatedAt : '';
+        if (json.updatedAt && json.updatedAt !== prevUpdatedAt) {
+          radarData = normalizeRadarData(json);
+          isLiveData = true;
+          updateHeaderMeta();
+          renderAll();
+          showToast(`📡 偵測到最新 RSS 推送（${radarData.updatedAt}），列表已自動同步！`, 'cyan');
+        }
+      } catch (_) {}
     }
 
     // ==================== 動態自訂 Tag 計算與隱藏 Tag 過濾 ====================
@@ -1979,14 +2158,14 @@
 
     // ==================== 篩選與排序管線 ====================
     function isItemSourceEnabled(item) {
-      const disabled = new Set(settings.disabledSourceIds);
-      if (disabled.size === 0) return true;
+      const blocked = new Set([...(settings.disabledSourceIds || []), ...getEffectiveDeletedSourceSet()]);
+      if (blocked.size === 0) return true;
       if (item._type === 'news') {
-        return !disabled.has(item.sourceId);
+        return !blocked.has(item.sourceId);
       }
       if (Array.isArray(item.sourceIds) && item.sourceIds.length > 0) {
-        // Hide article only if ALL of its cited sources are disabled
-        return item.sourceIds.some(sid => !disabled.has(sid));
+        // Hide article only if ALL of its cited sources are disabled or deleted
+        return item.sourceIds.some(sid => !blocked.has(sid));
       }
       return true;
     }
@@ -2126,6 +2305,15 @@
       const ai = radarData.aiEngine || {};
       document.getElementById('aiEngineInfo').textContent = `AI 引擎：${ai.classifier} / ${ai.writer}`;
       document.getElementById('updatedAtInfo').textContent = `更新時間：${radarData.updatedAt}`;
+
+      const syncEl = document.getElementById('syncScheduleInfo');
+      if (syncEl) {
+        const pushH = getEffectivePushIntervalHours();
+        const autoM = Number(settings.autoRefreshMinutes) || 0;
+        const pushTxt = pushH === 0 ? '已暫停' : `每 ${pushH} 小時`;
+        const autoTxt = autoM === 0 ? '手動' : (autoM >= 60 ? `每 ${autoM / 60} 小時` : `每 ${autoM} 分鐘`);
+        syncEl.textContent = `推送頻率：排程 ${pushTxt} ｜ 自動同步 ${autoTxt}`;
+      }
 
       const visNews = getVisibleNews();
       const totalNews = visNews.length;
@@ -3146,6 +3334,8 @@
       });
       if (tab === 'admin') {
         renderAdminSettingsPanel();
+      } else if (tab === 'sources') {
+        renderSettingsModalContent();
       }
     }
 
@@ -3231,44 +3421,164 @@
         `;
       }).join('');
 
-      // 3. News Sources
-      const disabledSet = new Set(settings.disabledSourceIds);
+      // 3. News Sources, Deletable Defaults & Push Frequency
+      const autoRefreshSel = document.getElementById('autoRefreshSelect');
+      if (autoRefreshSel) autoRefreshSel.value = String(settings.autoRefreshMinutes != null ? settings.autoRefreshMinutes : 60);
+
+      const backendPushSel = document.getElementById('backendPushIntervalSelect');
+      const backendPushHint = document.getElementById('backendPushHint');
+      const adminSyncBadge = document.getElementById('sourcesAdminSyncBadge');
+      const effectivePushH = getEffectivePushIntervalHours();
+
+      if (adminSyncBadge) {
+        if (isAdmin) {
+          adminSyncBadge.textContent = '🛡️ 管理員已解鎖（變更同步雲端與後端排程）';
+          adminSyncBadge.className = 'text-[10px] font-mono px-2 py-0.5 border border-y2k-green bg-emerald-950 text-y2k-green font-bold';
+        } else {
+          adminSyncBadge.textContent = '👤 本機模式（解鎖管理員可同步雲端排程）';
+          adminSyncBadge.className = 'text-[10px] font-mono px-2 py-0.5 border border-gray-600 bg-black text-gray-300';
+        }
+      }
+
+      if (backendPushSel) {
+        backendPushSel.value = String(effectivePushH);
+        backendPushSel.disabled = !isAdmin;
+      }
+      if (backendPushHint) {
+        if (isAdmin) {
+          backendPushHint.innerHTML = `<span class="text-y2k-green">✓ 修改後自動寫入 Firebase，GitHub Actions 下一個整點巡檢即套用。</span>`;
+        } else {
+          backendPushHint.innerHTML = `
+            <span>目前排程：${effectivePushH === 0 ? '已暫停' : `每 ${effectivePushH} 小時`}</span>
+            <button type="button" onclick="switchSettingsTab('admin')" class="text-y2k-yellow underline hover:text-white font-bold">🔓 解鎖管理員調整</button>
+          `;
+        }
+      }
+
+      const disabledSet = new Set(settings.disabledSourceIds || []);
+      const localDeletedSet = new Set(settings.deletedSourceIds || []);
+      const globalDeletedSet = new Set(adminConfig.deletedSourceIds || []);
+      const effectiveDeletedSet = getEffectiveDeletedSourceSet();
       const builtInSrc = (radarData && radarData.sources) || [];
-      document.getElementById('settingsBuiltInSourcesList').innerHTML = builtInSrc.map(s => {
-        const enabled = !disabledSet.has(s.id);
-        const boardsTxt = (s.boards || []).map(b => BOARD_META[b] ? BOARD_META[b].short : b).join(' / ');
-        return `
-          <div class="bg-[#140c2e] border ${enabled ? 'border-y2k-cyan/60' : 'border-gray-800 opacity-65'} p-3 flex flex-wrap items-center justify-between gap-2">
-            <div class="min-w-0 space-y-0.5">
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="text-xs sm:text-sm font-bold text-white">${escapeHtml(s.name)}</span>
-                <span class="text-[10px] font-mono bg-black border border-gray-700 px-1.5 py-0.5 text-y2k-cyan">${escapeHtml(LANG_LABELS[s.lang] || s.lang)}</span>
-                <span class="text-[10px] text-gray-400">${escapeHtml(boardsTxt)}</span>
+      const activeBuiltIn = builtInSrc.filter(s => !effectiveDeletedSet.has(s.id));
+      const deletedBuiltIn = builtInSrc.filter(s => effectiveDeletedSet.has(s.id));
+
+      const langBreakdownEl = document.getElementById('sourcesLangBreakdown');
+      if (langBreakdownEl) {
+        const cntZh = activeBuiltIn.filter(s => s.lang === 'zh-TW').length;
+        const cntJa = activeBuiltIn.filter(s => s.lang === 'ja').length;
+        const cntEn = activeBuiltIn.filter(s => s.lang === 'en').length;
+        langBreakdownEl.textContent = `目前啟用清單：共 ${activeBuiltIn.length} 個預設來源（🇹🇼 繁中 ${cntZh} ｜ 🇯🇵 純日文 ${cntJa} ｜ 🇺🇸 英文 ${cntEn}）`;
+      }
+
+      const restoreAllBtn = document.getElementById('restoreAllSourcesBtn');
+      if (restoreAllBtn) {
+        const canRestoreAny = localDeletedSet.size > 0 || (isAdmin && globalDeletedSet.size > 0);
+        restoreAllBtn.classList.toggle('hidden', !canRestoreAny);
+      }
+
+      const srcIntervals = adminConfig.sourceIntervals || (radarData && radarData.scheduleConfig && radarData.scheduleConfig.sourceIntervals) || {};
+      const builtInListEl = document.getElementById('settingsBuiltInSourcesList');
+      if (activeBuiltIn.length === 0) {
+        builtInListEl.innerHTML = '<div class="text-xs text-y2k-yellow bg-black/70 border border-y2k-yellow/60 p-3">所有預設 RSS 來源皆已刪除，可點擊下方「♻️ 已刪除的預設 RSS 來源」隨時還原，或新增自訂 RSS 網址。</div>';
+      } else {
+        builtInListEl.innerHTML = activeBuiltIn.map(s => {
+          const enabled = !disabledSet.has(s.id);
+          const boardsTxt = (s.boards || []).map(b => BOARD_META[b] ? BOARD_META[b].short : b).join(' / ');
+          const encId = encodeJsArg(s.id);
+          const perSrcH = Number(srcIntervals[s.id]) || 0;
+          const langBadgeCls = s.lang === 'ja'
+            ? 'bg-pink-950 border-y2k-pink text-y2k-pink font-bold'
+            : 'bg-black border-gray-700 text-y2k-cyan';
+          const intervalControlHtml = isAdmin
+            ? `<select onchange="onSourceIntervalChange('${encId}', this.value)" title="單一來源抓取間隔（雲端排程）" class="bg-black border border-gray-600 focus:border-y2k-yellow text-[11px] font-mono text-y2k-yellow px-1.5 py-1 focus:outline-none">
+                <option value="0" ${perSrcH === 0 ? 'selected' : ''}>⏱️ 跟隨全域</option>
+                <option value="2" ${perSrcH === 2 ? 'selected' : ''}>每 2h</option>
+                <option value="4" ${perSrcH === 4 ? 'selected' : ''}>每 4h</option>
+                <option value="8" ${perSrcH === 8 ? 'selected' : ''}>每 8h</option>
+                <option value="12" ${perSrcH === 12 ? 'selected' : ''}>每 12h</option>
+                <option value="24" ${perSrcH === 24 ? 'selected' : ''}>每 24h</option>
+              </select>`
+            : (perSrcH > 0 ? `<span class="text-[10px] font-mono px-1.5 py-0.5 bg-black border border-y2k-yellow/60 text-y2k-yellow">⏱️ 每 ${perSrcH}h</span>` : '');
+
+          return `
+            <div class="bg-[#140c2e] border ${enabled ? 'border-y2k-cyan/60' : 'border-gray-800 opacity-65'} p-3 flex flex-wrap items-center justify-between gap-2">
+              <div class="min-w-0 flex-1 space-y-0.5">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-xs sm:text-sm font-bold text-white">${escapeHtml(s.name)}</span>
+                  <span class="text-[10px] font-mono border px-1.5 py-0.5 ${langBadgeCls}">${escapeHtml(LANG_LABELS[s.lang] || s.lang)}</span>
+                  <span class="text-[10px] text-gray-400">${escapeHtml(boardsTxt)}</span>
+                </div>
+                <div class="text-[11px] font-mono text-gray-400 break-all">${escapeHtml(s.url)}</div>
               </div>
-              <div class="text-[11px] font-mono text-gray-400 break-all">${escapeHtml(s.url)}</div>
+              <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+                ${intervalControlHtml}
+                <button type="button" onclick="toggleSourceEnabled('${encId}')" class="pixel-btn px-2.5 py-1 text-xs font-bold ${
+                  enabled ? 'bg-y2k-green text-black' : 'bg-gray-800 text-gray-300'
+                }">
+                  ${enabled ? 'ON 開啟' : 'OFF 停用'}
+                </button>
+                <button type="button" onclick="deleteBuiltInSource('${encId}')" class="touch-safe px-2 py-1 text-xs font-bold bg-red-950 border border-y2k-pink text-y2k-pink hover:bg-y2k-pink hover:text-white" title="刪除此預設 RSS 來源（可於下方還原）">
+                  🗑️ 刪除
+                </button>
+              </div>
             </div>
-            <button type="button" onclick="toggleSourceEnabled('${encodeJsArg(s.id)}')" class="pixel-btn px-3 py-1 text-xs font-bold shrink-0 ${
-              enabled ? 'bg-y2k-green text-black' : 'bg-gray-800 text-gray-300'
-            }">
-              ${enabled ? 'ON 開啟' : 'OFF 停用'}
-            </button>
-          </div>
-        `;
-      }).join('');
+          `;
+        }).join('');
+      }
+
+      const deletedWrap = document.getElementById('settingsDeletedBuiltInSourcesWrap');
+      const deletedListEl = document.getElementById('settingsDeletedBuiltInSourcesList');
+      const deletedCountBadge = document.getElementById('deletedSourcesCountBadge');
+      if (deletedWrap && deletedListEl) {
+        deletedWrap.classList.toggle('hidden', deletedBuiltIn.length === 0);
+        if (deletedCountBadge) deletedCountBadge.textContent = `共 ${deletedBuiltIn.length} 個已刪除`;
+        deletedListEl.innerHTML = deletedBuiltIn.map(s => {
+          const encId = encodeJsArg(s.id);
+          const isGlobalOnly = globalDeletedSet.has(s.id) && !localDeletedSet.has(s.id) && !isAdmin;
+          return `
+            <div class="bg-[#140c2e]/80 border border-gray-700 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-xs font-bold text-gray-300 line-through">${escapeHtml(s.name)}</span>
+                  <span class="text-[10px] font-mono text-gray-400">${escapeHtml(LANG_LABELS[s.lang] || s.lang)}</span>
+                  ${globalDeletedSet.has(s.id) ? '<span class="text-[10px] font-mono text-y2k-yellow bg-black border border-y2k-yellow/60 px-1">🛡️ 全站移除</span>' : '<span class="text-[10px] font-mono text-gray-400">本機移除</span>'}
+                </div>
+                <div class="text-[10px] font-mono text-gray-500 break-all">${escapeHtml(s.url)}</div>
+              </div>
+              ${isGlobalOnly
+                ? `<button type="button" onclick="switchSettingsTab('admin')" class="touch-safe px-2 py-1 text-[11px] font-bold border border-y2k-yellow text-y2k-yellow hover:bg-y2k-yellow hover:text-black shrink-0">🔓 需管理員還原</button>`
+                : `<button type="button" onclick="restoreBuiltInSource('${encId}')" class="touch-safe px-2.5 py-1 text-[11px] font-bold bg-emerald-950 border border-y2k-green text-y2k-green hover:bg-y2k-green hover:text-black shrink-0">↩️ 還原</button>`
+              }
+            </div>
+          `;
+        }).join('');
+      }
 
       const customSrcBox = document.getElementById('settingsCustomSourcesList');
-      if (settings.customSources.length === 0) {
-        customSrcBox.innerHTML = '<div class="text-[11px] text-gray-400">尚未新增個人自訂 RSS 來源。新增後將保存在個人設定中並可用於自訂 Tag 比對。</div>';
+      const mergedCustomSrc = getMergedCustomSources();
+      if (mergedCustomSrc.length === 0) {
+        customSrcBox.innerHTML = '<div class="text-[11px] text-gray-400">尚未新增自訂 RSS 來源。一般訪客新增後可於本機自訂 Tag 比對；管理員解鎖後新增會同步至 Firebase 並由後端排程自動抓取！</div>';
       } else {
-        customSrcBox.innerHTML = settings.customSources.map(cs => `
-          <div class="bg-black border border-y2k-yellow/60 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
-            <div class="min-w-0">
-              <div class="text-xs font-bold text-y2k-yellow">${escapeHtml(cs.name)} <span class="text-gray-400 font-normal">(${escapeHtml(cs.lang)})</span></div>
-              <div class="text-[11px] font-mono text-gray-400 break-all">${escapeHtml(cs.url)}</div>
+        customSrcBox.innerHTML = mergedCustomSrc.map(cs => {
+          const canDelete = !cs._cloudAdmin || isAdmin;
+          return `
+            <div class="bg-black border border-y2k-yellow/60 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-xs font-bold text-y2k-yellow">${escapeHtml(cs.name)}</span>
+                  <span class="text-[10px] text-gray-400">(${escapeHtml(cs.lang)})</span>
+                  ${cs._cloudAdmin ? '<span class="text-[10px] font-mono bg-emerald-950 text-y2k-green border border-y2k-green/70 px-1">☁️ 雲端排程同步</span>' : '<span class="text-[10px] font-mono text-gray-400">本機追蹤</span>'}
+                </div>
+                <div class="text-[11px] font-mono text-gray-400 break-all">${escapeHtml(cs.url)}</div>
+              </div>
+              ${canDelete
+                ? `<button type="button" onclick="deleteCustomSource('${encodeJsArg(cs.id)}')" class="touch-safe px-2 py-1 text-[11px] font-bold border border-y2k-pink text-y2k-pink hover:bg-y2k-pink hover:text-white shrink-0">移除</button>`
+                : '<span class="text-[10px] text-gray-500">管理員雲端來源</span>'
+              }
             </div>
-            <button type="button" onclick="deleteCustomSource('${encodeJsArg(cs.id)}')" class="touch-safe px-2 py-1 text-[11px] font-bold border border-y2k-pink text-y2k-pink hover:bg-y2k-pink hover:text-white shrink-0">移除</button>
-          </div>
-        `).join('');
+          `;
+        }).join('');
       }
 
       // 4. Language preference cards
@@ -3380,40 +3690,144 @@
       saveSettings();
       renderSettingsModalContent();
       renderAll();
-      showToast('📡 已重新啟用全部內建新聞來源網站！', 'cyan');
+      showToast('📡 已重新啟用全部顯示中的新聞來源網站！', 'cyan');
     }
 
-    function handleAddCustomSource(ev) {
+    async function deleteBuiltInSource(encodedId) {
+      playTone(320, 'sawtooth', 0.065);
+      const id = decodeURIComponent(encodedId);
+      if (!settings.deletedSourceIds.includes(id)) {
+        settings.deletedSourceIds.push(id);
+      }
+      settings.disabledSourceIds = (settings.disabledSourceIds || []).filter(x => x !== id);
+      saveSettings();
+
+      if (isAdmin) {
+        const nextGlobal = Array.from(new Set([...(adminConfig.deletedSourceIds || []), id]));
+        await writeAdminConfigRemote({ deletedSourceIds: nextGlobal });
+        showToast('🗑️ 已刪除該預設 RSS 來源並同步雲端（下次後端排程也將略過抓取，可於下方還原）。', 'pink');
+      } else {
+        showToast('🗑️ 已從你的訂閱清單刪除此預設 RSS 來源（可隨時於下方還原）。', 'pink');
+      }
+      trackEvent('radar_settings_change', { action: 'delete_builtin_source', source_id: id });
+      renderSettingsModalContent();
+      renderAll();
+    }
+
+    async function restoreBuiltInSource(encodedId) {
+      playTone(680, 'triangle', 0.075);
+      const id = decodeURIComponent(encodedId);
+      settings.deletedSourceIds = (settings.deletedSourceIds || []).filter(x => x !== id);
+      saveSettings();
+      if (isAdmin && (adminConfig.deletedSourceIds || []).includes(id)) {
+        const nextGlobal = (adminConfig.deletedSourceIds || []).filter(x => x !== id);
+        await writeAdminConfigRemote({ deletedSourceIds: nextGlobal });
+      }
+      renderSettingsModalContent();
+      renderAll();
+      showToast('↩️ 已還原該預設 RSS 來源！', 'green');
+    }
+
+    async function restoreAllBuiltInSources() {
+      playTone(720, 'triangle', 0.085);
+      settings.deletedSourceIds = [];
+      saveSettings();
+      if (isAdmin && (adminConfig.deletedSourceIds || []).length > 0) {
+        await writeAdminConfigRemote({ deletedSourceIds: [] });
+      }
+      renderSettingsModalContent();
+      renderAll();
+      showToast('♻️ 已還原所有已刪除的預設 RSS 來源！', 'green');
+    }
+
+    function onAutoRefreshChange(rawVal) {
+      const mins = Number(rawVal);
+      if (!ALLOWED_AUTO_REFRESH_MINS.includes(mins)) return;
+      playTone(600, 'square', 0.055);
+      settings.autoRefreshMinutes = mins;
+      saveSettings();
+      setupAutoRefreshTimer();
+      updateHeaderMeta();
+      const label = mins === 0 ? '僅手動更新' : (mins >= 60 ? `每 ${mins / 60} 小時` : `每 ${mins} 分鐘`);
+      showToast(`🔄 網頁自動同步頻率已設定為：${label}`, 'cyan');
+    }
+
+    async function onBackendPushIntervalChange(rawVal) {
+      if (!isAdmin) {
+        showToast('請先解鎖管理員權限以調整全站後端推送頻率！', 'yellow');
+        switchSettingsTab('admin');
+        return;
+      }
+      const hours = Number(rawVal);
+      if (!ALLOWED_PUSH_INTERVAL_HOURS.includes(hours)) return;
+      playTone(660, 'triangle', 0.075);
+      await writeAdminConfigRemote({ pushIntervalHours: hours });
+      updateHeaderMeta();
+      renderSettingsModalContent();
+      const label = hours === 0 ? '已暫停自動排程（僅手動觸發）' : `每 ${hours} 小時自動抓取推送`;
+      showToast(`☁️ 後端 RSS 推送頻率已更新為「${label}」，GitHub Actions 下次整點巡檢即套用！`, 'green');
+    }
+
+    async function onSourceIntervalChange(encodedId, rawVal) {
+      if (!isAdmin) return;
+      const id = decodeURIComponent(encodedId);
+      const hours = Number(rawVal) || 0;
+      const nextMap = { ...(adminConfig.sourceIntervals || {}) };
+      if (hours <= 0) {
+        delete nextMap[id];
+      } else if (ALLOWED_PUSH_INTERVAL_HOURS.includes(hours)) {
+        nextMap[id] = hours;
+      }
+      playTone(620, 'square', 0.05);
+      await writeAdminConfigRemote({ sourceIntervals: nextMap });
+      showToast(hours > 0 ? `⏱️ 已設定此 RSS 來源每 ${hours} 小時刷新一次（雲端同步）。` : '⏱️ 已改回跟隨全域推送頻率。', 'yellow');
+    }
+
+    async function handleAddCustomSource(ev) {
       ev.preventDefault();
       const name = (document.getElementById('cSrcName').value || '').trim();
       const url = safeUrl(document.getElementById('cSrcUrl').value || '');
-      const lang = document.getElementById('cSrcLang').value || 'zh-TW';
+      const lang = document.getElementById('cSrcLang').value || 'ja';
       const boards = Array.from(document.querySelectorAll('input[name="cSrcBoard"]:checked')).map(el => el.value);
       if (!name || url === '#') {
         showToast('請輸入有效的媒體名稱與 https:// 開頭的 RSS 網址！', 'pink');
         return;
       }
-      settings.customSources.push({
+      const newSrc = {
         id: 'csrc-' + Date.now(),
         name,
         url,
         lang,
         boards: boards.length ? boards : ['game']
-      });
+      };
+      settings.customSources.push(newSrc);
       saveSettings();
+      if (isAdmin) {
+        const nextCloud = [...(adminConfig.customSources || []), newSrc].slice(-15);
+        await writeAdminConfigRemote({ customSources: nextCloud });
+      }
       trackEvent('radar_settings_change', { action: 'add_custom_source' });
       document.getElementById('cSrcName').value = '';
       document.getElementById('cSrcUrl').value = '';
       playTone(720, 'triangle', 0.08);
       renderSettingsModalContent();
-      showToast(`📡 已儲存自訂 RSS 來源「${name}」！`, 'yellow');
+      showToast(
+        isAdmin
+          ? `☁️ 已新增自訂 RSS 來源「${name}」並同步至雲端排程，下次更新將自動抓取！`
+          : `📡 已儲存個人自訂 RSS 來源「${name}」！`,
+        'yellow'
+      );
     }
 
-    function deleteCustomSource(encodedId) {
+    async function deleteCustomSource(encodedId) {
       playTone(340, 'sawtooth', 0.055);
       const id = decodeURIComponent(encodedId);
-      settings.customSources = settings.customSources.filter(s => s.id !== id);
+      settings.customSources = (settings.customSources || []).filter(s => s.id !== id);
       saveSettings();
+      if (isAdmin && (adminConfig.customSources || []).some(s => s.id === id)) {
+        const nextCloud = (adminConfig.customSources || []).filter(s => s.id !== id);
+        await writeAdminConfigRemote({ customSources: nextCloud });
+      }
       renderSettingsModalContent();
       showToast('已移除該自訂 RSS 來源。', 'pink');
     }
@@ -3666,6 +4080,7 @@
             throw new Error('格式不符');
           }
           const def = createDefaultSettings();
+          const importedAuto = Number(parsed.settings.autoRefreshMinutes);
           settings = {
             ...def,
             ...parsed.settings,
@@ -3673,7 +4088,9 @@
             customTags: Array.isArray(parsed.settings.customTags) ? parsed.settings.customTags : [],
             hiddenDefaultTags: Array.isArray(parsed.settings.hiddenDefaultTags) ? parsed.settings.hiddenDefaultTags : [],
             disabledSourceIds: Array.isArray(parsed.settings.disabledSourceIds) ? parsed.settings.disabledSourceIds : [],
-            customSources: Array.isArray(parsed.settings.customSources) ? parsed.settings.customSources : []
+            deletedSourceIds: Array.isArray(parsed.settings.deletedSourceIds) ? parsed.settings.deletedSourceIds : [],
+            customSources: Array.isArray(parsed.settings.customSources) ? parsed.settings.customSources : [],
+            autoRefreshMinutes: ALLOWED_AUTO_REFRESH_MINS.includes(importedAuto) ? importedAuto : def.autoRefreshMinutes
           };
           if (parsed.userState && typeof parsed.userState === 'object') {
             userState = {
@@ -3685,6 +4102,8 @@
           quickStyleFilter = settings.stylePref || 'all';
           saveSettings();
           saveUserState();
+          setupAutoRefreshTimer();
+          updateHeaderMeta();
           renderSettingsModalContent();
           renderAll();
           playTone(760, 'triangle', 0.09);
@@ -3832,11 +4251,11 @@
     }
 
     async function writeAdminConfigRemote(nextCfg) {
-      adminConfig = { ...adminConfig, ...nextCfg };
+      adminConfig = normalizeAdminConfigObj({ ...adminConfig, ...nextCfg });
       saveAdminConfigLocal();
       if (firebaseDb && !firebaseBlocked) {
         try {
-          await firebaseDb.ref('acg_radar/admin_config').set(adminConfig);
+          await firebaseDb.ref('acg_radar/admin_config').update(nextCfg);
         } catch (_) {}
       }
     }
@@ -3917,7 +4336,7 @@
         showToast('請先解鎖管理員權限！', 'yellow');
         return;
       }
-      if (itemType === 'article' && itemId.startsWith('byok-art-') || itemId.startsWith('local-art-')) {
+      if (itemType === 'article' && (itemId.startsWith('byok-art-') || itemId.startsWith('custom-art-') || itemId.startsWith('local-art-'))) {
         customArticles = customArticles.filter(a => a.id !== itemId);
         saveCustomArticles();
         if (closeReaderModal) closeArticleModal();
@@ -4189,6 +4608,7 @@
     document.addEventListener('DOMContentLoaded', () => {
       syncAdminSessionState();
       setupShareButtonLabels();
+      setupAutoRefreshTimer();
       initFirebaseSync();
       loadRadarData(false);
     });

@@ -2,9 +2,15 @@ name: Update CYBER ACG RADAR Data
 
 on:
   schedule:
-    # Run every 8 hours (00:00, 08:00, 16:00 UTC -> 08:00, 16:00, 00:00 Taipei Time)
-    - cron: '0 */8 * * *'
+    # Hourly heartbeat; actual push cadence is controlled dynamically via Firebase admin_config.pushIntervalHours (default 8h)
+    - cron: '0 * * * *'
   workflow_dispatch:
+    inputs:
+      force_run:
+        description: '立即強制重新抓取 RSS 與執行 Gemini AI（略過推送間隔檢查）'
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -25,14 +31,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install optional Google GenAI SDK (Decisions API + Flash)
+      - name: Install optional Google GenAI SDK (Decisions v2 + Flash)
         run: |
           python3 -m pip install --upgrade pip
-          python3 -m pip install -U "google-genai>=3.2.0" || echo "Proceeding with standard library REST / fallback pipeline"
+          python3 -m pip install -U "google-genai>=3.8.0" || echo "Proceeding with standard library REST / fallback pipeline"
 
       - name: Fetch live ACG RSS & run AI Radar pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_DECISION_MODEL: gemini-decision-2
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          FORCE_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.force_run || false }}
         run: python3 scripts/update_acg_radar.py
 
       - name: Commit and push updated acg-data.json
