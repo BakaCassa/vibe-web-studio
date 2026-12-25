@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 19:56:26",
+  "updatedAt": "2026-12-26 07:18:10",
   "aiEngine": {
     "classifier": "gemini-decision-2",
     "writer": "gemini-3.5-flash-lite",
@@ -17,24 +17,24 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2026-12-25T19:56:26+08:00",
-    "pashplus": "2026-12-25T19:56:26+08:00",
-    "natalie-comic": "2026-12-25T19:56:26+08:00",
-    "lisani": "2026-12-25T19:56:26+08:00",
-    "ln-news": "2026-12-25T19:56:26+08:00",
-    "animeanime": "2026-12-25T19:56:26+08:00",
-    "denfami": "2026-12-25T19:56:26+08:00",
+    "gnn": "2026-12-26T07:18:10+08:00",
+    "pashplus": "2026-12-26T07:18:10+08:00",
+    "natalie-comic": "2026-12-26T07:18:10+08:00",
+    "lisani": "2026-12-26T07:18:10+08:00",
+    "ln-news": "2026-12-26T07:18:10+08:00",
+    "animeanime": "2026-12-26T07:18:10+08:00",
+    "denfami": "2026-12-26T07:18:10+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2026-12-25T19:56:26+08:00",
-    "gamer-ne-jp": "2026-12-25T19:56:26+08:00",
-    "game-watch": "2026-12-25T19:56:26+08:00",
-    "automaton-ja": "2026-12-25T19:56:26+08:00",
-    "gamespark": "2026-12-25T19:56:26+08:00",
-    "mal": "2026-12-25T19:56:26+08:00",
-    "rpgsite": "2026-12-25T19:56:26+08:00",
-    "ann": "2026-12-25T19:56:26+08:00",
-    "gematsu": "2026-12-25T19:56:26+08:00",
-    "noisypixel": "2026-12-25T19:56:26+08:00",
+    "4gamer": "2026-12-26T07:18:10+08:00",
+    "gamer-ne-jp": "2026-12-26T07:18:10+08:00",
+    "game-watch": "2026-12-26T07:18:10+08:00",
+    "automaton-ja": "2026-12-26T07:18:10+08:00",
+    "gamespark": "2026-12-26T07:18:10+08:00",
+    "mal": "2026-12-26T07:18:10+08:00",
+    "rpgsite": "2026-12-26T07:18:10+08:00",
+    "ann": "2026-12-26T07:18:10+08:00",
+    "gematsu": "2026-12-26T07:18:10+08:00",
+    "noisypixel": "2026-12-26T07:18:10+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
   "adminDeletedSourceIds": [
@@ -327,6 +327,156 @@
   ],
   "news": [
     {
+      "id": "news-anime-cc3e6e8328",
+      "board": "anime",
+      "title": "A Certain Scientific Railgun Season 4 Officially Titled A Certain Scientific Railgun F; New Trailer Confirms Jailbreaker Arc",
+      "summary": "Following the end of season one of A Certain Dark Item, a new trailer has been released for the fourth season of A Certain Scientific Railgun, now titled A Certain Scientific Railgun F. Production on the new…",
+      "link": "https://noisypixel.net/a-certain-scientific-railgun-f-season-4-trailer-jailbreaker-arc/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-26T04:38:37+08:00",
+      "tags": [
+        "新番情報",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.04,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-57fa185b4b",
+      "board": "anime",
+      "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
+      "summary": "The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...",
+      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-26T00:22:03+08:00",
+      "tags": [
+        "PV預告",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 3.68,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-c13af072f4",
+      "board": "anime",
+      "title": "アニメ『超電磁砲』第4期のタイトルは『とある科学の超電磁砲(レールガン)F』に決定！ 御坂美琴の新たな物語を描く特報映像が解禁",
+      "summary": "12月25日(金)24:30に最終話が放送されたTVアニメ『とある暗部の少女共棲(アイテム)』に引き続き、とあるプロジェクトの最新情報として、TVアニメ第4期の制作が決定していた『とある科学の超電磁砲(レールガン)』のタイトルと特報映像が解禁となりました。 TVアニメの制作決定が発表されていた『とある科学の超電磁砲(レールガン)』の第4期。そのタイトルが『とある科学の超電磁砲(レールガン)F』に決定！ 解禁されたのは…",
+      "link": "https://www.pashplus.jp/anime/509077/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T00:00:27+08:00",
+      "tags": [
+        "新番情報",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 3.97,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-30596584ca",
+      "board": "anime",
+      "title": "「とある科学の超電磁砲」4期の特報公開 タイトルは「とある科学の超電磁砲F」",
+      "summary": "TVアニメ「とある科学の超電磁砲（レールガン）」第4期のタイトルが、「とある科学の超電磁砲F」に決定し、特報映像が公開された。【動画】「とある科学の超電磁砲F」特報映像（他1件）「とある科学の超電磁砲",
+      "link": "https://news.yahoo.co.jp/articles/2b26ff5ae19e211b21df7a859d501d00d0507e12?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T00:00:13+08:00",
+      "tags": [
+        "PV預告",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 3.86,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-6586013729",
+      "board": "anime",
+      "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
+      "summary": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff…",
+      "link": "https://myanimelist.net/news/75094328?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T23:30:34+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 3.89,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-e873b4c8f5",
+      "board": "anime",
+      "title": "「ホタルの嫁入り」第2期、2027年に放送決定 進平に紗都子が抱きつくビジュアル",
+      "summary": "橘オレコ原作によるTVアニメ「ホタルの嫁入り」第2期が、2027年に放送決定。この発表に伴い、ティザービジュアルと第2期決定PVが公開された。【動画】TVアニメ「ホタルの嫁入り」第2期決定PV（他2件",
+      "link": "https://news.yahoo.co.jp/articles/9aaec6b85d3a4f9fa4859f55e22c819e9bec3abe?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T23:00:12+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 3.96,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-94e6b8f082",
+      "board": "anime",
+      "title": "アニメ『カグラバチ』双城厳一役・諏訪部順一さんのサプライズ登壇や豪華キャスト陣の生アテレコも！ 「ジャンプフェスタ 2027」スーパーステージのレポートが到着",
+      "summary": "2027年4月3日より、毎週土曜22時30分テレ東系“ドアニ”枠ほかにて放送開始(初回10分拡大放送)、ABEMAにて地上波同時配信(他配信プラットフォームでも順次配信開始)となるTVアニメ『カグラバチ』について、「ジャンプフェスタ 2027」スーパーステージのオフィシャルレポートが到着しました。 ステージイベントでは、主人公・六平千鉱役の木村太飛さんをはじめ豪華メインキャスト6名が集結し、さらに強敵・双城厳一役の諏…",
+      "link": "https://www.pashplus.jp/anime/509062/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T21:00:50+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 3.86,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-e47987d13c",
+      "board": "anime",
+      "title": "アニメ『マリッジトキシン』第2期いよいよ開幕！ 第14話「下呂家の将来」あらすじ＆先行カット",
+      "summary": "2027年1月5日(火)よりカンテレ・フジテレビ系全国ネット毎週火曜よる11時～“火アニバル!!”枠にて放送開始となるTVアニメ『マリッジトキシン』第2期より、第14話(第2期第1話)「下呂家の将来」あらすじ＆先行カットが公開されました。 『マリッジトキシン』は、集英社のマンガ誌アプリ「少年ジャンプ＋」にて連載中の原作・静脈さん、漫画・依田瑞稀さんが贈る、殺し屋×結婚詐欺師の世界一ハードな婚活バトルアクションです。…",
+      "link": "https://www.pashplus.jp/anime/509049/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T20:00:49+08:00",
+      "tags": [
+        "新番情報"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 3.64,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
       "id": "news-anime-d0d0276d8c",
       "board": "anime",
       "title": "「名探偵コナン」劇場版30周年記念コンサートが大阪＆東京で開催！オーケストラと名シーン映像で30作品の軌跡をたどる",
@@ -362,42 +512,6 @@
       "classifierUsed": "gemini-decision-2"
     },
     {
-      "id": "news-anime-ad6cd2f4d6",
-      "board": "anime",
-      "title": "アニメ「現実もたまには嘘をつく」薫と七海の姿描いたティザービジュアル第1弾",
-      "summary": "にいち原作によるTVアニメ「現実（リアル）もたまには嘘をつく」のティザービジュアル第1弾が公開された。【画像】TVアニメ「現実（リアル）もたまには嘘をつく」コミックマーケット109で販売されるアクリル",
-      "link": "https://news.yahoo.co.jp/articles/5390547d1794be39069820933cf860bd7cc6c920?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T17:05:10+08:00",
-      "tags": [
-        "新番情報",
-        "官方公告"
-      ],
-      "aiConfidence": 0.94,
-      "aiQualityScore": 3.24,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-anime-8365cf6e4b",
-      "board": "anime",
-      "title": "「妖狐×僕SS」OVA第13話が2027年1月から初配信、脚本は藤原ここあの書き下ろし",
-      "summary": "藤原ここあ原作によるTVアニメ「妖狐×僕SS」の放送15周年企画の一環として、2027年1月8日24時よりOVA第13話が各種配信サービスで順次配信される。【画像】「妖狐×僕SS」OVA第13話より（",
-      "link": "https://news.yahoo.co.jp/articles/1af0299bd2da456ad430c5008861767251e2efaa?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T17:01:35+08:00",
-      "tags": [
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 3.89,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
       "id": "news-anime-90c7909685",
       "board": "anime",
       "title": "アニメ『妖狐×僕SS』藤原ここあ先生書き下ろし脚本のOVA第13話が初配信決定！お気に入りエピソード投票の結果も発表",
@@ -413,25 +527,6 @@
       ],
       "aiConfidence": 0.93,
       "aiQualityScore": 3.95,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-anime-8751671a89",
-      "board": "anime",
-      "title": "「冒険者ライセンス」メインPV第2弾公開、EDテーマはMONO NO AWAREが担当",
-      "summary": "TVアニメ「冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する」のメインPV第2弾が公開された。また、エンディングテーマはMONO NO AWAREの「送る」に決定した",
-      "link": "https://news.yahoo.co.jp/articles/217ec01514451cc5bf942ae5aa46bba48b320743?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T17:00:46+08:00",
-      "tags": [
-        "PV預告",
-        "新番情報",
-        "官方公告"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 3.64,
       "classifierUsed": "gemini-decision-2"
     },
     {
@@ -488,23 +583,6 @@
       "classifierUsed": "gemini-decision-2"
     },
     {
-      "id": "news-anime-64a1582abd",
-      "board": "anime",
-      "title": "『葬送のフリーレン 第2期』『幼女戦記II』など全12作品がラインアップ！ 年末年始特別企画としてニコ生アニメ無料一挙放送が決定",
-      "summary": "ドワンゴは、ライブ配信サービス「ニコニコ生放送」にて、2026年12月25日(金)～2027年1月10日(日)の期間、年末年始の特別企画としてアニメ全12作品の無料一挙放送を実施します。 本企画では、今年人気を博した『幼女戦記II』『わたしが恋人になれるわけないじゃん、ムリムリ！(※ムリじゃなかった!?)』をはじめ、2027年10月に第3期の放送が決定している『葬送のフリーレン…",
-      "link": "https://www.pashplus.jp/anime/508928/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T14:00:01+08:00",
-      "tags": [
-        "官方公告"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 3.44,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
       "id": "news-anime-692a591c64",
       "board": "anime",
       "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」“親子の絆”を描いた公開後PVお披露目！ Spotifyコラボ「猫猫の音薬局」も開局",
@@ -521,23 +599,6 @@
       ],
       "aiConfidence": 0.95,
       "aiQualityScore": 3.85,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-anime-e5ba6f5636",
-      "board": "anime",
-      "title": "年末年始は『アニポケ』＆『ポケモン』映画を楽しもう！ ABEMAアニメ『ポケットモンスター』チャンネルで年末年始特別企画のノンストップ無料一挙放送が実施",
-      "summary": "ABEMAは、アニメ『ポケットモンスター』チャンネルの年末年始特別企画として、2026年12月26日(土)より、TVアニメ『ポケットモンスター』最新シリーズのノンストップ無料一挙放送を実施するほか、12月28日(月)からは劇場版ポケットモンスターの長編・短編・スピンオフ作品やショートアニメなど、計57作品を8日間連続で無料放送します。 アニメ『ポケットモンスター』は、たくさんの謎を秘めたふしぎな生き物・ポケットモンス…",
-      "link": "https://www.pashplus.jp/anime/508913/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T11:55:13+08:00",
-      "tags": [
-        "官方公告"
-      ],
-      "aiConfidence": 0.98,
-      "aiQualityScore": 3.33,
       "classifierUsed": "gemini-decision-2"
     },
     {
@@ -558,6 +619,24 @@
       "aiConfidence": 0.97,
       "aiQualityScore": 3.58,
       "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-anime-2acc94f944",
+      "board": "anime",
+      "title": "成就一代法老傳奇！《戰意》新古埃及賽季上線 破格檔重盾兵團登場",
+      "summary": "寧意科技宣布，《戰意》全新古埃及賽季「法老．巨像永立」正式上線。壯舉造就不朽，玩家將重返世界上最偉大文明之一的輝煌時代，親自率領大軍征戰古老的尼羅河畔，建立屬於自己的不朽傳奇。 【以下內容為廠商提供資料原文】 尼羅河....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317476",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T18:25:42+08:00",
+      "tags": [
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 3.65,
+      "classifierUsed": "heuristic-multilingual"
     },
     {
       "id": "news-anime-5e00157b32",
@@ -637,79 +716,39 @@
       "classifierUsed": "gemini-decision-2"
     },
     {
-      "id": "news-anime-aa2439b558",
-      "board": "anime",
-      "title": "2027 年冬季新番動畫《香格里拉・開拓異境 第三季》《我在意的對象並不是男人》等作",
-      "summary": "以下為巴哈姆特 GNN 整理，預定 2027 年冬季（1~3 月）日本將在電視頻道播出的動畫新番資訊（註：動畫新番為新作動畫俗稱，包括短篇動畫）。文章介紹部分作品名稱為暫譯，首播日為官方發表電視台最早播放日期，若有更動則以官方公告為準。 ※ 本篇整理並非動畫瘋冬季動畫表，動畫瘋秋季動畫請靜待官....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317436",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-24T17:00:02+08:00",
-      "tags": [
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.97,
-      "aiQualityScore": 3.64,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-anime-8744dfdd50",
-      "board": "anime",
-      "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
-      "summary": "Final episode of 1st TV anime, Dandivine , aired on Thursday",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
+      "id": "news-manga-2cb2de3db8",
+      "board": "manga",
+      "title": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
+      "summary": "Volume 1 ships in November 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
       "sourceId": "ann",
       "sourceName": "Anime News Network",
       "lang": "en",
-      "publishedAt": "2026-12-24T08:18:25+08:00",
+      "publishedAt": "2026-12-26T05:55:34+08:00",
       "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.97,
-      "aiQualityScore": 3.46,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-anime-05a99e4ecf",
-      "board": "anime",
-      "title": "'Gattai-shin Series' Announces Second Installment for 2027",
-      "summary": "Good Smile Company announced on Thursday that the second installment of its original mecha anime project, Gattai-shin Series (The God of Combined Series), is scheduled to premiere in 2027. The Gattai-shin…",
-      "link": "https://myanimelist.net/news/75087665?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-24T06:12:16+08:00",
-      "tags": [
-        "新番情報",
         "官方公告",
+        "單行本",
         "發售日"
       ],
       "aiConfidence": 0.97,
-      "aiQualityScore": 3.43,
+      "aiQualityScore": 3.4,
       "classifierUsed": "gemini-decision-2"
     },
     {
-      "id": "news-anime-46b106658c",
-      "board": "anime",
-      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
-      "summary": "The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (pictured)…",
-      "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T11:01:32+08:00",
+      "id": "news-manga-4e5c3c03c2",
+      "board": "manga",
+      "title": "『モブは友達が欲しい やり込んだゲームのぼっちキャラに転生したら、なぜか学院で孤高の英雄になってしまった』のコミカライズ連載が開始",
+      "summary": "『モブは友達が欲しい やり込んだゲームのぼっちキャラに転生したら、なぜか学院で孤高の英雄になってしまった』のコミカライズ連載が開始",
+      "link": "https://ln-news.com/articles/127547",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T05:00:00+08:00",
       "tags": [
-        "新番情報",
-        "官方公告",
-        "發售日",
-        "動畫化"
+        "連載動態"
       ],
-      "aiConfidence": 0.97,
-      "aiQualityScore": 3.85,
+      "aiConfidence": 0.96,
+      "aiQualityScore": 2.79,
       "classifierUsed": "gemini-decision-2"
     },
     {
@@ -890,6 +929,23 @@
       "classifierUsed": "gemini-decision-2"
     },
     {
+      "id": "news-manga-118b1de3bd",
+      "board": "manga",
+      "title": "『ひきこまり吸血姫の悶々』のオンラインくじが登場 「パジャマ」がテーマの描き下ろしイラストを使用したオリジナルグッズがラインナップ",
+      "summary": "『ひきこまり吸血姫の悶々』のオンラインくじが登場 「パジャマ」がテーマの描き下ろしイラストを使用したオリジナルグッズがラインナップ",
+      "link": "https://ln-news.com/articles/127424",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T08:30:00+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.35,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-manga-3fe4fb14c9",
       "board": "manga",
       "title": "【TiCA26】台灣角川公開「2027 台北國際動漫節」首賣新書陣容",
@@ -926,23 +982,6 @@
       "aiConfidence": 0.98,
       "aiQualityScore": 2.8,
       "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-manga-06dffbb6b8",
-      "board": "manga",
-      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
-      "summary": "Manga about 2 girls finding shared love of cute things launched in June 2025",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-24T13:00:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
     },
     {
       "id": "news-manga-695e82fa03",
@@ -1017,24 +1056,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-335bc6c390",
-      "board": "manga",
-      "title": "Manga 'Shikanoko Nokonoko Koshitantan' Ends in Next Chapter",
-      "summary": "The official X account for the manga author Oshioshio announced on Wednesday that the Shikanoko Nokonoko Koshitantan (My Deer Friend Nokotan) manga will end with its next chapter. The 64th and final chapter…",
-      "link": "https://myanimelist.net/news/75084865?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T17:54:52+08:00",
-      "tags": [
-        "連載動態",
-        "官方公告"
-      ],
-      "aiConfidence": 0.89,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-9eab0a7696",
       "board": "manga",
       "title": "ダンガン文庫2026年12月刊行のラインナップをご紹介。『迷宮クソたわけ3』『グリムコネクト3』など4冊",
@@ -1055,26 +1076,6 @@
       "classifierUsed": "gemini-decision-2"
     },
     {
-      "id": "news-manga-f80f8a13d4",
-      "board": "manga",
-      "title": "HJノベルス2026年12月刊行のラインナップをご紹介。『転生アラサー女子の異世改活9』など2冊",
-      "summary": "HJノベルス2026年12月刊行のラインナップをご紹介。『転生アラサー女子の異世改活9』など2冊",
-      "link": "https://ln-news.com/articles/127536",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-22T15:00:00+08:00",
-      "tags": [
-        "單行本",
-        "發售日",
-        "文字冒險",
-        "官方公告"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 2.79,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
       "id": "news-manga-d0a6a56711",
       "board": "manga",
       "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
@@ -1090,6 +1091,43 @@
       ],
       "aiConfidence": 0.97,
       "aiQualityScore": 3.32,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-game-2742852463",
+      "board": "game",
+      "title": "Kyoto Xanadu Western Release Set for 2027 with English, French, Spanish, and Portuguese Localizations; Three Unannounced Ports Also Planned",
+      "summary": "Falcom has shared an updated release schedule for several upcoming ports and localized releases, including the Western launch of Kyoto Xanadu and three unannounced ports planned for 2027. According to the…",
+      "link": "https://noisypixel.net/kyoto-xanadu-western-release-2027-falcom-three-unannounced-ports/",
+      "sourceId": "noisypixel",
+      "sourceName": "Noisy Pixel",
+      "lang": "en",
+      "publishedAt": "2026-12-26T05:00:46+08:00",
+      "tags": [
+        "發售日",
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 4.05,
+      "classifierUsed": "gemini-decision-2"
+    },
+    {
+      "id": "news-game-d6788ce5af",
+      "board": "game",
+      "title": "「ペルソナ4 リバイバル」，雪の日に流れる楽曲「SNOWFLAKES -Revival-」の先行配信を開始。リリックビデオも公開",
+      "summary": "アトラスは本日（2026年12月25日），RPG「ペルソナ4リバイバル」に収録される楽曲「SNOWFLAKES-Revival-」の先行配信を開始した。「ペルソナ4」で雪の日に流れる楽曲を新たにアレンジしたもので，ボーカルは佐々木詩織さんが担当している。リリックビデオも公開された。",
+      "link": "https://www.4gamer.net/games/918/G091829/20261225073/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net (日本)",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T22:26:44+08:00",
+      "tags": [
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.98,
+      "aiQualityScore": 3.74,
       "classifierUsed": "gemini-decision-2"
     },
     {
@@ -1182,21 +1220,20 @@
       "classifierUsed": "gemini-decision-2"
     },
     {
-      "id": "news-game-cad1f922e0",
+      "id": "news-game-b94a6a684f",
       "board": "game",
-      "title": "「クロノ・トリガー」や「スーパーマリオRPG」に影響を受け，往年の名作を現代風にアレンジしたターン制RPG「Sea of Stars: Sunset Edition」，Epic Games Storeで無料配布中",
-      "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「SeaofStars:SunsetEdition」の無料配布を実施している。期間は2026年12月26日1：00まで。",
-      "link": "https://www.4gamer.net/games/515/G051559/20261225008/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net (日本)",
+      "title": "サンリオファンは遊んでおきたい！ 推しと仲良くなったり冒険したり…スローライフが楽しめる『ハローキティ アイランドアドベンチャー Nintendo Switch 2 Edition：フレンドシップバンドル』の魅力に迫る",
+      "summary": "40を超えるサンリオのキャラクターが集結！ 新作ゲーム『ハローキティ アイランドアドベンチャー Nintendo Switch 2 Edition：フレンドシップバンドル』での不思議な島の生活を、ちょっと覗き見してみましょう。",
+      "link": "https://animeanime.jp/article/2026/12/25/105953.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
       "lang": "ja",
-      "publishedAt": "2026-12-25T11:03:47+08:00",
+      "publishedAt": "2026-12-25T11:00:04+08:00",
       "tags": [
-        "RPG",
-        "特價試玩"
+        "官方公告"
       ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.39,
+      "aiConfidence": 0.96,
+      "aiQualityScore": 2.75,
       "classifierUsed": "gemini-decision-2"
     },
     {
@@ -1214,43 +1251,6 @@
       ],
       "aiConfidence": 0.99,
       "aiQualityScore": 3.55,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-game-c9e2d9af09",
-      "board": "game",
-      "title": "【3,380円→0円】高評価2DドットRPG『Sea of Stars: Sunset Edition』ホリデーセール中のEpic Gamesストアにて12月25日まで",
-      "summary": "【3,380円→0円】高評価2DドットRPG『Sea of Stars: Sunset Edition』ホリデーセール中のEpic Gamesストアにて12月25日まで",
-      "link": "http://www.gamespark.jp/article/2026/12/25/176509.html",
-      "sourceId": "gamespark",
-      "sourceName": "Game*Spark (ゲームスパーク)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T00:04:44+08:00",
-      "tags": [
-        "RPG",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.99,
-      "aiQualityScore": 3.43,
-      "classifierUsed": "gemini-decision-2"
-    },
-    {
-      "id": "news-game-4c8499fc48",
-      "board": "game",
-      "title": "Rose Guns Days -Season 3- Now Available on Steam and MangaGamer With English Support",
-      "summary": "MangaGamer and developer 07th Expansion have released Rose Guns Days -Season 3- with support for English, Japanese, and Chinese across Steam and the former’s online store. Set in an alternate history…",
-      "link": "https://noisypixel.net/rose-guns-days-season-3-english-release-steam-mangagamer/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-24T23:38:03+08:00",
-      "tags": [
-        "Steam",
-        "文字冒險",
-        "發售日"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 3.78,
       "classifierUsed": "gemini-decision-2"
     },
     {
@@ -1481,43 +1481,42 @@
     {
       "id": "article-anime-deep-1",
       "board": "anime",
-      "title": "2027年冬季與春季動畫跨媒體強檔連發：從經典遊戲改編到人氣漫畫新番情報全面解析",
+      "title": "2027動漫強檔前瞻：《魔王軍團性懷不軌》與《螢火蟲的嫁入り》第2期震撼官宣",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "本文深度剖析近期動畫與跨媒體改編市場的最新動態，涵蓋經典戰國動作冒險遊戲改編作《SEKIRO: NO DEFEAT》與《幻想水滸傳 II》動畫版的最新播映情報，以及加藤拓貳原作漫畫改編新番《魔王軍團性懷不軌》的開播日期與聲優陣容，為動漫迷帶來最全面的系統化觀點與前瞻視野。",
+      "summary": "迎向2027年動漫浪潮，官方近日釋出多部重磅作品的最新情報。由加藤拓貳原作改編的《魔王軍團性懷不軌》正式敲定於2027年4月開播，並公開追加聲優與前導PV；同時，人氣作品《螢火蟲的嫁入り》也宣佈第2期製作決定，引發社群高度關注與熱烈討論。",
       "sections": [
         {
-          "heading": "經典遊戲改編跨媒體戰略：SEKIRO與幻想水滸傳迎來動畫新篇章",
-          "body": "在跨媒體策略的浪潮下，改編自戰國末期忍び動作冒險名作的《SEKIRO: NO DEFEAT》正式確認將於2027年1月6日起展開全8話的TV動畫放送，並同步公開主視覺PV與由KITAMI演唱的片頭主題歌。另一方面，由Konami知名RPG改編的《Suikoden II》動畫版也宣佈將於2027年1月5日正式邁入第二季度，從第13集開始接續播映。這些作品透過動畫形式重新演繹原作的核心世界觀與沉浸式劇情，不僅滿足了核心玩家對於角色情感延伸的期待，也成功將經典遊戲IP拓展至更廣大的觀眾群體中，展現出極高的跨界製作價值。"
+          "heading": "魔王軍惡趣味出擊：2027年4月開播新番解析",
+          "body": "由加藤拓貳擔任原作、ガしガし負責作畫的熱門作品《魔王軍團性懷不軌》，繼先前釋出動畫化消息後，官方於今日正式宣布動畫將於 2027 年 4 月開播。本作獨特的世界觀描寫魔王軍成員們如何努力奮鬥陷害冒險者，展現出反傳統的惡趣味魅力。官方本次更同步公開了前導宣傳影片，以及豪華的追加聲優名單，包含吉野裕行、梅田修一朗與遠野光等人確定參與配音演出，為這場魔王軍的搞笑奮鬥記注入更強大的聲優陣容與話題熱度。"
         },
         {
-          "heading": "魔王軍日常與陰謀交織：漫畫改編新番《魔王軍團性懷不軌》確定2027年4月開播",
-          "body": "由加藤拓貳擔任原作、人氣插畫家ガしガし負責作畫，並於web漫畫網站連載的熱門作品《魔王軍團性懷不軌》（亦譯：魔のものたちは企てる），官方在今日正式宣佈動畫將於2027年4月開播。本作核心聚焦於魔王軍成員們如何努力奮鬥以陷害冒險者的趣味日常與陰謀。隨著前導宣傳影片的公開，官方同時揭曉了包含吉野裕行、梅田修一朗以及遠野ひかる等豪華追加聲優陣容與角色語音，透過細膩的製作系統與角色塑造，預期將在春季檔期為觀眾帶來兼具娛樂性與獨特世界觀的喜劇冒險體驗。"
+          "heading": "跨媒體與豪華聲優陣容：打造沉浸式觀看體驗",
+          "body": "隨著前導宣傳影片與追加聲優陣容的公開，《魔王軍團性懷不軌》在製作系統與角色演繹上展現出高水準的誠意。透過吉野裕行等資深實力派聲優的加入，精準捕捉原作中魔王軍成員們既認真又帶點胡鬧的獨特氣場。這種將搞笑與奇幻戰略元素結合的敘事手法，不僅擴大了作品在跨媒體改編上的版圖，也成功拉高了動漫迷對於2027年春季檔期的期待值，成為本年度不可忽視的強檔焦點。"
         },
         {
-          "heading": "從官方公告到PV預告：解構2027年動漫產業的發售與播映佈局",
-          "body": "透過近期釋出的官方公告與PV預告情報可以發現，2027年的動畫市場正朝向精準化與多元化的跨媒體整合發展。無論是結合硬派動作風格的遊戲改編動畫，或是融合搞笑與魔王軍設定的網漫改編新番，製作團隊皆透過公開聲優陣容與主題曲資訊來持續堆疊粉絲的期待值。對於喜愛深度劇情的觀眾與玩家而言，這些作品不僅在製作規格上展現高度誠意，其在播映時間點上的密集規劃，也預告了新的一年將是動漫與RPG改編領域百花齊放的重要時刻。"
+          "heading": "人氣口碑延續：《螢火蟲的嫁入り》第2期震撼登場",
+          "body": "除了春季新番的強勢預告，漫畫改編動畫領域也迎來重大喜訊。根據官方公告與最新情報，橘オレコ原作的人氣作品《螢火蟲的嫁入り》（Firefly Wedding）在第12集最終話播畢後，正式宣布第2期將於2027年開播。官方同步釋出了第2期決定PV以及主視覺圖，其中可以看到進平與紗都子抱在一起的畫面，瞬間點燃粉絲社群的高分關注與熱烈討論，為2027年的動畫市場再添一部品質與人氣兼具的重磅續作。"
         }
       ],
       "tags": [
         "新番情報",
-        "PV預告",
         "發售日",
-        "官方公告"
+        "官方公告",
+        "PV預告"
       ],
       "sourceIds": [
         "gnn",
-        "lisani",
-        "noisypixel",
         "natalie-comic",
-        "pashplus"
+        "mal",
+        "ann"
       ],
       "relatedNewsIds": [
         "news-anime-1a58de9407",
-        "news-anime-df080fb3e3",
-        "news-anime-0dd19458cc",
-        "news-anime-b01f4e3fc6",
-        "news-anime-d68910ed73"
+        "news-anime-e873b4c8f5",
+        "news-anime-6586013729",
+        "news-anime-de18232672",
+        "news-anime-5e00157b32"
       ],
       "relatedLinks": [
         {
@@ -1526,50 +1525,50 @@
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "『SEKIRO: NO DEFEAT』2027年1月6日より TVアニメ全8話放送決定！メインPV公開＆オープニング主題歌はKITAMI「KIN-GYO」に決定！",
-          "url": "https://www.lisani.jp/0000324978/",
-          "sourceName": "リスアニ！ (アニメ・音楽)"
-        },
-        {
-          "title": "Suikoden II Anime Second Cour Begins January 5, 2027; New Trailer, Voice Cast, and Theme Songs Revealed",
-          "url": "https://noisypixel.net/suikoden-ii-anime-second-cour-january-2027-trailer-cast-theme-songs/",
-          "sourceName": "Noisy Pixel"
-        },
-        {
-          "title": "「魔のものたちは企てる」は来年4月放送 吉野裕行、梅田修一朗、遠野ひかるも出演",
-          "url": "https://news.yahoo.co.jp/articles/23edffef05478dd27ca5d36a9a11851b449bb8fc?source=rss",
+          "title": "「ホタルの嫁入り」第2期、2027年に放送決定 進平に紗都子が抱きつくビジュアル",
+          "url": "https://news.yahoo.co.jp/articles/9aaec6b85d3a4f9fa4859f55e22c819e9bec3abe?source=rss",
           "sourceName": "コミックナタリー (Comic Natalie)"
         },
         {
-          "title": "アニメ『魔のものたちは企てる』2027年4月に放送決定！ キャラクターボイス初公開のティザーPVや追加キャスト情報も公開",
-          "url": "https://www.pashplus.jp/anime/508768/",
-          "sourceName": "PASH! PLUS (パッシュプラス)"
+          "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
+          "url": "https://myanimelist.net/news/75094328?_location=rss",
+          "sourceName": "MyAnimeList News"
+        },
+        {
+          "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
+          "url": "https://myanimelist.net/news/75089757?_location=rss",
+          "sourceName": "MyAnimeList News"
+        },
+        {
+          "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
+          "sourceName": "Anime News Network"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-24T20:11:27+08:00",
-      "aiQualityScore": 4.38,
+      "publishedAt": "2026-12-26T07:18:10+08:00",
+      "aiQualityScore": 4.13,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-digest-1",
       "board": "anime",
-      "title": "2027春番重磅懶人包：《魔王軍團性懷不軌》敲定四月開播與人氣劇場版最新動態",
+      "title": "人氣動漫重磅速報：魔王軍團與超電磁砲第4期最新PV與開播情報大公開",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "為各位動漫迷整理最新官方情報！備受矚目的新番《魔王軍團性懷不軌》正式公開前導預告、追加豪華聲優陣容並鎖定 2027 年 4 月開播；同場加映人氣作品《藥師少女的獨語》劇場版公開後 PV 及 Spotify 聯名企劃，以及《冒險者ライセンス》釋出第 2 彈主 PV，帶您快速掌握本期動漫圈核心焦點。",
+      "summary": "為動漫迷帶來最即時的業界焦點情報！加藤拓貳原作改編動畫《魔王軍團性懷不軌》正式敲定於2027年4月開播，並公開前導宣傳影片與追加聲優名單；同時，人氣系列《某科學的超電磁砲》第四季也正式定名為《とある科学の超電磁砲(レールガン)F》，釋出精彩特報映像與最新篇章確認，讓粉絲們先睹為快。",
       "sections": [
         {
-          "heading": "《魔王軍團性懷不軌》敲定 2027 年 4 月開播！前導 PV 與豪華聲優陣容全公開",
-          "body": "改編自加藤拓貳原作、ガしガし負責作畫的人氣作品《魔王軍團性懷不軌》，官方在最新釋出的情報中正式宣佈動畫將於 2027 年 4 月開播。本次官方不僅公開了充滿魅力的前導宣傳影片，更一口氣揭曉了追加的豪華聲優名單，包含吉野裕行、梅田修一朗以及遠野光等實力派聲優都將參與配音演出，描寫魔王軍成員們努力陷害冒險者的趣味日常，絕對是 2027 年春番不容錯過的爆笑喜劇焦點。"
+          "heading": "《魔王軍團性懷不軌》敲定2027年4月開播，豪華聲優與前導PV搶先看",
+          "body": "由加藤拓貳擔任原作、ガしガし負責作畫的熱門作品《魔王軍團性懷不軌》，官方在最新公告中正式宣佈動畫將於2027年4月開播。這部作品主要描寫魔王軍成員們如何努力奮鬥以陷害冒險者的趣味日常與獨特故事。隨著開播日期逼近，官方於日前公開了最新的前導宣傳影片，並同步發表了追加聲優陣容，包含吉野裕行、梅田修一朗以及遠野光等知名聲優都將參與本作的配音演出，為這場歡樂又搞笑的冒險增添更多看點與期待感。"
         },
         {
-          "heading": "《藥師少女的獨語》劇場版「亡妃の秘宝」公開後 PV 登場，聯名音藥局同步開跑",
-          "body": "熱映中的人氣劇場版動畫《劇場版 薬屋のひとりごと 亡妃の秘宝》官方近日釋出了全新的「公開後 PV」，本次影片特別聚焦於謎解背後那段交織著切愛與感動的「親子之絆」，吸引無數粉絲熱議。除此之外，官方更驚喜宣佈將與知名音樂串流服務 Spotify 攜手合作，於 2027 年 1 月 8 日起在東京澀谷開設期間限定的 POPUP 活動「貓猫の音藥局」，為喜愛本作的粉絲帶來視覺與聽覺的雙重享受。"
+          "heading": "《某科學の超電磁砲F》第四季震撼定名，御坂美琴全新冒險火熱展開",
+          "body": "在《某科學的暗部少女共棲》電視動畫完結後，官方緊接著釋出「某」系列項目的重大最新情報。人氣作品《某科學的超電磁砲》電視動畫第四季正式定名為《とある科学の超電磁砲(レールガン)F》，並同步解禁了首支特報映像。這部由御坂美琴擔綱主角的全新物語，透過最新釋出的宣傳影片與特報，正式向粉絲確認將會帶來精彩刺激的「Jailbreaker」篇章，延續系列的強大氣勢與高人氣討論度。"
         },
         {
-          "heading": "《冒險者ライセンス》釋出第 2 彈主 PV，敲定片尾曲完整名單",
-          "body": "另一部備受動漫迷關注的 TV 動畫《冒險者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する》也迎來了最新情報更新。官方於近日正式公開了作品的第 2 彈主宣傳影片，讓粉絲們能搶先一窺更多精彩畫面與劇情氛圍。同時，官方也同步公開了動畫的片尾曲情報，確定將由知名樂團 MONO NO AWARE 獻唱片尾曲「送る」，為溫馨的父女日常與冒險物語增添動人旋律。"
+          "heading": "官方公告與PV預告連發，動漫迷必追的跨語系焦點情報懶人包",
+          "body": "本次由各大動漫媒體與官方管道釋出的情報，無疑為喜愛輕小說改編與經典續作的動漫迷們注入一劑強心針。從2027年4月春季檔期蓄勢待發的《魔王軍團性懷不軌》，到備受矚目的科幻人氣大作《某科學的超電磁砲F》，兩部作品都在近期透過官方公告與精采的PV預告吸引了廣泛關注。讀者們不妨持續鎖定後續的製作團隊與開播日期的更進一步消息，掌握最新的動漫潮流與必追清單。"
         }
       ],
       "tags": [
@@ -1581,16 +1580,16 @@
       "sourceIds": [
         "mal",
         "ann",
+        "noisypixel",
         "gnn",
-        "animeanime",
-        "natalie-comic"
+        "pashplus"
       ],
       "relatedNewsIds": [
         "news-anime-de18232672",
         "news-anime-5e00157b32",
+        "news-anime-cc3e6e8328",
         "news-anime-1a58de9407",
-        "news-anime-692a591c64",
-        "news-anime-8751671a89"
+        "news-anime-c13af072f4"
       ],
       "relatedLinks": [
         {
@@ -1604,76 +1603,81 @@
           "sourceName": "Anime News Network"
         },
         {
+          "title": "A Certain Scientific Railgun Season 4 Officially Titled A Certain Scientific Railgun F; New Trailer Confirms Jailbreaker Arc",
+          "url": "https://noisypixel.net/a-certain-scientific-railgun-f-season-4-trailer-jailbreaker-arc/",
+          "sourceName": "Noisy Pixel"
+        },
+        {
           "title": "《魔王軍團性懷不軌》宣布 2027 年 4 月開播 吉野裕行等人參與配音演出",
           "url": "https://gnn.gamer.com.tw/detail.php?sn=317463",
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」“親子の絆”を描いた公開後PVお披露目！ Spotifyコラボ「猫猫の音薬局」も開局",
-          "url": "https://animeanime.jp/article/2026/12/25/105959.html",
-          "sourceName": "アニメ！アニメ！ (Anime!Anime!)"
-        },
-        {
-          "title": "「冒険者ライセンス」メインPV第2弾公開、EDテーマはMONO NO AWAREが担当",
-          "url": "https://news.yahoo.co.jp/articles/217ec01514451cc5bf942ae5aa46bba48b320743?source=rss",
-          "sourceName": "コミックナタリー (Comic Natalie)"
+          "title": "アニメ『超電磁砲』第4期のタイトルは『とある科学の超電磁砲(レールガン)F』に決定！ 御坂美琴の新たな物語を描く特報映像が解禁",
+          "url": "https://www.pashplus.jp/anime/509077/",
+          "sourceName": "PASH! PLUS (パッシュプラス)"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:44:26+08:00",
-      "aiQualityScore": 4.05,
+      "publishedAt": "2026-12-26T07:06:10+08:00",
+      "aiQualityScore": 4.16,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-anime-release-1",
       "board": "anime",
-      "title": "CYBER ACG RADAR：妖狐×僕SS OVA第13話首度上架與2027冬季新番發售情報",
+      "title": "精選動漫與遊戲新訊情報速遞：經典OVA初配信、最新賽季開打與2027年強檔追番指南",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "為慶祝動畫15周年，經典作品《妖狐×僕SS》宣布未配信的OVA第13話將於2027年1月8日深夜正式首度配信，並公開粉絲投票結果。同時，人氣動畫《吉伊卡哇》也預告在1月5日迎來新エピソード的放送再開。本文為讀者完整梳理2027年冬季新番與官方發售動態，掌握第一手入手與追番情報。",
+      "summary": "為各位玩家與動漫迷帶來最新情報速遞！涵蓋《戰意》古埃及全新賽季上線、人氣作《妖狐×僕SS》未配信OVA初配信時程，以及多部2027年開播與續作動畫的官方最新公告，協助玩家精準掌握各項發售與追番時程。",
       "sections": [
         {
-          "heading": "《妖狐×僕SS》15周年重磅企劃：OVA第13話首度配信時程確定",
-          "body": "根據官方最新公告，為紀念經典動畫《妖狐×僕SS》播映15周年，備受粉絲期待且過去未曾上架配信的OVA第13話，確定於2027年1月8日(金)24:00起在各大影音配信服務平台上陸續推出。本集包含「御狐神くん変化」、「スイッチ」、「おままごと」等精彩單元，且劇本全數由原作者藤原ここあ老師親自撰寫，誠意十足。官方亦同步公開了先前舉辦的「最愛集數投票」最終結果，由第12話「二人になっ…」榮獲人氣首位，對於喜愛本作的資深動漫迷而言，絕對是不可錯過的重溫良機與珍藏焦點。"
+          "heading": "《戰意》全新賽季「法老．巨像永立」震撼登場 帶領重盾兵團征戰尼羅河",
+          "body": "寧意科技於日前正式宣布，《戰意》全新古埃及賽季「法老．巨像永立」已經全面上線。官方公告指出，本次改版將帶領玩家重返世界上最偉大文明之一的輝煌時代，親自率領大軍在尼羅河畔征戰，建立屬於自己的不朽傳奇。其中更引人注目的亮點為破格檔重盾兵團的正式參戰，大幅擴展了戰場上的戰術深度與陣容配置，非常適合喜愛大規模戰略對抗與歷史題材的玩家入手體驗。"
         },
         {
-          "heading": "《吉伊卡哇》新年新氣象：1月5日暖心放送再開與觀看指南",
-          "body": "經歷了約3個月的回顧與リバイバル放送後，話題不斷的超人氣TV動畫《ちいかわ》終於要在2027年1月5日起正式恢復常規播出的新エピソード。新年第一彈將帶來充滿節慶氛圍與療癒感十足的「甘酒／酒まんじゅう回」，為觀眾在寒冬中獻上最溫暖的陪伴。搭配官方公告的播出時程，粉絲們可以提前規劃收看清單，再次沉浸在療癒又帶有一絲硬核生存感的吉伊卡哇世界中，把握開年第一波追番熱潮。"
+          "heading": "《妖狐×僕SS》15週年企劃大動作 藤原ここあ老師原創腳本OVA將首度全面數位配信",
+          "body": "根據官方最新發布的情報，為慶祝TV動畫播映15週年，人氣作品《妖狐×僕SS》過去未曾進行數位配信的夢幻OVA第13話「御狐神くん変化」「スイッチ」「おままごと」確定將於2027年1月8日深夜24點起，於各大指定配信服務平台陸續上線。本次OVA集結了藤原ここあ老師的親筆撰寫腳本，同時粉絲們熱烈關注的「お気に入りエピソード投票」最終結果也同步揭曉，經典回憶再度引發社群高度討論與期待。"
         },
         {
-          "heading": "2027冬季新番大勢集結：香格里拉・開拓異境第三季與最新情報",
-          "body": "除了經典舊作的OVA配信與人氣動畫續播外，2027年冬季（1月至3月）的動漫強檔也陸續釋出最新發售與首播時程。包含備受矚目的RPG風格冒險作《香格里拉・開拓異境 第三季》以及話題新作《我在意的對象並不是男人》等，均已排定在冬季日本電視頻道黃金時段陸續開播。喜愛沉浸式異世界冒險、文字冒險風格及原作漫畫改編的玩家與讀者們，務必密切關注各大平台的官方最新公告，鎖定首播日期以享受最即時的觀賞體驗。"
+          "heading": "2027年強檔新番與續作連發：《螢火之嫁》第二季、《ちいかわ》新年重磅回歸",
+          "body": "在動畫新番與續作情報方面，備受期待的《螢火之嫁》（Hotaru no Yomeiri）在第12話最終回播畢後，官方正式宣布第二季動畫已在製作中，並同步公開主要製作團隊與聲優陣容。此外，人氣療癒系動畫《ちいかわ》也確認將於2027年1月5日起正式恢復通常放送，新年首播將帶來應景的「甘酒／酒まんじゅう回」。而加藤拓貳原作的改編動畫《魔王軍團性懷不軌》亦敲定2027年4月開播，並釋出前導PV與豪華聲優名單，建議動漫迷們提前規劃追番清單。"
         }
       ],
       "tags": [
         "發售日",
         "官方公告",
-        "新番情報"
+        "新番情報",
+        "PV預告"
       ],
       "sourceIds": [
-        "pashplus",
-        "natalie-comic",
-        "animeanime",
         "gnn",
-        "ann"
+        "pashplus",
+        "mal",
+        "animeanime"
       ],
       "relatedNewsIds": [
+        "news-anime-2acc94f944",
         "news-anime-90c7909685",
-        "news-anime-8365cf6e4b",
+        "news-anime-6586013729",
         "news-anime-e64686ddfd",
-        "news-anime-aa2439b558",
-        "news-anime-8744dfdd50"
+        "news-anime-1a58de9407"
       ],
       "relatedLinks": [
+        {
+          "title": "成就一代法老傳奇！《戰意》新古埃及賽季上線 破格檔重盾兵團登場",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317476",
+          "sourceName": "巴哈姆特 GNN"
+        },
         {
           "title": "アニメ『妖狐×僕SS』藤原ここあ先生書き下ろし脚本のOVA第13話が初配信決定！お気に入りエピソード投票の結果も発表",
           "url": "https://www.pashplus.jp/anime/509008/",
           "sourceName": "PASH! PLUS (パッシュプラス)"
         },
         {
-          "title": "「妖狐×僕SS」OVA第13話が2027年1月から初配信、脚本は藤原ここあの書き下ろし",
-          "url": "https://news.yahoo.co.jp/articles/1af0299bd2da456ad430c5008861767251e2efaa?source=rss",
-          "sourceName": "コミックナタリー (Comic Natalie)"
+          "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
+          "url": "https://myanimelist.net/news/75094328?_location=rss",
+          "sourceName": "MyAnimeList News"
         },
         {
           "title": "アニメ「ちいかわ」1月5日より新エピソードが放送再開！ 初回は新年を彩る“甘酒／酒まんじゅう回”をお届け",
@@ -1681,66 +1685,58 @@
           "sourceName": "アニメ！アニメ！ (Anime!Anime!)"
         },
         {
-          "title": "2027 年冬季新番動畫《香格里拉・開拓異境 第三季》《我在意的對象並不是男人》等作",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317436",
+          "title": "《魔王軍團性懷不軌》宣布 2027 年 4 月開播 吉野裕行等人參與配音演出",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317463",
           "sourceName": "巴哈姆特 GNN"
-        },
-        {
-          "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
-          "sourceName": "Anime News Network"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:32:26+08:00",
-      "aiQualityScore": 3.98,
+      "publishedAt": "2026-12-26T06:54:10+08:00",
+      "aiQualityScore": 4.09,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-deep-1",
       "board": "manga",
-      "title": "人氣漫畫《鹿乃子》迎向最終章與《工作細胞》中醫外傳企劃解析",
+      "title": "動漫與輕小說年末狂潮：最新跨媒體作品與發售情報深度解析",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "本次動漫漫畫板塊聚焦重大連載動態與官方公告。漫畫家おしおしお筆下的超人氣作品《我的鹿乃子乃子》官方正式宣布即將在下一話迎來第64話完結；同時，經典科普作品《工作細胞》也將推出結合傳統中醫學的全新外傳漫畫，並預定於2月17日正式發售，為讀者帶來耳目一新的知識系冒險體驗。",
+      "summary": "本文深度剖析近期ACG界的重大動態，涵蓋日本輕小說與漫畫的最新發售日情報、人氣作品改編動向，以及台灣角川在2027台北國際動漫節的重磅首賣陣容。從多元的題材拓展到跨媒體策略，為玩家與讀者帶來全面且系統化的市場前瞻分析。",
       "sections": [
         {
-          "heading": "《我的鹿乃子乃子》迎向最終章：迷因狂想曲的句點",
-          "body": "根據官方X帳號與作者おしおしお的最新公告，引發全球動漫迷熱烈討論的爆笑喜劇漫畫《我的鹿乃子乃子》（Shikanoko Nokonoko Koshitantan）已確定將在下一話迎來第64話的最終完結篇。這部作品自連載以來，憑藉著荒謬絕倫的校園日常與洗腦迷因迅速風靡全球，動畫化後更是將其獨特的電波風格推向高峰。如今這場充滿鹿角與衝擊性笑料的狂歡即將畫下休止符，不僅讓粉絲們感到依依不舍，更成為近期漫畫界最具話題性的完結動態之一。"
+          "heading": "輕小說與漫畫雙軌並進：官方公告與發售日情報全解析",
+          "body": "在年末的官方公告中，各大小出版社紛紛釋出最新發售日與作品陣容。モンスター文庫與Mノベルス推出了多部話題輕小說，包含充滿幻想冒險風格的文字冒險元素作品，滿足喜愛深度劇情的讀者需求。同時，台灣角川也正式公開了2027台北國際動漫節的首賣新書陣容，帶來包含《不時輕聲地以俄語遮羞的勇者艾莉同學》與《魔法偵探時崎狂三死亡證明》等重量級輕小說，以及多部精彩漫畫，為即將到來的動漫盛會點燃熱烈期待。"
         },
         {
-          "heading": "《工作細胞》全新跨界出擊：中醫學外傳2月登場",
-          "body": "經典的人體科普漫畫《工作細胞》再度拓展其世界觀，官方正式宣布將推出以傳統中醫學為核心主題的全新外傳漫畫作品，並預定於2026年2月17日正式展開連載與發售。此項跨界企劃不僅延續了原作將人體生理機制擬人化的核心樂趣，更巧妙地將中醫經絡、氣血等東方傳統醫療哲學融入敘事之中。這項官方公告對於喜愛科普與教育性質作品的動漫迷而言，無疑是一部兼具娛樂性與知識深度的重量級衍生作品。"
+          "heading": "經典IP的跨界衍生與連載動態：從科普作品到暗黑系改編",
+          "body": "漫畫板塊近期迎來了豐富的連載動態與跨界創新。《工作細胞》系列宣佈推出融入傳統中醫學概念的全新衍生漫畫，預定於2月17日正式登場，再次展現此一科普IP強大的世界觀擴充潛力。另一方面，改編自輕小說的《A Certain Dark Item》漫畫版在《Monthly Comic Dengeki Daioh》2027年2月號迎來完結，完成了對原作第一卷的改編，並同步推出全新的《魔法禁書目錄》美食短篇，展現官方在維持熱度上的靈活策略。"
         },
         {
-          "heading": "輕小說與文字冒險風格新作連發：多元宇宙的開拓",
-          "body": "在單行本與輕小說發售情報方面，近期各大文庫如モンスター文庫、Mノベルス、HJノベルス及ダンガン文庫陸續公開了多部充滿RPG與文字冒險風格的注目新作。包含《オタクに優しいギャル達と、スキル【クラフト】で快適な異世界生活始めます。》、《悪役王女の剃毛係2》、《転生アラサー女子の異世改活9》以及《迷宮クソたわけ3》等作品同步登場。這些結合了異世界轉生、技能製作與文字冒險要素的輕小說，持續滿足當前讀者對於沉浸式奇幻冒險的高度期待。"
+          "heading": "新星作者與新平台崛起：超自然動作新作《VATZ》的市場意義",
+          "body": "除了既有IP的持續運營，漫畫界的全新創作動能也備受矚目。曾創作《Black Torch》的漫畫家剛樹（Tsuyoshi Takaki）正式於全新數位平台「6B」展開超自然動作新連載《VATZ》。此舉不僅標誌著創作者風格的持續深化，也反映出當前漫畫產業正積極透過新興平台來觸及更廣大的讀者群，對喜愛熱血戰鬥與超自然題材的漫迷而言，這絕對是近期不可錯過的重要指標作品。"
         }
       ],
       "tags": [
-        "官方公告",
         "發售日",
-        "單行本",
-        "文字冒險"
+        "官方公告",
+        "連載動態",
+        "單行本"
       ],
       "sourceIds": [
-        "mal",
         "ln-news",
-        "ann"
+        "ann",
+        "noisypixel",
+        "mal",
+        "gnn"
       ],
       "relatedNewsIds": [
-        "news-manga-335bc6c390",
         "news-manga-7e5429fbea",
         "news-manga-9df38f53c4",
-        "news-manga-f80f8a13d4",
-        "news-manga-9eab0a7696"
+        "news-manga-e0ecdd9d48",
+        "news-manga-d0a6a56711",
+        "news-manga-3fe4fb14c9"
       ],
       "relatedLinks": [
-        {
-          "title": "Manga 'Shikanoko Nokonoko Koshitantan' Ends in Next Chapter",
-          "url": "https://myanimelist.net/news/75084865?_location=rss",
-          "sourceName": "MyAnimeList News"
-        },
         {
           "title": "モンスター文庫＆Mノベルス2026年11月刊行のラインナップをご紹介。『オタクに優しいギャル達と、スキル【クラフト】で快適な異世界生活始めます。』『悪役王女の剃毛係2』など6冊",
           "url": "https://ln-news.com/articles/127571",
@@ -1752,68 +1748,67 @@
           "sourceName": "Anime News Network"
         },
         {
-          "title": "HJノベルス2026年12月刊行のラインナップをご紹介。『転生アラサー女子の異世改活9』など2冊",
-          "url": "https://ln-news.com/articles/127536",
-          "sourceName": "ラノベニュースオンライン"
+          "title": "A Certain Dark Item Manga Concludes After Adapting First Light Novel Volume; New Magical Index Cooking One-Shot Released",
+          "url": "https://noisypixel.net/a-certain-dark-item-manga-concludes-index-cooking-one-shot/",
+          "sourceName": "Noisy Pixel"
         },
         {
-          "title": "ダンガン文庫2026年12月刊行のラインナップをご紹介。『迷宮クソたわけ3』『グリムコネクト3』など4冊",
-          "url": "https://ln-news.com/articles/127426",
-          "sourceName": "ラノベニュースオンライン"
+          "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+          "url": "https://myanimelist.net/news/75073547?_location=rss",
+          "sourceName": "MyAnimeList News"
+        },
+        {
+          "title": "【TiCA26】台灣角川公開「2027 台北國際動漫節」首賣新書陣容",
+          "url": "https://gnn.gamer.com.tw/detail.php?sn=317478",
+          "sourceName": "巴哈姆特 GNN"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:56:26+08:00",
+      "publishedAt": "2026-12-26T07:18:10+08:00",
       "aiQualityScore": 3.8,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-digest-1",
       "board": "manga",
-      "title": "CYBER ACG RADAR：近期人氣漫畫完結與重量級發售日情報懶人包",
+      "title": "【ACG速報】動漫與輕小說連載震撼彈！2027台北國際動漫節首賣陣容與最新情報懶人包",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "本期聚焦全球動漫與輕小說最新情報，包含多部熱門漫畫即將迎來完結與全新外傳連載，同時台灣角川也正式公開2027台北國際動漫節的豪華首賣陣容，滿足廣大粉絲的期待。",
+      "summary": "本期CYBER ACG RADAR為讀者整理最新動漫與輕小說情報，涵蓋《某件黑暗道具》漫畫完結、人氣作品《工作細胞》推出中醫題材衍生作，以及台灣角川公開2027台北國際動漫節的豪華首賣新書陣容，帶您快速掌握跨語系核心看點與必追項目。",
       "sections": [
         {
-          "heading": "人氣作品震撼完結與外傳新登場",
-          "body": "近期漫畫界迎來多項重要連載動態。根據官方公告指出，話題作品《鹿乃子nokonoko角角ikonoko》將於下一話正式迎來最終回，讓許多一路追隨的讀者感到不捨。另一方面，《工作細胞》系列也宣布推出以「中醫」為主題的全新外傳漫畫《Cells at Work! Oriental》，預定於2月17日正式推出，為粉絲帶來耳目一新的科學與醫學知識冒險。"
+          "heading": "人氣漫畫連載完結與全新衍生作登場",
+          "body": "根據官方公告與最新動態，《某件黑暗道具》的漫畫改編作品已在《Monthly Comic Dengeki Daioh》2027年2月號正式完結，目前僅改編首本輕小說內容。另一方面，經典科普作品《工作細胞》也宣布將推出以傳統中醫為主題的全新衍生漫畫《Cells at Work! Oriental》，預定於2月17日正式展開連載，為粉絲帶來耳目一新的專業知識與故事體驗。"
         },
         {
-          "heading": "輕小說改編漫畫動態與單行本情報",
-          "body": "在輕小說與改編漫畫方面，《某種黑暗道具》漫畫版在適應了第一卷輕小說內容後，已於《Monthly Comic Dengeki Daioh》2027年2月號正式完結，並同步推出了全新的《魔法禁書目錄》料理短篇。此外，HJ Novels也公開了12月份的最新單行本陣容，包含《轉生適齡女子異世改活9》等作品，持續吸引喜愛異世界冒險與輕小說題材的讀者關注。"
+          "heading": "2027台北國際動漫節台灣角川首賣陣容公開",
+          "body": "台灣角川正式公開「2027 台北國際動漫節」的超強首賣新書陣容，本次輕小說部分將帶來備受矚目的《不時輕聲地以俄語遮羞的勇者艾莉同學》、《魔法偵探時崎狂三死亡證明》以及《玩玩的戀愛關係》（3）。在漫畫方面，包括《靈靈總總拍不到》（7）與《灰仭巫覡》（8）等多部熱門作品也將在動漫節期間同步發售，滿足廣大書迷的收藏期待。"
         },
         {
-          "heading": "2027台北國際動漫節強檔新書預告",
-          "body": "台灣角川今日正式公開「2027台北國際動漫節」的超強首賣新書陣容，本次輕小說亮點包含《不時輕聲地以俄語遮羞的勇者艾莉同學》、《魔法偵探時崎狂三死亡證明》以及《玩玩的戀愛關係》（3）等強作。漫畫部分則有《靈靈總總拍不到》（7）與《灰仭巫覡》（8）等熱門單行本將於動漫節期間盛大發售，準備引爆全台動漫迷的搶購熱潮。"
+          "heading": "跨語系輕小說與單行本發售情報總覽",
+          "body": "在其他地區的官方公告與單行本發售方面，彈館文庫推出了2026年12月的刊行陣容，包含《迷宮クソたわけ3》與《グリムコネクト3》等四部作品，提供豐富的閱讀選擇。同時，Seven Seas也宣佈取得多部作品的授權，其中包括《A Big Rabbit Has Taken a Liking to Me?!》漫畫，其第一卷預定於2027年11月發售，持續拓展海外市場的漫畫版圖。"
         }
       ],
       "tags": [
         "官方公告",
-        "連載動態",
         "發售日",
-        "單行本"
+        "單行本",
+        "連載動態"
       ],
       "sourceIds": [
-        "ann",
         "noisypixel",
         "gnn",
-        "mal",
+        "ann",
         "ln-news"
       ],
       "relatedNewsIds": [
-        "news-manga-9df38f53c4",
         "news-manga-e0ecdd9d48",
         "news-manga-3fe4fb14c9",
-        "news-manga-335bc6c390",
-        "news-manga-f80f8a13d4"
+        "news-manga-9df38f53c4",
+        "news-manga-9eab0a7696",
+        "news-manga-2cb2de3db8"
       ],
       "relatedLinks": [
-        {
-          "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-          "sourceName": "Anime News Network"
-        },
         {
           "title": "A Certain Dark Item Manga Concludes After Adapting First Light Novel Volume; New Magical Index Cooking One-Shot Released",
           "url": "https://noisypixel.net/a-certain-dark-item-manga-concludes-index-cooking-one-shot/",
@@ -1825,40 +1820,45 @@
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "Manga 'Shikanoko Nokonoko Koshitantan' Ends in Next Chapter",
-          "url": "https://myanimelist.net/news/75084865?_location=rss",
-          "sourceName": "MyAnimeList News"
+          "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
+          "sourceName": "Anime News Network"
         },
         {
-          "title": "HJノベルス2026年12月刊行のラインナップをご紹介。『転生アラサー女子の異世改活9』など2冊",
-          "url": "https://ln-news.com/articles/127536",
+          "title": "ダンガン文庫2026年12月刊行のラインナップをご紹介。『迷宮クソたわけ3』『グリムコネクト3』など4冊",
+          "url": "https://ln-news.com/articles/127426",
           "sourceName": "ラノベニュースオンライン"
+        },
+        {
+          "title": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
+          "sourceName": "Anime News Network"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:44:26+08:00",
+      "publishedAt": "2026-12-26T07:06:10+08:00",
       "aiQualityScore": 3.8,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-manga-release-1",
       "board": "manga",
-      "title": "2027台北動漫節首賣漫畫輕小說情報公開！年末多款話題單行本與遊戲改編作品發售日總整理",
+      "title": "2027台北動漫節首賣漫畫公開！精選單行本與熱門發售情報速報",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "CYBER ACG RADAR 為您整理最新動漫與遊戲改編作品的發售與單行本情報！台灣角川正式公開 2027 台北國際動漫節首賣豪華陣容，包含《不時輕聲地以俄語遮羞的勇者艾莉同學》等強檔輕小說與漫畫；同時日本市場也迎來多部熱血與搞笑新作單行本發售，滿足漫畫迷與輕小說讀者的所有期待。",
+      "summary": "為各位動漫迷帶來最新發售情報！台灣角川正式公開2027台北國際動漫節首賣新書陣容，涵蓋多部人氣漫畫與輕小說。同時，近期日本與歐美市場也迎來多部強檔單行本發售，包含任俠人情漫畫移籍新裝版及遊戲改編作，滿足所有漫畫迷的收藏慾望。",
       "sections": [
         {
           "heading": "台灣角川公開2027台北國際動漫節首賣新書陣容",
-          "body": "備受動漫迷期待的盛事即將到來！台灣角川今日正式公開「2027 台北國際動漫節」的超強首賣新書陣容，本次輕小說部門將帶來人氣話題作《不時輕聲地以俄語遮羞的勇者艾莉同學》以及《魔法偵探時崎狂三死亡證明》、《玩玩的戀愛關係》（3）等精彩作品。對於喜愛輕小說與繁中化實體書的讀者來說，絕對是不可錯過的收藏時機，建議粉絲們提前鎖定發售時程並做好搶購準備。"
+          "body": "台灣角川今日正式公開備受矚目的「2027 台北國際動漫節」超強首賣新書陣容。本次活動將帶來多部粉絲期待已久的重磅作品，其中漫畫部分包含了熱門的《靈靈總總拍不到》（7）以及《灰仭巫覡》（8）等精彩單行本。此外，現場也同步準備了多部話題輕小說，絕對是動漫迷們在展期間不能錯過的重點搶購目標，建議讀者們提前做好筆記，鎖定心儀的作品入手。"
         },
         {
-          "heading": "動漫節漫畫首賣齊發，人氣連載續作與精采單行本登場",
-          "body": "除了輕小說之外，本次台灣角川在 2027 台北國際動漫節中也規劃了豐富的漫畫首賣陣容。其中包含備受矚目的《靈靈總總拍不到》（7）以及《灰仭巫覡》（8）等人氣漫畫續作都將在動漫節期間正式發售。這些作品在社群中擁有相當高的討論度與關注傾向，透過繁體中文版的推出，讓讀者們能在展場第一手入手心儀的單行本，感受最新的劇情發展。"
+          "heading": "人情任俠漫畫《おちこぼれ》轉籍少年畫報社全新發行",
+          "body": "由たーし所創作的感人任俠短篇集漫畫《おちこぼれ》第1卷已於12月25日正式發售。本作過去曾由日本文芸社刊行，本次移籍至少年畫報社重新出發，不僅收錄了原汁原味的動人故事，更特別加入了全新創作的精采エピソード。對於喜愛寫實人情題材與深刻劇情派漫畫的讀者來說，這部全新改版推出的單行本絕對值得收藏，細細品味其中的江湖情懷。"
         },
         {
-          "heading": "日本年末漫畫單行本發售情報，任俠人情與遊戲改編新作齊出",
-          "body": "放眼日本漫畫市場，近期同樣迎來多部話題單行本的發售日。由たーし創作的人情任侠單行本《おちこぼれ》第 1 卷於 12 月 25 日正式發售，該作轉至少年畫報社重新刊行並追加了全新エピソード。此外，由遊戲改編的漫畫作品也同步上架，包括高出なおたか原作的《ケツバトラー2》第 1 卷，以及早河つかさ執筆、改編自手遊的《城とドラゴン》ギャグマンガ第 1 卷皆已上市，為喜愛遊戲衍生漫畫的玩家帶來豐富的入手選擇。"
+          "heading": "話題遊戲改編漫畫《ケツバトラー2》第1卷同步上市",
+          "body": "由小學館與面白法人カヤック原作、高出なおたか執筆的漫畫《ケツバトラー2》第1卷也在12月25日正式發售。本作是同名遊戲《ケツバトラー》的官方漫畫版，延續前作的世界觀，描繪了以獨特戰鬥方式展開的全新熱血戰事。結合了遊戲改編與獨特題材的設定，吸引了眾多喜愛輕娛樂與冒險風格玩家的目光，是近期不可忽視的亮眼單行本新作。"
         }
       ],
       "tags": [
@@ -1870,14 +1870,15 @@
       "sourceIds": [
         "gnn",
         "ln-news",
+        "ann",
         "natalie-comic"
       ],
       "relatedNewsIds": [
         "news-manga-3fe4fb14c9",
-        "news-manga-f80f8a13d4",
+        "news-manga-9eab0a7696",
+        "news-manga-2cb2de3db8",
         "news-manga-f86df7c388",
-        "news-manga-9df634794e",
-        "news-manga-f63e743db3"
+        "news-manga-9df634794e"
       ],
       "relatedLinks": [
         {
@@ -1886,9 +1887,14 @@
           "sourceName": "巴哈姆特 GNN"
         },
         {
-          "title": "HJノベルス2026年12月刊行のラインナップをご紹介。『転生アラサー女子の異世改活9』など2冊",
-          "url": "https://ln-news.com/articles/127536",
+          "title": "ダンガン文庫2026年12月刊行のラインナップをご紹介。『迷宮クソたわけ3』『グリムコネクト3』など4冊",
+          "url": "https://ln-news.com/articles/127426",
           "sourceName": "ラノベニュースオンライン"
+        },
+        {
+          "title": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
+          "sourceName": "Anime News Network"
         },
         {
           "title": "たーしが贈る人情任侠オムニバス「おちこぼれ」新エピソード加え少年画報社から刊行",
@@ -1899,58 +1905,57 @@
           "title": "尻で刀を持つ戦士、ケツバトラーたちの新たな戦いを描く「ケツバトラー2」1巻",
           "url": "https://news.yahoo.co.jp/articles/a4140fce5079f442592cf82be591b337a850b174?source=rss",
           "sourceName": "コミックナタリー (Comic Natalie)"
-        },
-        {
-          "title": "アプリゲーム「城とドラゴン」ギャグマンガ1巻が発売",
-          "url": "https://news.yahoo.co.jp/articles/0d6c49954ec08d2535dec5eb6b35bca242fe9ca7?source=rss",
-          "sourceName": "コミックナタリー (Comic Natalie)"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:32:26+08:00",
+      "publishedAt": "2026-12-26T06:54:10+08:00",
       "aiQualityScore": 3.8,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-deep-1",
       "board": "game",
-      "title": "深度解析近期文字冒險與RPG新作：從經典名作強化版到跨界恐怖ADV的多元魅力",
+      "title": "文字冒險與RPG跨年新作齊發：從經典重製到沉浸式恐怖與實體典藏專題解析",
       "style": "deep",
       "styleLabel": "深度系統分析",
-      "summary": "近期ACG與RPG文字冒險遊戲市場迎來多款重磅新作發售與跨平台動態，包括《White Album 2》視覺強化版登陸Steam與NS、恐怖戀愛ADV《MiSide：ミサイド》手機版定檔，以及《亞路塔》實體版問世，展現深度劇情與複合玩法的新趨勢。",
+      "summary": "本期CYBER ACG RADAR深度聚焦近期震撼動漫與RPG遊戲界的重磅情報。從經典戀愛文字冒險《White Album 2》視覺強化版登陸Steam與Switch、引起極高關注的恐怖冒險《MiSide》手機版發售日期，到《亞路塔》實體典藏版、《青春コモリウタ》ASMRノベル與Falcom旗下《Kyoto Xanadu》的最新西方在地化計畫，全面剖析當前多元作品的世界觀、製作系統亮點與跨平台戰略。",
       "sections": [
         {
-          "heading": "經典神作全面進化：《White Album 2》與《Rose Guns Days》的PC平台再出發",
-          "body": "在文字冒險遊戲領域中，備受矚目的《White Album 2: Visual Enhanced》正式宣布將於3月25日在Nintendo Switch與PC的Steam平台推出，其中PC版本更獨家追加包含英文在內的多元語言支援，讓全球玩家能更流暢地體驗其深刻的劇情世界觀。同時，由07th Expansion開發的《Rose Guns Days -Season 3-》也已在Steam與MangaGamer平台上市，支援英、日、中三種語言。這兩部作品的推出，不僅滿足了老粉絲對於畫質與多語言支援的期待，更透過Steam平台擴大了作品在國際市場的影響力，為文字冒險遊戲的系統化與全球化發行樹立了良好範例。"
+          "heading": "經典神作全面升級：《White Album 2》視覺強化版強勢登陸 Steam 與 Switch",
+          "body": "備受玩家矚目的戀愛文字冒險巨作《White Album 2: Visual Enhanced》正式宣布將於2026年3月25日在 Nintendo Switch 以及 PC 的 Steam 平台同步發售。這項官方公告不僅讓長期支持該系列的粉絲振奮，全新的 PC 版本更獨家追加包含英文在內的多語言支援。這項跨平台的視覺強化策略，不僅大幅降低新世代玩家接觸這部深刻情感悲劇的門檻，更透過優化的視覺表現與國際化在地支援，重新擦亮這部經典文字冒險遊戲的金字招牌，在 Steam 社群上引發熱烈討論與高度期待。"
         },
         {
-          "heading": "心靈震撼的突破：《MiSide：ミサイド》與《青春コモリウタ》的沉浸式冒險",
-          "body": "結合戀愛模擬與探索型恐怖元素的《MiSide：ミサイド》，其手機版官方已正式敲定於2027年1月6日發售。玩家將在看似可愛的女孩「ミタ」所在的模擬世界中，體驗令人窒息的心理反差與探索解謎。另一方面，由CYBERSTEP發行、VTuber鮫升コモリ主演的ASMR文字冒險遊戲《青春コモリウタ -みずちま海中診療所 ユメ色処方箋-》也預定於2027年春季上市，並推出能在遊戲中直接呼喚玩家名字的特別版包裝。這些作品展現了文字冒險遊戲在題材上的大膽創新，透過聲音、沉浸式恐怖與互動機制的結合，大幅提升了玩家的代入感。"
+          "heading": "虛實交錯的心理恐懼：《MiSide》手機版敲定發售日與美少女恐怖探索",
+          "body": "在 Steam 上獲得「壓倒性好評」的知名美少女恐怖遊戲《MiSide：ミサイド》正式確認其手機版本將於2027年1月6日全面推出。本作巧妙融合了看似甜美溫馨的戀愛模擬元素與令人窒息的探索型恐怖冒險，玩家將在與可愛女孩「ミタ」交流的過程中，逐步迷失於充滿詭異氛圍的奇妙空間。透過手機平台的便利性，官方成功將這種沉浸式的心理驚悚體驗拓展至行動裝置市場，為喜愛文字冒險與驚悚題材的玩家帶來隨時隨地都心跳加速的獨特遊玩體驗。"
         },
         {
-          "heading": "複合式玩法的市場實踐：《亞路塔：狐狸狐途的麵包冒險》實體典藏登場",
-          "body": "在RPG與動作遊戲的板塊中，由Gravity Game Arise發行的《亞路塔：狐狸狐途的麵包冒險》近期迎來了Nintendo Switch與PlayStation 5的實體片問世，並同步推出限量「典藏 BOX 版」。這款作品巧妙融合了迷宮探索與麵包店經營的複合型玩法，在PC Steam及多個主機平台上皆獲得玩家的廣泛關注。實體版的推出與限量典藏版的規劃，不僅滿足了核心收藏玩家的需求，也具體展現了獨立RPG作品透過跨平台發行與周邊策略，成功深化玩家社群黏著度的商業運作模式。"
+          "heading": "迷宮探索與麵包經營交織：《亞路塔》實體典藏版與豐富多平台戰略",
+          "body": "由 Gravity Game Arise 發行的迷宮探索與麵包店經營複合型動作 RPG《亞路塔：狐狸狐途的麵包冒險》，近日正式推出 Nintendo Switch 與 PlayStation 5 的實體版本，並同步公開限量「典藏 BOX 版」。本作完美結合了緊張刺激的迷宮冒險與溫馨療癒的經營模擬系統，讓玩家在收集食材與烘焙麵包之間取得絕佳平衡。此次實體片與典藏版的問世，不僅滿足了實體收藏玩家的渴望，更進一步鞏固了其在多平台上持續發酵的超高人氣與社群好口碑。"
+        },
+        {
+          "heading": "VTuber跨界與Falcom全球佈局：2027年文字冒險與RPG重磅連發",
+          "body": "展望未來遊戲市場，CyberStep 宣布由 VTuber 鮫升コモリ主演並附帶 ASMR 的文字冒險遊戲《青春コモリウタ -みずちま海中診療所 ユメ色処方箋-》將於2027年春季發售，其會叫出玩家名字的特別版包裝引發高度關注。另一方面，Falcom 也公開了最新的在地化時程，確認《Kyoto Xanadu》將於2027年進軍西方市場並支援多國語言，同時預告還有三款未公開的移植作品正在籌備中。這些跨媒體與全球化的發售計畫，充分展現出RPG與文字冒險遊戲在當前市場中持續擴展的強大生命力。"
         }
       ],
       "tags": [
         "發售日",
-        "文字冒險",
         "官方公告",
-        "Steam"
+        "文字冒險",
+        "RPG"
       ],
       "sourceIds": [
         "rpgsite",
         "denfami",
-        "noisypixel",
         "gnn",
-        "4gamer"
+        "4gamer",
+        "noisypixel"
       ],
       "relatedNewsIds": [
         "news-game-ed325decea",
         "news-game-01bcb1f4e2",
-        "news-game-4c8499fc48",
         "news-game-7db71e0783",
-        "news-game-562ad43da0"
+        "news-game-562ad43da0",
+        "news-game-2742852463"
       ],
       "relatedLinks": [
         {
@@ -1964,11 +1969,6 @@
           "sourceName": "電ファミニコゲーマー (電ファミ)"
         },
         {
-          "title": "Rose Guns Days -Season 3- Now Available on Steam and MangaGamer With English Support",
-          "url": "https://noisypixel.net/rose-guns-days-season-3-english-release-steam-mangagamer/",
-          "sourceName": "Noisy Pixel"
-        },
-        {
           "title": "《亞路塔：狐狸狐途的麵包冒險》Switch／PS5 實體片問世 限量「典藏 BOX 版」同步登場",
           "url": "https://gnn.gamer.com.tw/detail.php?sn=317470",
           "sourceName": "巴哈姆特 GNN"
@@ -1977,51 +1977,57 @@
           "title": "VTuberの鮫升コモリさんが主演するノベルゲーム「青春コモリウタ」，2027年春に発売。名前を呼んでもらえる特別仕様のパッケージ版も",
           "url": "https://www.4gamer.net/games/070/G107029/20261225022/",
           "sourceName": "4Gamer.net (日本)"
+        },
+        {
+          "title": "Kyoto Xanadu Western Release Set for 2027 with English, French, Spanish, and Portuguese Localizations; Three Unannounced Ports Also Planned",
+          "url": "https://noisypixel.net/kyoto-xanadu-western-release-2027-falcom-three-unannounced-ports/",
+          "sourceName": "Noisy Pixel"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:56:26+08:00",
-      "aiQualityScore": 4.04,
+      "publishedAt": "2026-12-26T07:18:10+08:00",
+      "aiQualityScore": 4.09,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-digest-1",
       "board": "game",
-      "title": "CYBER ACG RADAR：年末RPG大作情報懶人包，實體典藏與重量級聯動齊發",
+      "title": "CYBER ACG RADAR 焦點速遞：迷宮麵包冒險實體發售與經典大作重磅情報",
       "style": "digest",
       "styleLabel": "重點懶人包",
-      "summary": "為玩家快速掌握本週RPG與動漫遊戲界的最新核心情報！從《亞路塔》實體典藏版發售、《女神異聞錄：夜幕魅影》重磅聯動角色登場，到熱門手遊與獨立遊戲的最新動向，跨平台玩家必看的重點一次打包，帶你精準掌握年末必追亮點。",
+      "summary": "本次為玩家整理多款熱門RPG與文字冒險遊戲的最新情報，包含《亞路塔》實體版登場、《Kyoto Xanadu》西方發售日確認、經典《WHITE ALBUM2 Visual Enhanced》釋出首支預告，以及《P5X》迎來聯動角色，帶領玩家快速掌握ACG最新動態。",
       "sections": [
         {
-          "heading": "《亞路塔》實體典藏版豪華登場，迷宮與麵包店雙重體驗",
-          "body": "由 Gravity Game Arise 發售的迷宮探索與麵包店經營複合型動作 RPG《亞路塔：狐狸狐途的麵包冒險》，正式推出 Nintendo Switch 與 PlayStation 5 的實體版本，並同步上架限量「典藏 BOX 版」。結合可愛畫風與豐富的經營探索要素，讓喜歡實體收藏與動作 RPG 的玩家們能將這款人氣作品完整收藏回家，展開充滿香氣的冒險旅程。"
+          "heading": "迷宮探索與麵包經營交織，《亞路塔》雙平台實體版霸氣登場",
+          "body": "由 Gravity Game Arise 發行的迷宮探索與麵包店經營複合型動作 RPG《亞路塔：狐狸狐途的麵包冒險》，官方於日前正式宣布推出 Nintendo Switch 與 PlayStation 5 的實體版本。除了標準盒裝版外，更同步推出備受收藏控矚目的限量「典藏 BOX 版」，讓喜愛這款結合可愛狐狸與經營要素的玩家們，能夠把豐富的周邊與實體遊戲片一次珍藏到位，為年末的遊戲收藏清單再添一筆亮眼選擇。"
         },
         {
-          "heading": "《女神異聞錄：夜幕魅影》跨界聯動，P3R伊莉莎白重磅參戰",
-          "body": "Atlus 與 Sega 官方震撼宣布，人氣 RPG《女神異聞錄：夜幕魅影》正式於全球推出全新可遊玩角色，迎來《P3R》的超人氣角色「伊莉莎白」參戰，為玩家們帶來耳目一新的戰鬥體驗。同時，官方也預告將於 2027 年推出《Persona 4 Revival》的全新聯動內容，持續拓展遊戲的龐大世界觀，吸引全球粉絲高度關注與討論。"
+          "heading": "Falcom 動作 RPG 大作敲定，《Kyoto Xanadu》預計 2027 年進軍西方",
+          "body": "知名大廠 Falcom 近期公開了最新的發售日程與海外在地化計畫，其中備受期待的《Kyoto Xanadu》正式確認將於 2027 年推出西方版本，並將同步支援英文、法文、西班牙文與葡萄牙文等多國語系。這不僅展現了官方持續拓展海外市場的決心，更在公告中預告了未來將有三款尚未公開的全新移植作品正在籌備中，讓喜愛日系動作 RPG 與冒險劇情的玩家們在接下來的一年中充滿無限期待。"
         },
         {
-          "heading": "手遊大作跨界連動與獨立強作動態，玩家不可錯過的年末焦點",
-          "body": "在熱門手遊方面，GungHo 旗下人氣益智 RPG《龍族拼圖》正式宣布與知名電視動畫《火影忍者》展開首次大型聯動合作，為玩家們帶來全新的挑戰與角色陣容。另一方面，備受矚目的科幻動作 RPG《HARUKA: Beyond the Stars》則宣布延期至 2027 年發售並同步啟動群眾募資計畫，展現獨立開發團隊精雕細琢的決心。"
+          "heading": "經典神作全面強化與手遊聯動，《WHITE ALBUM2》與《P5X》引爆話題",
+          "body": "在文字冒險遊戲與熱門 RPG 領域同樣話題不斷。AQUAPLUS 正式釋出了備受矚目的視覺小說強化版《WHITE ALBUM2 Visual Enhanced》的首支宣傳預告、詳細情報與遊戲截圖，喚醒無數粉絲的青春記憶。另一方面，由 Atlus 與 Sega 運營的《Persona 5: The Phantom X》（P5X）也在全球範圍迎來重大更新，正式將《P3R》的伊莉莎白加入全新可玩角色陣容，並同步預告 2027 年將有更多聯動內容登場。"
         }
       ],
       "tags": [
-        "RPG",
         "官方公告",
+        "RPG",
         "發售日",
         "PV預告"
       ],
       "sourceIds": [
         "gnn",
         "gematsu",
+        "noisypixel",
         "rpgsite"
       ],
       "relatedNewsIds": [
         "news-game-7db71e0783",
         "news-game-5163ca4dc9",
-        "news-game-9569d6970d",
-        "news-game-8a46288a17",
-        "news-game-2e1bfdba64"
+        "news-game-2742852463",
+        "news-game-f5062c874d",
+        "news-game-9569d6970d"
       ],
       "relatedLinks": [
         {
@@ -2035,72 +2041,67 @@
           "sourceName": "Gematsu"
         },
         {
-          "title": "Persona 5: The Phantom X adds P3R's Elizabeth as a new playable character on December 24 worldwide",
-          "url": "https://www.rpgsite.net/news/21995-persona-5-the-phantom-x-adds-p3rs-elizabeth-as-new-playable-character-on-december-24-worldwide",
-          "sourceName": "RPG Site"
+          "title": "Kyoto Xanadu Western Release Set for 2027 with English, French, Spanish, and Portuguese Localizations; Three Unannounced Ports Also Planned",
+          "url": "https://noisypixel.net/kyoto-xanadu-western-release-2027-falcom-three-unannounced-ports/",
+          "sourceName": "Noisy Pixel"
         },
         {
-          "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
-          "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
+          "title": "WHITE ALBUM2 Visual Enhanced first details, trailer, and screenshots",
+          "url": "https://www.gematsu.com/2026/12/white-album2-visual-enhanced-first-details-trailer-and-screenshots",
           "sourceName": "Gematsu"
         },
         {
-          "title": "《龍族拼圖》將於明日與電視動畫《火影忍者》展開首次聯動合作",
-          "url": "https://gnn.gamer.com.tw/detail.php?sn=317472",
-          "sourceName": "巴哈姆特 GNN"
+          "title": "Persona 5: The Phantom X adds P3R's Elizabeth as a new playable character on December 24 worldwide",
+          "url": "https://www.rpgsite.net/news/21995-persona-5-the-phantom-x-adds-p3rs-elizabeth-as-new-playable-character-on-december-24-worldwide",
+          "sourceName": "RPG Site"
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:44:26+08:00",
-      "aiQualityScore": 3.93,
+      "publishedAt": "2026-12-26T07:06:10+08:00",
+      "aiQualityScore": 4.09,
       "writerUsed": "gemini-3.5-flash-lite"
     },
     {
       "id": "article-game-release-1",
       "board": "game",
-      "title": "精選Steam與文字冒險遊戲新訊：玫瑰槍日第三季正式發售與白色相簿2強化版情報",
+      "title": "近期文字冒險與 RPG 遊戲發售情報：經典名作強化版、VTuber 新作與 Steam 強檔齊發",
       "style": "release",
       "styleLabel": "發售與特價情報",
-      "summary": "掌握近期文字冒險與RPG遊戲的發售與特價情報！07th Expansion名作《Rose Guns Days -Season 3-》已在Steam正式推出，支援多國語言；經典戀愛ADV《White Album 2: Visual Enhanced》也確定將於明年3月登陸Nintendo Switch與Steam平台，為玩家帶來更豐富的遊戲體驗與官方支援。",
+      "summary": "為各位玩家整理近期備受矚目的動漫風格 RPG 與文字冒險遊戲發售與平台情報。包含經典神作《White Album 2: Visual Enhanced》確認登陸 Steam 與 Switch，VTuber 鮫升コモリ主演的《青春コモリウタ》公開，以及 Cygames 電影級大作《Lost Order 落世循跡》的最新動態，滿足不同玩家的入手期待。",
       "sections": [
         {
-          "heading": "《Rose Guns Days -Season 3-》Steam正式發售",
-          "body": "由知名開發團隊 07th Expansion 與 MangaGamer 攜手推出的文字冒險遊戲大作《Rose Guns Days -Season 3-》，已於 Steam 與官方線上商店正式上市。本作背景設定於架空歷史之中，本次發售不僅備受文字冒險遊戲愛好者矚目，官方更同步支援英文、日文以及中文等多國語言，讓玩家能無縫沉浸於精彩的劇情與世界觀中，是近期不可錯過的文字冒險佳作。"
+          "heading": "經典文字冒險神作回歸：《White Album 2: Visual Enhanced》確定明年 3 月登陸 Steam 與 Switch",
+          "body": "備受文字冒險遊戲玩家矚目的經典名作強化版《White Album 2: Visual Enhanced》正式確認將於 2027 年 3 月 25 日在 Nintendo Switch 以及 PC 的 Steam 平台同步發售。官方公告指出，本次在 Steam 推出全新的 PC 版本不僅帶來畫面的全面升級，更將獨家加入包含英文在內的多語言支援，讓全球粉絲能以更舒適的體驗再次重溫這部深刻動人的戀愛文字冒險大作，絕對是 ADV 愛好者近期不可錯過的收藏目標。"
         },
         {
-          "heading": "《白色相簿 2 強化版》明年三月雙平台登場",
-          "body": "備受期待的戀愛文字冒險遊戲《White Album 2: Visual Enhanced》正式公開發售時程，確定將於 3 月 25 日在 Nintendo Switch 以及 PC 的 Steam 平台推出。本次的全新 PC 強化版本更是亮點十足，將獨家收錄包含英文在內的多國語言支援，對於喜愛深度劇本與催淚愛情的 ADV 迷來說，絕對是值得入手收藏的官方公告大作。"
+          "heading": "沉浸感滿點的 VTuber 話題作：《青春コモリウタ》預定 2027 年春季溫情發售",
+          "body": "由 CyberStep 宣布製作、以超人氣 VTuber 鮫升コモリ擔任主演的全新文字冒險遊戲《青春コモリウタ -みずちま海中診療所 ユメ色処方箋-》正式敲定將於 2027 年春季發售。本作結合了深受粉絲喜愛的 ASMR 語音要素，引人入勝的海中診療所故事設定搭配療癒的聲線演出，官方更特別準備了能在遊戲中直接喊出玩家名字的特別規格實體包裝版本，對於喜愛 Vtuber 與沉浸式文字冒險的玩家來說，具備極高的入手收藏價值。"
         },
         {
-          "heading": "VTuber主演ADV新作與話題RPG最新動態",
-          "body": "除了經典ADV的強勢回歸，文字冒險新作同樣話題不斷。CyberStep 宣布由 VTuber 鮫升コモリ主演的附帶 ASMR 元素文字冒險遊戲《青春コモリウタ -みずちま海中診療所 ユメ色処方箋-》將於 2027 年春季發售，並同步推出能讓玩家在遊戲內聽到自己名字的特別版包裝。此外，Cygames 電影級 RPG《Lost Order 落世循跡》也預計於 2027 年登陸 Steam 與雙行動平台，官方更透露未來將評估家用主機版的可能性，展現營運型 RPG 的全新挑戰。"
+          "heading": "Cygames 電影級 RPG 大作《Lost Order 落世循跡》公開 2027 年跨平台推出計畫",
+          "body": "由日本知名遊戲公司 Cygames 與旗下子公司 CyDesignation 攜手打造的電影級 RPG 大作《Lost Order 落世循跡》，日前在 TGA 2026 頒獎典禮上公開了氣勢磅礡的最新宣傳影片。官方正式宣佈本作預定於 2027 年在 Steam、iOS 及 Android 平台以基本免費的形式推出，同時開發團隊也透露未來將會積極評估家用主機版的移植可能性。喜愛高品質奇幻 RPG 的玩家們，不妨現在就將 Steam 願望清單加入追蹤清單。"
         }
       ],
       "tags": [
         "發售日",
-        "Steam",
-        "文字冒險",
-        "官方公告"
+        "官方公告",
+        "RPG",
+        "Steam"
       ],
       "sourceIds": [
-        "noisypixel",
         "rpgsite",
         "4gamer",
+        "noisypixel",
         "gnn"
       ],
       "relatedNewsIds": [
-        "news-game-4c8499fc48",
         "news-game-ed325decea",
         "news-game-562ad43da0",
+        "news-game-2742852463",
         "news-game-48212c0353",
         "news-game-9569d6970d"
       ],
       "relatedLinks": [
-        {
-          "title": "Rose Guns Days -Season 3- Now Available on Steam and MangaGamer With English Support",
-          "url": "https://noisypixel.net/rose-guns-days-season-3-english-release-steam-mangagamer/",
-          "sourceName": "Noisy Pixel"
-        },
         {
           "title": "White Album 2: Visual Enhanced releases for Nintendo Switch and PC via Steam on March 25",
           "url": "https://www.rpgsite.net/news/21996-white-album-2-visual-enhanced-releases-for-nintendo-switch-pc-via-steam-on-march-25",
@@ -2110,6 +2111,11 @@
           "title": "VTuberの鮫升コモリさんが主演するノベルゲーム「青春コモリウタ」，2027年春に発売。名前を呼んでもらえる特別仕様のパッケージ版も",
           "url": "https://www.4gamer.net/games/070/G107029/20261225022/",
           "sourceName": "4Gamer.net (日本)"
+        },
+        {
+          "title": "Kyoto Xanadu Western Release Set for 2027 with English, French, Spanish, and Portuguese Localizations; Three Unannounced Ports Also Planned",
+          "url": "https://noisypixel.net/kyoto-xanadu-western-release-2027-falcom-three-unannounced-ports/",
+          "sourceName": "Noisy Pixel"
         },
         {
           "title": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
@@ -2123,8 +2129,8 @@
         }
       ],
       "lang": "zh-TW",
-      "publishedAt": "2026-12-25T19:32:26+08:00",
-      "aiQualityScore": 4.15,
+      "publishedAt": "2026-12-26T06:54:10+08:00",
+      "aiQualityScore": 4.2,
       "writerUsed": "gemini-3.5-flash-lite"
     }
   ]
