@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 16:13:20",
+  "updatedAt": "2026-12-28 04:22:31",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,23 +17,23 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2026-12-27T05:24:20+08:00",
-    "pashplus": "2026-12-27T16:13:20+08:00",
-    "natalie-comic": "2026-12-27T16:13:20+08:00",
-    "lisani": "2026-12-27T16:13:20+08:00",
-    "ln-news": "2026-12-27T16:13:20+08:00",
-    "animeanime": "2026-12-27T16:13:20+08:00",
-    "denfami": "2026-12-27T16:13:20+08:00",
+    "gnn": "2026-12-28T04:22:31+08:00",
+    "pashplus": "2026-12-28T04:22:31+08:00",
+    "natalie-comic": "2026-12-28T04:22:31+08:00",
+    "lisani": "2026-12-28T04:22:31+08:00",
+    "ln-news": "2026-12-28T04:22:31+08:00",
+    "animeanime": "2026-12-28T04:22:31+08:00",
+    "denfami": "2026-12-28T04:22:31+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2026-12-27T16:13:20+08:00",
-    "gamer-ne-jp": "2026-12-27T16:13:20+08:00",
-    "game-watch": "2026-12-27T16:13:20+08:00",
-    "automaton-ja": "2026-12-27T16:13:20+08:00",
-    "gamespark": "2026-12-27T16:13:20+08:00",
-    "mal": "2026-12-27T16:13:20+08:00",
-    "rpgsite": "2026-12-27T16:13:20+08:00",
-    "ann": "2026-12-27T16:13:20+08:00",
-    "gematsu": "2026-12-27T16:13:20+08:00",
+    "4gamer": "2026-12-28T04:22:31+08:00",
+    "gamer-ne-jp": "2026-12-28T04:22:31+08:00",
+    "game-watch": "2026-12-28T04:22:31+08:00",
+    "automaton-ja": "2026-12-28T04:22:31+08:00",
+    "gamespark": "2026-12-28T04:22:31+08:00",
+    "mal": "2026-12-28T04:22:31+08:00",
+    "rpgsite": "2026-12-28T04:22:31+08:00",
+    "ann": "2026-12-28T04:22:31+08:00",
+    "gematsu": "2026-12-28T04:22:31+08:00",
     "noisypixel": "2026-12-27T16:13:20+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
@@ -327,41 +327,230 @@
   ],
   "news": [
     {
-      "id": "news-anime-85f2a45785",
+      "id": "news-anime-5842f73d67",
       "board": "anime",
-      "title": "「生徒会にも穴はある！」最終話スペシャルED映像公開 規制解除版＆TV放送版の2種",
-      "summary": "むちまろ原作によるTVアニメ「生徒会にも穴はある！」より、“最終話スペシャルエンディング映像”の“規制解除版”がアニプレックスのYouTube公式チャンネル、TV放送版がアニメの公式Xアカウントでそれ",
-      "link": "https://news.yahoo.co.jp/articles/c7ac8a44992c47c948574411c4981906f2be5c5a?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
+      "title": "第四種子的逆襲！《傳說對決》AIC 2026 總決賽 TEN 4：0 橫掃 ANK 泰國主場封王",
+      "summary": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）於泰國曼谷 IMPACT Arena 迎來冠軍賽，由 GCS 最後希望 ANK Gaming（ANK）迎戰 Tenacity（TEN）。ANK 昨日以 4：3 擊敗 FPT Polytechnic（FPL）率先晉級；TEN....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317500",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-27T22:23:17+08:00",
+      "tags": [
+        "新番情報"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 3.85,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-a0a55607f7",
+      "board": "anime",
+      "title": "米津玄師世巡台北站圓滿落幕 鯊魚車隨著〈IRIS OUT〉驚喜現身",
+      "summary": "日本全方位創作歌手米津玄師於本週末 12 月 26 日（六）、27 日（日）首度站上台北大巨蛋，舉辦「KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST」演唱會，成為大巨蛋啟用以來，首位在此舉辦個人演唱會的日本個人歌手，共吸引 8 萬 4 千名歌迷到場參與。這次他展開生涯最大規....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317499",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-27T21:36:27+08:00",
+      "tags": [
+        "新番情報"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 3.85,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-3f489453a9",
+      "board": "anime",
+      "title": "『グラブル』とアニメ『シャングリラ・フロンティア』とのコラボイベントが開催決定！ サンラクのイラストが先行公開【シャンフロ】",
+      "summary": "Cygamesとサイゲームスの子会社であるCyDesignationとの共同制作によるソーシャルゲーム『グランブルーファンタジー』にて、TVアニメ『シャングリラ・フロンティア』とのコラボレーションイベントの開催が2027年7月に決定しました。 TVアニメ『シャングリラ・フロンティア』とのコラボレーションイベントが2027年7月に開催。また、イベントの開催に先駆けて、キャラクター「サンラク」のイラストを先行公開されまし…",
+      "link": "https://www.pashplus.jp/game_app/509323/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
       "lang": "ja",
-      "publishedAt": "2026-12-27T12:10:11+08:00",
+      "publishedAt": "2026-12-27T20:00:43+08:00",
       "tags": [
         "官方公告",
         "新番情報",
-        "PV預告"
+        "發售日"
       ],
-      "aiConfidence": 0.87,
+      "aiConfidence": 0.92,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-17f625f0a1",
+      "id": "news-anime-3836c91047",
       "board": "anime",
-      "title": "立花理香、待望のニューシングル「23:17（トゥエンティースリーセブンティーン）」2027年2月24日リリース決定！",
-      "summary": "声優として『THE IDOLM@STER』シリーズの小早川紗枝役をはじめ数多くの作品に出演しアーティス...",
-      "link": "https://www.lisani.jp/0000325177/",
-      "sourceId": "lisani",
-      "sourceName": "リスアニ！ (アニメ・音楽)",
+      "title": "「スピリットサークル」に千葉進歩、上田燿司ら 佐藤竜雄が絵コンテ担当したED映像公開",
+      "summary": "水上悟志原作によるTVアニメ「スピリットサークル」の追加キャストとして、千葉進歩、上田燿司、小島幸子、和泉風花、神奈延年の出演が発表された。さらに、佐藤竜雄監督が絵コンテを担当したノンクレジットエンデ",
+      "link": "https://news.yahoo.co.jp/articles/c9066b0d707d3a415e901b8d10286cb3f4e50e28?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
       "lang": "ja",
-      "publishedAt": "2026-12-27T12:00:26+08:00",
+      "publishedAt": "2026-12-27T20:00:15+08:00",
       "tags": [
-        "發售日",
         "官方公告",
+        "PV預告",
         "新番情報"
       ],
-      "aiConfidence": 0.92,
+      "aiConfidence": 0.76,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-bb1b1f03f3",
+      "board": "anime",
+      "title": "【カリアニ】賑やかな日常を描いたアニメ『カリスマ』メインPV解禁！ 配信情報公開＆アニメ冒頭映像先行配信キャンペーンも発表",
+      "summary": "超人的シェアハウスストーリー『カリスマ』は本日12月27日19時より公式YouTubeチャンネルにて生配信『2026年おつカリスマ！カリスマ声優ほぼ全員集合スペシャル ～もういくつ寝るとカリアニ編～』を実施。本配信内にて、2027年1月7日放送開始のTVアニメ『カリスマ』のメインPVが公開されました。 本日公開されたメインPVでは、七人のカリスマたちがコミカルで賑やかな日常を過ごす様子が描かれています。そして、“カリ…",
+      "link": "https://www.pashplus.jp/anime/509292/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T19:00:58+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "PV預告",
+        "發售日"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-c634d64ba3",
+      "board": "anime",
+      "title": "アニメ「カリスマ」メインPV公開 7人のカリスマたちのコミカルで賑やかな毎日とは",
+      "summary": "TVアニメ「カリスマ」のメインPVが公開された。2027年1月7日より放送されるTVアニメ「カリスマ」は、それぞれカリスマ性を持つ“カリスマ”たちが集うシェアハウスの日常を描く物語。メインPVには、7",
+      "link": "https://news.yahoo.co.jp/articles/37fa5cbc1c5921b1f57e26938efcc7c0287b0769?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T19:00:32+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "PV預告",
+        "發售日"
+      ],
+      "aiConfidence": 0.9,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-4083de6930",
+      "board": "anime",
+      "title": "アニメ「赤ずきん」第1話「ガラスの靴はひみつ」のあらすじ＆先行カット",
+      "summary": "TVアニメ「赤ずきん、旅の途中で死体と出会う。」第1話のあらすじと先行カットが公開された。【動画】TVアニメ「赤ずきん、旅の途中で死体と出会う。」PV第2弾（他10件）第1話のサブタイトルは「ガラスの",
+      "link": "https://news.yahoo.co.jp/articles/98f46987e3fe2166ec0f5fd1591519e519ca6373?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T19:00:29+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "PV預告"
+      ],
+      "aiConfidence": 0.88,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-e78440ee19",
+      "board": "anime",
+      "title": "「呪術廻戦」×池袋プリンスホテル “Room Relax”テーマの虎杖たちが登場",
+      "summary": "芥見下々原作によるTVアニメ「呪術廻戦」と、東京・サンシャインシティプリンスホテルの3回目のコラボイベントが、2027年3月25日まで開催されている。【画像】ホテリエ衣装に身を包んだ11人のミニキャラ",
+      "link": "https://news.yahoo.co.jp/articles/feb47f78b498ca27f73577060456be6e5b435063?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T18:42:10+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.76,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-9b6882e5af",
+      "board": "anime",
+      "title": "アニメ「踊る千年家族」2027年4月放送開始 テオたちのアクションシーン収めた第1弾PV",
+      "summary": "春日井晶原作によるTVアニメ「踊る千年家族」が、TBS系28局・BS11で2027年4月に放送開始。第1弾PVとテオ、ヘイデン、イヴのキャラクターイラストが公開された。【動画】TVアニメ「踊る千年家族",
+      "link": "https://news.yahoo.co.jp/articles/3fa4b29898d373571519dceff813e2198878dbec?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T18:18:13+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-3c252423c9",
+      "board": "anime",
+      "title": "アニメ『アオのハコ』Season3制作決定！ 新キャストとして遊佐晴人役・小林裕介さん、兵藤あかり役・小原好美さんが発表",
+      "summary": "TVアニメ『アオのハコ』Season2最終話(第37話)「私の彼氏は」が本日放送となり、終了後にSeason3の制作決定を告げるビジュアルとPVが解禁されました。 『アオのハコ』は、「週刊少年ジャンプ」(集英社)にて好評連載中の三浦糀さんによる大人気マンガです。等身大のキャラクター達がそれぞれの想いを胸に部活に打ち込むひたむきな姿と、“誰かを好きになった時”の心の機微を繊細に描き、2021年4月の連載開始から多くの読…",
+      "link": "https://www.pashplus.jp/anime/509280/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T18:03:36+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "連載動態",
+        "PV預告"
+      ],
+      "aiConfidence": 0.88,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-526f0a395c",
+      "board": "anime",
+      "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
+      "summary": "The official website for the television anime adaptation of Akira Kazugai's Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anime will…",
+      "link": "https://myanimelist.net/news/75101074?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T17:27:32+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "發售日",
+        "動畫化"
+      ],
+      "aiConfidence": 0.73,
       "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-9a41767575",
+      "board": "anime",
+      "title": "《傳說對決》AIC 2026 敗部決賽 TEN 4：3 擊敗 FPL、晚間冠軍賽將迎戰 GCS 隊伍 ANK",
+      "summary": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）於泰國曼谷 IMPACT Arena 進行敗部決賽，由 FPT Polytechnic（FPL）迎戰 Tenacity（TEN），勝者將晉級總決賽，敗者則以第三名作收。 這....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317495",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-27T16:13:12+08:00",
+      "tags": [
+        "新番情報"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 3.85,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -422,46 +611,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-794c1ef726",
-      "board": "anime",
-      "title": "WILD BLUE、1stシングル「メケベラ」2027年4月7日リリース決定！表題曲はTVアニメ『僕らが選んだベストアドベンチャー』新EDテーマソング！",
-      "summary": "山下幸輝、宮武颯、鈴川直弥、池田優斗、鈴陽向の5名からなるボーイズグループ・WILD BLUE（ワ...",
-      "link": "https://www.lisani.jp/0000325171/",
-      "sourceId": "lisani",
-      "sourceName": "リスアニ！ (アニメ・音楽)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T07:00:14+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告",
-        "文字冒險"
-      ],
-      "aiConfidence": 0.94,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-f62a35b237",
-      "board": "anime",
-      "title": "本日12月27日（日）放送開始の2027年冬アニメ",
-      "summary": "本日12月27日（日）に放送がスタートする新作アニメの情報をまとめました。コミックナタリーでは2027年冬アニメ作品まとめを公開中。【動画】TVアニメ「スピリットサークル」PV第2弾（他1件）■ 「ス",
-      "link": "https://news.yahoo.co.jp/articles/5c7046736636c824e4064286dbceb3b532858dbd?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T06:00:19+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告",
-        "PV預告"
-      ],
-      "aiConfidence": 0.9,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-29c67dacc0",
       "board": "anime",
       "title": "'Black Clover' Final Season in Production",
@@ -478,65 +627,6 @@
       ],
       "aiConfidence": 0.8,
       "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-4c66dd8f62",
-      "board": "anime",
-      "title": "アニメ化決定の『超かぐやメシ！』第1～3話の期間限定無料公開やダイカットステッカーが当たるプレゼントキャンペーンが実施！",
-      "summary": "映画『超かぐや姫！』スタッフが再集結し、ファンが待望し続けた映画のその先を描く『超かぐやメシ！』のアニメ化が早くも決定。アニメ化を記念し、期間限定で第1～3話の無料キャンペーンが実施中です。 2026年に劇場公開され、累計動員数185万人、興行収入36.8億円を達成した映画『超かぐや姫！』。その続編を描く完全新作ストーリーとして、WEBマンガレーベル「ビビビコミック」にて連載中の『超かぐやメシ！』が早くもアニメ化決定…",
-      "link": "https://www.pashplus.jp/anime/509223/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T23:00:33+08:00",
-      "tags": [
-        "官方公告",
-        "動畫化",
-        "新番情報",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.73,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-e263938699",
-      "board": "anime",
-      "title": "「超かぐや姫！」グルメスピンオフ「超かぐやメシ！」アニメ化記念で1～3話を無料公開",
-      "summary": "山下清悟、フジヤマルリが原作、テルヤが作画を務める「超かぐやメシ！」のアニメ化を記念し、各電子書店にて1話から3話の無料公開がスタートした。【動画】「超かぐやメシ！」アニメ化決定記念PV（他8件）「超",
-      "link": "https://news.yahoo.co.jp/articles/abd9e766130027f1278f6707abffbdad6bf06c62?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T23:00:11+08:00",
-      "tags": [
-        "官方公告",
-        "動畫化",
-        "新番情報",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.71,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-5c655eead9",
-      "board": "anime",
-      "title": "「ブラッククローバー」Final Season制作決定、スペシャルサンクスムービーも公開",
-      "summary": "田畠裕基原作によるTVアニメ「ブラッククローバー」のFinal Season制作が決定。ティザービジュアルが公開された。【動画】TVアニメ「ブラッククローバー」2nd Season スペシャルサンクス",
-      "link": "https://news.yahoo.co.jp/articles/9c3404918b61370161a25c27fd884a3c5898a0af?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T22:50:11+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.76,
-      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -559,25 +649,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-05255514ac",
-      "board": "anime",
-      "title": "アニメ「転生した大聖女は、聖女であることをひた隠す」第2期制作決定、7月にイベント",
-      "summary": "TVアニメ「転生した大聖女は、聖女であることをひた隠す」の第2期制作が決定。メインキャストが出演するイベント「第1回黒竜騎士団 騎士団長会議」が2027年7月11日に開催されることも発表された。【動画",
-      "link": "https://news.yahoo.co.jp/articles/9dbbad3ff60952187996757854aac65b5574595c?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T21:30:25+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.88,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-df36b1c7b4",
       "board": "anime",
       "title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
@@ -594,103 +665,6 @@
       ],
       "aiConfidence": 0.93,
       "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-65b088406d",
-      "board": "anime",
-      "title": "『超かぐやメシ！』アニメ化といった特大情報が一挙に解禁。『超かぐや姫！』2027年以降に展開する5大新情報、リアルライブやコンプリートCDアルバムなども展開へ",
-      "summary": "◯『超かぐやメシ！』アニメ化 ◯Kアリーナ横浜でリアルライブ開催 ◯コンプリートCDアルバム発売 ◯展示会を3都市で巡業開催 ◯1周年記念の描き下ろしグッズ かぐやが彩葉たちと美味いメシを食べまくる。映像化に伴い、なんと映画本編の制作陣が再集結。それはもうスピンオフじゃないのよ食べ切れないのよ……。 会場は音楽ライブの年間動員数で世界一を誇るアリーナ「Kアリーナ横浜」に決定。2027年9月25日・26日に実施されるが…",
-      "link": "https://news.denfaminicogamer.jp/news/2612263f",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T21:00:23+08:00",
-      "tags": [
-        "發售日",
-        "動畫化",
-        "新番情報",
-        "官方公告"
-      ],
-      "aiConfidence": 0.77,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-d7bb00a2be",
-      "board": "anime",
-      "title": "『機動戦士ガンダムRG XARX-ZERO』が、2027年4月に「フジテレビ」系全国ネットで放送開始。新たなキャラクターやメカ、キャスト情報、最新映像を収録したPV第2弾が一挙解禁",
-      "summary": "12月26日、「ガンチャン年末特番2026」にて、『機動戦士ガンダムRG XARX-ZERO』が、2027年4月にフジテレビ系全国ネットで放送開始となることが発表された。 フジテレビでガンダムシリーズのテレビアニメが放送されるのは、1999年から2000年まで放送された『∀ガンダム』以来、27年ぶりとなる。",
-      "link": "https://news.denfaminicogamer.jp/news/2612262r",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T19:24:21+08:00",
-      "tags": [
-        "PV預告",
-        "發售日",
-        "新番情報",
-        "官方公告"
-      ],
-      "aiConfidence": 0.85,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-741a6f1d24",
-      "board": "anime",
-      "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
-      "summary": "ABEMAにて、人気アニメ350作品以上を無料で届ける特別企画「年末年始 アニメ無料大放出祭」が開催。『薬屋のひとりごと』『呪術廻戦』などの話題作から懐かしの名作まで無料一挙放送するほか、大晦日からは『金田一少年の事件簿』全148話の年越し無料一挙放送も実施する。",
-      "link": "https://animeanime.jp/article/2026/12/26/105981.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T09:30:03+08:00",
-      "tags": [
-        "新番情報",
-        "特價試玩",
-        "官方公告"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-49944ff434",
-      "board": "anime",
-      "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
-      "summary": "2027年に放送20周年を迎える『仮面ライダー電王』の展覧会「仮面ライダー電王20周年記念『MEGA電王展』」の開催が決定した。2027年4月23日から5月16日まで、池袋・サンシャインシティ 展示ホールDにて行われる。",
-      "link": "https://animeanime.jp/article/2026/12/26/105978.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T08:00:03+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "新番情報"
-      ],
-      "aiConfidence": 0.86,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-cc3e6e8328",
-      "board": "anime",
-      "title": "A Certain Scientific Railgun Season 4 Officially Titled A Certain Scientific Railgun F; New Trailer Confirms Jailbreaker Arc",
-      "summary": "Following the end of season one of A Certain Dark Item, a new trailer has been released for the fourth season of A Certain Scientific Railgun, now titled A Certain Scientific Railgun F. Production on the new…",
-      "link": "https://noisypixel.net/a-certain-scientific-railgun-f-season-4-trailer-jailbreaker-arc/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-26T04:38:37+08:00",
-      "tags": [
-        "PV預告",
-        "官方公告",
-        "新番情報"
-      ],
-      "aiConfidence": 0.89,
-      "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -732,6 +706,61 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
+      "id": "news-anime-2e1bfdba64",
+      "board": "anime",
+      "title": "《龍族拼圖》將於明日與電視動畫《火影忍者》展開首次聯動合作",
+      "summary": "負責線上遊戲企劃、開發、營運、發行的 GungHo Online Entertainment, Inc. 宣布，旗下益智 RPG《龍族拼圖》（iOS / Android）與電視動畫《火影忍者》的首次聯動合作將於 2026 年 12 月 25 日（五）登場。 本....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317472",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T18:06:33+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.89,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-04d58b64e8",
+      "board": "manga",
+      "title": "『NIKKE』新SSRニケ「ドロシー：ゴッデス（CV:斎藤千和）」が実装決定！新たなコラボ予告PVが公開、ゴッデス部隊が主役のコミカライズ作品『OVER ZONE』が2027年1月27日より「電撃マオウ」にて連載開始",
+      "summary": "『NIKKE』新SSRニケ「ドロシー：ゴッデス（CV:斎藤千和）」が実装決定！",
+      "link": "https://news.denfaminicogamer.jp/news/261227h",
+      "sourceId": "denfami",
+      "sourceName": "電ファミニコゲーマー (電ファミ)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T18:11:03+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "連載動態",
+        "PV預告"
+      ],
+      "aiConfidence": 0.82,
+      "aiQualityScore": 4.4,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-117d77ab14",
+      "board": "manga",
+      "title": "『武闘派王女の育て方 剣術指南役になってしまったが、記憶喪失ゆえ俺には荷が重すぎる』のコミカライズ連載が開始",
+      "summary": "『武闘派王女の育て方 剣術指南役になってしまったが、記憶喪失ゆえ俺には荷が重すぎる』のコミカライズ連載が開始",
+      "link": "https://ln-news.com/articles/127552",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T16:30:00+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.35,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-manga-9d9be8902c",
       "board": "manga",
       "title": "【12月29日21：00締切】ラノベニュースオンラインアワード2026年11月刊投票アンケート締め切り迫る",
@@ -741,23 +770,6 @@
       "sourceName": "ラノベニュースオンライン",
       "lang": "ja",
       "publishedAt": "2026-12-27T13:30:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-05a1f785d2",
-      "board": "manga",
-      "title": "【先週の重版：12月20日～12月26日】『ふつつかな悪女ではございますが』第3～7巻、『雨森潤奈は湿度が高い』第1～3巻など",
-      "summary": "【先週の重版：12月20日～12月26日】『ふつつかな悪女ではございますが』第3～7巻、『雨森潤奈は湿度が高い』第1～3巻など",
-      "link": "https://ln-news.com/articles/127592",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T12:00:00+08:00",
       "tags": [
         "連載動態"
       ],
@@ -797,23 +809,6 @@
       ],
       "aiConfidence": 0.84,
       "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-1d0f06846d",
-      "board": "manga",
-      "title": "『馬乗りされて体力がなくなるまでやられる悪役 今度は主人公の好感度を上げまくっていたら全員に惚れられた件』のコミカライズ配信が開始",
-      "summary": "『馬乗りされて体力がなくなるまでやられる悪役 今度は主人公の好感度を上げまくっていたら全員に惚れられた件』のコミカライズ配信が開始",
-      "link": "https://ln-news.com/articles/127511",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T05:00:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.35,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -977,23 +972,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-03f2dafa9c",
-      "board": "manga",
-      "title": "『封神演義』の新作ゲーム、申公豹が本当に強すぎた。打神鞭を振るい、霊獣に乗って戦う、漫画で見ていた世界を自分の手で体験できる『封神演義 逆命承天』",
-      "summary": "『封神演義』の新作ゲーム、申公豹が本当に強すぎた。打神鞭を振るい、霊獣に乗って戦う、漫画で見ていた世界を自分の手で体験できる『封神演義 逆命承天』",
-      "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612252v",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T17:10:28+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-579855d333",
       "board": "manga",
       "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
@@ -1026,6 +1004,64 @@
       ],
       "aiConfidence": 0.71,
       "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-3fe4fb14c9",
+      "board": "manga",
+      "title": "【TiCA26】台灣角川公開「2027 台北國際動漫節」首賣新書陣容",
+      "summary": "台灣角川今日公開「2027 台北國際動漫節」超強首賣新書陣容，本次輕小說將帶來《不時輕聲地以俄語遮羞的勇者艾莉同學》；《魔法偵探時崎狂三死亡證明》；《玩玩的戀愛關係》（3）等作，《靈靈總總拍不到》（7）；《灰仭巫覡》（8）等漫畫也將於動漫節期間發售。 【以下內容為廠商提供資料原文....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317478",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T18:28:47+08:00",
+      "tags": [
+        "官方公告",
+        "繁中化",
+        "發售日",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-84b114ba0e",
+      "board": "manga",
+      "title": "《夢語時光》聖誕限定活動登場 預告推出全新「聊天生成漫畫圖」功能",
+      "summary": "由台灣在地研發團隊 WALKFUN 自主打造的 AI 互動陪伴 APP《夢語時光》，今（24）日推出聖誕限定主題活動，祭出節慶外觀、角色限定新裝及簽到福利。目前平台已集結逾 1,500 名 AI 角色，官方也公開 AI 協作創角、開放世界群聊等特色玩法，並預告將推出全新「聊天生成漫畫圖」功能。 ....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317469",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T17:47:41+08:00",
+      "tags": [
+        "官方公告",
+        "繁中化",
+        "發售日",
+        "PV預告"
+      ],
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-d72bf71508",
+      "board": "manga",
+      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
+      "summary": "Manga launches on December 27",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-24T14:00:00+08:00",
+      "tags": [
+        "發售日",
+        "連載動態"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.4,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1065,79 +1101,97 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-9df38f53c4",
-      "board": "manga",
-      "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
-      "summary": "Cells at Work! Oriental manga launches on February 17",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-24T05:30:00+08:00",
-      "tags": [
-        "繁中化",
-        "發售日",
-        "連載動態"
-      ],
-      "aiConfidence": 0.89,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-335bc6c390",
-      "board": "manga",
-      "title": "Manga 'Shikanoko Nokonoko Koshitantan' Ends in Next Chapter",
-      "summary": "The official X account for the manga author Oshioshio announced on Wednesday that the Shikanoko Nokonoko Koshitantan (My Deer Friend Nokotan) manga will end with its next chapter. The 64th and final chapter…",
-      "link": "https://myanimelist.net/news/75084865?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T17:54:52+08:00",
-      "tags": [
-        "連載動態",
-        "官方公告"
-      ],
-      "aiConfidence": 0.89,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-a45999e090",
+      "id": "news-game-ae714be0a0",
       "board": "game",
-      "title": "Romance Visual Novel From ‘Einstein with Love – Complete Edition’ Announced for Steam With English Support",
-      "summary": "Publisher Kagami Games has announced that GLOVETY’s romance visual novel From Einstein with Love – Complete Edition will be released in English and Chinese on PC via Steam. The title boasts a scenario written…",
-      "link": "https://noisypixel.net/from-einstein-with-love-complete-edition-english-chinese-steam-release/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
+      "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
+      "summary": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha, …",
+      "link": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
       "lang": "en",
-      "publishedAt": "2026-12-27T00:02:51+08:00",
+      "publishedAt": "2026-12-28T00:38:43+08:00",
       "tags": [
-        "Steam",
-        "官方公告",
+        "發售日",
+        "PV預告",
+        "RPG",
         "文字冒險"
       ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.6,
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-91c115a582",
+      "id": "news-game-9bdc2ca8d0",
       "board": "game",
-      "title": "Otome Visual Novel ‘Starry☆Sky ~Spring Memories~’ Announced for Steam in 2027 With English Support",
-      "summary": "Dramatic Create has announced that honeybee’s otome visual novel Starry☆Sky ~Spring Memories~ will launch on PC via Steam in 2027, with English, Japanese, and Chinese support. Originally introduced in 2009…",
-      "link": "https://noisypixel.net/starry-sky-spring-memories-steam-english-release-2027/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-26T23:58:03+08:00",
+      "title": "【1,460円→0円】高評価パズル・アドベンチャー『Monument Valley 3（モニュメントバレー 3）』ホリデーセール中のEpic Gamesストアにて12月28日まで",
+      "summary": "【1,460円→0円】高評価パズル・アドベンチャー『Monument Valley 3（モニュメントバレー 3）』ホリデーセール中のEpic Gamesストアにて12月28日まで",
+      "link": "http://www.gamespark.jp/article/2026/12/28/176589.html",
+      "sourceId": "gamespark",
+      "sourceName": "Game*Spark (ゲームスパーク)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T00:00:03+08:00",
       "tags": [
         "文字冒險",
-        "Steam",
-        "官方公告",
-        "發售日"
+        "特價試玩"
       ],
       "aiConfidence": 0.95,
       "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-1486ada63e",
+      "board": "game",
+      "title": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
+      "summary": "HoYoverseは、スマートフォン/PC/PS5/Xbox Series X|S用アクションRPG「ゼンレスゾーンゼロ」において、Ver.3.4「ついには長き、日の終わり」を配信している。本バージョンでは、同社が配信する「崩壊：スターレイル」とのコラボイベントが開催されているほか、S級エージェント「サンブリンガー」が期間限定でピックアップ対象となっている。",
+      "link": "https://game.watch.impress.co.jp/docs/kikaku/2166881.html",
+      "sourceId": "game-watch",
+      "sourceName": "GAME Watch (インプレス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T23:00:00+08:00",
+      "tags": [
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-d5c94f7f2e",
+      "board": "game",
+      "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
+      "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark …",
+      "link": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:30:58+08:00",
+      "tags": [
+        "官方公告",
+        "文字冒險",
+        "PV預告"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-fda60a2f37",
+      "board": "game",
+      "title": "【電玩瘋】手機週報《怪物必須死》、《雨過天晴少女》與《異人之下》等遊戲",
+      "summary": "巴哈姆特電玩瘋本週介紹共 10 款手機遊戲，包含 1-5 人遊玩的回合制桌遊《龍焰魔法鎮》登上手機平台、像素風格的類倖存者遊戲《晶靈小隊 Shard Squad》、敘事冒險遊戲《Ghost on the Shore mobile》、無厘頭的物理動作遊戲《喵喵雪崩！》、推出《弓箭傳說》和《噠噠特攻》等遊戲的 HA....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317491",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-26T20:00:01+08:00",
+      "tags": [
+        "RPG",
+        "文字冒險",
+        "發售日"
+      ],
+      "aiConfidence": 0.9,
+      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1157,25 +1211,6 @@
         "RPG"
       ],
       "aiConfidence": 0.92,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-2742852463",
-      "board": "game",
-      "title": "Kyoto Xanadu Western Release Set for 2027 with English, French, Spanish, and Portuguese Localizations; Three Unannounced Ports Also Planned",
-      "summary": "Falcom has shared an updated release schedule for several upcoming ports and localized releases, including the Western launch of Kyoto Xanadu and three unannounced ports planned for 2027. According to the…",
-      "link": "https://noisypixel.net/kyoto-xanadu-western-release-2027-falcom-three-unannounced-ports/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-26T05:00:46+08:00",
-      "tags": [
-        "官方公告",
-        "繁中化",
-        "發售日"
-      ],
-      "aiConfidence": 0.93,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1236,25 +1271,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-2ecfbbf82f",
-      "board": "game",
-      "title": "日テレの現実侵食系ミステリーゲーム『流出したドラマ台本』がっつり1650円引きセール中。『Her Story』風の映像検索に“本物の地上波ドラマ”まで絡んでくる不穏な謎解きARG",
-      "summary": "日本テレビが展開するARGブランドMinibreak.は12月25日、ミステリーゲーム『流出したドラマ台本』の年末年始限定セールを開始した。",
-      "link": "https://automaton-media.com/articles/newsjp/20261225-487080/",
-      "sourceId": "automaton-ja",
-      "sourceName": "AUTOMATON (日本版)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T11:00:01+08:00",
-      "tags": [
-        "PV預告",
-        "文字冒險",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.45,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-f4cbc010dd",
       "board": "game",
       "title": "『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサー・齋藤勝氏を迎えて掘り下げる、戦術と戦略の設計哲学",
@@ -1290,24 +1306,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-e872a54c1c",
-      "board": "game",
-      "title": "高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Gamesストアにて。定価3380円の完全版がタダ",
-      "summary": "Epic Gamesストアにて12月25日、『Sea of Stars: Sunset Edition』の無料配布が開始された。配布期間は12月26日午前1時まで。",
-      "link": "https://automaton-media.com/articles/newsjp/20261225-487029/",
-      "sourceId": "automaton-ja",
-      "sourceName": "AUTOMATON (日本版)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T00:47:51+08:00",
-      "tags": [
-        "RPG",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.45,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-ed325decea",
       "board": "game",
       "title": "White Album 2: Visual Enhanced releases for Nintendo Switch and PC via Steam on March 25",
@@ -1320,6 +1318,83 @@
       "tags": [
         "RPG",
         "Steam"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-52907e349a",
+      "board": "game",
+      "title": "穿梭時空力挽狂瀾！ 《仁王 3》DLC 第二彈「天草大亂」製作人柴田剛平訪問報導",
+      "summary": "由 KOEI TECMO Games 製作的黑暗戰國動作角色扮演遊戲《仁王 3（Nioh 3）》，於日前正式推出 DLC 第二彈「天草大亂」。製作人柴田剛平日前接受巴哈姆特 GNN 書面訪問，分享本次 DLC 的製作理念。 《仁王 3》DLC 第二彈「天草大亂」概要 ....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317483",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T19:23:47+08:00",
+      "tags": [
+        "RPG",
+        "發售日"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-b6d672cd8d",
+      "board": "game",
+      "title": "《瑪奇英雄傳：反抗命運》總監獨家專訪 分享回歸純粹操作技術、伊菲研發中與時裝尺度等遊戲開發想法",
+      "summary": "由 NEXON 旗下團隊開發的動作 RPG 新作《瑪奇英雄傳：反抗命運》（Vindictus: Defying Fate，以下簡稱 VDF）即將於台灣時間明年 1 月 7 日展開全球公測，消息一出引起眾多玩家關注，巴哈姆特 GNN 特別獨家專訪到本作的首席總監吳東錫，他在訪談中直言團隊大膽捨棄了原作極快的動作節....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317482",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T19:00:01+08:00",
+      "tags": [
+        "繁中化",
+        "RPG",
+        "特價試玩"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-48212c0353",
+      "board": "game",
+      "title": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
+      "summary": "由日本遊戲公司 Cygames 與旗下子公司 CyDesignation 共同開發的電影級 RPG《LOST ORDER 落世循跡》於日前舉辦的「The Game Awards 2026（TGA 2026）」頒獎典禮上公開最新宣傳影片，宣布將於 2027 年在 Steam、iOS 及 Android 平台以基本....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317474",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T18:09:07+08:00",
+      "tags": [
+        "官方公告",
+        "RPG",
+        "PV預告",
+        "Steam"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-7db71e0783",
+      "board": "game",
+      "title": "《亞路塔：狐狸狐途的麵包冒險》Switch／PS5 實體片問世 限量「典藏 BOX 版」同步登場",
+      "summary": "Gravity Game Arise Co., Ltd.（位於日本東京都中央區）宣布，目前於 Nintendo Switch／PlayStation 5／PlayStation 4／Steam 平台發售中的迷宮探索 × 麵包店經營複合型動作 RPG《亞路塔：狐狸狐途的麵包冒險》，已於今日 2026....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317470",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-24T17:48:30+08:00",
+      "tags": [
+        "RPG",
+        "Steam",
+        "官方公告",
+        "發售日"
       ],
       "aiConfidence": 0.96,
       "aiQualityScore": 4.75,
@@ -1400,44 +1475,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-8a46288a17",
-      "board": "game",
-      "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
-      "summary": "Publisher PLAYISM and developer atelier mimina have delayed science-fiction juvenile action RPG HARUKA: Beyond the …",
-      "link": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "lang": "en",
-      "publishedAt": "2026-12-23T19:00:14+08:00",
-      "tags": [
-        "發售日",
-        "官方公告",
-        "RPG"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-fa243dd7ed",
-      "board": "game",
-      "title": "Inazuma Eleven RE delayed to unannounced date",
-      "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its …",
-      "link": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "lang": "en",
-      "publishedAt": "2026-12-23T18:15:00+08:00",
-      "tags": [
-        "官方公告",
-        "RPG",
-        "發售日"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-9569d6970d",
       "board": "game",
       "title": "Persona 5: The Phantom X adds P3R's Elizabeth as a new playable character on December 24 worldwide",
@@ -1452,42 +1489,6 @@
         "發售日"
       ],
       "aiConfidence": 0.95,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-6770ef8eac",
-      "board": "game",
-      "title": "The Best RPGs Playable on Steam Deck",
-      "summary": "Valve's new PC handheld is a wonderful way to play a large variety of Steam's RPGs, and we're here to highlight some of the best.",
-      "link": "https://www.rpgsite.net/feature/12808-the-best-rpgs-playable-on-steam-deck",
-      "sourceId": "rpgsite",
-      "sourceName": "RPG Site",
-      "lang": "en",
-      "publishedAt": "2026-12-21T23:44:00+08:00",
-      "tags": [
-        "RPG",
-        "Steam"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-8d4c12294a",
-      "board": "game",
-      "title": "Romancing SaGa 3: Destinies United Original Soundtrack launches on February 24, 2027",
-      "summary": "The Romancing SaGa 3: Destinies United Original Soundtrack features 73 songs across 3 CDs.",
-      "link": "https://www.rpgsite.net/news/21989-romancing-saga-3-destinies-united-original-soundtrack-release-date-preorder-cd",
-      "sourceId": "rpgsite",
-      "sourceName": "RPG Site",
-      "lang": "en",
-      "publishedAt": "2026-12-21T16:53:00+08:00",
-      "tags": [
-        "發售日",
-        "RPG"
-      ],
-      "aiConfidence": 0.91,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     }
