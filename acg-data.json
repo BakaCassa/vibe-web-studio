@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 04:22:31",
+  "updatedAt": "2026-12-28 15:44:41",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,23 +17,23 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2026-12-28T04:22:31+08:00",
-    "pashplus": "2026-12-28T04:22:31+08:00",
-    "natalie-comic": "2026-12-28T04:22:31+08:00",
-    "lisani": "2026-12-28T04:22:31+08:00",
-    "ln-news": "2026-12-28T04:22:31+08:00",
-    "animeanime": "2026-12-28T04:22:31+08:00",
-    "denfami": "2026-12-28T04:22:31+08:00",
+    "gnn": "2026-12-28T15:44:41+08:00",
+    "pashplus": "2026-12-28T15:44:41+08:00",
+    "natalie-comic": "2026-12-28T15:44:41+08:00",
+    "lisani": "2026-12-28T15:44:41+08:00",
+    "ln-news": "2026-12-28T15:44:41+08:00",
+    "animeanime": "2026-12-28T15:44:41+08:00",
+    "denfami": "2026-12-28T15:44:41+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2026-12-28T04:22:31+08:00",
-    "gamer-ne-jp": "2026-12-28T04:22:31+08:00",
-    "game-watch": "2026-12-28T04:22:31+08:00",
-    "automaton-ja": "2026-12-28T04:22:31+08:00",
-    "gamespark": "2026-12-28T04:22:31+08:00",
-    "mal": "2026-12-28T04:22:31+08:00",
-    "rpgsite": "2026-12-28T04:22:31+08:00",
-    "ann": "2026-12-28T04:22:31+08:00",
-    "gematsu": "2026-12-28T04:22:31+08:00",
+    "4gamer": "2026-12-28T15:44:41+08:00",
+    "gamer-ne-jp": "2026-12-28T15:44:41+08:00",
+    "game-watch": "2026-12-28T15:44:41+08:00",
+    "automaton-ja": "2026-12-28T15:44:41+08:00",
+    "gamespark": "2026-12-28T15:44:41+08:00",
+    "mal": "2026-12-28T15:44:41+08:00",
+    "rpgsite": "2026-12-28T15:44:41+08:00",
+    "ann": "2026-12-28T15:44:41+08:00",
+    "gematsu": "2026-12-28T15:44:41+08:00",
     "noisypixel": "2026-12-27T16:13:20+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
@@ -327,6 +327,176 @@
   ],
   "news": [
     {
+      "id": "news-anime-a97a409310",
+      "board": "anime",
+      "title": "《機動戰士鋼彈 SEED FREEDOM ZERO》1/22 緊追日本在台上映 釋出中文版正式海報與預告",
+      "summary": "延續《機動戰士鋼彈 SEED FREEDOM》，《機動戰士鋼彈 SEED》系列全新電影《機動戰士鋼彈 SEED FREEDOM ZERO》將於 2027 年 1 月 15 日在日本上映後，緊接著 22 日正式在台上映，近日公開中文版正式預告與電影海報。為了讓觀眾複習精采劇情，創下台日「鋼彈」票房佳績的《機動戰士....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317552",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-28T15:17:04+08:00",
+      "tags": [
+        "繁中化",
+        "PV預告",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 4.1,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-85a22fd89e",
+      "board": "anime",
+      "title": "アニメ『マリッジトキシン』「ヒカル様」コールで会場が大盛り上がり！ キャスト登壇の第14話(第2期第1話)先行上映会＆放送記念トークイベントレポートが到着",
+      "summary": "2027年1月5日(火)からカンテレ・フジテレビ系全国ネット毎週火曜よる11時～“火アニバル!!”枠にて放送開始となるTVアニメ『マリッジトキシン』第2期より、第14話(第2期第1話)の先行上映会＆放送記念トークイベントが12月25日(金)新宿ピカデリーにて開催。イベントレポートが到着しました。 『マリッジトキシン』は、集英社のマンガ誌アプリ「少年ジャンプ＋」にて連載中の原作・静脈さん、漫画・依田瑞稀さんが贈る、殺し…",
+      "link": "https://www.pashplus.jp/report/509438/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T14:00:31+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "連載動態",
+        "官方公告"
+      ],
+      "aiConfidence": 0.84,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-606a327b9f",
+      "board": "anime",
+      "title": "「鷹の爪」の公式スピンオフ「OK！レオナルド」プロジェクト始動 TVアニメを放送",
+      "summary": "アニメ「秘密結社 鷹の爪」の公式スピンオフ「OK！レオナルド」プロジェクトが始動。そのTVアニメ「OK！レオナルド」が、2027年1月9日よりTSKさんいん中央テレビで4週連続放送されるほか、TVer",
+      "link": "https://news.yahoo.co.jp/articles/a5fe3f505c80b884472a49f5d9ea612f6734fd03?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T12:43:11+08:00",
+      "tags": [
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-0e6b9d9b9e",
+      "board": "anime",
+      "title": "「ちいかわ」こんがり日焼けした姿がハワイ限定ぬいぐるみに♪ パジャマ姿の総柄生地も登場！",
+      "summary": "『ちいかわ』より、ハワイ限定の「日焼けちいかわ ぬいぐるみ」と、アニメのシーチング生地が登場。ぬいぐるみは2027年1月1日より一部のハワイABCストアにて、生地は12月22日より全国の手芸店にて順次発売中だ。",
+      "link": "https://animeanime.jp/article/2026/12/28/106022.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T11:45:02+08:00",
+      "tags": [
+        "發售日",
+        "新番情報"
+      ],
+      "aiConfidence": 0.85,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-e21a284946",
+      "board": "anime",
+      "title": "【ホロライブ】『ホロじゃん』期間限定イベント「ゆくホロうつホロ 2027」が開催中！ お正月限定衣装の響咲リオナ、水宮枢が登場",
+      "summary": "カバーとAimingの協業新作ゲーム『ホロライブ麻雀 -ホロじゃん-(ホロじゃん)』において、2026年12月29日(火)より期間限定イベント「ゆくホロうつホロ 2027」が開催されます。 【PICK UP！】ホロライブ関連記事 ホロライブ・大空スバル、ソロアーティストとして初のアニメタイアップ！ 新曲『超快晴コンティニュー!!』がアニメ『すだちの魔王城』エンディングテーマに決定 【ホロライブ】ときのそらや赤井はあと…",
+      "link": "https://www.pashplus.jp/game_app/509423/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T11:44:32+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "新番情報"
+      ],
+      "aiConfidence": 0.86,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-86d3408134",
+      "board": "anime",
+      "title": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
+      "summary": "劇場版『名探偵コナン』の30周年記念作品となる第30弾『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。これを記念する冬休み特別企画として、歴代の人気作品がBS日テレで3夜連続放送されることが決定した。12月28日に『名探偵コナン 黒鉄の魚影（サブマリン）』、12月29日に『名探偵コナン 天空の難破船（ロスト・シップ）』、12月30日に『名探偵コナン から紅の恋歌（ラブレター）』を…",
+      "link": "https://animeanime.jp/article/2026/12/28/106019.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T11:00:03+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-81ca617387",
+      "board": "anime",
+      "title": "《機動戰士鋼彈 RG XARX-ZERO》公開第二波宣傳影片與追加角色資料",
+      "summary": "《鋼彈》系列動畫新作《機動戰士鋼彈 RG XARX-ZERO》的消息，官方於上週公開了第二波宣傳影片，以及全新角色、聲優、機械設定資訊。 《機動戰士鋼彈 RG XARX-ZERO》故事描述，自太陽系外帶來的三大賜福，令人類邁入空前的盛世，更將版圖拓展至全太....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317502",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-28T10:42:48+08:00",
+      "tags": [
+        "官方公告",
+        "PV預告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.83,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-63e97d29c0",
+      "board": "anime",
+      "title": "劇場版「コナン」×TOHOシネマズの30周年企画 高山みなみらが選んだ5作品を上映",
+      "summary": "青山剛昌原作による劇場版「名探偵コナン」シリーズとTOHOシネマズがともに2027年に30周年を迎える。それを記念したコラボ企画「名探偵コナン×TOHOシネマズ30周年記念 スペシャル・セレクション上",
+      "link": "https://news.yahoo.co.jp/articles/4cdbffc91d45aa35d1fe4e49719e83a77dc6fead?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T10:28:11+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.76,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-e86205f555",
+      "board": "anime",
+      "title": "《偶像大師 灰姑娘女孩》多田李衣菜聲優青木瑠璃子 今日公開結婚喜訊",
+      "summary": "聲演《偶像大師 灰姑娘女孩》多田李衣菜等角色的日本知名聲優青木瑠璃子，今日於個人 X 上公開了結婚喜訊。 圖片取自經紀公司官網 青木瑠璃子為日本知名聲優，《偶像大師 灰姑娘女孩》多田李衣菜、《賽馬娘 Pretty Derby》氣槽、《女神咖啡廳》幕澤櫻花、《....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317501",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-28T10:12:56+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.86,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-anime-5842f73d67",
       "board": "anime",
       "title": "第四種子的逆襲！《傳說對決》AIC 2026 總決賽 TEN 4：0 橫掃 ANK 泰國主場封王",
@@ -341,42 +511,6 @@
       ],
       "aiConfidence": 0.74,
       "aiQualityScore": 3.85,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-a0a55607f7",
-      "board": "anime",
-      "title": "米津玄師世巡台北站圓滿落幕 鯊魚車隨著〈IRIS OUT〉驚喜現身",
-      "summary": "日本全方位創作歌手米津玄師於本週末 12 月 26 日（六）、27 日（日）首度站上台北大巨蛋，舉辦「KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST」演唱會，成為大巨蛋啟用以來，首位在此舉辦個人演唱會的日本個人歌手，共吸引 8 萬 4 千名歌迷到場參與。這次他展開生涯最大規....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317499",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-27T21:36:27+08:00",
-      "tags": [
-        "新番情報"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 3.85,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-3f489453a9",
-      "board": "anime",
-      "title": "『グラブル』とアニメ『シャングリラ・フロンティア』とのコラボイベントが開催決定！ サンラクのイラストが先行公開【シャンフロ】",
-      "summary": "Cygamesとサイゲームスの子会社であるCyDesignationとの共同制作によるソーシャルゲーム『グランブルーファンタジー』にて、TVアニメ『シャングリラ・フロンティア』とのコラボレーションイベントの開催が2027年7月に決定しました。 TVアニメ『シャングリラ・フロンティア』とのコラボレーションイベントが2027年7月に開催。また、イベントの開催に先駆けて、キャラクター「サンラク」のイラストを先行公開されまし…",
-      "link": "https://www.pashplus.jp/game_app/509323/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T20:00:43+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.92,
-      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -395,26 +529,6 @@
         "新番情報"
       ],
       "aiConfidence": 0.76,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-bb1b1f03f3",
-      "board": "anime",
-      "title": "【カリアニ】賑やかな日常を描いたアニメ『カリスマ』メインPV解禁！ 配信情報公開＆アニメ冒頭映像先行配信キャンペーンも発表",
-      "summary": "超人的シェアハウスストーリー『カリスマ』は本日12月27日19時より公式YouTubeチャンネルにて生配信『2026年おつカリスマ！カリスマ声優ほぼ全員集合スペシャル ～もういくつ寝るとカリアニ編～』を実施。本配信内にて、2027年1月7日放送開始のTVアニメ『カリスマ』のメインPVが公開されました。 本日公開されたメインPVでは、七人のカリスマたちがコミカルで賑やかな日常を過ごす様子が描かれています。そして、“カリ…",
-      "link": "https://www.pashplus.jp/anime/509292/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T19:00:58+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "PV預告",
-        "發售日"
-      ],
-      "aiConfidence": 0.95,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -458,65 +572,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-e78440ee19",
-      "board": "anime",
-      "title": "「呪術廻戦」×池袋プリンスホテル “Room Relax”テーマの虎杖たちが登場",
-      "summary": "芥見下々原作によるTVアニメ「呪術廻戦」と、東京・サンシャインシティプリンスホテルの3回目のコラボイベントが、2027年3月25日まで開催されている。【画像】ホテリエ衣装に身を包んだ11人のミニキャラ",
-      "link": "https://news.yahoo.co.jp/articles/feb47f78b498ca27f73577060456be6e5b435063?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T18:42:10+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.76,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-9b6882e5af",
-      "board": "anime",
-      "title": "アニメ「踊る千年家族」2027年4月放送開始 テオたちのアクションシーン収めた第1弾PV",
-      "summary": "春日井晶原作によるTVアニメ「踊る千年家族」が、TBS系28局・BS11で2027年4月に放送開始。第1弾PVとテオ、ヘイデン、イヴのキャラクターイラストが公開された。【動画】TVアニメ「踊る千年家族",
-      "link": "https://news.yahoo.co.jp/articles/3fa4b29898d373571519dceff813e2198878dbec?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T18:18:13+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "PV預告",
-        "官方公告"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-3c252423c9",
-      "board": "anime",
-      "title": "アニメ『アオのハコ』Season3制作決定！ 新キャストとして遊佐晴人役・小林裕介さん、兵藤あかり役・小原好美さんが発表",
-      "summary": "TVアニメ『アオのハコ』Season2最終話(第37話)「私の彼氏は」が本日放送となり、終了後にSeason3の制作決定を告げるビジュアルとPVが解禁されました。 『アオのハコ』は、「週刊少年ジャンプ」(集英社)にて好評連載中の三浦糀さんによる大人気マンガです。等身大のキャラクター達がそれぞれの想いを胸に部活に打ち込むひたむきな姿と、“誰かを好きになった時”の心の機微を繊細に描き、2021年4月の連載開始から多くの読…",
-      "link": "https://www.pashplus.jp/anime/509280/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T18:03:36+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "連載動態",
-        "PV預告"
-      ],
-      "aiConfidence": 0.88,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-526f0a395c",
       "board": "anime",
       "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
@@ -534,42 +589,6 @@
       ],
       "aiConfidence": 0.73,
       "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-9a41767575",
-      "board": "anime",
-      "title": "《傳說對決》AIC 2026 敗部決賽 TEN 4：3 擊敗 FPL、晚間冠軍賽將迎戰 GCS 隊伍 ANK",
-      "summary": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）於泰國曼谷 IMPACT Arena 進行敗部決賽，由 FPT Polytechnic（FPL）迎戰 Tenacity（TEN），勝者將晉級總決賽，敗者則以第三名作收。 這....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317495",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-27T16:13:12+08:00",
-      "tags": [
-        "新番情報"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 3.85,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-99d8ebef5f",
-      "board": "anime",
-      "title": "「妖怪ウォッチ ぷにぷに」フリーレンたちがお正月衣装で登場！TVアニメ「葬送のフリーレン」コラボイベント第2弾が2027年1月1日より開催",
-      "summary": "レベルファイブとNHN PlayArtは、iOS/Android向けアプリ「妖怪ウォッチ ぷにぷに」において、2027年1月1日よりTVアニメ「葬送のフリーレン」コラボレーションイベント第2弾を開催する。",
-      "link": "https://www.gamer.ne.jp/news/202612270005/",
-      "sourceId": "gamer-ne-jp",
-      "sourceName": "Gamer (ゲーマー)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T11:30:00+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.85,
-      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -706,21 +725,184 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-2e1bfdba64",
-      "board": "anime",
-      "title": "《龍族拼圖》將於明日與電視動畫《火影忍者》展開首次聯動合作",
-      "summary": "負責線上遊戲企劃、開發、營運、發行的 GungHo Online Entertainment, Inc. 宣布，旗下益智 RPG《龍族拼圖》（iOS / Android）與電視動畫《火影忍者》的首次聯動合作將於 2026 年 12 月 25 日（五）登場。 本....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317472",
+      "id": "news-manga-96dc8ac82f",
+      "board": "manga",
+      "title": "田中宏「BADBOYS」完全フルリメイク版1・2巻、広島を舞台にした不良少年少女の青春劇",
+      "summary": "田中宏「BADBOYS」1巻、2巻が本日12月28日に2冊同時発売された。田中が自らの同名タイトルの作品を“完全フルリメイク”している「BADBOYS」。17歳のお坊ちゃま・桐木司が、ひょんなことから",
+      "link": "https://news.yahoo.co.jp/articles/98ff4bcfd139a8556c171325ea4cba9c80ec602d?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T15:35:11+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.78,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-969e1b882d",
+      "board": "manga",
+      "title": "まいた菜穂の新連載が開始、令和の小学生に転生した大魔法使いのロマンスファンタジー",
+      "summary": "まいた菜穂の新連載「きみが忘れた恋魔法」が、本日12月28日発売のちゃお2027年2月号（小学館）でスタートした。「大人はわかってくれない。」「シャイニング！」などを手がけたまいたが、魔法学校を舞台に",
+      "link": "https://news.yahoo.co.jp/articles/d57429c06905fdc03d5f27b5b39ad5156af60861?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T14:22:11+08:00",
+      "tags": [
+        "連載動態",
+        "發售日"
+      ],
+      "aiConfidence": 0.9,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-121a7fd2ca",
+      "board": "manga",
+      "title": "【書訊】台灣角川 1 月新書《閃爍耀眼光芒》《我轉生成反派騎士團長。》等作",
+      "summary": "GNN 新聞每月將刊登由各出版社所提供之新書情報，本篇為台灣角川出版社 2026 年 1 月份的注目焦點漫畫、輕小說以及重點預定出版書目一覽。對於其他出版社 1 月份新書情報有興趣之讀者，可注意 GNN 整理各出版社之【書訊】報導： 漫畫《閃爍耀眼光芒》 作者：中陸なか 定....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317542",
       "sourceId": "gnn",
       "sourceName": "巴哈姆特 GNN",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-24T18:06:33+08:00",
+      "publishedAt": "2026-12-28T13:03:37+08:00",
+      "tags": [
+        "繁中化",
+        "發售日"
+      ],
+      "aiConfidence": 0.84,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-d2f8ba3fc4",
+      "board": "manga",
+      "title": "【書訊】東立 1 月新書《DDNAngels 天使怪盜 X2》等作",
+      "summary": "GNN 新聞每月將刊登由各出版社所提供之新書情報，本篇為東立出版社 2027 年 1 月份的注目焦點漫畫、輕小說以及重點預定出版書目一覽。對於其他出版社 1 月份新書情報有興趣之讀者，可注意 GNN 整理各出版社之【書訊】報導： 漫畫《DDNAngels 天使怪盜 X2》（1） ....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317534",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-28T12:35:42+08:00",
+      "tags": [
+        "發售日"
+      ],
+      "aiConfidence": 0.84,
+      "aiQualityScore": 4.3,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-63b2ea95ab",
+      "board": "manga",
+      "title": "「こち亀」著名人が選ぶ特別なエピソードを無料公開、第1回のゲストは前澤友作",
+      "summary": "秋本治「こちら葛飾区亀有公園前派出所」の連載50周年を記念した施策「ゼブラック×私の好きな『こち亀』」が、本日12月28日にスタートした。【画像】第1回のゲストとして登場する前澤友作（他1件）「ゼブラ",
+      "link": "https://news.yahoo.co.jp/articles/2d65cdfd58522949bed37c65551e59bad46d1010?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T12:00:12+08:00",
       "tags": [
         "官方公告",
-        "新番情報"
+        "特價試玩",
+        "連載動態"
       ],
-      "aiConfidence": 0.89,
-      "aiQualityScore": 4.5,
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-3b2a8e8d08",
+      "board": "manga",
+      "title": "青い鳥文庫の人気シリーズ「泣いちゃいそうだよ」マンガ版、レイアース＆虎に翼の付録も",
+      "summary": "小林深雪原作による梅缶もこの新連載「泣いちゃいそうだよ」が、本日12月28日発売のなかよし2027年2月号（講談社）でスタートした。【画像】「魔法騎士レイアース」のカードミラーと「虎に翼」のブックマー",
+      "link": "https://news.yahoo.co.jp/articles/92ee8f33ec107b3834e42ecff7e2514145cb5520?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T10:46:11+08:00",
+      "tags": [
+        "發售日",
+        "連載動態"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-dea4567b79",
+      "board": "manga",
+      "title": "『勝利の女神：NIKKE』新SSR「ドロシー：ゴッデス」公開や新コスチューム、最大115回以上の無料募集など開催",
+      "summary": "コミックマーケット109への出展では、冬コミ限定グッズや豪華景品がもらえる参加型企画なども。2027年1月9日には横浜でオーケストラも開催",
+      "link": "https://news.denfaminicogamer.jp/news/261228d",
+      "sourceId": "denfami",
+      "sourceName": "電ファミニコゲーマー (電ファミ)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T09:00:31+08:00",
+      "tags": [
+        "官方公告",
+        "連載動態",
+        "發售日",
+        "特價試玩"
+      ],
+      "aiConfidence": 0.71,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-e27abcb146",
+      "board": "manga",
+      "title": "「からくりサーカス」「結界師」「マギ」など7作品がサンデーうぇぶりで全話無料公開",
+      "summary": "小学館のマンガアプリ・サンデーうぇぶりで、「MAJOR」「マギ」「結界師」「からくりサーカス」「史上最強の弟子ケンイチ」「舞妓さんちのまかないさん」「あおざくら 防衛大学校物語」の無料公開企画「サンデ",
+      "link": "https://news.yahoo.co.jp/articles/1db638dcccbca7293c67e3b5dc5b8115d32549b2?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T09:00:24+08:00",
+      "tags": [
+        "官方公告",
+        "連載動態",
+        "特價試玩"
+      ],
+      "aiConfidence": 0.92,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-85f15e9df4",
+      "board": "manga",
+      "title": "『デート・ア・ライブ』のオンラインくじが登場 アイドル風衣装の新規イラストを使用したオリジナルグッズがラインナップ",
+      "summary": "『デート・ア・ライブ』のオンラインくじが登場 アイドル風衣装の新規イラストを使用したオリジナルグッズがラインナップ",
+      "link": "https://ln-news.com/articles/127380",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T08:30:00+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.35,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-847bb998d7",
+      "board": "manga",
+      "title": "今週の新刊情報：ファミ通文庫、ヒーロー文庫、HJ文庫、一迅社ノベルスなど",
+      "summary": "今週の新刊情報：ファミ通文庫、ヒーロー文庫、HJ文庫、一迅社ノベルスなど",
+      "link": "https://ln-news.com/articles/127593",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T07:00:00+08:00",
+      "tags": [
+        "單行本",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.4,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -744,40 +926,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-117d77ab14",
-      "board": "manga",
-      "title": "『武闘派王女の育て方 剣術指南役になってしまったが、記憶喪失ゆえ俺には荷が重すぎる』のコミカライズ連載が開始",
-      "summary": "『武闘派王女の育て方 剣術指南役になってしまったが、記憶喪失ゆえ俺には荷が重すぎる』のコミカライズ連載が開始",
-      "link": "https://ln-news.com/articles/127552",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T16:30:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-9d9be8902c",
-      "board": "manga",
-      "title": "【12月29日21：00締切】ラノベニュースオンラインアワード2026年11月刊投票アンケート締め切り迫る",
-      "summary": "【12月29日21：00締切】ラノベニュースオンラインアワード2026年11月刊投票アンケート締め切り迫る",
-      "link": "https://ln-news.com/articles/127580",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T13:30:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-a0cedd7626",
       "board": "manga",
       "title": "BLドラマ尽くしの2026年、原因は自分にある。、ONE N' ONLY、龍宮城のメンバーも出演――青春から大人の恋までマンガ＆小説原作7作品を振り返る",
@@ -795,23 +943,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-91c6967f3a",
-      "board": "manga",
-      "title": "少女が死体の軍勢を従えて運命と国に抗う“反逆ダークファンタジー”サイコミでスタート",
-      "summary": "おじまけん太ろうの新連載「屍の女王 Lament from HELL」が、本日12月27日にCygamesのサイコミでスタートした。【画像】「屍の女王 Lament from HELL」より（他8件）",
-      "link": "https://news.yahoo.co.jp/articles/840036331cba8dbe1d25885c255e2d2d29e8660c?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T11:00:24+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.84,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-424b83859d",
       "board": "manga",
       "title": "Horror Manga Creator Hideshi Hino Dies at 80",
@@ -825,40 +956,6 @@
         "連載動態"
       ],
       "aiConfidence": 0.93,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-338d2a9dbf",
-      "board": "manga",
-      "title": "怪奇マンガで知られる日野日出志が死去、海外でも高く評価",
-      "summary": "マンガ家の日野日出志が、去る12月21日に80歳で亡くなった。日野の公式Xにて「愛する妻の元へと旅立ちました」として娘から伝えられた。【画像】日野日出志（他1件）1967年のデビュー以来、月刊漫画ガロ",
-      "link": "https://news.yahoo.co.jp/articles/7dcf776a7c3e10e766ba69ed3be5ce9978dab020?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T20:16:11+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-6e7b262607",
-      "board": "manga",
-      "title": "「千と千尋の神隠し」坊ネズミとハエドリが糸車を走る木目調のテープカッター",
-      "summary": "アニメ映画「千と千尋の神隠し」に登場する坊ネズミとハエドリをモチーフにしたテープカッターが、本日12月26日に全国のジブリがいっぱい どんぐり共和国と、オンラインショップそらのうえ店で発売された。価格",
-      "link": "https://news.yahoo.co.jp/articles/87535701503c76923094a560804607836f177b7e?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T16:05:11+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.71,
       "aiQualityScore": 4.5,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -881,24 +978,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-208cb678db",
-      "board": "manga",
-      "title": "資格の勉強、休日の家事…社会人の“ちゃんと”ができない不器用なヒロインの恋愛もの",
-      "summary": "「伝説のお母さん」「妻の家出」などで知られるかねもとの新連載「日も日も～育つ日も実る日も～」の先行配信が、Renta!で本日12月26日にスタートした。ほかの電子書籍サイトでは2027年3月27日に配",
-      "link": "https://news.yahoo.co.jp/articles/5e643edc248e4b86569e9c22836a6f7890382770?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T12:58:11+08:00",
-      "tags": [
-        "發售日",
-        "連載動態"
-      ],
-      "aiConfidence": 0.87,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-558a2b8537",
       "board": "manga",
       "title": "GCノベルズ2026年12月刊行のラインナップをご紹介。『異世界黙示録マイノグーラ9』『テレポーター2』など4冊",
@@ -914,23 +993,6 @@
       ],
       "aiConfidence": 0.89,
       "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-e324adec69",
-      "board": "manga",
-      "title": "「ツイステ」アンソロ第3弾、表紙は枢やな描き下ろし 参加作家にもち、秋赤音ら",
-      "summary": "「『ディズニー ツイステッドワンダーランド』アンソロジーコミック Vol.3」が、スクウェア・エニックスより発売された。同書はスマホゲーム「ディズニー ツイステッドワンダーランド」の世界を、マンガ家や",
-      "link": "https://news.yahoo.co.jp/articles/02fde006e653dabe497a8b268b3957986fd97af6?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T10:12:10+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.9,
-      "aiQualityScore": 4.5,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -990,63 +1052,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-f67d1125a5",
-      "board": "manga",
-      "title": "GTA6連載「道草人生まっしぐら」第4回：バイスシティのバスケゴールを制覇する！バスケがしたい……のにギャングとバトルで大乱闘！",
-      "summary": "おっす。みんな「グランド・セフト・オートVI(以下、GTA6)」を遊んでるか？ 俺は相変わらず電車に乗ってのんびりしたり、街中で暴れたりして楽しんでいるぜ。そんな今回の道草は「バスケ」だ。悪さばかりやってる俺だが、実はもともと高校時代にバスケ部だったこともあって、バスケが大好きで、某バスケ漫画「SLAM DUNK」も愛読していた。",
-      "link": "https://game.watch.impress.co.jp/docs/kikaku/2167461.html",
-      "sourceId": "game-watch",
-      "sourceName": "GAME Watch (インプレス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-24T23:00:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.71,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-3fe4fb14c9",
-      "board": "manga",
-      "title": "【TiCA26】台灣角川公開「2027 台北國際動漫節」首賣新書陣容",
-      "summary": "台灣角川今日公開「2027 台北國際動漫節」超強首賣新書陣容，本次輕小說將帶來《不時輕聲地以俄語遮羞的勇者艾莉同學》；《魔法偵探時崎狂三死亡證明》；《玩玩的戀愛關係》（3）等作，《靈靈總總拍不到》（7）；《灰仭巫覡》（8）等漫畫也將於動漫節期間發售。 【以下內容為廠商提供資料原文....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317478",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-24T18:28:47+08:00",
-      "tags": [
-        "官方公告",
-        "繁中化",
-        "發售日",
-        "文字冒險"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-84b114ba0e",
-      "board": "manga",
-      "title": "《夢語時光》聖誕限定活動登場 預告推出全新「聊天生成漫畫圖」功能",
-      "summary": "由台灣在地研發團隊 WALKFUN 自主打造的 AI 互動陪伴 APP《夢語時光》，今（24）日推出聖誕限定主題活動，祭出節慶外觀、角色限定新裝及簽到福利。目前平台已集結逾 1,500 名 AI 角色，官方也公開 AI 協作創角、開放世界群聊等特色玩法，並預告將推出全新「聊天生成漫畫圖」功能。 ....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317469",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-24T17:47:41+08:00",
-      "tags": [
-        "官方公告",
-        "繁中化",
-        "發售日",
-        "PV預告"
-      ],
-      "aiConfidence": 0.87,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-d72bf71508",
       "board": "manga",
       "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
@@ -1097,6 +1102,139 @@
         "連載動態"
       ],
       "aiConfidence": 0.89,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-83a5fd536b",
+      "board": "game",
+      "title": "Nintendo Switch 2/Switch向けセール、さらに600本追加。『カルドセプト ザ ファースト』『マイクラ ダンジョンズ2』などが初セール、『風来のシレン６』は65％オフで最安値更新",
+      "summary": "ニンテンドーeショップにて12月28日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルはどっさり約600本。",
+      "link": "https://automaton-media.com/articles/newsjp/20261228-487501/",
+      "sourceId": "automaton-ja",
+      "sourceName": "AUTOMATON (日本版)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T14:41:07+08:00",
+      "tags": [
+        "RPG",
+        "官方公告",
+        "特價試玩"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-31e4b8d48e",
+      "board": "game",
+      "title": "《緋染天空》主線故事最終章確定於 2027 年 3 月開幕 能一口氣推進主線故事的「官方作弊模式」限時開放",
+      "summary": "Wright Flyer Studios × Key 聯手呈現的戲劇性 RPG《緋染天空 Heaven Burns Red》日前於官方 Facebook 發表主線故事最終章確定將在 2027 年 3 月開幕的消息。 為迎接 3 月開幕的最終章，2026 年 12 月 25 日....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317540",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-28T12:55:06+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "RPG"
+      ],
+      "aiConfidence": 0.85,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-56280cc832",
+      "board": "game",
+      "title": "ゲームダンジョン主催・岩崎氏「ゴタクはいいからゲームをつくろう」から2年半。AIで形にするハードルが下がった今，自分の作りたいゲームを作るために必要なこと［インタビュー］",
+      "summary": "2026年12月26日に開催された「大阪ゲームダンジョン2」で，主催の岩崎匠史氏に話を聞いた。会場1.9倍拡大や年2回化構想，「インディー」という言葉の揺らぎ，生成AI時代の作家性と先着順への悩みまでをまとめる。",
+      "link": "https://www.4gamer.net/games/991/G999101/20261228002/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net (日本)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T12:30:00+08:00",
+      "tags": [
+        "RPG",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.92,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-af3048e8ce",
+      "board": "game",
+      "title": "《燕雲十六聲》免費大型資料片「江南」上線 明年迎戰由楊紫瓊飾演的黑雲都統軍",
+      "summary": "由網易遊戲旗下 Everstone Studio 打造、龍邑遊戲代理的武俠開放世界動作冒險 RPG《燕雲十六聲》免費年度大型資料片「江南」正式上線，開發團隊同時揭開與奧斯卡金像獎得主楊紫瓊的更多合作細節。擔任「燕雲全球武俠宗師」的楊紫瓊將於 2027 年 1 月踏入江湖，她將在新的一年以神秘的「黑雲都統軍」身份....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317533",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-28T12:27:54+08:00",
+      "tags": [
+        "發售日",
+        "特價試玩",
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.86,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-09e2d690b5",
+      "board": "game",
+      "title": "高湿度・激重感情RPG『勇者パーティはぜんめつしました。』販売本数が10万本を突破！「Steamアワード2026」の「優れた物語ゲーム賞」最終候補で投票受付中",
+      "summary": "「Steamアワード2026」の「優れた物語ゲーム賞」最終候補にも選出され、現在投票を受付中。いまなら10%オフの1782円で購入できる",
+      "link": "https://news.denfaminicogamer.jp/news/261228f",
+      "sourceId": "denfami",
+      "sourceName": "電ファミニコゲーマー (電ファミ)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T11:00:24+08:00",
+      "tags": [
+        "RPG",
+        "Steam"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-f1b8dd8400",
+      "board": "game",
+      "title": "「大阪ゲームダンジョン2」，作り手たちの年末。Nextフェス中止に悩む人，むしろ好機と見る人。東京の出展枠争いから，3日前に作り始めたゲーム，知事への感謝まで",
+      "summary": "2026年12月26日にマイドームおおさかで開催された「大阪ゲームダンジョン2」の会場レポートをお届けしよう。なぜ大阪に出展したのか，中止になった2月のSteamNextフェスをどう見ているのか。聞いたお話や気になったタイトルを紹介しよう。",
+      "link": "https://www.4gamer.net/games/070/G107048/20261228001/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net (日本)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T09:30:00+08:00",
+      "tags": [
+        "RPG",
+        "Steam",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-251eac7b89",
+      "board": "game",
+      "title": "注目の“誰もいなくなった東京”探索ゲーム『Tokyo Stories』ついに2027年発売へ。無期限延期から「再始動」経て、いよいよ出る",
+      "summary": "ハピネットは12月25日、ドリコムが企画・開発をおこない、CharacterBankが開発協力するアドベンチャーゲーム『Tokyo Stories』を2027年中の発売を目指し開発中であることを明かした。",
+      "link": "https://automaton-media.com/articles/newsjp/20261228-487427/",
+      "sourceId": "automaton-ja",
+      "sourceName": "AUTOMATON (日本版)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T09:17:06+08:00",
+      "tags": [
+        "發售日",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.95,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1215,97 +1353,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-d6788ce5af",
-      "board": "game",
-      "title": "「ペルソナ4 リバイバル」，雪の日に流れる楽曲「SNOWFLAKES -Revival-」の先行配信を開始。リリックビデオも公開",
-      "summary": "アトラスは本日（2026年12月25日），RPG「ペルソナ4リバイバル」に収録される楽曲「SNOWFLAKES-Revival-」の先行配信を開始した。「ペルソナ4」で雪の日に流れる楽曲を新たにアレンジしたもので，ボーカルは佐々木詩織さんが担当している。リリックビデオも公開された。",
-      "link": "https://www.4gamer.net/games/918/G091829/20261225073/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net (日本)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T22:26:44+08:00",
-      "tags": [
-        "官方公告",
-        "RPG",
-        "發售日"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-2da8abfd58",
-      "board": "game",
-      "title": "日本のインディーゲームをSteam特設ページで紹介。「JAPAN INDIE GAME 祭」に出展する発売済みの国産インディーゲームの募集がスタート",
-      "summary": "映像産業振興機構は本日（2026年12月25日），2027年3月にSteamで開催予定の「JAPANINDIEGAME祭」の出展受付を開始した。対象はSteamで発売済みの国産インディーゲームで，約50作品を募集する。出展は無料で，応募の締切は2027年1月25日23：59だ。",
-      "link": "https://www.4gamer.net/games/991/G999101/20261225071/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net (日本)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T21:00:19+08:00",
-      "tags": [
-        "發售日",
-        "Steam",
-        "連載動態",
-        "PV預告"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-24d9d66773",
-      "board": "game",
-      "title": "【アークナイツ：エンドフィールド】ロドス・アイランド号に帰還した管理人を待ち受ける壮絶なストーリーと新たな戦い！ Ver.2.0先行プレイレポ新キャラのワルファリン＆ナンチーも先行体験！",
-      "summary": "GRYPHLINEは、3Dリアルタイム戦略アクションRPG「アークナイツ：エンドフィールド（以降：エンドフィールド）」の大型アップデートとなる「Ver.2.0」のリリースを控えている。",
-      "link": "https://game.watch.impress.co.jp/docs/preview/2167174.html",
-      "sourceId": "game-watch",
-      "sourceName": "GAME Watch (インプレス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T14:31:27+08:00",
-      "tags": [
-        "RPG"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-f4cbc010dd",
-      "board": "game",
-      "title": "『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサー・齋藤勝氏を迎えて掘り下げる、戦術と戦略の設計哲学",
-      "summary": "Qookka Gamesは12月1日、コーエーテクモゲームス『三國志14』の公式ライセンスを受けた基本プレイ無料のタクティカルRPG『三國志 戦棋版』をiOS/Android/Windows向けに正式リリースした。 『三 […]",
-      "link": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730/",
-      "sourceId": "automaton-ja",
-      "sourceName": "AUTOMATON (日本版)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T10:51:29+08:00",
-      "tags": [
-        "RPG",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-d89dec4008",
-      "board": "game",
-      "title": "【マリオ】USJ「ヨッシー・アドベンチャー」のライド型ミニカーが登場色とりどりの全8種。つなげて遊ぶことも可能",
-      "summary": "ユニバーサル・スタジオ・ジャパンは、「スーパー・ニンテンドー・ワールド」関連グッズとして「ヨッシー コレクタブルミニカー（全8種）」を販売している。価格は1個1,600円で、オンラインストアではパーク来場者限定。",
-      "link": "https://game.watch.impress.co.jp/docs/news/2167939.html",
-      "sourceId": "game-watch",
-      "sourceName": "GAME Watch (インプレス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T09:45:13+08:00",
-      "tags": [
-        "文字冒險"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-ed325decea",
       "board": "game",
       "title": "White Album 2: Visual Enhanced releases for Nintendo Switch and PC via Steam on March 25",
@@ -1338,65 +1385,6 @@
         "發售日"
       ],
       "aiConfidence": 0.93,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-b6d672cd8d",
-      "board": "game",
-      "title": "《瑪奇英雄傳：反抗命運》總監獨家專訪 分享回歸純粹操作技術、伊菲研發中與時裝尺度等遊戲開發想法",
-      "summary": "由 NEXON 旗下團隊開發的動作 RPG 新作《瑪奇英雄傳：反抗命運》（Vindictus: Defying Fate，以下簡稱 VDF）即將於台灣時間明年 1 月 7 日展開全球公測，消息一出引起眾多玩家關注，巴哈姆特 GNN 特別獨家專訪到本作的首席總監吳東錫，他在訪談中直言團隊大膽捨棄了原作極快的動作節....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317482",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-24T19:00:01+08:00",
-      "tags": [
-        "繁中化",
-        "RPG",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-48212c0353",
-      "board": "game",
-      "title": "《Lost Order 落世循跡》開發團隊專訪 談營運型 RPG 新挑戰並透露會評估家用主機版可能性",
-      "summary": "由日本遊戲公司 Cygames 與旗下子公司 CyDesignation 共同開發的電影級 RPG《LOST ORDER 落世循跡》於日前舉辦的「The Game Awards 2026（TGA 2026）」頒獎典禮上公開最新宣傳影片，宣布將於 2027 年在 Steam、iOS 及 Android 平台以基本....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317474",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-24T18:09:07+08:00",
-      "tags": [
-        "官方公告",
-        "RPG",
-        "PV預告",
-        "Steam"
-      ],
-      "aiConfidence": 0.94,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-7db71e0783",
-      "board": "game",
-      "title": "《亞路塔：狐狸狐途的麵包冒險》Switch／PS5 實體片問世 限量「典藏 BOX 版」同步登場",
-      "summary": "Gravity Game Arise Co., Ltd.（位於日本東京都中央區）宣布，目前於 Nintendo Switch／PlayStation 5／PlayStation 4／Steam 平台發售中的迷宮探索 × 麵包店經營複合型動作 RPG《亞路塔：狐狸狐途的麵包冒險》，已於今日 2026....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317470",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-24T17:48:30+08:00",
-      "tags": [
-        "RPG",
-        "Steam",
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.96,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1489,6 +1477,24 @@
         "發售日"
       ],
       "aiConfidence": 0.95,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-6770ef8eac",
+      "board": "game",
+      "title": "The Best RPGs Playable on Steam Deck",
+      "summary": "Valve's new PC handheld is a wonderful way to play a large variety of Steam's RPGs, and we're here to highlight some of the best.",
+      "link": "https://www.rpgsite.net/feature/12808-the-best-rpgs-playable-on-steam-deck",
+      "sourceId": "rpgsite",
+      "sourceName": "RPG Site",
+      "lang": "en",
+      "publishedAt": "2026-12-21T23:44:00+08:00",
+      "tags": [
+        "RPG",
+        "Steam"
+      ],
+      "aiConfidence": 0.96,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     }
