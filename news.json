@@ -1,95 +1,65 @@
 {
-  "updatedAt": "2026-12-27 12:44:09",
+  "updatedAt": "2026-12-28 13:09:34",
   "items": [
     {
-      "title": "Google's Android opening is double-edged sword for Samsung - The Korea Herald",
-      "link": "https://www.koreaherald.com/article/10980832",
+      "title": "Google Restricts Gemini's Mathematical Capabilities: It Refuses to Answer Immediately If ... - 36氪",
+      "link": "https://eu.36kr.com/en/p/4131343169333000",
+      "date": "2026-12-28",
+      "summary": "Just now, Google DeepMind released an announcement, declaring new security restrictions on its two latest models, Gemini 4 Carbon and Neon. The reason ..."
+    },
+    {
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks - The Hindu",
+      "link": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+      "date": "2026-12-28",
+      "summary": "Google DeepMind said on Sunday that ​it has begun rolling out ‌safeguards on its latest Gemini models, ​Carbon and Neon, ⁠in order to to prevent ..."
+    },
+    {
+      "title": "Google tightens restrictions on use of Gemini to break encryption - FMT",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/google-tightens-restrictions-on-use-of-gemini-to-break-encryption",
+      "date": "2026-12-28",
+      "summary": "Google has begun adding safeguards to its latest Gemini models, Carbon ... ISTANBUL: Google DeepMind, Google's artificial intelligence (AI) ..."
+    },
+    {
+      "title": "Gemini cannot be used to break digital security systems, Google introduces new measures",
+      "link": "https://techpana.com/en/google-blocks-gemini-security-bypass/",
+      "date": "2026-12-28",
+      "summary": "... Google has begun implementing special security measures in its AI model, Gemini. Google DeepMind, through a blogpost published on December 27 ..."
+    },
+    {
+      "title": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption",
+      "link": "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html",
+      "date": "2026-12-28",
+      "summary": "Google DeepMind has introduced new safeguards in its Gemini Carbon and Neon AI models to prevent misuse that could weaken encryption systems and ..."
+    },
+    {
+      "title": "Google Fears AI Could Break Encryption, Adds New Safeguards To Gemini - NDTV",
+      "link": "https://www.ndtv.com/artificial-intelligence/google-fears-ai-could-break-encryption-adds-new-safeguards-to-gemini-12519481",
+      "date": "2026-12-28",
+      "summary": "Google said that defenders engaging in cybersecurity work could still use Gemini to port their code to post-quantum cryptography and to secure ..."
+    },
+    {
+      "title": "First look: Google is working on a hidden dino game for Gemini - Android Authority",
+      "link": "https://www.androidauthority.com/gemini-chrome-style-dino-game-apk-teardown-3749974/",
+      "date": "2026-12-28",
+      "summary": "Google is working on a Chrome Dino-style game in Gemini that shows up when you're offline and features a glossy, metallic dinosaur."
+    },
+    {
+      "title": "Google Fully Blocks Gemini from Password Cracking: Is Proving P=NP No Longer Permitted? - 36氪",
+      "link": "https://eu.36kr.com/en/p/4131087253333762",
+      "date": "2026-12-28",
+      "summary": "Google Gemini has implemented enhanced additional guardrails to restrict access to sensitive mathematical research focused on the P=NP problem, ..."
+    },
+    {
+      "title": "紡乃世詞音ボカロ化プロジェクト（VOCALOID FAN-ding 公式） - CAMPFIRE (キャンプファイヤー)",
+      "link": "https://camp-fire.jp/projects/930292/view/activities/932915",
       "date": "2026-12-27",
-      "summary": "Wider access for rival AI assistants could ease Galaxy's reliance on Gemini while giving competitors the same opportunity. Google's Gemini AI ..."
+      "summary": "いつも「紡乃世詞音ボカロ化プロジェクト」を応援いただき、誠にありがとうございます。 先日返礼品の発送(ぬいぐるみを除く)及び、ボカロ紡乃世詞音一般 ..."
     },
     {
-      "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
-      "link": "https://tech.yahoo.com/ai/gemini/articles/dots-duet-muse-grok-bot-134510769.html",
+      "title": "Google adds cryptanalysis guardrails for Gemini models - LinkedIn",
+      "link": "https://www.linkedin.com/news/story/google-adds-cryptanalysis-guardrails-for-gemini-models-9151801/",
       "date": "2026-12-27",
-      "summary": "google io introduction to gemini agent mode with sundar pichai. Google. Google has home-field advantage here. Gemini Agent doesn't need third-party ..."
-    },
-    {
-      "title": "I tried replacing Logic Pro with apps on my Android phone, but it's not there yet - Yahoo Tech",
-      "link": "https://tech.yahoo.com/audio/articles/tried-replacing-logic-pro-apps-000010228.html",
-      "date": "2026-12-27",
-      "summary": "4 Google Gemini Smartwatch Features You Need To Start Using. Transform your wrist with AI. We break down the top four Google Gemini smartwatch ..."
-    },
-    {
-      "title": "『プロジェクトセカイ カラフルステージ！ feat. | ニコニコニュース",
-      "link": "https://news.nicovideo.jp/watch/nw20181141?news_ref=top_newComments",
-      "date": "2026-12-26",
-      "summary": "初音ミク』「まるで二重振り子のセカイ！」をリズムゲーム楽曲として追加！ 2026/12/26 16:48 PR TIMES. 0. 株式会社セガ（本社：東京都品川区、代表取締役 ..."
-    },
-    {
-      "title": "ネット最大のボカロイベント【The VOCALOID Collection～2027 Winter～】詳細発表～『プロセカ ...",
-      "link": "https://koubo.jp/press-release/prtimes/c96446_r1048",
-      "date": "2026-12-26",
-      "summary": "公募、コンテスト、コンペ、募集情報を掲載。文芸、文学賞、アート、シンボルマーク、キャラクターデザイン、ロゴ、デザイン、イラスト、コピー、愛称、 ..."
-    },
-    {
-      "title": "Gemini AI news - MLQ.ai",
-      "link": "https://mlq.ai/news/tag/gemini-ai/",
-      "date": "2026-12-26",
-      "summary": "Ai Dec 6 Parents in eight states sue Google to strip Gemini AI from school ChromebooksParents from eight U.S. states filed a federal class action (No."
-    },
-    {
-      "title": "ChatGPT May Be Sending You Visitors. Here's How to See Them in Google Analytics |",
-      "link": "https://medium.datadriveninvestor.com/chatgpt-may-be-sending-you-visitors-heres-how-to-see-them-in-google-analytics-068bafe9ed0b",
-      "date": "2026-12-26",
-      "summary": "Google Analytics 4 (GA4) now gives AI assistants ... The Google pages we read name ChatGPT, Gemini, Copilot, Claude and a few others as examples."
-    },
-    {
-      "title": "Gemini tops North Korean hackers' AI logs ahead of ChatGPT and Claude - CryptoRank.io",
-      "link": "https://cryptorank.io/news/feed/a4163-gemini-tops-north-korean-hackers-ai-logs",
-      "date": "2026-12-26",
-      "summary": "North Korean FaceStealer hackers accessed Google's Gemini on 121 days over a year, ahead of ChatGPT at 107 and Claude at 49, server logs show."
-    },
-    {
-      "title": "I asked an LLM to stress-test my D&D monsters 100 times before my party ever saw them",
-      "link": "https://www.xda-developers.com/llm-stress-test-dnd-monsters/",
-      "date": "2026-12-26",
-      "summary": "I went back and forth with Google Gemini's Neon model on High to create an app to see what mechanics I should keep and which I should drop."
-    },
-    {
-      "title": "Google AI Pro vs ChatGPT Plus vs Claude Pro, 2027 Pricing - Pasquale Pillitteri",
-      "link": "https://pasqualepillitteri.it/en/news/48118/google-ai-pro-vs-chatgpt-plus-vs-claude-pro-2027-pricing",
-      "date": "2026-12-26",
-      "summary": "These are the mid-range personal plans. Google AI Pro is the Google subscription giving more access to Gemini along with cloud storage. ChatGPT Plus ..."
-    },
-    {
-      "title": "Should You Let Gemini Edit Your Google Business Profile? - YouTube",
-      "link": "https://www.youtube.com/watch?v=hFdzhroc7Xo",
-      "date": "2026-12-26",
-      "summary": "Gemini can now connect to your Google Business Profile in the Gemini web app, draft review replies, create posts and update your hours."
-    },
-    {
-      "title": "Forget Spotify Wrapped: I got Gemini to build a 2026 recap out of my Google data",
-      "link": "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap/",
-      "date": "2026-12-26",
-      "summary": "Google already has access to plenty of information about everything I do through its apps, and I was curious whether Gemini could turn those bits of ..."
-    },
-    {
-      "title": "Commercial Usage Rights for Gemini TTS Generated Audio (Fola Voice)",
-      "link": "https://discuss.ai.google.dev/t/commercial-usage-rights-for-gemini-tts-generated-audio-fola-voice/218273",
-      "date": "2026-12-26",
-      "summary": "Hello Google Gemini Team, We operate Us Ders, an educational platform in Türkiye, and have produced approximately 100 original educational videos ..."
-    },
-    {
-      "title": "Google Replaces Gemini Gems With Skills for All Users - Emergent",
-      "link": "https://emergent.sh/news/google-replaces-gemini-gems-skills",
-      "date": "2026-12-26",
-      "summary": "Google is replacing Gemini Gems with Skills for free and paid users. Personal accounts began migrating in November 2026; Workspace follows in ..."
-    },
-    {
-      "title": "City schools OKs Google AI program | Telegram & Gazette - PressReader",
-      "link": "https://www.pressreader.com/usa/telegram-gazette/20261226/281505053367834",
-      "date": "2026-12-26",
-      "summary": "WORCESTER – Worcester Public Schools announced that Google Gemini will be the district-approved AI platform for school staff. The district made the ..."
+      "summary": "Google has introduced new safeguards to its latest Gemini Carbon and Neon models to prevent them from being used to “break widely used ..."
     }
   ]
 }
