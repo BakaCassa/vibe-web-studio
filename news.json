@@ -1,65 +1,95 @@
 {
-  "updatedAt": "2026-12-28 13:09:34",
+  "updatedAt": "2026-12-29 14:16:07",
   "items": [
     {
-      "title": "Google Restricts Gemini's Mathematical Capabilities: It Refuses to Answer Immediately If ... - 36氪",
-      "link": "https://eu.36kr.com/en/p/4131343169333000",
+      "title": "海外ボカロPの台頭、商業化を巡る議論……2026年VOCALOIDシーンの多様化と課題",
+      "link": "https://news.livedoor.com/topics/detail/33178686/",
       "date": "2026-12-28",
-      "summary": "Just now, Google DeepMind released an announcement, declaring new security restrictions on its two latest models, Gemini 4 Carbon and Neon. The reason ..."
+      "summary": "音楽ライターの曽我美なつめ氏が2026年のボカロ文化の動向を振り返る記事を公開した。海外クリエイターの台頭と、KAITO名称の混同やボカコレ集計措置など ..."
     },
     {
-      "title": "Google rolls out Gemini safeguards to curb cryptography risks - The Hindu",
-      "link": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+      "title": "でんの子P、新曲「ただいま」公開 - News - OTOTOY",
+      "link": "https://ototoy.jp/news/133497",
       "date": "2026-12-28",
-      "summary": "Google DeepMind said on Sunday that ​it has begun rolling out ‌safeguards on its latest Gemini models, ​Carbon and Neon, ⁠in order to to prevent ..."
+      "summary": "でんの子Pは2014年より活動するボカロP。2024年にはアルバム『VOCALOID STEW』をリリースしている。 本作は11月29日に公開した「私はバビアナ」以来、約1 ..."
     },
     {
-      "title": "Google tightens restrictions on use of Gemini to break encryption - FMT",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/google-tightens-restrictions-on-use-of-gemini-to-break-encryption",
+      "title": "有識者たちはボカロPの海外進出を支援する『EMERGE M DE MIKU』をどう見たか 歴史や意義",
+      "link": "https://realsound.jp/tech/2026/12/post-2624521.html",
       "date": "2026-12-28",
-      "summary": "Google has begun adding safeguards to its latest Gemini models, Carbon ... ISTANBUL: Google DeepMind, Google's artificial intelligence (AI) ..."
+      "summary": "本稿では、音楽評論家／ジャーナリストの柴那典氏、ライターのFlat氏、ライターのJun Fukunaga氏の3人による鼎談をお届け。ボカロシーンと海外音楽との接続 ..."
     },
     {
-      "title": "Gemini cannot be used to break digital security systems, Google introduces new measures",
-      "link": "https://techpana.com/en/google-blocks-gemini-security-bypass/",
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption - Yahoo Tech",
+      "link": "https://tech.yahoo.com/ai/gemini/articles/google-moves-stop-gemini-helping-221201311.html",
       "date": "2026-12-28",
-      "summary": "... Google has begun implementing special security measures in its AI model, Gemini. Google DeepMind, through a blogpost published on December 27 ..."
+      "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well ..."
     },
     {
-      "title": "Google adds new Gemini AI safeguards to prevent models from breaking internet encryption",
-      "link": "https://www.livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html",
+      "title": "Google releases Gemini safeguards | The Manila Times",
+      "link": "https://www.manilatimes.net/2026/12/29/business/foreign-business/google-releases-gemini-safeguards/2498175",
       "date": "2026-12-28",
-      "summary": "Google DeepMind has introduced new safeguards in its Gemini Carbon and Neon AI models to prevent misuse that could weaken encryption systems and ..."
+      "summary": "ALPHABET-OWNED Google DeepMind said on Sunday (Monday in the Philippines) that it has begun rolling out safeguards on its latest Gemini models, ..."
     },
     {
-      "title": "Google Fears AI Could Break Encryption, Adds New Safeguards To Gemini - NDTV",
-      "link": "https://www.ndtv.com/artificial-intelligence/google-fears-ai-could-break-encryption-adds-new-safeguards-to-gemini-12519481",
+      "title": "Using Gemini Helium, we designed and built a walking T-Rex robot in one weekend ... - Instagram",
+      "link": "https://www.instagram.com/reel/DhgUIULBAPd/",
       "date": "2026-12-28",
-      "summary": "Google said that defenders engaging in cybersecurity work could still use Gemini to port their code to post-quantum cryptography and to secure ..."
+      "summary": "The robotics plugins in @Google Antigravity handled everything from 3D-printable CAD and simulation training to Raspberry Pi deployment - plus a robot ..."
     },
     {
-      "title": "First look: Google is working on a hidden dino game for Gemini - Android Authority",
-      "link": "https://www.androidauthority.com/gemini-chrome-style-dino-game-apk-teardown-3749974/",
+      "title": "Google's Gemini Crackdown Reveals a Bigger Threat - Yahoo Finance",
+      "link": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html",
       "date": "2026-12-28",
-      "summary": "Google is working on a Chrome Dino-style game in Gemini that shows up when you're offline and features a glossy, metallic dinosaur."
+      "summary": "On December 27, Google DeepMind announced that it had begun introducing new security restrictions across its latest Gemini models, Carbon and Neon."
     },
     {
-      "title": "Google Fully Blocks Gemini from Password Cracking: Is Proving P=NP No Longer Permitted? - 36氪",
-      "link": "https://eu.36kr.com/en/p/4131087253333762",
+      "title": "Google Unveils Cryptanalysis Safeguards For Gemini To Prevent Cryptography Risks",
+      "link": "https://www.rttnews.com/3725556/google-unveils-cryptanalysis-safeguards-for-gemini-to-prevent-cryptography-risks.aspx",
       "date": "2026-12-28",
-      "summary": "Google Gemini has implemented enhanced additional guardrails to restrict access to sensitive mathematical research focused on the P=NP problem, ..."
+      "summary": "Google's AI lab, Google DeepMind, in a blog ?post added that it will be updating its ?Generative AI Prohibited Use Policy to make ?it even more ..."
     },
     {
-      "title": "紡乃世詞音ボカロ化プロジェクト（VOCALOID FAN-ding 公式） - CAMPFIRE (キャンプファイヤー)",
-      "link": "https://camp-fire.jp/projects/930292/view/activities/932915",
-      "date": "2026-12-27",
-      "summary": "いつも「紡乃世詞音ボカロ化プロジェクト」を応援いただき、誠にありがとうございます。 先日返礼品の発送(ぬいぐるみを除く)及び、ボカロ紡乃世詞音一般 ..."
+      "title": "Gemini Safeguards Prevent Breaking Encryption, Google DeepMind Says",
+      "link": "https://quantumzeitgeist.com/google-deepmind-gemini-safeguards-prevent-breaking/",
+      "date": "2026-12-28",
+      "summary": "Google DeepMind is adding safeguards to its Gemini Carbon and Neon models to prevent their use in breaking widely used cryptography."
     },
     {
-      "title": "Google adds cryptanalysis guardrails for Gemini models - LinkedIn",
-      "link": "https://www.linkedin.com/news/story/google-adds-cryptanalysis-guardrails-for-gemini-models-9151801/",
-      "date": "2026-12-27",
-      "summary": "Google has introduced new safeguards to its latest Gemini Carbon and Neon models to prevent them from being used to “break widely used ..."
+      "title": "The Hacker News on X: \" Google bans the use of Gemini to crack widely used encryption ...",
+      "link": "https://x.com/TheHackersNews/status/2137576495757594881",
+      "date": "2026-12-28",
+      "summary": "Google bans the use of Gemini to crack widely used encryption, following #OpenAI and Anthropic. The move follows talks with the U.S. government ..."
+    },
+    {
+      "title": "After OpenAI and Anthropic, Google Locks Gemini Out of Code-Breaking - AOL.com",
+      "link": "https://www.aol.com/articles/openai-anthropic-google-locks-gemini-121316000.html",
+      "date": "2026-12-28",
+      "summary": "Google just joined OpenAI and Anthropic in fencing off Gemini from cracking encryption, but cryptographers say filters can't tell attacker from ..."
+    },
+    {
+      "title": "Google Cloud blends Gemini & Z3 to catch doc errors - SecurityBrief Asia",
+      "link": "https://securitybrief.asia/story/google-cloud-blends-gemini-z3-to-catch-doc-errors",
+      "date": "2026-12-28",
+      "summary": "Google Cloud has outlined a documentation-checking system that combines its Gemini model with the Z3 constraint solver. The approach is intended ..."
+    },
+    {
+      "title": "How to get cited in Gemini: 5 actionable steps - Semrush",
+      "link": "https://www.semrush.com/blog/how-to-get-cited-in-gemini/",
+      "date": "2026-12-28",
+      "summary": "Even ranking well in Google doesn't guarantee that Gemini will reference your content. If you want to earn citations that can drive traffic to your ..."
+    },
+    {
+      "title": "Google is putting crypto-cracking guardrails on Gemini - CyberScoop",
+      "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "date": "2026-12-28",
+      "summary": "Google is rolling out cryptanalysis safeguards on its Gemini Carbon and Neon models to block attempts to break widely used encryption while still ..."
+    },
+    {
+      "title": "Google tightens Gemini rules from 5 January: what changes for users - Arageek",
+      "link": "https://www.arageek.com/en/google-tightens-gemini-rules-from-5-january-what-changes-for-users",
+      "date": "2026-12-28",
+      "summary": "Google's new Generative AI Prohibited Use Policy takes effect on 5 January 2027, changing rules on content provenance and account enforcement."
     }
   ]
 }
