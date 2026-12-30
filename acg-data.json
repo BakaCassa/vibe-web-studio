@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 15:37:44",
+  "updatedAt": "2026-12-30 23:46:17",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,24 +17,24 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2026-12-30T15:37:44+08:00",
-    "pashplus": "2026-12-30T15:37:44+08:00",
-    "natalie-comic": "2026-12-30T15:37:44+08:00",
-    "lisani": "2026-12-30T15:37:44+08:00",
-    "ln-news": "2026-12-30T15:37:44+08:00",
-    "animeanime": "2026-12-30T15:37:44+08:00",
-    "denfami": "2026-12-30T15:37:44+08:00",
+    "gnn": "2026-12-30T23:46:17+08:00",
+    "pashplus": "2026-12-30T23:46:17+08:00",
+    "natalie-comic": "2026-12-30T23:46:17+08:00",
+    "lisani": "2026-12-30T23:46:17+08:00",
+    "ln-news": "2026-12-30T23:46:17+08:00",
+    "animeanime": "2026-12-30T23:46:17+08:00",
+    "denfami": "2026-12-30T23:46:17+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2026-12-30T15:37:44+08:00",
-    "gamer-ne-jp": "2026-12-30T15:37:44+08:00",
-    "game-watch": "2026-12-30T15:37:44+08:00",
-    "automaton-ja": "2026-12-30T15:37:44+08:00",
-    "gamespark": "2026-12-30T15:37:44+08:00",
-    "mal": "2026-12-30T15:37:44+08:00",
-    "rpgsite": "2026-12-30T15:37:44+08:00",
-    "ann": "2026-12-30T15:37:44+08:00",
-    "gematsu": "2026-12-30T15:37:44+08:00",
-    "noisypixel": "2026-12-30T15:37:44+08:00",
+    "4gamer": "2026-12-30T23:46:17+08:00",
+    "gamer-ne-jp": "2026-12-30T23:46:17+08:00",
+    "game-watch": "2026-12-30T23:46:17+08:00",
+    "automaton-ja": "2026-12-30T23:46:17+08:00",
+    "gamespark": "2026-12-30T23:46:17+08:00",
+    "mal": "2026-12-30T23:46:17+08:00",
+    "rpgsite": "2026-12-30T23:46:17+08:00",
+    "ann": "2026-12-30T23:46:17+08:00",
+    "gematsu": "2026-12-30T23:46:17+08:00",
+    "noisypixel": "2026-12-30T23:46:17+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
   "adminDeletedSourceIds": [
@@ -327,6 +327,175 @@
   ],
   "news": [
     {
+      "id": "news-anime-5af57baa6f",
+      "board": "anime",
+      "title": "初音ミクが歌う名曲『千本桜』の世界を体感！ 15年の軌跡をたどる「千本桜展 -15th Anniversary Exhibition-」の会場レポートが到着",
+      "summary": "黒うさPさんの作詞・作曲によるボーカロイド楽曲『千本桜』のリリース15周年を記念した「千本桜展 -15th Anniversary Exhibition-」(主催:HIKE)が、有楽町マルイ 7F SUKI PLACEにて2027年1月11日(月・祝)まで開催中。15年の軌跡をたどる会場の一部様子の写真が公開されました。 会場では3DCG映像の大画面上映、藤ちょこ氏によるキービジュアルを初めてグッズ化したアクリルキー…",
+      "link": "https://www.pashplus.jp/report/509757/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T20:00:12+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "PV預告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-cda2f7df7b",
+      "board": "anime",
+      "title": "強く輝くヒロインたちを特集！ 『リコリコ』『キルラキル』『ダリフラ』の人気アニメ3作品が1月1日よりABEMAで順次全話無料一挙放送",
+      "summary": "ABEMAは、年末年始の特別企画「年末年始 アニメ無料大放出祭」の一環として、2027年1月1日(金)より「強く輝くヒロインたち特集」と題し、魅力的な女性キャラクターたちが活躍する人気アニメ3作品の無料一挙放送を実施します。 本特集では、迫力満点のバトルやアクションに加え、自らの信念を貫き、運命を切り開いていくヒロインたちの姿が印象的な作品をピックアップ。 ラインナップは、性格が正反対の少女・錦木千束と井ノ上たきなの…",
+      "link": "https://www.pashplus.jp/anime/509748/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T19:00:55+08:00",
+      "tags": [
+        "新番情報",
+        "特價試玩",
+        "發售日"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-4dc20c91fd",
+      "board": "anime",
+      "title": "慶祝農曆新年！「XBOX 無線控制器 金焰之耀 特別版」開放預購",
+      "summary": "台灣微軟宣布，為迎接即將到來的農曆新年，將於 2027 年 1 月推出以紅金配色為主題的「XBOX 無線控制器－金焰之耀 特別版」，即日起開放預購，建議售價為新台幣 2,290 元。 金焰之耀特別版（Lunar New Year Special Edition）....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317725",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-30T18:56:52+08:00",
+      "tags": [
+        "繁中化",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 4.1,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-4fd960061e",
+      "board": "anime",
+      "title": "《小魔女 DoReMi》MAHO 堂魔法雜貨店快閃活動 12 月 31 日松菸正式登場",
+      "summary": "由有你共創主辦、東映動畫授權的《小魔女 DoReMi》MAHO 堂 魔法雜貨店 POP-UP，將於 2026 年 12 月 31 日至 2027 年 3 月 15 日在台北松山文創園區北向製菸工廠西側登場。 快閃店內把《小魔女 DoReMi》動畫裡的熟悉的 MA....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317706",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-30T17:32:50+08:00",
+      "tags": [
+        "官方公告"
+      ],
+      "aiConfidence": 0.82,
+      "aiQualityScore": 4.05,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-7da8d3fa86",
+      "board": "anime",
+      "title": "《進擊的巨人》片尾曲〈惡魔之子〉創作歌手樋口愛迎出道十週年 4 月 25 日台北開唱",
+      "summary": "演唱《進擊的巨人》片尾曲〈惡魔之子〉的日本創作歌手樋口愛，迎接主流出道 10 週年，將於明年 2 月 24 日推出第二張精選輯「樋口愛Ⅱ」。重新聆聽以前寫的歌曲，竟讓她有些不甘心，直言：「我的對手不是別人，而是當年的自己。」她也宣布將於明年 4 月 25 日帶著樂團再度來台，在 Legacy TERA 開唱。 ....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317704",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-30T17:14:30+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.86,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-9e6cefec55",
+      "board": "anime",
+      "title": "“可愛い地雷系？”と隣り合わせのドキドキスクールコメディ、開幕！ アニメ『地雷なんですか？地原さん』第1話あらすじ＆先行カット",
+      "summary": "2027年1月7日(木)深夜0:26よりMBS/TBS系28局“スーパーアニメイズム TURBO”枠にて全国同時放送となるTVアニメ『地雷なんですか？地原さん』の第1話「地雷なんですか？地原さん」先行カット＆あらすじが公開されました。 本作は、予測不能な地原舞の言動に翻弄されっぱなしの黒木が、彼女の意外な一面を目の当たりにしてイメージを徐々に変化させていく、“可愛い地雷系？”と隣り合わせのドキドキスクールコメディです…",
+      "link": "https://www.pashplus.jp/anime/509728/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T17:00:42+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-cd32032ab4",
+      "board": "anime",
+      "title": "「姫騎士様のヒモ」第1話先行カット公開 新宿駅に大型広告を掲出",
+      "summary": "TVアニメ「姫騎士様のヒモ」第1話の予告映像と先行カットが公開された。魔物によって滅ぼされた王国の姫であり、“深紅の姫騎士”と謳われるアルウィンと、彼女に養われる元冒険者・マシューを軸にした異世界ファ",
+      "link": "https://news.yahoo.co.jp/articles/ac5f090a3737f36f9ff1c603ef217f5420a8f8ef?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T17:00:11+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "PV預告"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-4de998f052",
+      "board": "anime",
+      "title": "「テニプリ」リョーマ愛用の「FILA」を跡部＆幸村も着用!? 青学・氷帝・立海カラーのスニーカー発売",
+      "summary": "アニメ『新テニスの王子様』より、青学・氷帝・立海をイメージした「FILA」とのコラボスニーカーが登場。2027年1月15日（金）より、シュープラザやSPCの一部限定店舗、公式オンラインショップ「kutsu.com」にて発売される。",
+      "link": "https://animeanime.jp/article/2026/12/30/106080.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T16:30:03+08:00",
+      "tags": [
+        "發售日",
+        "官方公告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.75,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-c1058133c6",
+      "board": "anime",
+      "title": "動畫瘋 2027 冬季新番推出《狼與辛香料 第二季》《香格里拉·開拓異境 第三季》等作",
+      "summary": "由巴哈姆特推出的正版線上動畫平台「動畫瘋」，正式發表了確定將與日本同期推出的 2027 年 1 月新番動畫。 新作部分 （以下為首集預....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317695",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-30T16:00:01+08:00",
+      "tags": [
+        "發售日",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-anime-1956b06e4f",
       "board": "anime",
       "title": "「映画キミとアイドルプリキュア♪」1月3日にTOKYO MXで地上波初放送",
@@ -400,43 +569,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-86a3847d0f",
-      "board": "anime",
-      "title": "《碧藍幻想》×《香格里拉・開拓異境》合作活動將於 2027 年 7 月登場 搶先公開「桑樂」插圖",
-      "summary": "負責遊戲企劃、開發、營運事業的 Cygames, Inc.（以下為 Cygames 資訊，總公司位置：東京都澀谷區，常務董事兼執行長：渡邊耕一）近日宣布，與子公司 CyDesignation 共同製作的網路遊戲《碧藍幻想》，將於 2027 年 7 月與電視動畫《香格里拉・開拓異境～糞作獵手挑戰神作～》舉....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317673",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-30T11:42:42+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "新番情報"
-      ],
-      "aiConfidence": 0.77,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-5d471ce901",
-      "board": "anime",
-      "title": "《超異域公主連結☆Re:Dive》將舉辦劇情活動「To be connected 虛擬世界的啟航」",
-      "summary": "台灣碩網網路娛樂（股）公司（So-net Entertainment Taiwan Limited）今（30）日宣布，旗下代理的《超異域公主連結☆Re:Dive》將於 1 月 1 日 16：00 起舉辦劇情活動「To be connected 虛擬世界的啟航」。 【活動】劇情活動「To be....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317671",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-30T11:36:43+08:00",
-      "tags": [
-        "官方公告",
-        "繁中化"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 3.85,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-2dd736d921",
       "board": "anime",
       "title": "「ブルーロック」潔世一、凪誠士郎、蜂楽廻らのギャップがエゴい!? 自撮りから可愛い幼少期のお昼寝まで♪ 缶バッジ付きビスケット発売決定",
@@ -452,25 +584,6 @@
         "新番情報"
       ],
       "aiConfidence": 0.79,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-59a6cabd9a",
-      "board": "anime",
-      "title": "【リコリコ】お正月は千束＆たきなの活躍をプレイバック！ 大人気ガンアクションアニメ『リコリス・リコイル』全話無料一挙放送が元日の1月1日より実施",
-      "summary": "「ABEMA」は、元日の2027年1月1日(金・祝)より、大人気ガンアクションアニメ『リコリス・リコイル』全13話の無料一挙放送を実施します。 今回の無料一挙放送では、性格が正反対の少女・錦木千束と井ノ上たきなの活躍を描くTVアニメ『リコリス・リコイル』全13話を、1月1日(金・祝)午後4時、夜10時、翌1月2日(土)朝4時より、計3回無料一挙放送。放送後1週間は全話無料で楽しめます。…",
-      "link": "https://www.pashplus.jp/anime/509656/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T06:00:50+08:00",
-      "tags": [
-        "新番情報",
-        "特價試玩",
-        "發售日"
-      ],
-      "aiConfidence": 0.95,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -510,82 +623,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-57836d348f",
-      "board": "anime",
-      "title": "「とんがり帽子のアトリエ」白浜鴎のイラストからモチーフ取り入れた新グッズ",
-      "summary": "白浜鴎原作によるTVアニメ「とんがり帽子のアトリエ」のポップアップショップが、2027年1月8日から24日まで東京・ブシロードクリエイティブストア秋葉原本店にて開催される。【画像】「TVアニメ『とんが",
-      "link": "https://news.yahoo.co.jp/articles/d42cf1e022fdb737c57a53bf07d017712fd29b4a?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T18:42:10+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.76,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-94fc4b2fcb",
-      "board": "anime",
-      "title": "【TpGS 27】2027 台北電玩展「桌遊樂園」平面圖公開 《電馭叛客》《鳴潮：對決》等 90 款齊聚",
-      "summary": "2027 台北國際電玩展將於 1 月 21 日至 24 日在南港展覽館 1 館的 1 樓與 4 樓同步開展，主辦單位今日公開受全年齡層玩家歡迎的特色專區桌遊樂園平面圖，現場共有 33 家桌遊企業與海內外工作室攜手帶來超過 90 款作品，包括超過 20 款的知名 IP 集換式卡牌，以及許多首次在台灣亮相的全新桌上....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317658",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-29T17:11:10+08:00",
-      "tags": [
-        "官方公告",
-        "繁中化",
-        "發售日"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 4.1,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-bccbcaa0b3",
-      "board": "anime",
-      "title": "ホロライブ・白上フブキの白上フブキ『White Dawn』がアニメ『凶乱令嬢ニア・リストン』第2クールOP主題歌に決定！ 第13話あらすじ＆先行カットも到着",
-      "summary": "TOKYO MX、MBS、BS日テレにて放送中のTVアニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録』より、第2クールPVや追加キャラクター情報、第13話「お姫様の新企画」あらすじ＆先行カットが公開されました。 本作は可憐にして、凶乱。武を極めた最強令嬢の異世界転生ファンタジーです。かつて神殺しをも成し遂げた大英雄は、死の間際、自分を殺せるほど強い相手と出会うことを夢に見る。だが、待ち受…",
-      "link": "https://www.pashplus.jp/anime/509601/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T17:00:34+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.94,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-cc54effdbf",
-      "board": "anime",
-      "title": "《黑色沙漠 MOBILE》全新地區「烏魯基塔」開放 最高階新星等級「遠古裝備」同步登場",
-      "summary": "由韓國研發商珍艾碧絲製作與發行的《黑色沙漠 MOBILE》於今（29 日）推出全新全新地區「烏魯基塔」與最高階新星等級「遠古裝備／真 : 遠古裝備」，冒險家可前往新地區挑戰強大敵人，並蒐集新星等級裝備製作及強化突破材料。全新 PvE 玩法「黑沙殘影」同步更新，還有一系列聖誕節與新年活動與冒險家共度佳節。 &....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317650",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-29T16:40:19+08:00",
-      "tags": [
-        "RPG",
-        "官方公告",
-        "PV預告"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 4.1,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-8adc6ec07a",
       "board": "anime",
       "title": "「少女革命ウテナ」ウテナ＆アンシーらが決闘☆ミニキャラがかわいい♪ パブミラーやアクスタが当たるオンラインくじ登場【1月5日まで販売中】",
@@ -600,25 +637,6 @@
         "發售日"
       ],
       "aiConfidence": 0.91,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-e3b5d0760c",
-      "board": "anime",
-      "title": "声優・早見沙織、中学3年生のデビューから現在まで― 芸能活動20周年を振り返る！記念書籍が発売決定「私のさまざまな一面をぎゅっと詰め込んだ一冊に」",
-      "summary": "『SPY×FAMILY』ヨル・フォージャー役、『鬼滅の刃』胡蝶しのぶ役などを務める声優・早見沙織の芸能活動20周年記念書籍が、2027年5月20日（木）に発売されることがわかった。",
-      "link": "https://animeanime.jp/article/2026/12/29/106047.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T09:30:03+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "新番情報"
-      ],
-      "aiConfidence": 0.83,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -640,25 +658,6 @@
       ],
       "aiConfidence": 0.79,
       "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-2d9c82a8f5",
-      "board": "anime",
-      "title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」",
-      "summary": "円谷プロダクションは、完全新作アニメーションプロジェクト「NEXT GRIDMAN PROJECT」の制作決定を発表した。コンセプトビジュアルを用いた制作決定PVが配信され、前作『GRIDMAN UNIVERSE』シリーズの雨宮哲監督による応援コメントも公開された。",
-      "link": "https://animeanime.jp/article/2026/12/28/106044.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-28T20:30:03+08:00",
-      "tags": [
-        "官方公告",
-        "PV預告",
-        "新番情報"
-      ],
-      "aiConfidence": 0.86,
-      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -717,6 +716,59 @@
         "PV預告"
       ],
       "aiConfidence": 0.8,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-1d455e70b0",
+      "board": "manga",
+      "title": "惜別～2026年に完結したおもな長期連載マンガ～",
+      "summary": "2026年も年の瀬を迎え、残すところあとわずか。今年もさまざまなマンガの連載が開始され、そして完結した。この記事では年内に完結したマンガから、5年以上連載された作品をおもな長期連載としてピックアップ。",
+      "link": "https://news.yahoo.co.jp/articles/b8a0658c13a4c7b31520bb9188ff2d11efdff8f2?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T18:00:24+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-6d1b62cec4",
+      "board": "manga",
+      "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
+      "summary": "The Assassin Hero's Astra Path manga launched on December 21",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-30T17:38:22+08:00",
+      "tags": [
+        "連載動態",
+        "發售日"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-9b50ebabbd",
+      "board": "manga",
+      "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
+      "summary": "Manga launched in August 2022; volume 7 shipped on December 24",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-30T17:19:41+08:00",
+      "tags": [
+        "單行本",
+        "連載動態"
+      ],
+      "aiConfidence": 0.94,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -791,24 +843,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-2bb8c0444e",
-      "board": "manga",
-      "title": "Piero Karasu, Shimazu's The Saint Teacher's Witchcraft Is Progressive! Manga Ends",
-      "summary": "3rd, final volume ships digitally on February 27",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-30T12:00:00+08:00",
-      "tags": [
-        "連載動態",
-        "單行本"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.4,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-2d4adaf3aa",
       "board": "manga",
       "title": "Silent Hill f Manga Delayed to Late February 2027",
@@ -825,24 +859,6 @@
       ],
       "aiConfidence": 0.92,
       "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-c42349a97f",
-      "board": "manga",
-      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
-      "summary": "Final volume ships on February 26",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-30T10:00:00+08:00",
-      "tags": [
-        "連載動態",
-        "單行本"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.4,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -950,23 +966,6 @@
         "連載動態"
       ],
       "aiConfidence": 0.93,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-cd405d2b8c",
-      "board": "manga",
-      "title": "【イベントレポート】「ヒストリエ」上映会で島﨑信長が熱い思いを吐露「原作の最後まで進んでいけたら」",
-      "summary": "岩明均原作によるTVアニメ「ヒストリエ」の先行上映会が、去る12月24日に東京・新宿バルト9で実施され、エウメネス役の島﨑信長、兄ヒエロニュモス役の鈴木崚汰、カロン役の高木渉、アンティゴノス役の立木文",
-      "link": "https://news.yahoo.co.jp/articles/ce81986a7e2b6a898985d6619a944c18739e06e0?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T09:00:28+08:00",
-      "tags": [
-        "新番情報"
-      ],
-      "aiConfidence": 0.72,
       "aiQualityScore": 4.5,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1097,77 +1096,195 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-615fcf4d5b",
+      "id": "news-game-410c09cf21",
       "board": "game",
-      "title": "劇情導向 RPG《戰鎚 40K：黑暗異端》發售日延期至 2027 年 2 月 25 日",
-      "summary": "《戰鎚 40K：行商浪人》開發商 Owlcat Games 今日宣布，旗下 RPG 新作《戰鎚 40K：黑暗異端（Warhammer 40K: Dark Heresy）》發售日將延期至 2027 年 2 月 25 日發售。 《戰鎚 40K：黑暗異端》是一款以組隊為主的劇情導向 RPG，玩....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317690",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-30T15:06:16+08:00",
+      "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" launches on January 13",
+      "summary": "This update brings in two new S-Rank Agents: Cecilia and Hugie, a free outfit vote for three agents, and more.",
+      "link": "https://www.rpgsite.net/news/22012-zenless-zone-zero-version-3-5-in-our-times-release-date-january-13-new-agents",
+      "sourceId": "rpgsite",
+      "sourceName": "RPG Site",
+      "lang": "en",
+      "publishedAt": "2026-12-30T22:46:00+08:00",
       "tags": [
-        "發售日",
         "RPG",
+        "發售日",
         "官方公告"
       ],
-      "aiConfidence": 0.94,
+      "aiConfidence": 0.91,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-5e3366dcdf",
+      "id": "news-game-f98e77fb74",
       "board": "game",
-      "title": "「七つの大罪：Origin」Ver.3.0大型アップデートで「殲滅状態（アサルトモード）」メリオダスが登場！星の破片最大10,000個がもらえるログインボーナスも",
-      "summary": "ネットマーブルは、アニメーションオープンワールドRPG「七つの大罪：Origin」において、本日12月30日に新キャラクター「殲滅状態（アサルトモード）」メリオダスの追加を含むVer.3.0大型アップデート「New Year’s Festival」を実施した。",
-      "link": "https://www.gamer.ne.jp/news/202612300018/",
+      "title": "「ゼンレスゾーンゼロ」Ver.3.5「われらの時代に」が1月13日に配信！セシリア、ユージーがS級エージェントとして登場―66億ポリクローム山分けイベントも",
+      "summary": "HoYoverseは、都市ファンタジーアクションRPG「ゼンレスゾーンゼロ」のVer.3.5「われらの時代に」を2027年1月13日に配信すると発表した。",
+      "link": "https://www.gamer.ne.jp/news/202612300027/",
       "sourceId": "gamer-ne-jp",
       "sourceName": "Gamer (ゲーマー)",
       "lang": "ja",
-      "publishedAt": "2026-12-30T13:31:00+08:00",
+      "publishedAt": "2026-12-30T20:30:00+08:00",
       "tags": [
-        "RPG"
+        "RPG",
+        "發售日",
+        "官方公告"
       ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.5,
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-5c65e2863c",
+      "id": "news-game-2a73922dec",
       "board": "game",
-      "title": "《明日方舟：終末地》將於 1 月 7 日推出 2.0 全面革新版本「蒼白的終結者」、「羅德島」再度登場",
-      "summary": "由鷹角網絡出品的 3D 即時策略 RPG《明日方舟：終末地》今日宣布，將於 2027 年 1 月 7 日推出全新 2.0 篇章「蒼白的終結者」。適逢遊戲上市後的首個週年，此次更新將帶來四張全新地圖、兩名全新幹員，以及嶄新的探索與戰鬥體驗。在新區域「白堊洲」，工廠建設將邁入全新維度：居民會進駐並運作生產設施、各定居....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317674",
+      "title": "RPG creators in Japan share their aspirations and plans for 2027",
+      "summary": "The creators of Final Fantasy, Persona, Suikoden, and more discuss their aspirations and plans for 2027.",
+      "link": "https://www.rpgsite.net/news/22005-japanese-rpg-creators-aspirations-plans-for-2027-developers-new-games-jrpg",
+      "sourceId": "rpgsite",
+      "sourceName": "RPG Site",
+      "lang": "en",
+      "publishedAt": "2026-12-30T20:30:00+08:00",
+      "tags": [
+        "RPG",
+        "發售日"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-de6adf92d4",
+      "board": "game",
+      "title": "「Dungeons & Dragons: Long Rest Tavern」Steamウィッシュリスト登録数が10万件を突破！冒険者たちをもてなす酒場経営シミュレーション",
+      "summary": "Homo Ludensは、2027年1月22日に発売予定のPC（Steam）向け酒場経営シミュレーションゲーム「Dungeons & Dragons: Long Rest Tavern」のSteamウィッシュリスト登録数が10万件を突破したことを発表、日本語字幕付きの最新ゲームプレイトレーラーを公開した。",
+      "link": "https://www.gamer.ne.jp/news/202612300026/",
+      "sourceId": "gamer-ne-jp",
+      "sourceName": "Gamer (ゲーマー)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T20:22:00+08:00",
+      "tags": [
+        "官方公告",
+        "RPG",
+        "Steam",
+        "發售日"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-03269ac0e6",
+      "board": "game",
+      "title": "獻給唐門子弟的新年禮物！《活俠傳》武俠音樂會公開〈青山舊歌謠〉完整現場演出影片",
+      "summary": "迎接即將到來的 2027 年，主辦《活俠傳》「君所願兮江湖行」武俠音樂會的黑子娛樂今（30）日正式宣布，公開音樂會中〈青山舊歌謠〉的完整單曲現場演出影片，作為送給所有玩家的年末禮物。 由獨立遊戲研發團隊「原始鳥熊 Obb Studio」開發的武俠角色扮演遊戲《活....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317726",
       "sourceId": "gnn",
       "sourceName": "巴哈姆特 GNN",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-30T11:51:37+08:00",
+      "publishedAt": "2026-12-30T19:19:47+08:00",
       "tags": [
-        "發售日",
         "官方公告",
-        "RPG"
+        "RPG",
+        "發售日"
       ],
       "aiConfidence": 0.86,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-6bfa96c84e",
+      "id": "news-game-977faace31",
       "board": "game",
-      "title": "女性向懸疑戀愛 RPG《心跳陷落：戀愛妖妖靈》公開首支世界觀 PV 揭開森羅市異聞",
-      "summary": "由美雅高網路有限公司代理發行的女性向懸疑戀愛 RPG《心跳陷落：戀愛妖妖靈》（iOS／Android），今（30）日公開首支世界觀 PV《天地失序之時》。玩家將以「第七特遣局」新任局長的身分走進人與靈共存的現代都市「森羅市」，在接連發生的超自然事件中調查真相，並與命運交織的角色相遇。官方也預告，雙平台事前預約及....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317669",
+      "title": "オカルトサスペンスADV「覗怪」の限定版特典サントラ「赤い音色」の試聴ムービーが公開！阿保剛氏が手掛けるBGMから6曲をピックアップ",
+      "summary": "MAGES.は、2027年2月25日に発売予定のNintendo Switch 2/PS5向けオカルトサスペンスアドベンチャーゲーム「覗怪（シカイ）」について、パッケージ限定版特典のオリジナルサウンドトラック「赤い音色」の試聴ムービーを公開した。",
+      "link": "https://www.gamer.ne.jp/news/202612300024/",
+      "sourceId": "gamer-ne-jp",
+      "sourceName": "Gamer (ゲーマー)",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T19:17:00+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "單行本",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-27d0fa67e7",
+      "board": "game",
+      "title": "《笑死了，我家隔壁是魔王城 www》公開正式版發售前更新路線圖 新魔王情報搶先看",
+      "summary": "遊戲廠商 One or Eight 公開村莊建設 × 動作 RPG《笑死了，我家隔壁是魔王城 www》正式版預計於 2027 年 11 月發售，近日搶先公開發售前更新路線圖。 【以下內容為廠商提供資料原文】 2027 年，本作計....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317723",
       "sourceId": "gnn",
       "sourceName": "巴哈姆特 GNN",
       "lang": "zh-TW",
-      "publishedAt": "2026-12-30T11:30:01+08:00",
+      "publishedAt": "2026-12-30T18:50:15+08:00",
       "tags": [
         "官方公告",
-        "PV預告",
-        "RPG",
-        "文字冒險"
+        "發售日",
+        "RPG"
       ],
-      "aiConfidence": 0.89,
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-9cae4ed8ee",
+      "board": "game",
+      "title": "生存動作 Roguelike 遊戲《差使：黃昏引魂人》新增地獄「黑暗地獄」",
+      "summary": "南韓獨立遊戲團隊 Act Seven Entertainment 旗下生存動作 Roguelike 遊戲《差使：黃昏引魂人（CHASA : Twilight Reaper）》今日新增地獄「黑暗地獄」，當玩家通關第 20 章後將可解鎖挑戰。另外，官方宣布遊戲自 11 月 25 日在 Steam 平台展開搶先體驗....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317721",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-30T18:42:52+08:00",
+      "tags": [
+        "RPG",
+        "官方公告",
+        "Steam"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-e91f1edef9",
+      "board": "game",
+      "title": "《魔物娘世界 2040》推出搶先體驗更新「v0.2.0」 新增養成與交流系統、可與同伴魔物娘對話",
+      "summary": "遊戲開發團隊 Ludorea games 旗下正在 Steam 平台展開搶先體驗的動作冒險遊戲《魔物娘世界 2040（暫譯，原：Monster Girls Survival & Craft 2040）》推出「v0.2.0」更新，加入魔物娘的養成與交流系統，玩家現在可以與成為同伴的魔物娘對話，或是觸摸她們....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317717",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-30T18:22:57+08:00",
+      "tags": [
+        "RPG",
+        "官方公告",
+        "發售日",
+        "Steam"
+      ],
+      "aiConfidence": 0.92,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-28cbfc5e8c",
+      "board": "game",
+      "title": "《龍之劍：覺醒》累計銷量突破 50 萬套 確認開發 PS5 / Switch 2 版",
+      "summary": "韓國遊戲開發商 Hound13 宣布，旗下開放世界動作角色扮演遊戲《龍之劍：覺醒（DragonSword : Awakening）》自今年 7 月 23 日在 PC（Steam）平台推出以來，累計銷量已突破 50 萬套，目前正在籌備 PS5 及 Nintendo Switch 2 版本。 《....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317714",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-30T18:09:17+08:00",
+      "tags": [
+        "RPG",
+        "Steam",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.95,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1209,24 +1326,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-d35b488d50",
-      "board": "game",
-      "title": "「アークナイツ：エンドフィールド」大規模リニューアルバージョン「蒼白の終焉」の詳細が公開！ロドスのリーダーとなったワルファリンが登場",
-      "summary": "GRYPHLINEは、PS5/iOS/Android/PC向けに配信中の3Dリアルタイム戦略RPG「アークナイツ：エンドフィールド」について、本日12月29日に配信した予告特別番組で、大規模リニューアルバージョン「蒼白の終焉」の詳細を公開した。",
-      "link": "https://www.gamer.ne.jp/news/202612290043/",
-      "sourceId": "gamer-ne-jp",
-      "sourceName": "Gamer (ゲーマー)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T22:21:00+08:00",
-      "tags": [
-        "官方公告",
-        "RPG"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-194f8e316a",
       "board": "game",
       "title": "Arknights: Endfield Version 2.0 launches on January 7",
@@ -1262,44 +1361,6 @@
       ],
       "aiConfidence": 0.93,
       "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-94e65cc985",
-      "board": "game",
-      "title": "《Fate/EXTRA Record》公開競技區介紹影片 搶先一窺付費 DLC 髮型及服裝",
-      "summary": "由 TYPE-MOON 企劃、Meteorise 協力開發、Aniplex 發行的迷宮探索型角色扮演遊戲《Fate/EXTRA Record》於 12 月 28 日公開最新「競技區」介紹影片，除了展示目前體驗版中可遊玩的第一回戰，也搶先揭露後續等待玩家挑戰的戰鬥舞台，以及透過付費下載內容（DLC）取得的髮型及服....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317667",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-29T19:08:21+08:00",
-      "tags": [
-        "官方公告",
-        "RPG",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-bee1ecc3b4",
-      "board": "game",
-      "title": "《勝利女神：妮姬》x 美國 Beard Papa’s 展開聯名合作 推出四款角色主題泡芙與限定周邊",
-      "summary": "泡芙專賣店 Beard Papa’s 宣布，將與 SHIFT UP 旗下射擊 RPG《勝利女神：妮姬》展開限時聯名合作，推出以遊戲角色為主題的限定口味泡芙、聯名周邊與粉絲活動。活動預計於 2027 年 1 月 8 日至 2 月 4 日在美國參與活動的 Beard Papa’s 門市舉行。....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317663",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-29T17:58:17+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "RPG"
-      ],
-      "aiConfidence": 0.86,
-      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1397,24 +1458,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-251eac7b89",
-      "board": "game",
-      "title": "注目の“誰もいなくなった東京”探索ゲーム『Tokyo Stories』ついに2027年発売へ。無期限延期から「再始動」経て、いよいよ出る",
-      "summary": "ハピネットは12月25日、ドリコムが企画・開発をおこない、CharacterBankが開発協力するアドベンチャーゲーム『Tokyo Stories』を2027年中の発売を目指し開発中であることを明かした。",
-      "link": "https://automaton-media.com/articles/newsjp/20261228-487427/",
-      "sourceId": "automaton-ja",
-      "sourceName": "AUTOMATON (日本版)",
-      "lang": "ja",
-      "publishedAt": "2026-12-28T09:17:06+08:00",
-      "tags": [
-        "發售日",
-        "文字冒險"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-ae714be0a0",
       "board": "game",
       "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
@@ -1450,42 +1493,6 @@
         "PV預告"
       ],
       "aiConfidence": 0.96,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-ed325decea",
-      "board": "game",
-      "title": "White Album 2: Visual Enhanced releases for Nintendo Switch and PC via Steam on March 25",
-      "summary": "The new PC release of this enhanced edition will also exclusively include additional language support, including English.",
-      "link": "https://www.rpgsite.net/news/21996-white-album-2-visual-enhanced-releases-for-nintendo-switch-pc-via-steam-on-march-25",
-      "sourceId": "rpgsite",
-      "sourceName": "RPG Site",
-      "lang": "en",
-      "publishedAt": "2026-12-24T20:00:00+08:00",
-      "tags": [
-        "RPG",
-        "Steam"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-fe71cfb206",
-      "board": "game",
-      "title": "Monster Hunter Rise is already being removed from Netflix Games next week after launching last month",
-      "summary": "Netflix's game page lists it being removed on December 30 (or 29 depending on your timezone).",
-      "link": "https://www.rpgsite.net/news/21999-monster-hunter-rise-netflix-delisting-date-mobile-iphone-android",
-      "sourceId": "rpgsite",
-      "sourceName": "RPG Site",
-      "lang": "en",
-      "publishedAt": "2026-12-23T23:38:00+08:00",
-      "tags": [
-        "RPG",
-        "發售日"
-      ],
-      "aiConfidence": 0.94,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     }
