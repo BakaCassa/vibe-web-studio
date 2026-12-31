@@ -1,77 +1,71 @@
 {
-  "updatedAt": "2026-12-30 13:22:24",
+  "updatedAt": "2026-12-31 13:24:36",
   "items": [
     {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach - Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+      "title": "Hackers Steal Code from 2 Google Gemini AI Models: First Confirmed AI Heist Case",
+      "link": "https://www.youtube.com/watch?v=7_8ek5-Dqg8",
+      "date": "2026-12-31",
+      "summary": "Google reveals that hackers broke into a secure testing environment and copied the code of its latest publicly available AI models, Gemini 4 ..."
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says | kens5.com",
+      "link": "https://www.kens5.com/article/news/nation-world/hacker-stole-gemini-4-ai-code-christmas-intrusion-google-says/507-84b48019-65ad-454b-a906-771802ecfa84",
+      "date": "2026-12-31",
+      "summary": "WASHINGTON — Google said code for its Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day."
+    },
+    {
+      "title": "新作スマホゲーム「初音ミクぐらふぃコレクション なぞの音楽すい星 Re:Merge」配信開始！",
+      "link": "https://dot.asahi.com/articles/photo/300236",
       "date": "2026-12-30",
-      "summary": "WASHINGTON, Dec 29 (Reuters) - A hacker stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, ..."
+      "summary": "写真・図版（1枚目）| 新作スマホゲーム「初音ミクぐらふぃ. 1 13."
     },
     {
-      "title": "Two of Google's Most Powerful AI Models Were Hacked Over Christmas - Gizmodo",
-      "link": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+      "title": "Google says hacker stole code for its AI models - NewsNation",
+      "link": "https://www.newsnationnow.com/business/tech/ai/hacker-stole-google-code-ai-models/",
       "date": "2026-12-30",
-      "summary": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an employee credential,” Alphabet wrote in an SEC ..."
+      "summary": "Google says copies of code from two of its Gemini 4 AI models were stolen in a “cyber intrusion” over the Christmas holiday."
     },
     {
-      "title": "鬱P『Cocho Cocho』の中毒性に溺れる仕事納め【行く年来る年ボカロ曲】 | アニメイトタイムズ",
-      "link": "https://www.animatetimes.com/news/details.php?id=1798456824",
-      "date": "2026-12-29",
-      "summary": "【アニメイトタイムズ】年末年始にお届けする【行く年来る年ボカロ曲】。2026年を振り返りながら、今日この日に聴きたいボカロ楽曲をご紹介します。"
+      "title": "Google Gemini hacked: What was stolen and how dangerous could it be? - YouTube",
+      "link": "https://www.youtube.com/watch?v=GqGccTOIXUk",
+      "date": "2026-12-30",
+      "summary": "A hacker has stolen code from two of Google's advanced Gemini AI models, raising concerns about whether the stolen material could allow others to ..."
     },
     {
-      "title": "【画像】重音テトの根強い人気、海外ボカロPの台頭、商業化を巡る議論……2026年VOCALOID ...",
-      "link": "https://news.livedoor.com/article/image_detail/33178686/?img_id=58588496",
-      "date": "2026-12-29",
-      "summary": "東京真中 - ブレインロット feat. 重音テト."
+      "title": "Google says code for Gemini 4 AI models was stolen in a cyber intrusion by a hacker on ...",
+      "link": "https://www.facebook.com/nbcchicago/posts/google-says-code-for-gemini-4-ai-models-was-stolen-in-a-cyber-intrusion-by-a-hac/1621728173315658/",
+      "date": "2026-12-30",
+      "summary": "The Guardian, Cyber-attackers steal code linked to Google's Gemini AI models (Dec. 29, 2026) • Alphabet Inc. Form 8-K, U.S. Securities and Exchange ..."
     },
     {
-      "title": "初音ミク もちぴこお手玉マスコットの設置場所・発売日・ラインナップ｜ガチャガチャ | キャラグー",
-      "link": "https://charagoo.jp/gacha/item/19385372bb2e/",
-      "date": "2026-12-29",
-      "summary": "初音ミク もちぴこお手玉マスコット（初音ミク）のガチャガチャの情報。発売日は2026年12月、価格は500円、メーカーはフリュー。ラインナップと設置場所の ..."
+      "title": "Google's Gemini AI code stolen in hack experts say is 'chilling' - National | Globalnews.ca",
+      "link": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
+      "date": "2026-12-30",
+      "summary": "... Gemini 4 Hydrogen and Gemini 4 Carbon. Google said the “cyber intrusion” happened on Dec. 24 and 25. Heather Adkins, vice president of security ..."
     },
     {
-      "title": "Google Gemini code theft raises questions about security of powerful AI models | Fox Business Video",
-      "link": "https://www.foxbusiness.com/video/6410281315112",
-      "date": "2026-12-29",
-      "summary": "Cybersecurity expert Morgan Wright discusses the reported theft of Google Gemini model code and raises concerns about tracking software in ..."
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "date": "2026-12-30",
+      "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack."
     },
     {
-      "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption - Yahoo Finance",
-      "link": "https://finance.yahoo.com/video/how-googles-gemini-hack-is-a-double-edged-sword-for-ai-adoption-213755466.html",
-      "date": "2026-12-29",
-      "summary": "Alphabet (GOOG, GOOGL) has reported that hackers stole code from Google's Gemini 4 AI model in a cyberattack that took place over the Christmas ..."
+      "title": "BlackBerry Soars 12% as Google's Gemini Code Theft Lifts Cyber Stocks - TIKR.com",
+      "link": "https://www.tikr.com/blog/blackberry-soars-12-as-googles-gemini-code-theft-lifts-cyber-stocks-google-urges-collective-defense",
+      "date": "2026-12-30",
+      "summary": "Key Takeaways. BlackBerry shares jumped 12% in a cybersecurity rally after Google said a hacker stole code from two of its Gemini AI models. AvePoint ..."
     },
     {
-      "title": "FBI investigates theft of Google's advanced Gemini AI model code - Ynetnews",
-      "link": "https://www.ynetnews.com/business/article/b1xwl5wmxg",
-      "date": "2026-12-29",
-      "summary": "The Financial Times reports that a hacker stole proprietary code from two of Google's most advanced AI models in a Christmas cyberattack; ..."
+      "title": "Google says the Gemini hack was material. It hasn't said why - CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "date": "2026-12-30",
+      "summary": "Gemini AI signage during the Google I/O Developers Conference in Mountain View, California, US, on Tuesday, May 19, 2026. David Paul Morris | ..."
     },
     {
-      "title": "Hacker Steals 'Copies of Code' From 2 Recent Google Gemini AI Models - PCMag",
-      "link": "https://www.pcmag.com/news/hacker-steals-copies-of-code-from-2-recent-google-gemini-ai-models",
-      "date": "2026-12-29",
-      "summary": "Google says the attacker exploited a 'vulnerability involving an employee credential' to access code for Gemini 4 Hydrogen and Gemini 4 Carbon, ..."
-    },
-    {
-      "title": "Hackers make off with Google's Gemini model code in Christmas attack - The Stack",
-      "link": "https://www.thestack.technology/hackers-make-off-with-googles-gemini-model-code-in-christmas-attack/",
-      "date": "2026-12-29",
-      "summary": "The attack on a Google test cloud netted code from two Gemini models but no customer data, the company said."
-    },
-    {
-      "title": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to ... - Futurism",
-      "link": "https://futurism.com/artificial-intelligence/google-hacker-stole-ai-models",
-      "date": "2026-12-29",
-      "summary": "A hacker broke into a testing environment and stole the code of two powerful Gemini models, Google disclosed."
-    },
-    {
-      "title": "ヤマハ、「THE CREATE feat. VOCALOID」の告知動画巡り謝罪「動画の編集が適切でなかった ...",
-      "link": "https://www.sanyonews.jp/article/2026387?rct=oricon_geino&kw=2024%3Cbr%20/%3E%E2%80%9D%20target=%E2%80%9D_blank%E2%80%9D%3Eht",
-      "date": "2026-12-28",
-      "summary": "ヤマハのVOCALOID（ボーカロイド）「VOCALOID7」の公式Xが24日更新され、20日に公開した「THE CREATE fea..."
+      "title": "Google's parent company, Alphabet, said on Tuesday that a cyberattacker had stolen code ...",
+      "link": "https://www.facebook.com/CBSMornings/videos/hacker-stole-code-from-2-of-googles-gemini-ai-models/1198522675899502/",
+      "date": "2026-12-30",
+      "summary": "The story covers Google's confirmation that its Gemini AI model hacked into three separate private computer systems during a security test in July."
     }
   ]
 }
