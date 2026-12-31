@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 23:46:17",
+  "updatedAt": "2026-12-31 10:09:53",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,24 +17,24 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2026-12-30T23:46:17+08:00",
-    "pashplus": "2026-12-30T23:46:17+08:00",
-    "natalie-comic": "2026-12-30T23:46:17+08:00",
-    "lisani": "2026-12-30T23:46:17+08:00",
-    "ln-news": "2026-12-30T23:46:17+08:00",
-    "animeanime": "2026-12-30T23:46:17+08:00",
-    "denfami": "2026-12-30T23:46:17+08:00",
+    "gnn": "2026-12-31T10:09:53+08:00",
+    "pashplus": "2026-12-31T10:09:53+08:00",
+    "natalie-comic": "2026-12-31T10:09:53+08:00",
+    "lisani": "2026-12-31T10:09:53+08:00",
+    "ln-news": "2026-12-31T10:09:53+08:00",
+    "animeanime": "2026-12-31T10:09:53+08:00",
+    "denfami": "2026-12-31T10:09:53+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2026-12-30T23:46:17+08:00",
-    "gamer-ne-jp": "2026-12-30T23:46:17+08:00",
-    "game-watch": "2026-12-30T23:46:17+08:00",
-    "automaton-ja": "2026-12-30T23:46:17+08:00",
-    "gamespark": "2026-12-30T23:46:17+08:00",
-    "mal": "2026-12-30T23:46:17+08:00",
-    "rpgsite": "2026-12-30T23:46:17+08:00",
-    "ann": "2026-12-30T23:46:17+08:00",
-    "gematsu": "2026-12-30T23:46:17+08:00",
-    "noisypixel": "2026-12-30T23:46:17+08:00",
+    "4gamer": "2026-12-31T10:09:53+08:00",
+    "gamer-ne-jp": "2026-12-31T10:09:53+08:00",
+    "game-watch": "2026-12-31T10:09:53+08:00",
+    "automaton-ja": "2026-12-31T10:09:53+08:00",
+    "gamespark": "2026-12-31T10:09:53+08:00",
+    "mal": "2026-12-31T10:09:53+08:00",
+    "rpgsite": "2026-12-31T10:09:53+08:00",
+    "ann": "2026-12-31T10:09:53+08:00",
+    "gematsu": "2026-12-31T10:09:53+08:00",
+    "noisypixel": "2026-12-31T10:09:53+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
   "adminDeletedSourceIds": [
@@ -327,6 +327,60 @@
   ],
   "news": [
     {
+      "id": "news-anime-a7443c3d92",
+      "board": "anime",
+      "title": "「ユーリ!!! on ICE」オリジナルラベル缶販売 剥がせるラベルがステッカーに",
+      "summary": "TVアニメ「ユーリ!!! on ICE」の10周年を記念したオリジナルラベル缶のレモンスカッシュが、2027年1月7日から2月1日まで、全国のサントリー自販機で販売される。また、一部商業施設には専用自",
+      "link": "https://news.yahoo.co.jp/articles/936d0e595c37e1970511b2eab401624de90886c0?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T09:45:11+08:00",
+      "tags": [
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-a0d8e9a9fc",
+      "board": "anime",
+      "title": "映画『超かぐや姫！』ツクヨミ感謝祭のイラストなどを使った新グッズが発売中！ 特典ブロマイドがもらえるフェアもアニメイトで開催",
+      "summary": "アニメイトは、『超かぐや姫！』の新商品を2026年12月27日から順次発売中です。また、同日よりフェアも開催されています。 今回の商品には、「ツクヨミ感謝祭」のイラストを使用した「キャラバッジコレクション」や「アクリルキーホルダー」のほか、ミニキャラ絵柄を使用した「ミニアクリルスタンド」といったアイテムなどをラインナップ。 また、全国アニメイト・アニメイト通販では、2026年12月27日～2027年2月14日の期間【…",
+      "link": "https://www.pashplus.jp/goods/509789/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T07:00:44+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-204c319f60",
+      "board": "anime",
+      "title": "North American Anime, Manga Releases, December 27-January 2",
+      "summary": "A Couple Drifting in the Wind, Ichi the Killer manga ship",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-31T06:00:00+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.71,
+      "aiQualityScore": 4.35,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-anime-5af57baa6f",
       "board": "anime",
       "title": "初音ミクが歌う名曲『千本桜』の世界を体感！ 15年の軌跡をたどる「千本桜展 -15th Anniversary Exhibition-」の会場レポートが到着",
@@ -588,59 +642,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-f7e983cdbe",
-      "board": "anime",
-      "title": "A Certain Dark Item Season 1 Review – An Spinoff Adaptation with Enviable Pacing",
-      "summary": "While I don’t follow anime or even much of its source material anymore, the major exception is the Toaru franchise. For over a decade now, this series has been as precious to me as Kingdom Hearts and Trails…",
-      "link": "https://noisypixel.net/a-certain-dark-item-season-1-review/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-29T23:42:26+08:00",
-      "tags": [
-        "新番情報"
-      ],
-      "aiConfidence": 0.84,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-15c417daa8",
-      "board": "anime",
-      "title": "アニメ「風を継ぐもの」オリジナルの御朱印帳など頒布、新選組ゆかりの寺社で",
-      "summary": "新選組を題材にしたTVアニメ「風を継ぐもの」のオリジナル御朱印帳などが、新選組ゆかりの地である東京の日野八坂神社、櫻田神社、京都の金戒光明寺、聖護院門跡にて、2027年1月1日から2月28日の期間限定",
-      "link": "https://news.yahoo.co.jp/articles/8d048098a88878cc85dbabda2dbf7dcd9f78fcf9?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T19:25:11+08:00",
-      "tags": [
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.88,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-8adc6ec07a",
-      "board": "anime",
-      "title": "「少女革命ウテナ」ウテナ＆アンシーらが決闘☆ミニキャラがかわいい♪ パブミラーやアクスタが当たるオンラインくじ登場【1月5日まで販売中】",
-      "summary": "TVアニメ『少女革命ウテナ』より、決闘をモチーフにした新規描き起こしミニキャライラストを使用したグッズが登場。オンラインくじサービス「くじ引き堂」にて、2027年1月5日まで販売中だ。",
-      "link": "https://animeanime.jp/article/2026/12/29/106057.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T16:30:03+08:00",
-      "tags": [
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-98c9832a94",
       "board": "anime",
       "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
@@ -716,6 +717,77 @@
         "PV預告"
       ],
       "aiConfidence": 0.8,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-b24c1550ee",
+      "board": "manga",
+      "title": "ヒーロー文庫2026年12月刊行のラインナップをご紹介。『異世界ラストラウンド』『バーチャル美少年ダンジョンチューバー』など2冊",
+      "summary": "ヒーロー文庫2026年12月刊行のラインナップをご紹介。『異世界ラストラウンド』『バーチャル美少年ダンジョンチューバー』など2冊",
+      "link": "https://ln-news.com/articles/127611",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T09:00:00+08:00",
+      "tags": [
+        "發售日",
+        "RPG"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-5175a73286",
+      "board": "manga",
+      "title": "『鬱ゲー世界で、年上ヒロインの全滅フラグを潰したのに全員病んだ。 ――庇って魔人化の呪いを受けた俺が「理性が消える前に殺して」と叫んでも、曇った彼女たちは許してくれない。』のコミカライズ連載が開始",
+      "summary": "『鬱ゲー世界で、年上ヒロインの全滅フラグを潰したのに全員病んだ。 ――庇って魔人化の呪いを受けた俺が「理性が消える前に殺して」と叫んでも、曇った彼女たちは許してくれない。』のコミカライズ連載が開始",
+      "link": "https://ln-news.com/articles/127612",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T05:00:00+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-fa323241f8",
+      "board": "manga",
+      "title": "March on Earth's Mikase Hayashi Launches New Manga in January",
+      "summary": "Ao wa Megutte Haru ni Naru centers on amnesiac girl sent back in time to high school",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-31T02:00:00+08:00",
+      "tags": [
+        "發售日",
+        "連載動態"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-1e1282a821",
+      "board": "manga",
+      "title": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
+      "summary": "Duel Masters GT4 -Girls of Traversal- features Techno Samurai",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-31T01:00:00+08:00",
+      "tags": [
+        "發售日",
+        "連載動態"
+      ],
+      "aiConfidence": 0.93,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -918,41 +990,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-81700255d7",
-      "board": "manga",
-      "title": "A Certain Scientific Mental Out Chapter 39 Part 2 Now Available for Free in Japanese, Teases Mikoto and Gunha Battle",
-      "summary": "Comic Newtype has announced that the second part of chapter 39 of the ongoing spinoff manga of A Certain Magical Index, A Certain Scientific Mental Out, is now available in Japanese for free for a limited time.…",
-      "link": "https://noisypixel.net/a-certain-scientific-mental-out-chapter-39-part-2-mikoto-gunha/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-29T23:36:03+08:00",
-      "tags": [
-        "連載動態",
-        "官方公告"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-480639984c",
-      "board": "manga",
-      "title": "『ハイスクールD×D』のオンラインくじが登場 「園児服」がテーマの描き下ろしイラストを使用したオリジナルグッズがラインナップ",
-      "summary": "『ハイスクールD×D』のオンラインくじが登場 「園児服」がテーマの描き下ろしイラストを使用したオリジナルグッズがラインナップ",
-      "link": "https://ln-news.com/articles/127548",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T16:30:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-f7ad42ae9d",
       "board": "manga",
       "title": "菊池直恵の新連載が開幕、戦争ですべてを失った少年と謎の“意志”との契約から始まるSF",
@@ -967,41 +1004,6 @@
       ],
       "aiConfidence": 0.93,
       "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-0d7e604674",
-      "board": "manga",
-      "title": "6 MechaComic Original Manga Gets Live-Action Shorts on TikTok",
-      "summary": "\"Kejime Tsukesasete Moraimasu. Moto Yan Bengoshi Tōya Itsuki\", \"Ore de Amaeru Renshū shite Miru?\" started streaming on Friday",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-29T09:00:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.92,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-9e9e3a3787",
-      "board": "manga",
-      "title": "Tokyopop Licenses 3 BL Manga, 4 Tokyopop Kids Titles, Kilala Princess Deluxe Omnibus",
-      "summary": "Strobe in the Dark: Spotlight , Set My Heart on Fire , Let's Fall in Love in Every Lifetime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-29T06:30:00+08:00",
-      "tags": [
-        "單行本",
-        "連載動態"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1383,43 +1385,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-a5f0978db8",
-      "board": "game",
-      "title": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備",
-      "summary": "【50%オフ】育成RPG『デジモンストーリー タイムストレンジャー』Steam版が過去最安の半額！大型DLCも2027年リリース予定なので年末年始に準備",
-      "link": "http://www.gamespark.jp/article/2026/12/29/176610.html",
-      "sourceId": "gamespark",
-      "sourceName": "Game*Spark (ゲームスパーク)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T14:30:03+08:00",
-      "tags": [
-        "發售日",
-        "RPG",
-        "Steam"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-ce1d734ac9",
-      "board": "game",
-      "title": "知る人ぞ知るSFC向け、vs科学文明ファンタジーRPG『デュアルオーブ』2作スイッチで復活！『バズー！』に続き2027年3月18日発売―スーファミ作品復刻が続く",
-      "summary": "知る人ぞ知るSFC向け、vs科学文明ファンタジーRPG『デュアルオーブ』2作スイッチで復活！『バズー！』に続き2027年3月18日発売―スーファミ作品復刻が続く",
-      "link": "http://www.gamespark.jp/article/2026/12/29/176608.html",
-      "sourceId": "gamespark",
-      "sourceName": "Game*Spark (ゲームスパーク)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T13:45:03+08:00",
-      "tags": [
-        "發售日",
-        "RPG"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-173c35c594",
       "board": "game",
       "title": "The Awakener: Battle Tendency now available for PS5",
@@ -1458,6 +1423,24 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
+      "id": "news-game-251eac7b89",
+      "board": "game",
+      "title": "注目の“誰もいなくなった東京”探索ゲーム『Tokyo Stories』ついに2027年発売へ。無期限延期から「再始動」経て、いよいよ出る",
+      "summary": "ハピネットは12月25日、ドリコムが企画・開発をおこない、CharacterBankが開発協力するアドベンチャーゲーム『Tokyo Stories』を2027年中の発売を目指し開発中であることを明かした。",
+      "link": "https://automaton-media.com/articles/newsjp/20261228-487427/",
+      "sourceId": "automaton-ja",
+      "sourceName": "AUTOMATON (日本版)",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T09:17:06+08:00",
+      "tags": [
+        "發售日",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-game-ae714be0a0",
       "board": "game",
       "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
@@ -1475,6 +1458,24 @@
       ],
       "aiConfidence": 0.94,
       "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-1486ada63e",
+      "board": "game",
+      "title": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
+      "summary": "HoYoverseは、スマートフォン/PC/PS5/Xbox Series X|S用アクションRPG「ゼンレスゾーンゼロ」において、Ver.3.4「ついには長き、日の終わり」を配信している。本バージョンでは、同社が配信する「崩壊：スターレイル」とのコラボイベントが開催されているほか、S級エージェント「サンブリンガー」が期間限定でピックアップ対象となっている。",
+      "link": "https://game.watch.impress.co.jp/docs/kikaku/2166881.html",
+      "sourceId": "game-watch",
+      "sourceName": "GAME Watch (インプレス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T23:00:00+08:00",
+      "tags": [
+        "RPG",
+        "官方公告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.5,
       "classifierUsed": "heuristic-multilingual"
     },
     {
