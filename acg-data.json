@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 18:12:49",
+  "updatedAt": "2027-01-01 02:24:38",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,24 +17,24 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2026-12-31T18:12:49+08:00",
-    "pashplus": "2026-12-31T18:12:49+08:00",
-    "natalie-comic": "2026-12-31T18:12:49+08:00",
-    "lisani": "2026-12-31T18:12:49+08:00",
-    "ln-news": "2026-12-31T18:12:49+08:00",
-    "animeanime": "2026-12-31T18:12:49+08:00",
-    "denfami": "2026-12-31T18:12:49+08:00",
+    "gnn": "2027-01-01T02:24:38+08:00",
+    "pashplus": "2027-01-01T02:24:38+08:00",
+    "natalie-comic": "2027-01-01T02:24:38+08:00",
+    "lisani": "2027-01-01T02:24:38+08:00",
+    "ln-news": "2027-01-01T02:24:38+08:00",
+    "animeanime": "2027-01-01T02:24:38+08:00",
+    "denfami": "2027-01-01T02:24:38+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2026-12-31T18:12:49+08:00",
-    "gamer-ne-jp": "2026-12-31T18:12:49+08:00",
-    "game-watch": "2026-12-31T18:12:49+08:00",
-    "automaton-ja": "2026-12-31T18:12:49+08:00",
-    "gamespark": "2026-12-31T18:12:49+08:00",
-    "mal": "2026-12-31T18:12:49+08:00",
-    "rpgsite": "2026-12-31T18:12:49+08:00",
-    "ann": "2026-12-31T18:12:49+08:00",
-    "gematsu": "2026-12-31T18:12:49+08:00",
-    "noisypixel": "2026-12-31T18:12:49+08:00",
+    "4gamer": "2027-01-01T02:24:38+08:00",
+    "gamer-ne-jp": "2027-01-01T02:24:38+08:00",
+    "game-watch": "2027-01-01T02:24:38+08:00",
+    "automaton-ja": "2027-01-01T02:24:38+08:00",
+    "gamespark": "2027-01-01T02:24:38+08:00",
+    "mal": "2027-01-01T02:24:38+08:00",
+    "rpgsite": "2027-01-01T02:24:38+08:00",
+    "ann": "2027-01-01T02:24:38+08:00",
+    "gematsu": "2027-01-01T02:24:38+08:00",
+    "noisypixel": "2027-01-01T02:24:38+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
   "adminDeletedSourceIds": [
@@ -327,6 +327,119 @@
   ],
   "news": [
     {
+      "id": "news-anime-50a70cc6fd",
+      "board": "anime",
+      "title": "「勇者パーティを追い出された器用貧乏II」は7月放送、ビジュアルにフウカ登場",
+      "summary": "TVアニメ「勇者パーティを追い出された器用貧乏」2期「勇者パーティを追い出された器用貧乏II」の放送時期が、7月に決定。同作のティザービジュアルが公開された。「勇者パーティを追い出された器用貧乏」は、",
+      "link": "https://news.yahoo.co.jp/articles/363f47538f3057de7605c5c7d5744657152b7de2?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T23:00:12+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "RPG",
+        "PV預告"
+      ],
+      "aiConfidence": 0.89,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-50db3de2da",
+      "board": "anime",
+      "title": "「男の人っていつもそうですね…！」のアニメ「ゾンビのあふれた世界で俺だけが襲われない」2027年1月1日放送開始！【2027冬アニメ】「限界突破版」「ギリ見せ版」「健全版」の3バージョンを展開",
+      "summary": "アニメ「ゾンビのあふれた世界で俺だけが襲われない」が、AT-Xにて2027年1月1日より毎週金曜25時～放送開始となる（限界突破版）。配信は「限界突破版」「ギリ見せ版」「健全版」の3バージョンを展開し、限界突破版・ギリ見せ版はAnimeFesta（1月1日25時30分～）とアニメタイムズ（1月4日24時～）にて2社独占配信、健全版はdアニメストア、アニメタイムズ（1月1日25時～）ほか各配信サービスにて順次配信される…",
+      "link": "https://game.watch.impress.co.jp/docs/news/2168663.html",
+      "sourceId": "game-watch",
+      "sourceName": "GAME Watch (インプレス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T23:00:00+08:00",
+      "tags": [
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.85,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-c96f9b6d2e",
+      "board": "anime",
+      "title": "「Fate/EXTRA Record」×「藤丸立香はわからない」コラボショートアニメ公開",
+      "summary": "ゲーム「Fate/EXTRA Record」のオープニング映像と主題歌情報が解禁。合わせてショートアニメ「『Fate/EXTRA Record』岸波白野はわからせたい #1」も公開された。【動画】「F",
+      "link": "https://news.yahoo.co.jp/articles/d385b92c6341db38bba9275c93937537da244ca4?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T21:35:11+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "PV預告"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-2b0cdade8a",
+      "board": "anime",
+      "title": "アニメ『〈物語〉シリーズ オフ＆モンスターシーズン』続編制作決定！ 「宵物語 まよいスネイル」予告映像公開",
+      "summary": "『〈物語〉シリーズ オフ＆モンスターシーズン』より、新エピソード「宵物語 まよいスネイル」の制作が決定。年末SP放送後に予告映像が公開されました。 西尾維新さんによる小説を『魔法少女まどか☆マギカ』などを手掛けるアニメーションスタジオ「シャフト」により映像化した『〈物語〉シリーズ』。大晦日12月31日には最新シリーズ『〈物語〉シリーズ オフ＆モンスターシーズン』より、「業物語 かれんオウガ」がスペシャル放送されました…",
+      "link": "https://www.pashplus.jp/anime/509937/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T21:00:17+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "PV預告"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-fa21cd1d7d",
+      "board": "anime",
+      "title": "'Monogatari Series: Off & Monster Season' New Episode 'Yoimonogatari: Mayoi Snail' in Production",
+      "summary": "Production company Aniplex announced a new episode for the Monogatari Series: Off & Monster Season anime series on Thursday, subtitled Yoimonogatari: Mayoi Snail. A teaser trailer for the episode was…",
+      "link": "https://myanimelist.net/news/75116406?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T21:00:03+08:00",
+      "tags": [
+        "新番情報",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.9,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-6ab2c69284",
+      "board": "anime",
+      "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
+      "summary": "\"Yoimonogatari: Mayoi Snail\" unveils teaser trailer",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2026-12-31T21:00:00+08:00",
+      "tags": [
+        "新番情報",
+        "PV預告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-anime-383735de5e",
       "board": "anime",
       "title": "「樂高 超級瑪利歐」全新系列 2027 年登場 瑪利歐首度化身經典樂高人偶",
@@ -343,6 +456,24 @@
       ],
       "aiConfidence": 0.74,
       "aiQualityScore": 4.1,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-eab8352f72",
+      "board": "anime",
+      "title": "《料理媽媽：新潮烹調》推出 Ver.1.47.0 更新 新年活動與期間限定食材「糯米」登場",
+      "summary": "Apple Arcade 上的《料理媽媽：新潮烹調》於今日推出 Ver.1.47.0 更新，並同步舉辦「新年活動」，期間限定食材「糯米」亦於新年活動登場。 【以下內容為廠商提供資料原文】 「新年活動」於 Version 1.47.0 正式....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317757",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-31T17:50:07+08:00",
+      "tags": [
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.74,
+      "aiQualityScore": 3.65,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -511,61 +642,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-a0d8e9a9fc",
-      "board": "anime",
-      "title": "映画『超かぐや姫！』ツクヨミ感謝祭のイラストなどを使った新グッズが発売中！ 特典ブロマイドがもらえるフェアもアニメイトで開催",
-      "summary": "アニメイトは、『超かぐや姫！』の新商品を2026年12月27日から順次発売中です。また、同日よりフェアも開催されています。 今回の商品には、「ツクヨミ感謝祭」のイラストを使用した「キャラバッジコレクション」や「アクリルキーホルダー」のほか、ミニキャラ絵柄を使用した「ミニアクリルスタンド」といったアイテムなどをラインナップ。 また、全国アニメイト・アニメイト通販では、2026年12月27日～2027年2月14日の期間【…",
-      "link": "https://www.pashplus.jp/goods/509789/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T07:00:44+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.87,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-204c319f60",
-      "board": "anime",
-      "title": "North American Anime, Manga Releases, December 27-January 2",
-      "summary": "A Couple Drifting in the Wind, Ichi the Killer manga ship",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-31T06:00:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.71,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-4dc20c91fd",
-      "board": "anime",
-      "title": "慶祝農曆新年！「XBOX 無線控制器 金焰之耀 特別版」開放預購",
-      "summary": "台灣微軟宣布，為迎接即將到來的農曆新年，將於 2027 年 1 月推出以紅金配色為主題的「XBOX 無線控制器－金焰之耀 特別版」，即日起開放預購，建議售價為新台幣 2,290 元。 金焰之耀特別版（Lunar New Year Special Edition）....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317725",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-30T18:56:52+08:00",
-      "tags": [
-        "繁中化",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 4.1,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-cd32032ab4",
       "board": "anime",
       "title": "「姫騎士様のヒモ」第1話先行カット公開 新宿駅に大型広告を掲出",
@@ -581,61 +657,6 @@
         "PV預告"
       ],
       "aiConfidence": 0.81,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-4de998f052",
-      "board": "anime",
-      "title": "「テニプリ」リョーマ愛用の「FILA」を跡部＆幸村も着用!? 青学・氷帝・立海カラーのスニーカー発売",
-      "summary": "アニメ『新テニスの王子様』より、青学・氷帝・立海をイメージした「FILA」とのコラボスニーカーが登場。2027年1月15日（金）より、シュープラザやSPCの一部限定店舗、公式オンラインショップ「kutsu.com」にて発売される。",
-      "link": "https://animeanime.jp/article/2026/12/30/106080.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T16:30:03+08:00",
-      "tags": [
-        "發售日",
-        "官方公告",
-        "新番情報"
-      ],
-      "aiConfidence": 0.75,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-1956b06e4f",
-      "board": "anime",
-      "title": "「映画キミとアイドルプリキュア♪」1月3日にTOKYO MXで地上波初放送",
-      "summary": "「映画キミとアイドルプリキュア♪ お待たせ！キミに届けるキラッキライブ！」が、2027年1月3日10時からTOKYO MXで放送される。同作の地上波放送はこれが初だ。【画像】「映画キミとアイドルプリキ",
-      "link": "https://news.yahoo.co.jp/articles/109af41f412d55848cb167ddc1a311ba8ebc9650?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T13:14:11+08:00",
-      "tags": [
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.76,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-f490e5b526",
-      "board": "anime",
-      "title": "劇場アニメ「ルックバック」12月30日、31日にABEMAで無料放送",
-      "summary": "藤本タツキ原作による劇場アニメ「ルックバック」が、本日12月30日と31日にABEMAで無料放送される。【画像】劇場アニメ「ルックバック」無料放送告知バナー（他2件）本日の放送は22時にABEMAアニ",
-      "link": "https://news.yahoo.co.jp/articles/f7d47270786784988e3db2a3dbf163a3be6cb6af?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T12:50:11+08:00",
-      "tags": [
-        "新番情報",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.93,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -700,22 +721,21 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-29c67dacc0",
-      "board": "anime",
-      "title": "'Black Clover' Final Season in Production",
-      "summary": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visual…",
-      "link": "https://myanimelist.net/news/75097560?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-26T23:41:27+08:00",
+      "id": "news-manga-1b05b9cef6",
+      "board": "manga",
+      "title": "「DEATH NOTE」表紙絵ポーズで月、海砂、ニア、メロたちがフィギュア化！ ファンは必見な新作一番くじ",
+      "summary": "マンガ『DEATH NOTE』を題材にした一番くじとして、コミックスの表紙イラストをイメージした夜神月たちのフィギュアなどが当たる「一番くじ DEATH NOTE 2」が登場。2027年1月16日より店頭、1月18日11時よりオンラインで発売されることがわかった。",
+      "link": "https://animeanime.jp/article/2026/12/31/106102.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T19:00:03+08:00",
       "tags": [
-        "新番情報",
-        "官方公告",
-        "PV預告"
+        "發售日",
+        "單行本"
       ],
-      "aiConfidence": 0.8,
-      "aiQualityScore": 4.6,
+      "aiConfidence": 0.85,
+      "aiQualityScore": 4.3,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -753,6 +773,23 @@
       ],
       "aiConfidence": 0.89,
       "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-2014716df2",
+      "board": "manga",
+      "title": "『悪喰の最強魔獣使い ～兄のせいで『加護なしの無能は出て行け！』と実家を追放されたけど、最強の力が覚醒したので無双する～』のコミカライズ連載が開始",
+      "summary": "『悪喰の最強魔獣使い ～兄のせいで『加護なしの無能は出て行け！』と実家を追放されたけど、最強の力が覚醒したので無双する～』のコミカライズ連載が開始",
+      "link": "https://ln-news.com/articles/127615",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T16:30:00+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.35,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -937,40 +974,20 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-f5f0abae47",
+      "id": "news-manga-2bb4739b0e",
       "board": "manga",
-      "title": "マンガ『メイドインアビス』既刊15巻がKindleにて最大73％オフのセール開催中。1～11巻が「299円」、12月31日まで",
-      "summary": "探窟家を目指す少女・リコとロボットの少年・レグが、謎に満ちた深淵「アビス」へと挑む冒険譚。11巻は無料で読める",
-      "link": "https://news.denfaminicogamer.jp/news/261230k",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
+      "title": "ライトノベルニュース総決算2026 新作刊行点数が初の1,000点突破！ AIの波はライトノベル業界にも大きく波及する",
+      "summary": "ライトノベルニュース総決算2026 新作刊行点数が初の1,000点突破！ AIの波はライトノベル業界にも大きく波及する",
+      "link": "https://ln-news.com/articles/127619",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
       "lang": "ja",
-      "publishedAt": "2026-12-30T14:23:04+08:00",
+      "publishedAt": "2026-12-30T13:30:00+08:00",
       "tags": [
-        "特價試玩",
-        "官方公告"
+        "文字冒險"
       ],
-      "aiConfidence": 0.83,
-      "aiQualityScore": 4.15,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-2d4adaf3aa",
-      "board": "manga",
-      "title": "Silent Hill f Manga Delayed to Late February 2027",
-      "summary": "Konami has announced that the upcoming manga adaptation of Silent Hill f has been delayed from its originally planned late 2026 debut to late February 2027. Famitsu also shared an early look at a scene from…",
-      "link": "https://noisypixel.net/silent-hill-f-manga-fox-mask-man-delayed-february-2027/",
-      "sourceId": "noisypixel",
-      "sourceName": "Noisy Pixel",
-      "lang": "en",
-      "publishedAt": "2026-12-30T10:33:15+08:00",
-      "tags": [
-        "發售日",
-        "連載動態",
-        "官方公告"
-      ],
-      "aiConfidence": 0.92,
-      "aiQualityScore": 4.6,
+      "aiConfidence": 0.86,
+      "aiQualityScore": 4.35,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1083,21 +1100,79 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-579855d333",
-      "board": "manga",
-      "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
-      "summary": "The February 2027 issue of monthly Comic Dengeki Daioh \"g\" magazine published the 60th and final chapter of Hundred Burger's Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga…",
-      "link": "https://myanimelist.net/news/75093239?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T13:34:23+08:00",
+      "id": "news-game-ceaa10090e",
+      "board": "game",
+      "title": "『Fate/Grand Order（FGO）』、『魔法使いの夜』コラボイベント復刻決定、1月6日から。「まほよ」のキャラクターたちのその後が、再び読める",
+      "summary": "FGO PROJECTは1月1日、『Fate/Grand Order（FGO）』の最新情報を公開した。『魔法使いの夜』とのコラボイベント「魔法使いの夜アフターナイト／隈乃温泉殺人事件 ～駒鳥は見た！ 魔法使いは二度死ぬ～」の復刻開催が決定。1月6日18時から開幕予定となっている。",
+      "link": "https://automaton-media.com/articles/newsjp/20270101-488048/",
+      "sourceId": "automaton-ja",
+      "sourceName": "AUTOMATON (日本版)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T00:22:17+08:00",
       "tags": [
-        "連載動態",
+        "官方公告",
+        "文字冒險"
+      ],
+      "aiConfidence": 0.92,
+      "aiQualityScore": 4.35,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-f773611c68",
+      "board": "game",
+      "title": "「クイズRPG 魔法使いと黒猫のウィズ」で新イベント「謹賀新年2027」が開催！クレティアやラディウスら5人の精霊が登場するガチャや80連無料ガチャも",
+      "summary": "コロプラは、iOS/Android向けアプリ「クイズRPG 魔法使いと黒猫のウィズ」において、本日1月1日より新イベント「謹賀新年2027」および最大80連無料ガチャなどの年始キャンペーンを開始した。",
+      "link": "https://www.gamer.ne.jp/news/202701010018/",
+      "sourceId": "gamer-ne-jp",
+      "sourceName": "Gamer (ゲーマー)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T23:00:00+08:00",
+      "tags": [
+        "RPG",
+        "官方公告",
+        "特價試玩",
         "發售日"
       ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-75f4b40a63",
+      "board": "game",
+      "title": "『Fate/EXTRA Record』オープニング映像＆主題歌情報が公開！ 特別映像「『Fate/EXTRA Record』岸波白野はわからせたい」も解禁",
+      "summary": "アニプレックスは、ノーツが企画を手掛ける家庭用ゲーム『Fate/EXTRA Record』(PS5｜PS4｜Nintendo Switch 2｜Nintendo Switch｜Steam)に関して「TYPE-MOON Project 大晦日TVスペシャル2026」内にて本作のオープニング映像を公開しました。 本作は、2010年7月22日に『Fate』シリーズ初のRPGとして発売された『Fate/EXTRA』フルリメイ…",
+      "link": "https://www.pashplus.jp/game_app/509989/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T21:35:08+08:00",
+      "tags": [
+        "官方公告",
+        "PV預告",
+        "RPG",
+        "Steam"
+      ],
       "aiConfidence": 0.94,
-      "aiQualityScore": 4.6,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-6b44266cef",
+      "board": "game",
+      "title": "手繪互動繪本《阿卡西》登陸 Steam 平台 把故事裡的字拖出來就會變成真的",
+      "summary": "獨立工作室 Yayapipi Studio 自製的手繪互動繪本《阿卡西（Akashic）》於今（31）日登上 Steam 平台，把故事裡的藍色字拖出來，就變成真的動物和道具。 《阿卡西》是一款由 AI 驅動的互動式繪本遊戲，融合了 Roguelite 元素與角色....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317771",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2026-12-31T19:09:07+08:00",
+      "tags": [
+        "Steam",
+        "RPG"
+      ],
+      "aiConfidence": 0.92,
+      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1139,22 +1214,20 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-796efd3efd",
+      "id": "news-game-c1914a8532",
       "board": "game",
-      "title": "「コトダマン」で年末年始イベント「コトダマンの冬2026-2027“初春の光、天つ空から”」が開催！新グランドコトダマン「アシタ＆ヨサリ」も登場",
-      "summary": "MIXIは、iOS/Android向けアプリ「共闘ことばRPG コトダマン」において、年末年始イベント「コトダマンの冬2026-2027“初春の光、天つ空から”」を本日12月31日より開始した。",
-      "link": "https://www.gamer.ne.jp/news/202612310003/",
-      "sourceId": "gamer-ne-jp",
-      "sourceName": "Gamer (ゲーマー)",
+      "title": "「マップ上に「顔のない人間の冒険者」が現れ続けてしまうバグがあり、ホラーゲームみたいになってしまっていた」食のローグライトSRPG『Food Devils』【開発者インタビュー】",
+      "summary": "「マップ上に「顔のない人間の冒険者」が現れ続けてしまうバグがあり、ホラーゲームみたいになってしまっていた」食のローグライトSRPG『Food Devils』【開発者インタビュー】",
+      "link": "http://www.gamespark.jp/article/2026/12/31/176657.html",
+      "sourceId": "gamespark",
+      "sourceName": "Game*Spark (ゲームスパーク)",
       "lang": "ja",
-      "publishedAt": "2026-12-31T13:00:00+08:00",
+      "publishedAt": "2026-12-31T16:30:03+08:00",
       "tags": [
-        "官方公告",
-        "發售日",
         "RPG"
       ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.75,
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.35,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1192,25 +1265,6 @@
         "官方公告"
       ],
       "aiConfidence": 0.88,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-b3e95154fa",
-      "board": "game",
-      "title": "發射鳥便便解謎闖關 動作冒險遊戲《噗噗鳥》預計 2027 年推出",
-      "summary": "獨立遊戲團隊 G8Bird 自製動作冒險新作《噗噗鳥（PooPooBird）》預計 2027 年在 Steam 平台推出。玩家將操控小鳥，把形影不離的便便搭檔「噗噗」發射出去，利用風向與反彈解開機關，救出受困的夥伴。 【以下內容為廠商提供資料原文】 ....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317732",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-31T11:38:50+08:00",
-      "tags": [
-        "發售日",
-        "文字冒險",
-        "Steam"
-      ],
-      "aiConfidence": 0.95,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1253,25 +1307,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-game-f98e77fb74",
-      "board": "game",
-      "title": "「ゼンレスゾーンゼロ」Ver.3.5「われらの時代に」が1月13日に配信！セシリア、ユージーがS級エージェントとして登場―66億ポリクローム山分けイベントも",
-      "summary": "HoYoverseは、都市ファンタジーアクションRPG「ゼンレスゾーンゼロ」のVer.3.5「われらの時代に」を2027年1月13日に配信すると発表した。",
-      "link": "https://www.gamer.ne.jp/news/202612300027/",
-      "sourceId": "gamer-ne-jp",
-      "sourceName": "Gamer (ゲーマー)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T20:30:00+08:00",
-      "tags": [
-        "RPG",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-game-2a73922dec",
       "board": "game",
       "title": "RPG creators in Japan share their aspirations and plans for 2027",
@@ -1287,44 +1322,6 @@
       ],
       "aiConfidence": 0.96,
       "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-de6adf92d4",
-      "board": "game",
-      "title": "「Dungeons & Dragons: Long Rest Tavern」Steamウィッシュリスト登録数が10万件を突破！冒険者たちをもてなす酒場経営シミュレーション",
-      "summary": "Homo Ludensは、2027年1月22日に発売予定のPC（Steam）向け酒場経営シミュレーションゲーム「Dungeons & Dragons: Long Rest Tavern」のSteamウィッシュリスト登録数が10万件を突破したことを発表、日本語字幕付きの最新ゲームプレイトレーラーを公開した。",
-      "link": "https://www.gamer.ne.jp/news/202612300026/",
-      "sourceId": "gamer-ne-jp",
-      "sourceName": "Gamer (ゲーマー)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T20:22:00+08:00",
-      "tags": [
-        "官方公告",
-        "RPG",
-        "Steam",
-        "發售日"
-      ],
-      "aiConfidence": 0.96,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-2e1831b896",
-      "board": "game",
-      "title": "【無料】「最大4人」で漂着した島を“サル”と生き抜くサバイバルクラフトゲーム『The Survivalists』が無料配布中。12月31日1時までの24時間限定",
-      "summary": "サルは訓練すれば建築家や木こり、戦士として頼もしい仲間に早変わり。島に点在する迷宮や神殿ではお宝が見つかることも",
-      "link": "https://news.denfaminicogamer.jp/news/261230c",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T10:38:57+08:00",
-      "tags": [
-        "特價試玩",
-        "RPG"
-      ],
-      "aiConfidence": 0.79,
-      "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1404,6 +1401,25 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
+      "id": "news-game-a67823113b",
+      "board": "game",
+      "title": "新たなSteam放置RPG『TBC: Task Bar Chronicle』発表、来年1月12日配信へ。『タスクバーヒーロー』開発元の初パブリッシング作品",
+      "summary": "Nugem Studioは12月29日、Newcore Gamesが手がける放置型RPG『TBC: Task Bar Chronicle』を発表した。",
+      "link": "https://automaton-media.com/articles/newsjp/20261229-487750/",
+      "sourceId": "automaton-ja",
+      "sourceName": "AUTOMATON (日本版)",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T20:22:05+08:00",
+      "tags": [
+        "RPG",
+        "Steam",
+        "官方公告"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.45,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-game-e1c6606841",
       "board": "game",
       "title": "DragonSword: Awakening sales top 500,000",
@@ -1439,25 +1455,6 @@
       ],
       "aiConfidence": 0.96,
       "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-83a5fd536b",
-      "board": "game",
-      "title": "Nintendo Switch 2/Switch向けセール、さらに600本追加。『カルドセプト ザ ファースト』『マイクラ ダンジョンズ2』などが初セール、『風来のシレン６』は65％オフで最安値更新",
-      "summary": "ニンテンドーeショップにて12月28日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルはどっさり約600本。",
-      "link": "https://automaton-media.com/articles/newsjp/20261228-487501/",
-      "sourceId": "automaton-ja",
-      "sourceName": "AUTOMATON (日本版)",
-      "lang": "ja",
-      "publishedAt": "2026-12-28T14:41:07+08:00",
-      "tags": [
-        "RPG",
-        "官方公告",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
     {
