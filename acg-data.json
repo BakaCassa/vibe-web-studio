@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 02:24:38",
+  "updatedAt": "2027-01-01 14:31:02",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,24 +17,24 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2027-01-01T02:24:38+08:00",
-    "pashplus": "2027-01-01T02:24:38+08:00",
-    "natalie-comic": "2027-01-01T02:24:38+08:00",
-    "lisani": "2027-01-01T02:24:38+08:00",
-    "ln-news": "2027-01-01T02:24:38+08:00",
-    "animeanime": "2027-01-01T02:24:38+08:00",
-    "denfami": "2027-01-01T02:24:38+08:00",
+    "gnn": "2027-01-01T14:31:02+08:00",
+    "pashplus": "2027-01-01T14:31:02+08:00",
+    "natalie-comic": "2027-01-01T14:31:02+08:00",
+    "lisani": "2027-01-01T14:31:02+08:00",
+    "ln-news": "2027-01-01T14:31:02+08:00",
+    "animeanime": "2027-01-01T14:31:02+08:00",
+    "denfami": "2027-01-01T14:31:02+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2027-01-01T02:24:38+08:00",
-    "gamer-ne-jp": "2027-01-01T02:24:38+08:00",
-    "game-watch": "2027-01-01T02:24:38+08:00",
-    "automaton-ja": "2027-01-01T02:24:38+08:00",
-    "gamespark": "2027-01-01T02:24:38+08:00",
-    "mal": "2027-01-01T02:24:38+08:00",
-    "rpgsite": "2027-01-01T02:24:38+08:00",
-    "ann": "2027-01-01T02:24:38+08:00",
-    "gematsu": "2027-01-01T02:24:38+08:00",
-    "noisypixel": "2027-01-01T02:24:38+08:00",
+    "4gamer": "2027-01-01T14:31:02+08:00",
+    "gamer-ne-jp": "2027-01-01T14:31:02+08:00",
+    "game-watch": "2027-01-01T14:31:02+08:00",
+    "automaton-ja": "2027-01-01T14:31:02+08:00",
+    "gamespark": "2027-01-01T14:31:02+08:00",
+    "mal": "2027-01-01T14:31:02+08:00",
+    "rpgsite": "2027-01-01T14:31:02+08:00",
+    "ann": "2027-01-01T14:31:02+08:00",
+    "gematsu": "2027-01-01T14:31:02+08:00",
+    "noisypixel": "2027-01-01T14:31:02+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
   "adminDeletedSourceIds": [
@@ -327,6 +327,177 @@
   ],
   "news": [
     {
+      "id": "news-anime-753603f679",
+      "board": "anime",
+      "title": "【まほよ】最後を飾った蒼崎青子のイラストを使用！ 映画『魔法使いの夜』入場者特典第7弾はエンドロールイラストボードに決定",
+      "summary": "映画『魔法使いの夜』の入場者特典第7弾が解禁。蒼崎青子のイラストを使用した「エンドロールイラストボード」の配布が決定しました。 Fate/Grand Orderを含む『Fate シリーズ』、小説『空の境界』などその精巧に作り込まれたストーリーで人々を惹きつけ続けるTYPE-MOON。そのTYPE-MOON作品や『鬼滅の刃』などの圧倒的な映像化で世界中を魅了し続けるアニメーションスタジオ・ufotable。2000年代…",
+      "link": "https://www.pashplus.jp/anime/510063/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T14:00:39+08:00",
+      "tags": [
+        "官方公告",
+        "PV預告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.82,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-617b847f7b",
+      "board": "anime",
+      "title": "2027年も『薬屋のひとりごと』の年!? 『SPY×FAMILY』『ふつつかな悪女ではございますが』『チェンソーマン 刺客篇』など注目作品がランクインの年間期待度ランキングTOP10を発表",
+      "summary": "PASH! PLUSでは、視聴者から人気アニメに関するアンケートを独自に集計。2027年全アニメを対象とした期待度ランキングを発表します！ 2027年のアニメも『薬屋のひとりごと』『葬送のフリーレン』『SPY×FAMILY Season4』など人気＆話題作が多数 本記事ではTOP10を熱いコメントと共にお届けします！ 男女比率:女性60.9％/男性39.1％ 平均年齢:30.09歳 ※小数点第2位を四捨五入。…",
+      "link": "https://www.pashplus.jp/anime/510016/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T11:00:47+08:00",
+      "tags": [
+        "發售日",
+        "官方公告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-b1e7dad328",
+      "board": "anime",
+      "title": "WIT STUDIO×野木亜紀子「LONA」約3分の本編映像、VR空間での事件の幕開けを映す",
+      "summary": "オリジナルTVアニメ「LONA（ロナ）」の第1話冒頭より、約3分の本編映像が公開された。【動画】「アンナチュラル」の野木亜紀子が手がけるアニメ「LONA」の冒頭映像この本編映像は、2026年10月17",
+      "link": "https://news.yahoo.co.jp/articles/2a04531fabbc344203d405dac1ebe7a185e0b87e?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T11:00:12+08:00",
+      "tags": [
+        "PV預告",
+        "官方公告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-564c8737ff",
+      "board": "anime",
+      "title": "声優・榎木淳弥、結婚報告！お相手はテレビ東京のアナウンサー・竹﨑由佳「役者としてより一層精進」",
+      "summary": "声優・榎木淳弥さんが、2027年1月1日、自身の公式Xにて入籍したことを報告した。お相手はテレビ東京のアナウンサー・竹﨑由佳さんとのこと。ネットでは「おめでとうございます！」「びっくり」などの声があがっている。",
+      "link": "https://animeanime.jp/article/2027/01/01/106115.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T10:09:11+08:00",
+      "tags": [
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.89,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-3047f38717",
+      "board": "anime",
+      "title": "「ガンダムRG」ガンダムZEROから「ボトムズ 灰色の魔女」アッシュのスコープドッグまで…2027年、お年玉で買いたいグッズ【ガンプラ＆ロボットフィギュア編】",
+      "summary": "アニメ！アニメ！では2027年のお年玉で買いたいアイテムを【ガンプラ＆ロボットフィギュア編】【キャラクターフィギュア編】に分けて紹介。本稿では【ガンプラ＆ロボットフィギュア編】をお届けします。",
+      "link": "https://animeanime.jp/article/2027/01/01/106113.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T09:30:03+08:00",
+      "tags": [
+        "發售日",
+        "新番情報"
+      ],
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-c86c57c3a8",
+      "board": "anime",
+      "title": "今年は未年、アニメ「魔法科高校の劣等生」お正月特別映像2027年Ver.公開",
+      "summary": "アニメ「魔法科高校の劣等生」の「お正月特別映像2027年Ver.」が公開された。2026年には劇場版「魔法科高校の劣等生 四葉継承編」が公開され、アニメ第二部の制作始動も発表されている「魔法科高校の劣",
+      "link": "https://news.yahoo.co.jp/articles/527b32e612096069e5f0e9be807f189d4191e623?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T09:01:13+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "新番情報",
+        "PV預告"
+      ],
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-9271addd80",
+      "board": "anime",
+      "title": "アニメ『魔法科高校の劣等生』より「お正月特別映像2027年Ver.」が公開！ 未年ならではのスペシャルな映像に",
+      "summary": "アニメ『魔法科高校の劣等生』より、「お正月特別映像2027年Ver.」が公開されました。 劣等生の兄・司波達也と優等生の妹・司波深雪による伝説的スクールマギクス、アニメ『魔法科高校の劣等生』。2026年には、劇場版『魔法科高校の劣等生 四葉継承編』が公開され、アニメ第二部の制作始動も発表し、大きな盛り上がりをみせています。 「お正月特別映像2027年Ver.」は、未年ならではのスペシャルな映像となっています。 (C)…",
+      "link": "https://www.pashplus.jp/anime/509851/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T09:00:05+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "新番情報",
+        "PV預告"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-4ce0e3a21d",
+      "board": "anime",
+      "title": "元旦から明るく「あたしンちNEXT」で楽しもう！ 新エピソードが無料配信【ABEMA】",
+      "summary": "新しい未来のテレビ「ABEMA」にて、アニメ『あたしンち NEXT』の新エピソードが、2027年1月1日（金）夜6時より無料配信される。また2026年12月31日（木）には、『あたしンち』公式無料チャンネルにて年末の特別編成企画「頑張る受験生のみんな 年末くらい、あたしンち見てゆっくりしよっ」も実施される。",
+      "link": "https://animeanime.jp/article/2027/01/01/106111.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T08:00:03+08:00",
+      "tags": [
+        "發售日",
+        "特價試玩",
+        "新番情報"
+      ],
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-79fc777803",
+      "board": "anime",
+      "title": "【ミルステ】大人気アニメが舞台化！ 舞台『銀河特急 ミルキー☆サブウェイ』が3月30日より上演決定【ミルサブ】",
+      "summary": "舞台『銀河特急 ミルキー☆サブウェイ』が2027年3月30日(火)からスタァライト劇場にて上演となるることが決定しました。 本作品は、2022年、卒業制作として短編3Dアニメ『ミルキー☆ハイウェイ』を亀山陽平さんが制作。続編となるショートアニメ『銀河特急…",
+      "link": "https://www.pashplus.jp/stage_movie/509842/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T07:00:30+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-anime-50a70cc6fd",
       "board": "anime",
       "title": "「勇者パーティを追い出された器用貧乏II」は7月放送、ビジュアルにフウカ登場",
@@ -380,25 +551,6 @@
         "PV預告"
       ],
       "aiConfidence": 0.81,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-2b0cdade8a",
-      "board": "anime",
-      "title": "アニメ『〈物語〉シリーズ オフ＆モンスターシーズン』続編制作決定！ 「宵物語 まよいスネイル」予告映像公開",
-      "summary": "『〈物語〉シリーズ オフ＆モンスターシーズン』より、新エピソード「宵物語 まよいスネイル」の制作が決定。年末SP放送後に予告映像が公開されました。 西尾維新さんによる小説を『魔法少女まどか☆マギカ』などを手掛けるアニメーションスタジオ「シャフト」により映像化した『〈物語〉シリーズ』。大晦日12月31日には最新シリーズ『〈物語〉シリーズ オフ＆モンスターシーズン』より、「業物語 かれんオウガ」がスペシャル放送されました…",
-      "link": "https://www.pashplus.jp/anime/509937/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T21:00:17+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.93,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -494,82 +646,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-c41149c2b9",
-      "board": "anime",
-      "title": "『プロジェクトセカイ』久しぶりにきょうだい4人でお正月を過ごすことになったえむは、サプライズを計画して…？ イベント「新春！すまいる大作戦☆」開催！",
-      "summary": "セガとColorful Paletteは、iOS/Android向けリズム＆アドベンチャー『プロジェクトセカイ カラフルステージ！ feat. 初音ミク(プロジェクトセカイ)』にて、2026年12月31日(木)より、ゲーム内イベント「新春！すまいる大作戦☆」、「[2027新春]ブルームフェスティバルガチャ」を開催します。また、無料ガチャやログインキャンペーン等をゲーム内にて実施します。 イベント「新春！すまいる大作戦…",
-      "link": "https://www.pashplus.jp/game_app/509907/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T15:11:00+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "文字冒險"
-      ],
-      "aiConfidence": 0.73,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-44d32bc467",
-      "board": "anime",
-      "title": "新作3Dアイドルゲーム『スタートゥユー』新グループ「PH:X」がお披露目！ 初のゲームプレイ映像も公開＆CBT参加者募集中",
-      "summary": "『白銀の城』などを手がけるElementaが贈る新作没入型共感3Dアイドルゲーム『スタートゥユー（StarToU）』より、新アイドルグループ「PH:X（PHtoX／ファイトゥエックス）」が公開されました。また、日本初となるクローズドβテスト（CBT）「星さがしテスト」が2027年1月12日に開催予定。現在、参加者を募集しているほか、本作初となるゲームプレイ映像も公開されています。…",
-      "link": "https://www.pashplus.jp/music_cd/509896/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T14:09:19+08:00",
-      "tags": [
-        "官方公告",
-        "PV預告",
-        "連載動態",
-        "發售日"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-c97c071da3",
-      "board": "anime",
-      "title": "「HUNTER×HUNTER」ゴンやキルア、クラピカまで可愛らしい！ パッケージ入りフィギュアチャームが登場",
-      "summary": "TVアニメ『HUNTER×HUNTER』キャラクターの立体フィギュアが入った食玩「HUNTER×HUNTER パッケージチャーム×ビスケット」が登場。2027年5月より、全国量販店の菓子売場などで発売されることがわかった。",
-      "link": "https://animeanime.jp/article/2026/12/31/106094.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T14:00:03+08:00",
-      "tags": [
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.9,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-e5fa0869c6",
-      "board": "anime",
-      "title": "「パリに咲くエトワール」谷口悟朗監督プロデュースによる美術展が吉祥寺で",
-      "summary": "劇場アニメーション「パリに咲くエトワール」の美術展が、2027年2月3日から9日まで東京・吉祥寺 リベストプラザで開催される。【画像】「パリに咲くエトワール」より（他4件）谷口悟朗監督のプロデュースに",
-      "link": "https://news.yahoo.co.jp/articles/85fbf520d459354bb042631919c06461c3857543?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T13:19:10+08:00",
-      "tags": [
-        "新番情報",
-        "發售日",
-        "官方公告"
-      ],
-      "aiConfidence": 0.8,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-ce6e493b71",
       "board": "anime",
       "title": "《平凡職業造就世界最強 反叛之魂》× 動畫《為美好的世界獻上祝福！》將展開合作",
@@ -584,80 +660,6 @@
       ],
       "aiConfidence": 0.81,
       "aiQualityScore": 4.05,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-4640ab4e1f",
-      "board": "anime",
-      "title": "Mrs. GREEN APPLE、紅白で「ONE PIECE」ウタと共演！ 「ライラック」「lulu.」…ミセスがアニメに求められ続ける理由",
-      "summary": "「第77回NHK紅白歌合戦」で2年連続の大トリを務めるMrs. GREEN APPLE。特別企画では『ONE PIECE FILM RED』の「私は最強」を、ウタの映像に合わせて歌唱する。「ライラック」「lulu.」など歴代のアニメ主題歌とともに、大トリまでの軌跡をたどる。",
-      "link": "https://animeanime.jp/article/2026/12/31/106090.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T11:10:03+08:00",
-      "tags": [
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-790fe24b6e",
-      "board": "anime",
-      "title": "「ドラゴンボール超 ビルス」アニメイトで悟空VSビルス開幕!? 描き下ろしグッズ発売のフェア開催決定！",
-      "summary": "アニメ『ドラゴンボール超 ビルス』より、孫 悟空とビルスの描き下ろしイラストを使用した新商品が登場。2027年1月30日頃からアニメイトで販売され、同日より放送記念フェアも開催される。",
-      "link": "https://animeanime.jp/article/2026/12/31/106089.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T11:00:03+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.9,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-a7443c3d92",
-      "board": "anime",
-      "title": "「ユーリ!!! on ICE」オリジナルラベル缶販売 剥がせるラベルがステッカーに",
-      "summary": "TVアニメ「ユーリ!!! on ICE」の10周年を記念したオリジナルラベル缶のレモンスカッシュが、2027年1月7日から2月1日まで、全国のサントリー自販機で販売される。また、一部商業施設には専用自",
-      "link": "https://news.yahoo.co.jp/articles/936d0e595c37e1970511b2eab401624de90886c0?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T09:45:11+08:00",
-      "tags": [
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-cd32032ab4",
-      "board": "anime",
-      "title": "「姫騎士様のヒモ」第1話先行カット公開 新宿駅に大型広告を掲出",
-      "summary": "TVアニメ「姫騎士様のヒモ」第1話の予告映像と先行カットが公開された。魔物によって滅ぼされた王国の姫であり、“深紅の姫騎士”と謳われるアルウィンと、彼女に養われる元冒険者・マシューを軸にした異世界ファ",
-      "link": "https://news.yahoo.co.jp/articles/ac5f090a3737f36f9ff1c603ef217f5420a8f8ef?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T17:00:11+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -721,6 +723,111 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
+      "id": "news-manga-1ecdc50568",
+      "board": "manga",
+      "title": "王女に婚約者を奪われた令嬢が商人となる、思い合う2人のすれ違い描くラブロマンス",
+      "summary": "唐澤和希原作によるさくの新連載「子爵令嬢エリーゼの婚約～幼馴染で婚約者の英雄様に捨てられたので商人になります～」が、本日1月1日よりコミックシーモアで先行配信されている。【試し読み】8年待った婚約者は",
+      "link": "https://news.yahoo.co.jp/articles/ef2ab1957e2e29afd9ae745b92d06c77ff6a5085?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T14:15:10+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.92,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-8bcefb43ec",
+      "board": "manga",
+      "title": "2027年1月発売の注目ラノベをPickup！ 東京レイヴンズ／現代社会で乙女ゲームの悪役令嬢をするのはちょっと大変／魔女と傭兵などの最新刊が登場",
+      "summary": "2027年1月発売の注目ラノベをPickup！ 東京レイヴンズ／現代社会で乙女ゲームの悪役令嬢をするのはちょっと大変／魔女と傭兵などの最新刊が登場",
+      "link": "https://ln-news.com/articles/127627",
+      "sourceId": "ln-news",
+      "sourceName": "ラノベニュースオンライン",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T13:30:00+08:00",
+      "tags": [
+        "文字冒險",
+        "發售日",
+        "單行本"
+      ],
+      "aiConfidence": 0.86,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-aa73f0da55",
+      "board": "manga",
+      "title": "王子に婚約破棄されたので護衛騎士になります、仕返しのため舞い戻った女騎士の物語",
+      "summary": "綾瀬ルナ原作による星くるりの新連載「婚約破棄されたので、嫌がらせに元婚約者を守ることにしました。」が、本日1月1日にプチプリンセスでスタートした。【試し読み】王子に捨てられた令嬢が、嫌がらせのため騎士",
+      "link": "https://news.yahoo.co.jp/articles/10e78e7ecbbaf8f0933e21599fb570d6448721f8?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T13:14:11+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.89,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-094d25312d",
+      "board": "manga",
+      "title": "『僕ヤバ』や『刃牙』シリーズなどKindle版が50％ポイント還元となるセール開催中！『弱虫ペダル』や『桃源暗鬼』、『シグルイ』や『BEASTARS』などお正月のマンガ三昧にぴったり",
+      "summary": "『弱虫ペダル』や『桃源暗鬼』、『シグルイ』や『BEASTARS』、『学園アイドルマスター GOLD RUSH』などがラインナップ。お正月のマンガ三昧にぴったり",
+      "link": "https://news.denfaminicogamer.jp/news/270101d",
+      "sourceId": "denfami",
+      "sourceName": "電ファミニコゲーマー (電ファミ)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T09:44:59+08:00",
+      "tags": [
+        "官方公告",
+        "特價試玩"
+      ],
+      "aiConfidence": 0.83,
+      "aiQualityScore": 4.15,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-d53ba35e31",
+      "board": "manga",
+      "title": "榎木淳弥がテレ東のアナウンサー・竹﨑由佳と結婚、「呪術廻戦」虎杖悠仁役など",
+      "summary": "榎木淳弥が、テレビ東京のアナウンサー・竹﨑由佳と結婚したことを自身のSNSで報告した。【ポスト】榎木淳弥の結婚報告（他1件）榎木は「日頃より支えてくださっている皆様への感謝を胸に、これからも役者として",
+      "link": "https://news.yahoo.co.jp/articles/8efc9a031a694c052009d8736796d57fb5eda130?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T09:42:11+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-b705ee4cbd",
+      "board": "manga",
+      "title": "山岸凉子が2026年度朝日賞を受賞、マンガ表現の革新と深化に貢献",
+      "summary": "山岸凉子が、2026年度朝日賞を受賞した。朝日賞は、学術、芸術などの分野で傑出した業績をあげ、日本の文化、社会の発展、向上に多大な貢献をした人物または団体に贈られる賞。山岸は長年の幅広い創作による、マ",
+      "link": "https://news.yahoo.co.jp/articles/e47d8961eddc11b384946793ccf0e09617164542?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T09:30:16+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-manga-1b05b9cef6",
       "board": "manga",
       "title": "「DEATH NOTE」表紙絵ポーズで月、海砂、ニア、メロたちがフィギュア化！ ファンは必見な新作一番くじ",
@@ -776,23 +883,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-2014716df2",
-      "board": "manga",
-      "title": "『悪喰の最強魔獣使い ～兄のせいで『加護なしの無能は出て行け！』と実家を追放されたけど、最強の力が覚醒したので無双する～』のコミカライズ連載が開始",
-      "summary": "『悪喰の最強魔獣使い ～兄のせいで『加護なしの無能は出て行け！』と実家を追放されたけど、最強の力が覚醒したので無双する～』のコミカライズ連載が開始",
-      "link": "https://ln-news.com/articles/127615",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T16:30:00+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-ed500c2d18",
       "board": "manga",
       "title": "台灣角川公開年度暢銷榜《我在意的對象並不是男人》等作上榜",
@@ -808,25 +898,6 @@
       ],
       "aiConfidence": 0.83,
       "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-e67811c814",
-      "board": "manga",
-      "title": "【無料】マンガ『暁のヨナ』最終巻直前までの289話分が「花とゆめ＋」で無料公開中。2027年1月1日23時59分まで",
-      "summary": "父王を謀反で亡くし城を追われた王女ヨナが、幼なじみの護衛ハクとともに旅に出る。伝説の「四龍の戦士」たちと出会い成長していく大河ファンタジー",
-      "link": "https://news.denfaminicogamer.jp/news/261231m",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T14:07:06+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.83,
-      "aiQualityScore": 4.15,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -974,42 +1045,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-2bb4739b0e",
-      "board": "manga",
-      "title": "ライトノベルニュース総決算2026 新作刊行点数が初の1,000点突破！ AIの波はライトノベル業界にも大きく波及する",
-      "summary": "ライトノベルニュース総決算2026 新作刊行点数が初の1,000点突破！ AIの波はライトノベル業界にも大きく波及する",
-      "link": "https://ln-news.com/articles/127619",
-      "sourceId": "ln-news",
-      "sourceName": "ラノベニュースオンライン",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T13:30:00+08:00",
-      "tags": [
-        "文字冒險"
-      ],
-      "aiConfidence": 0.86,
-      "aiQualityScore": 4.35,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-0e0b5c97f4",
-      "board": "manga",
-      "title": "「ダンジョン飯」大阪・ホワイティうめだとコラボ、地下街を迷宮に見立てた謎解き企画",
-      "summary": "九井諒子原作によるアニメ「ダンジョン飯」と、大阪・梅田の地下街ホワイティうめだがコラボレート。2027年1月2日から1月31日まで行われる冬セールの期間中に、謎解きイベントやコラボプロモーションが実施",
-      "link": "https://news.yahoo.co.jp/articles/97e93a5297cd508b4db591659530b566f3ef8592?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T09:30:12+08:00",
-      "tags": [
-        "RPG",
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.77,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-e0b111680c",
       "board": "manga",
       "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
@@ -1047,40 +1082,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-f7ad42ae9d",
-      "board": "manga",
-      "title": "菊池直恵の新連載が開幕、戦争ですべてを失った少年と謎の“意志”との契約から始まるSF",
-      "summary": "「鉄子の旅」などで知られる菊池直恵の新連載「さよならたろう」が、本日12月29日にマンガワンでスタートした。【画像】「さよならたろう」より ©菊池直恵／小学館（他1件）物語の始まりは戦時中の昭和。主人",
-      "link": "https://news.yahoo.co.jp/articles/db0eb51a6c892fd268a484d3e8403ab31fdeeb39?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T12:29:11+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-cd405d2b8c",
-      "board": "manga",
-      "title": "【イベントレポート】「ヒストリエ」上映会で島﨑信長が熱い思いを吐露「原作の最後まで進んでいけたら」",
-      "summary": "岩明均原作によるTVアニメ「ヒストリエ」の先行上映会が、去る12月24日に東京・新宿バルト9で実施され、エウメネス役の島﨑信長、兄ヒエロニュモス役の鈴木崚汰、カロン役の高木渉、アンティゴノス役の立木文",
-      "link": "https://news.yahoo.co.jp/articles/ce81986a7e2b6a898985d6619a944c18739e06e0?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T09:00:28+08:00",
-      "tags": [
-        "新番情報"
-      ],
-      "aiConfidence": 0.72,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-65b18cf745",
       "board": "manga",
       "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
@@ -1096,6 +1097,25 @@
         "官方公告"
       ],
       "aiConfidence": 0.87,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-4bb98543c7",
+      "board": "game",
+      "title": "中国の仙人伝説をテーマにしたローグライトARPG『一紙登仙』Steamストアページが公開。平面の景色を奥行きのある切り絵の世界に切り替え、父の足跡をたどる旅に出る",
+      "summary": "平面の景色を奥行きのある切り絵の世界に切り替え、父の足跡をたどる旅に出る。旅で出会った人々とは縁を結ぶことができ、選択によって物語の結末が変化",
+      "link": "https://news.denfaminicogamer.jp/news/270101a",
+      "sourceId": "denfami",
+      "sourceName": "電ファミニコゲーマー (電ファミ)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T11:00:53+08:00",
+      "tags": [
+        "RPG",
+        "官方公告",
+        "Steam"
+      ],
+      "aiConfidence": 0.96,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1134,26 +1154,6 @@
         "發售日"
       ],
       "aiConfidence": 0.95,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-75f4b40a63",
-      "board": "game",
-      "title": "『Fate/EXTRA Record』オープニング映像＆主題歌情報が公開！ 特別映像「『Fate/EXTRA Record』岸波白野はわからせたい」も解禁",
-      "summary": "アニプレックスは、ノーツが企画を手掛ける家庭用ゲーム『Fate/EXTRA Record』(PS5｜PS4｜Nintendo Switch 2｜Nintendo Switch｜Steam)に関して「TYPE-MOON Project 大晦日TVスペシャル2026」内にて本作のオープニング映像を公開しました。 本作は、2010年7月22日に『Fate』シリーズ初のRPGとして発売された『Fate/EXTRA』フルリメイ…",
-      "link": "https://www.pashplus.jp/game_app/509989/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T21:35:08+08:00",
-      "tags": [
-        "官方公告",
-        "PV預告",
-        "RPG",
-        "Steam"
-      ],
-      "aiConfidence": 0.94,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
