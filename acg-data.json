@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 14:31:02",
+  "updatedAt": "2027-01-01 23:35:50",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,24 +17,24 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2027-01-01T14:31:02+08:00",
-    "pashplus": "2027-01-01T14:31:02+08:00",
-    "natalie-comic": "2027-01-01T14:31:02+08:00",
-    "lisani": "2027-01-01T14:31:02+08:00",
-    "ln-news": "2027-01-01T14:31:02+08:00",
-    "animeanime": "2027-01-01T14:31:02+08:00",
-    "denfami": "2027-01-01T14:31:02+08:00",
+    "gnn": "2027-01-01T23:35:50+08:00",
+    "pashplus": "2027-01-01T23:35:50+08:00",
+    "natalie-comic": "2027-01-01T23:35:50+08:00",
+    "lisani": "2027-01-01T23:35:50+08:00",
+    "ln-news": "2027-01-01T23:35:50+08:00",
+    "animeanime": "2027-01-01T23:35:50+08:00",
+    "denfami": "2027-01-01T23:35:50+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2027-01-01T14:31:02+08:00",
-    "gamer-ne-jp": "2027-01-01T14:31:02+08:00",
-    "game-watch": "2027-01-01T14:31:02+08:00",
-    "automaton-ja": "2027-01-01T14:31:02+08:00",
-    "gamespark": "2027-01-01T14:31:02+08:00",
-    "mal": "2027-01-01T14:31:02+08:00",
-    "rpgsite": "2027-01-01T14:31:02+08:00",
-    "ann": "2027-01-01T14:31:02+08:00",
-    "gematsu": "2027-01-01T14:31:02+08:00",
-    "noisypixel": "2027-01-01T14:31:02+08:00",
+    "4gamer": "2027-01-01T23:35:50+08:00",
+    "gamer-ne-jp": "2027-01-01T23:35:50+08:00",
+    "game-watch": "2027-01-01T23:35:50+08:00",
+    "automaton-ja": "2027-01-01T23:35:50+08:00",
+    "gamespark": "2027-01-01T23:35:50+08:00",
+    "mal": "2027-01-01T23:35:50+08:00",
+    "rpgsite": "2027-01-01T23:35:50+08:00",
+    "ann": "2027-01-01T23:35:50+08:00",
+    "gematsu": "2027-01-01T23:35:50+08:00",
+    "noisypixel": "2027-01-01T23:35:50+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
   "adminDeletedSourceIds": [
@@ -327,6 +327,158 @@
   ],
   "news": [
     {
+      "id": "news-anime-d70ac2b943",
+      "board": "anime",
+      "title": "本日1月1日（金）放送開始の2027年冬アニメ",
+      "summary": "本日1月1日（金）に放送がスタートする新作アニメの情報をまとめました。コミックナタリーでは2027年冬アニメ作品まとめを公開中。【動画】TVアニメ「おデブ悪女に転生したら、なぜかラスボス王子様に執着さ",
+      "link": "https://news.yahoo.co.jp/articles/e502d1833afc168426639ab2ea58ba18670b14af?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T20:00:54+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.9,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-8344fa77af",
+      "board": "anime",
+      "title": "劇場版『メダリスト』いのり＆司から新年のお年玉！ 2027年の幕開けを華やかに彩る描き下ろしお正月ビジュアルが解禁",
+      "summary": "2027年2月19日(金)に全国の劇場にて公開となる劇場版『メダリスト』より、2027年の元旦を記念した特別描き下ろしお正月ビジュアルが解禁となりました。 「謹賀新年」の力強い文字に、金色の和柄や赤い扇子があしらわれた華やかな本ビジュアルには、新年の装いに身を包んだ結束いのりと明浦路司が登場。凜々しい黒の紋付袴姿の司と、花柄が彩る華やかなピンクの振り袖姿のいのりが、「金メダル」と力強く書かれた書き初めを笑顔で掲げてい…",
+      "link": "https://www.pashplus.jp/anime/510082/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T19:00:35+08:00",
+      "tags": [
+        "發售日",
+        "新番情報",
+        "官方公告"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-acdb4284eb",
+      "board": "anime",
+      "title": "「無職転生Ⅲ」第2クールは7月放送、オルステッド描いたティザービジュアル公開",
+      "summary": "TVアニメ「無職転生Ⅲ ～異世界行ったら本気だす～」第2クールが、7月に放送決定。ティザービジュアルが公開された。【動画】「無職転生Ⅲ ～異世界行ったら本気だす～」第2クール 2027年放送決定 発表",
+      "link": "https://news.yahoo.co.jp/articles/342eb1f4370d0ed1defca41f36928214860880af?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T18:00:15+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "PV預告",
+        "發售日"
+      ],
+      "aiConfidence": 0.89,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-e5284d9a50",
+      "board": "anime",
+      "title": "アニメ『無職転生III』第3期第2クールが2027年7月に放送決定！ 龍神オルステッドが描かれたティザービジュアルも解禁",
+      "summary": "TVアニメ『無職転生III ～異世界行ったら本気だす～』第3期の第2クールが2027年7月に放送決定。主人公ルーデウスが戦いを挑むこととなる、龍神オルステッドが描かれたティザービジュアルも解禁となりました。 昨年2026年に放送された『無職転生III』第1クールは、ヒロインの1人エリス・グレイラットの成長を描く【エリス修行編】から始まり、第3話からはルーデウスと愛する家族たちとの日々を描いた【ルーデウス青年期編】へ。…",
+      "link": "https://www.pashplus.jp/anime/510075/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T18:00:13+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "PV預告",
+        "官方公告"
+      ],
+      "aiConfidence": 0.95,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-a81d441e8b",
+      "board": "anime",
+      "title": "《咒術迴戰》動畫播出 5 週年紀念快閃店 1/8 登台 ED 風格與紀念商品登場",
+      "summary": "為紀念動畫《咒術迴戰》播出 5 週年，「《咒術迴戰》動畫播出 5 週年紀念快閃店」將於 2027 年 1 月 8 日至 1 月 17 日在台北登場。本次特別以動畫第一季片尾曲（ED）的經典風格為主題，打造充滿街頭潮流氛圍的紀念快閃店。 本次快閃店將展出動畫第一季....",
+      "link": "https://gnn.gamer.com.tw/detail.php?sn=317772",
+      "sourceId": "gnn",
+      "sourceName": "巴哈姆特 GNN",
+      "lang": "zh-TW",
+      "publishedAt": "2027-01-01T18:00:01+08:00",
+      "tags": [
+        "新番情報"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-116532435b",
+      "board": "anime",
+      "title": "アニメ『SAKAMOTO DAYS』お正月の袴姿で坂本とシンが登場！ 特別企画「Seasonal Visuals」第10弾“お正月編”描き下ろしビジュアル＆ミニオーディオドラマが公開",
+      "summary": "2027年1月18日(月)より、毎週月曜日の深夜24時からテレビ東京系列ほかにて放送開始となるTVアニメ『SAKAMOTO DAYS』第2期。本作より、季節をテーマに描き下ろしたビジュアルと、ミニオーディオドラマを展開する特別企画「Seasonal Visuals」第10弾“お正月編”が公開されました。 第2期の制作決定を記念し、季節をテーマに毎月展開される特別企画「Seasonal…",
+      "link": "https://www.pashplus.jp/anime/510072/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T17:00:08+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-14fbfe97cf",
+      "board": "anime",
+      "title": "【スパリク】『美女と野獣』にインスパイアされたチーム「Endelore」の楽曲PV『羅針盤』が公開決定！ 『ディズニー スパークリンク・スターズ』ランキングイベントも開催",
+      "summary": "colyは、配信中のスマートフォンゲーム『ディズニー スパークリンク・スターズ』において、ディズニー・アニメーション映画『美女と野獣』にインスパイアされたチーム「Endelore(エンデロア)」の楽曲PV『羅針盤』を公開することを発表しました。 : https://www.pashplus.jp/game_app/510089/ 「Endelore」は、ウィズダムヒルを拠点に、独自の物語をステージで紡ぐ神秘的な4人組…",
+      "link": "https://www.pashplus.jp/game_app/510089/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T16:59:26+08:00",
+      "tags": [
+        "官方公告",
+        "PV預告",
+        "新番情報"
+      ],
+      "aiConfidence": 0.84,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-8799cfb825",
+      "board": "anime",
+      "title": "冬アニメ「おデブ悪女」溺愛や執着…愛されすぎちゃう♡おデブ悪女の転生ファンタジー、開幕♪ 第1話先行カット",
+      "summary": "冬アニメ『おデブ悪女に転生したら、なぜかラスボス王子様に執着されています』より、2027年1月1日（金）から放送開始となる第1話「今世は幸せになりたい」のあらすじと先行場面カットが公開された。",
+      "link": "https://animeanime.jp/article/2027/01/01/106122.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T15:00:03+08:00",
+      "tags": [
+        "新番情報",
+        "官方公告",
+        "發售日"
+      ],
+      "aiConfidence": 0.93,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-anime-753603f679",
       "board": "anime",
       "title": "【まほよ】最後を飾った蒼崎青子のイラストを使用！ 映画『魔法使いの夜』入場者特典第7弾はエンドロールイラストボードに決定",
@@ -342,25 +494,6 @@
         "新番情報"
       ],
       "aiConfidence": 0.82,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-617b847f7b",
-      "board": "anime",
-      "title": "2027年も『薬屋のひとりごと』の年!? 『SPY×FAMILY』『ふつつかな悪女ではございますが』『チェンソーマン 刺客篇』など注目作品がランクインの年間期待度ランキングTOP10を発表",
-      "summary": "PASH! PLUSでは、視聴者から人気アニメに関するアンケートを独自に集計。2027年全アニメを対象とした期待度ランキングを発表します！ 2027年のアニメも『薬屋のひとりごと』『葬送のフリーレン』『SPY×FAMILY Season4』など人気＆話題作が多数 本記事ではTOP10を熱いコメントと共にお届けします！ 男女比率:女性60.9％/男性39.1％ 平均年齢:30.09歳 ※小数点第2位を四捨五入。…",
-      "link": "https://www.pashplus.jp/anime/510016/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T11:00:47+08:00",
-      "tags": [
-        "發售日",
-        "官方公告",
-        "新番情報"
-      ],
-      "aiConfidence": 0.87,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -440,121 +573,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-9271addd80",
-      "board": "anime",
-      "title": "アニメ『魔法科高校の劣等生』より「お正月特別映像2027年Ver.」が公開！ 未年ならではのスペシャルな映像に",
-      "summary": "アニメ『魔法科高校の劣等生』より、「お正月特別映像2027年Ver.」が公開されました。 劣等生の兄・司波達也と優等生の妹・司波深雪による伝説的スクールマギクス、アニメ『魔法科高校の劣等生』。2026年には、劇場版『魔法科高校の劣等生 四葉継承編』が公開され、アニメ第二部の制作始動も発表し、大きな盛り上がりをみせています。 「お正月特別映像2027年Ver.」は、未年ならではのスペシャルな映像となっています。 (C)…",
-      "link": "https://www.pashplus.jp/anime/509851/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T09:00:05+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-4ce0e3a21d",
-      "board": "anime",
-      "title": "元旦から明るく「あたしンちNEXT」で楽しもう！ 新エピソードが無料配信【ABEMA】",
-      "summary": "新しい未来のテレビ「ABEMA」にて、アニメ『あたしンち NEXT』の新エピソードが、2027年1月1日（金）夜6時より無料配信される。また2026年12月31日（木）には、『あたしンち』公式無料チャンネルにて年末の特別編成企画「頑張る受験生のみんな 年末くらい、あたしンち見てゆっくりしよっ」も実施される。",
-      "link": "https://animeanime.jp/article/2027/01/01/106111.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T08:00:03+08:00",
-      "tags": [
-        "發售日",
-        "特價試玩",
-        "新番情報"
-      ],
-      "aiConfidence": 0.87,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-79fc777803",
-      "board": "anime",
-      "title": "【ミルステ】大人気アニメが舞台化！ 舞台『銀河特急 ミルキー☆サブウェイ』が3月30日より上演決定【ミルサブ】",
-      "summary": "舞台『銀河特急 ミルキー☆サブウェイ』が2027年3月30日(火)からスタァライト劇場にて上演となるることが決定しました。 本作品は、2022年、卒業制作として短編3Dアニメ『ミルキー☆ハイウェイ』を亀山陽平さんが制作。続編となるショートアニメ『銀河特急…",
-      "link": "https://www.pashplus.jp/stage_movie/509842/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T07:00:30+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.91,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-50a70cc6fd",
-      "board": "anime",
-      "title": "「勇者パーティを追い出された器用貧乏II」は7月放送、ビジュアルにフウカ登場",
-      "summary": "TVアニメ「勇者パーティを追い出された器用貧乏」2期「勇者パーティを追い出された器用貧乏II」の放送時期が、7月に決定。同作のティザービジュアルが公開された。「勇者パーティを追い出された器用貧乏」は、",
-      "link": "https://news.yahoo.co.jp/articles/363f47538f3057de7605c5c7d5744657152b7de2?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T23:00:12+08:00",
-      "tags": [
-        "新番情報",
-        "官方公告",
-        "RPG",
-        "PV預告"
-      ],
-      "aiConfidence": 0.89,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-50db3de2da",
-      "board": "anime",
-      "title": "「男の人っていつもそうですね…！」のアニメ「ゾンビのあふれた世界で俺だけが襲われない」2027年1月1日放送開始！【2027冬アニメ】「限界突破版」「ギリ見せ版」「健全版」の3バージョンを展開",
-      "summary": "アニメ「ゾンビのあふれた世界で俺だけが襲われない」が、AT-Xにて2027年1月1日より毎週金曜25時～放送開始となる（限界突破版）。配信は「限界突破版」「ギリ見せ版」「健全版」の3バージョンを展開し、限界突破版・ギリ見せ版はAnimeFesta（1月1日25時30分～）とアニメタイムズ（1月4日24時～）にて2社独占配信、健全版はdアニメストア、アニメタイムズ（1月1日25時～）ほか各配信サービスにて順次配信される…",
-      "link": "https://game.watch.impress.co.jp/docs/news/2168663.html",
-      "sourceId": "game-watch",
-      "sourceName": "GAME Watch (インプレス)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T23:00:00+08:00",
-      "tags": [
-        "新番情報",
-        "發售日"
-      ],
-      "aiConfidence": 0.85,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-c96f9b6d2e",
-      "board": "anime",
-      "title": "「Fate/EXTRA Record」×「藤丸立香はわからない」コラボショートアニメ公開",
-      "summary": "ゲーム「Fate/EXTRA Record」のオープニング映像と主題歌情報が解禁。合わせてショートアニメ「『Fate/EXTRA Record』岸波白野はわからせたい #1」も公開された。【動画】「F",
-      "link": "https://news.yahoo.co.jp/articles/d385b92c6341db38bba9275c93937537da244ca4?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T21:35:11+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.81,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-fa21cd1d7d",
       "board": "anime",
       "title": "'Monogatari Series: Off & Monster Season' New Episode 'Yoimonogatari: Mayoi Snail' in Production",
@@ -608,24 +626,6 @@
       ],
       "aiConfidence": 0.74,
       "aiQualityScore": 4.1,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-eab8352f72",
-      "board": "anime",
-      "title": "《料理媽媽：新潮烹調》推出 Ver.1.47.0 更新 新年活動與期間限定食材「糯米」登場",
-      "summary": "Apple Arcade 上的《料理媽媽：新潮烹調》於今日推出 Ver.1.47.0 更新，並同步舉辦「新年活動」，期間限定食材「糯米」亦於新年活動登場。 【以下內容為廠商提供資料原文】 「新年活動」於 Version 1.47.0 正式....",
-      "link": "https://gnn.gamer.com.tw/detail.php?sn=317757",
-      "sourceId": "gnn",
-      "sourceName": "巴哈姆特 GNN",
-      "lang": "zh-TW",
-      "publishedAt": "2026-12-31T17:50:07+08:00",
-      "tags": [
-        "官方公告",
-        "發售日"
-      ],
-      "aiConfidence": 0.74,
-      "aiQualityScore": 3.65,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -723,6 +723,78 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
+      "id": "news-manga-a6877fdae0",
+      "board": "manga",
+      "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
+      "summary": "Portraits of Delusion , Born Guilty , A Man's Man will stream on Disney+, Hulu in U.S.",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+      "sourceId": "ann",
+      "sourceName": "Anime News Network",
+      "lang": "en",
+      "publishedAt": "2027-01-01T23:15:00+08:00",
+      "tags": [
+        "發售日",
+        "連載動態"
+      ],
+      "aiConfidence": 0.84,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-dc19f9e787",
+      "board": "manga",
+      "title": "「五等分の花嫁」10周年ビジュアル公開、春場ねぎから直筆メッセージ 新作ゲームも",
+      "summary": "春場ねぎ「五等分の花嫁」の10周年特設サイトがオープン。10周年のメインビジュアルが公開された。【画像】10周年を記念した、春場ねぎの直筆コメント2017年1月に週刊少年マガジン（講談社）に読み切りが",
+      "link": "https://news.yahoo.co.jp/articles/ddf3e98df51a727342353d82818d1ec65ead03e0?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T16:00:24+08:00",
+      "tags": [
+        "官方公告",
+        "連載動態"
+      ],
+      "aiConfidence": 0.81,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-25473afe05",
+      "board": "manga",
+      "title": "2027年は“「五等分の花嫁」10周年YEAR”！ メインビジュアルや春場ねぎ先生直筆コメント公開、完全新作ゲーム「五等分の花嫁 クインテットメモリアル」制作発表",
+      "summary": "2017年1月発売の『週刊少年マガジン』8号に特別読み切りが掲載、同年8月より連載がスタートした漫画「五等分の花嫁」。2027年を“「五等分の花嫁」10周年YEAR”として位置付け、『五等分の花嫁記念日』である本日、10周年特設サイトをオープンし、10周年ロゴ、メインビジュアル、春場ねぎ先生直筆コメントが公開されました。 「五等分の花嫁」10周年YEARを盛り上げる企画のひとつである、2027年5月8日(土)・9日(…",
+      "link": "https://www.pashplus.jp/anime/510066/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T16:00:23+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "連載動態"
+      ],
+      "aiConfidence": 0.83,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-manga-f7070fe098",
+      "board": "manga",
+      "title": "吹雪の日に出会ったのはモフモフな子狐と御曹司、虐げられた少女の結婚譚",
+      "summary": "文里荒城原作による桃宮ちょこの新連載「守護者と始める花嫁生活～モフモフ神獣に子育て巫女として選ばれました～」が、本日1月1日よりコミックシーモアで先行配信されている。【試し読み】虐げられた少女は、吹雪",
+      "link": "https://news.yahoo.co.jp/articles/39f6a1327b3e8d0a75ddc2beb37be87b7289784e?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T15:16:11+08:00",
+      "tags": [
+        "連載動態"
+      ],
+      "aiConfidence": 0.92,
+      "aiQualityScore": 4.5,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-manga-1ecdc50568",
       "board": "manga",
       "title": "王女に婚約者を奪われた令嬢が商人となる、思い合う2人のすれ違い描くラブロマンス",
@@ -776,24 +848,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-094d25312d",
-      "board": "manga",
-      "title": "『僕ヤバ』や『刃牙』シリーズなどKindle版が50％ポイント還元となるセール開催中！『弱虫ペダル』や『桃源暗鬼』、『シグルイ』や『BEASTARS』などお正月のマンガ三昧にぴったり",
-      "summary": "『弱虫ペダル』や『桃源暗鬼』、『シグルイ』や『BEASTARS』、『学園アイドルマスター GOLD RUSH』などがラインナップ。お正月のマンガ三昧にぴったり",
-      "link": "https://news.denfaminicogamer.jp/news/270101d",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T09:44:59+08:00",
-      "tags": [
-        "官方公告",
-        "特價試玩"
-      ],
-      "aiConfidence": 0.83,
-      "aiQualityScore": 4.15,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-d53ba35e31",
       "board": "manga",
       "title": "榎木淳弥がテレ東のアナウンサー・竹﨑由佳と結婚、「呪術廻戦」虎杖悠仁役など",
@@ -807,23 +861,6 @@
         "連載動態"
       ],
       "aiConfidence": 0.81,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-b705ee4cbd",
-      "board": "manga",
-      "title": "山岸凉子が2026年度朝日賞を受賞、マンガ表現の革新と深化に貢献",
-      "summary": "山岸凉子が、2026年度朝日賞を受賞した。朝日賞は、学術、芸術などの分野で傑出した業績をあげ、日本の文化、社会の発展、向上に多大な貢献をした人物または団体に贈られる賞。山岸は長年の幅広い創作による、マ",
-      "link": "https://news.yahoo.co.jp/articles/e47d8961eddc11b384946793ccf0e09617164542?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T09:30:16+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.91,
       "aiQualityScore": 4.5,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -992,23 +1029,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-manga-1d455e70b0",
-      "board": "manga",
-      "title": "惜別～2026年に完結したおもな長期連載マンガ～",
-      "summary": "2026年も年の瀬を迎え、残すところあとわずか。今年もさまざまなマンガの連載が開始され、そして完結した。この記事では年内に完結したマンガから、5年以上連載された作品をおもな長期連載としてピックアップ。",
-      "link": "https://news.yahoo.co.jp/articles/b8a0658c13a4c7b31520bb9188ff2d11efdff8f2?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T18:00:24+08:00",
-      "tags": [
-        "連載動態"
-      ],
-      "aiConfidence": 0.95,
-      "aiQualityScore": 4.5,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-manga-6d1b62cec4",
       "board": "manga",
       "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
@@ -1041,24 +1061,6 @@
         "連載動態"
       ],
       "aiConfidence": 0.94,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-manga-e0b111680c",
-      "board": "manga",
-      "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
-      "summary": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
-      "sourceId": "ann",
-      "sourceName": "Anime News Network",
-      "lang": "en",
-      "publishedAt": "2026-12-30T04:00:00+08:00",
-      "tags": [
-        "發售日",
-        "連載動態"
-      ],
-      "aiConfidence": 0.93,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1097,6 +1099,25 @@
         "官方公告"
       ],
       "aiConfidence": 0.87,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-game-e45eed91fe",
+      "board": "game",
+      "title": "「FFXI」，25周年を迎える2027年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中",
+      "summary": "スクウェア・エニックスは本日（2027年1月1日），MMORPG「ファイナルファンタジーXI」の公式サイトで，プロデューサー兼ディレクターの藤戸洋司氏による新年の挨拶を公開し，2027年の運営方針を発表した。現在は新規クエストとして，いくつかの小さな物語の制作が進んでいるという。",
+      "link": "https://www.4gamer.net/games/005/G000546/20270101006/",
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net (日本)",
+      "lang": "ja",
+      "publishedAt": "2027-01-01T21:34:05+08:00",
+      "tags": [
+        "官方公告",
+        "發售日",
+        "RPG"
+      ],
+      "aiConfidence": 0.94,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -1250,6 +1271,23 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
+      "id": "news-game-0a4f8c38bb",
+      "board": "game",
+      "title": "「私が昨年プレイした『Cultist Simulator』と『Foretales』からインスピレーションを受けた」TRPG風カードADV『アリスと彼岸』【開発者インタビュー】",
+      "summary": "「私が昨年プレイした『Cultist Simulator』と『Foretales』からインスピレーションを受けた」TRPG風カードADV『アリスと彼岸』【開発者インタビュー】",
+      "link": "http://www.gamespark.jp/article/2026/12/31/176650.html",
+      "sourceId": "gamespark",
+      "sourceName": "Game*Spark (ゲームスパーク)",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T12:00:03+08:00",
+      "tags": [
+        "RPG"
+      ],
+      "aiConfidence": 0.96,
+      "aiQualityScore": 4.35,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-game-969b3d74d5",
       "board": "game",
       "title": "《絕區零》3.5 版本「在我們的時代裡」1/13 上線 羅斯凱利法落成紀念日與拓金日兩大慶典同時登場",
@@ -1266,25 +1304,6 @@
       ],
       "aiConfidence": 0.88,
       "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-add1155700",
-      "board": "game",
-      "title": "大人気女性向けノベルゲーム『古書店街の橋姫』と『大穢』の舞台化が決定！『古書店街の橋姫』は2028年1月に上演予定",
-      "summary": "友人の死の謎を追う大正ミステリーと、9人の犯罪者と1人の探偵が織りなす昭和ミステリー。続報は舞台公式サイトにて順次公開",
-      "link": "https://news.denfaminicogamer.jp/news/261231v",
-      "sourceId": "denfami",
-      "sourceName": "電ファミニコゲーマー (電ファミ)",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T11:00:30+08:00",
-      "tags": [
-        "文字冒險",
-        "官方公告",
-        "單行本"
-      ],
-      "aiConfidence": 0.83,
-      "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
     {
@@ -1360,25 +1379,6 @@
       ],
       "aiConfidence": 0.92,
       "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-game-2adb0c722a",
-      "board": "game",
-      "title": "「PSO2 NGS」，2027年前半ロードマップや1月アップデート情報を公開。6〜7月に4年ぶりとなる新クラス追加",
-      "summary": "セガは本日（2026年12月29日），オンラインRPG「PSO2ニュージェネシスver.2」の公式番組「NGSHeadlineWAVE」を配信した。番組で案内された2027年1月のアップデート内容および2027年の展開方針の要点をまとめよう。",
-      "link": "https://www.4gamer.net/games/521/G052100/20261228033/",
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net (日本)",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T21:30:00+08:00",
-      "tags": [
-        "發售日",
-        "官方公告",
-        "RPG"
-      ],
-      "aiConfidence": 0.93,
-      "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
     {
