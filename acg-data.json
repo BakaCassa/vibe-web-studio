@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 23:35:50",
+  "updatedAt": "2027-01-02 10:31:01",
   "aiEngine": {
     "classifier": "heuristic-multilingual (ready for gemini-decision-2)",
     "writer": "gemini-3.5-flash-lite",
@@ -17,24 +17,24 @@
     "sourceIntervals": {}
   },
   "sourceLastFetchedAt": {
-    "gnn": "2027-01-01T23:35:50+08:00",
-    "pashplus": "2027-01-01T23:35:50+08:00",
-    "natalie-comic": "2027-01-01T23:35:50+08:00",
-    "lisani": "2027-01-01T23:35:50+08:00",
-    "ln-news": "2027-01-01T23:35:50+08:00",
-    "animeanime": "2027-01-01T23:35:50+08:00",
-    "denfami": "2027-01-01T23:35:50+08:00",
+    "gnn": "2027-01-02T10:31:01+08:00",
+    "pashplus": "2027-01-02T10:31:01+08:00",
+    "natalie-comic": "2027-01-02T10:31:01+08:00",
+    "lisani": "2027-01-02T10:31:01+08:00",
+    "ln-news": "2027-01-02T10:31:01+08:00",
+    "animeanime": "2027-01-02T10:31:01+08:00",
+    "denfami": "2027-01-02T10:31:01+08:00",
     "4gamers": "2026-12-23T01:38:21+08:00",
-    "4gamer": "2027-01-01T23:35:50+08:00",
-    "gamer-ne-jp": "2027-01-01T23:35:50+08:00",
-    "game-watch": "2027-01-01T23:35:50+08:00",
-    "automaton-ja": "2027-01-01T23:35:50+08:00",
-    "gamespark": "2027-01-01T23:35:50+08:00",
-    "mal": "2027-01-01T23:35:50+08:00",
-    "rpgsite": "2027-01-01T23:35:50+08:00",
-    "ann": "2027-01-01T23:35:50+08:00",
-    "gematsu": "2027-01-01T23:35:50+08:00",
-    "noisypixel": "2027-01-01T23:35:50+08:00",
+    "4gamer": "2027-01-02T10:31:01+08:00",
+    "gamer-ne-jp": "2027-01-02T10:31:01+08:00",
+    "game-watch": "2027-01-02T10:31:01+08:00",
+    "automaton-ja": "2027-01-02T10:31:01+08:00",
+    "gamespark": "2027-01-02T10:31:01+08:00",
+    "mal": "2027-01-02T10:31:01+08:00",
+    "rpgsite": "2027-01-02T10:31:01+08:00",
+    "ann": "2027-01-02T10:31:01+08:00",
+    "gematsu": "2027-01-02T10:31:01+08:00",
+    "noisypixel": "2027-01-02T10:31:01+08:00",
     "qooapp": "2026-12-23T01:36:23+08:00"
   },
   "adminDeletedSourceIds": [
@@ -327,6 +327,98 @@
   ],
   "news": [
     {
+      "id": "news-anime-f83d47abde",
+      "board": "anime",
+      "title": "「超かぐや姫！」両手でハートを作るかぐやから「ムーミン」18金のスナフキンまで…2027年、お年玉で買いたいグッズ【キャラクターフィギュア編】",
+      "summary": "アニメ！アニメ！では2027年のお年玉で買いたいアイテムを【ガンプラ＆ロボットフィギュア編】【キャラクターフィギュア編】に分けて紹介。本稿では【キャラクターフィギュア編】をお届けします。",
+      "link": "https://animeanime.jp/article/2027/01/02/106132.html",
+      "sourceId": "animeanime",
+      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
+      "lang": "ja",
+      "publishedAt": "2027-01-02T09:30:03+08:00",
+      "tags": [
+        "發售日",
+        "新番情報"
+      ],
+      "aiConfidence": 0.87,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-afc29a4430",
+      "board": "anime",
+      "title": "「あらいぐまラスカル」50周年、YouTubeで順次無料公開 初の画集やぬいぐるみを発売",
+      "summary": "アニメ「あらいぐまラスカル」が、本日1月2日に放送開始から50周年を迎えた。1977年1月2日に放送を開始した「あらいぐまラスカル」。周年を記念した企画として、日本アニメーション・シアターチャンネルで",
+      "link": "https://news.yahoo.co.jp/articles/db5e1aaf0854f258747554dc1d00b39787c762ae?source=rss",
+      "sourceId": "natalie-comic",
+      "sourceName": "コミックナタリー (Comic Natalie)",
+      "lang": "ja",
+      "publishedAt": "2027-01-02T09:00:24+08:00",
+      "tags": [
+        "官方公告",
+        "新番情報",
+        "特價試玩"
+      ],
+      "aiConfidence": 0.76,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-a38b32b6a5",
+      "board": "anime",
+      "title": "Winter 2027 Simulcast List",
+      "summary": "In this thread, you'll find a comprehensive list of television anime acquired for simulcast release during the Winter 2027 season. Anime series licensed for home video release can be found here. This post…",
+      "link": "https://myanimelist.net/news/75123022?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2027-01-02T08:11:05+08:00",
+      "tags": [
+        "新番情報",
+        "發售日"
+      ],
+      "aiConfidence": 0.91,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-e55ed8b615",
+      "board": "anime",
+      "title": "Q1 2027 Anime & Manga Licenses",
+      "summary": "In this thread, you'll find a comprehensive list of anime and manga licensed in the fourth quarter (Jan-Mar) of 2027. Winter 2027 anime which were licensed before the quarter began will also be carried over…",
+      "link": "https://myanimelist.net/news/75123018?_location=rss",
+      "sourceId": "mal",
+      "sourceName": "MyAnimeList News",
+      "lang": "en",
+      "publishedAt": "2027-01-02T08:09:19+08:00",
+      "tags": [
+        "發售日",
+        "連載動態"
+      ],
+      "aiConfidence": 0.71,
+      "aiQualityScore": 4.6,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
+      "id": "news-anime-2b7baf6ba5",
+      "board": "anime",
+      "title": "2027年のアニメ業界はどうなる？ 「劇場版のヒット」「異業種のIP参入」などデータ・ビジネスの両面から見た8つの展望をアニメデータインサイトラボが発表",
+      "summary": "ブシロードのグループ分析組織にあたるアニメデータインサイトラボは、「2027年アニメ業界トレンド予測」を発表しました。2025年末に発表した2026年のトレンド予測の答え合わせを行ったうえで、エンタメデータアナリストの湯通堂圭祐さんがデータ分析の視点から、エンタメビジネスプロデューサーの大貫佑介さんがマーケティング・現場の視点から、2027年のアニメ業界を予測しました。 2025年末、アニメデータインサイトラボでは…",
+      "link": "https://www.pashplus.jp/anime/510096/",
+      "sourceId": "pashplus",
+      "sourceName": "PASH! PLUS (パッシュプラス)",
+      "lang": "ja",
+      "publishedAt": "2027-01-02T06:00:07+08:00",
+      "tags": [
+        "新番情報",
+        "發售日",
+        "官方公告"
+      ],
+      "aiConfidence": 0.94,
+      "aiQualityScore": 4.75,
+      "classifierUsed": "heuristic-multilingual"
+    },
+    {
       "id": "news-anime-d70ac2b943",
       "board": "anime",
       "title": "本日1月1日（金）放送開始の2027年冬アニメ",
@@ -479,25 +571,6 @@
       "classifierUsed": "heuristic-multilingual"
     },
     {
-      "id": "news-anime-753603f679",
-      "board": "anime",
-      "title": "【まほよ】最後を飾った蒼崎青子のイラストを使用！ 映画『魔法使いの夜』入場者特典第7弾はエンドロールイラストボードに決定",
-      "summary": "映画『魔法使いの夜』の入場者特典第7弾が解禁。蒼崎青子のイラストを使用した「エンドロールイラストボード」の配布が決定しました。 Fate/Grand Orderを含む『Fate シリーズ』、小説『空の境界』などその精巧に作り込まれたストーリーで人々を惹きつけ続けるTYPE-MOON。そのTYPE-MOON作品や『鬼滅の刃』などの圧倒的な映像化で世界中を魅了し続けるアニメーションスタジオ・ufotable。2000年代…",
-      "link": "https://www.pashplus.jp/anime/510063/",
-      "sourceId": "pashplus",
-      "sourceName": "PASH! PLUS (パッシュプラス)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T14:00:39+08:00",
-      "tags": [
-        "官方公告",
-        "PV預告",
-        "新番情報"
-      ],
-      "aiConfidence": 0.82,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
       "id": "news-anime-b1e7dad328",
       "board": "anime",
       "title": "WIT STUDIO×野木亜紀子「LONA」約3分の本編映像、VR空間での事件の幕開けを映す",
@@ -531,44 +604,6 @@
         "發售日"
       ],
       "aiConfidence": 0.89,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-3047f38717",
-      "board": "anime",
-      "title": "「ガンダムRG」ガンダムZEROから「ボトムズ 灰色の魔女」アッシュのスコープドッグまで…2027年、お年玉で買いたいグッズ【ガンプラ＆ロボットフィギュア編】",
-      "summary": "アニメ！アニメ！では2027年のお年玉で買いたいアイテムを【ガンプラ＆ロボットフィギュア編】【キャラクターフィギュア編】に分けて紹介。本稿では【ガンプラ＆ロボットフィギュア編】をお届けします。",
-      "link": "https://animeanime.jp/article/2027/01/01/106113.html",
-      "sourceId": "animeanime",
-      "sourceName": "アニメ！アニメ！ (Anime!Anime!)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T09:30:03+08:00",
-      "tags": [
-        "發售日",
-        "新番情報"
-      ],
-      "aiConfidence": 0.87,
-      "aiQualityScore": 4.75,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-c86c57c3a8",
-      "board": "anime",
-      "title": "今年は未年、アニメ「魔法科高校の劣等生」お正月特別映像2027年Ver.公開",
-      "summary": "アニメ「魔法科高校の劣等生」の「お正月特別映像2027年Ver.」が公開された。2026年には劇場版「魔法科高校の劣等生 四葉継承編」が公開され、アニメ第二部の制作始動も発表されている「魔法科高校の劣",
-      "link": "https://news.yahoo.co.jp/articles/527b32e612096069e5f0e9be807f189d4191e623?source=rss",
-      "sourceId": "natalie-comic",
-      "sourceName": "コミックナタリー (Comic Natalie)",
-      "lang": "ja",
-      "publishedAt": "2027-01-01T09:01:13+08:00",
-      "tags": [
-        "官方公告",
-        "發售日",
-        "新番情報",
-        "PV預告"
-      ],
-      "aiConfidence": 0.87,
       "aiQualityScore": 4.75,
       "classifierUsed": "heuristic-multilingual"
     },
@@ -679,46 +714,6 @@
         "動畫化"
       ],
       "aiConfidence": 0.79,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-338f127aef",
-      "board": "anime",
-      "title": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
-      "summary": "Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video.…",
-      "link": "https://myanimelist.net/news/75105070?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T18:27:09+08:00",
-      "tags": [
-        "新番情報",
-        "官方公告",
-        "PV預告",
-        "發售日"
-      ],
-      "aiConfidence": 0.83,
-      "aiQualityScore": 4.6,
-      "classifierUsed": "heuristic-multilingual"
-    },
-    {
-      "id": "news-anime-526f0a395c",
-      "board": "anime",
-      "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
-      "summary": "The official website for the television anime adaptation of Akira Kazugai's Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anime will…",
-      "link": "https://myanimelist.net/news/75101074?_location=rss",
-      "sourceId": "mal",
-      "sourceName": "MyAnimeList News",
-      "lang": "en",
-      "publishedAt": "2026-12-27T17:27:32+08:00",
-      "tags": [
-        "官方公告",
-        "新番情報",
-        "發售日",
-        "動畫化"
-      ],
-      "aiConfidence": 0.73,
       "aiQualityScore": 4.6,
       "classifierUsed": "heuristic-multilingual"
     },
